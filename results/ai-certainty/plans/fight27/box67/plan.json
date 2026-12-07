@@ -1,0 +1,41 @@
+{
+ "lead": "Krabby",
+ "openings": {
+  "mienfoo|lopunny": "fakeout",
+  "mienfoo|scraggy": "rocksmash",
+  "palpitoad|lopunny": "mudslap"
+ },
+ "moves": {
+  "flaaffy|poliwhirl": "thunderpunch",
+  "krabby|kubfu": "aerialace",
+  "mienfoo|scraggy": "forcepalm",
+  "palpitoad|combusken": "bubblebeam",
+  "staryu|hitmontop": "psywave"
+ },
+ "escapes": {
+  "mienfoo|lopunny": "auto",
+  "mightyena|hitmontop": "auto"
+ },
+ "rules": {
+  "koFirst": true
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad",
+   "krabby"
+  ],
+  "hitmontop": [
+   "mightyena"
+  ],
+  "kubfu": [
+   "mightyena"
+  ],
+  "poliwhirl": [
+   "flaaffy",
+   "mienfoo"
+  ],
+  "scraggy": [
+   "mienfoo"
+  ]
+ }
+}

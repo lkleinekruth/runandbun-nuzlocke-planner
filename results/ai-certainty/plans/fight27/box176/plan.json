@@ -1,0 +1,29 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "chinchou|hitmontop": "confuseray",
+  "diggersby|poliwhirl": "dig"
+ },
+ "moves": {
+  "chinchou|lopunny": "confuseray",
+  "qwilfish|hitmontop": "poisonfang",
+  "qwilfish|lopunny": "revenge"
+ },
+ "rules": {
+  "escape": true
+ },
+ "answers": {
+  "hitmontop": [
+   "mienfoo"
+  ],
+  "lopunny": [
+   "chinchou"
+  ],
+  "poliwhirl": [
+   "boltund"
+  ],
+  "scraggy": [
+   "mienfoo"
+  ]
+ }
+}

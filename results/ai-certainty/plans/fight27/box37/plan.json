@@ -1,0 +1,35 @@
+{
+ "lead": "Lopunny",
+ "openings": {
+  "lopunny|combusken": "secretpower",
+  "monferno|lopunny": "machpunch"
+ },
+ "moves": {
+  "pancham|poliwhirl": "karatechop",
+  "seadra|combusken": "bubblebeam"
+ },
+ "escapes": {
+  "croagunk|scraggy": "auto",
+  "monferno|poliwhirl": "auto",
+  "pancham|poliwhirl": "auto",
+  "pancham|scraggy": "auto"
+ },
+ "rules": {
+  "escapeMargin": 1.25
+ },
+ "answers": {
+  "hitmontop": [
+   "corvisquire",
+   "croagunk"
+  ],
+  "lopunny": [
+   "seadra"
+  ],
+  "poliwhirl": [
+   "pancham"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

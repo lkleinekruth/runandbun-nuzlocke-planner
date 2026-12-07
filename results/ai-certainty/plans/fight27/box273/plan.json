@@ -1,0 +1,29 @@
+{
+ "lead": "Fletchinder",
+ "openings": {
+  "shellder|hitmontop": "clamp"
+ },
+ "moves": {
+  "farfetchdgalar|poliwhirl": "secretpower",
+  "fletchinder|kubfu": "flamecharge",
+  "lopunny|combusken": "secretpower",
+  "monferno|lopunny": "machpunch",
+  "shellder|hitmontop": "razorshell"
+ },
+ "escapes": {
+  "buizel|lopunny": "auto",
+  "monferno|scraggy": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "shellder",
+   "buizel"
+  ],
+  "poliwhirl": [
+   "farfetchdgalar"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

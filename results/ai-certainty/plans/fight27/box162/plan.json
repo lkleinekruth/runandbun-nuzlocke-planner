@@ -1,0 +1,26 @@
+{
+ "lead": "Boltund",
+ "moves": {
+  "boltund|hitmontop": "psychicfangs"
+ },
+ "escapes": {
+  "boltund|hitmontop": "auto",
+  "croagunk|poliwhirl": "auto",
+  "monferno|poliwhirl": "auto",
+  "seadra|lopunny": "auto",
+  "seadra|poliwhirl": "auto",
+  "staravia|lopunny": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "staravia",
+   "monferno"
+  ],
+  "poliwhirl": [
+   "croagunk"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

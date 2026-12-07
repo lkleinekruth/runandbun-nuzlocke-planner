@@ -1,0 +1,38 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "lumineon|hitmontop": "aircutter",
+  "lumineon|lopunny": "aircutter",
+  "mightyena|scraggy": "covet"
+ },
+ "moves": {
+  "boltund|hitmontop": "psychicfangs",
+  "boltund|lopunny": "psychicfangs",
+  "mightyena|scraggy": "covet",
+  "staravia|hitmontop": "aerialace",
+  "staravia|kubfu": "aerialace"
+ },
+ "escapes": {
+  "lumineon|lopunny": "auto",
+  "mightyena|combusken": "auto",
+  "mightyena|lopunny": "auto",
+  "staravia|hitmontop": "auto"
+ },
+ "rules": {
+  "escapeMargin": 1.25
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "staravia"
+  ],
+  "poliwhirl": [
+   "tentacool"
+  ],
+  "scraggy": [
+   "mightyena"
+  ]
+ }
+}

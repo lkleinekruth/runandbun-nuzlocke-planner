@@ -1,0 +1,29 @@
+{
+ "lead": "Fletchinder",
+ "openings": {
+  "croagunk|scraggy": "fakeout",
+  "masquerain|combusken": "gust",
+  "masquerain|kubfu": "gigadrain"
+ },
+ "moves": {
+  "eelektrik|poliwhirl": "spark",
+  "fletchinder|kubfu": "aerialace",
+  "shellder|hitmontop": "clamp"
+ },
+ "escapes": {
+  "seadra|lopunny": "auto",
+  "shellder|hitmontop": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "shellder",
+   "masquerain"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "rhyhorn|lopunny": "bulldoze"
+ },
+ "moves": {
+  "croagunk|scraggy": "seismictoss",
+  "flaaffy|poliwhirl": "hiddenpower"
+ },
+ "escapes": {
+  "rhyhorn|lopunny": "auto",
+  "salandit|lopunny": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "krabby",
+   "croagunk"
+  ],
+  "lopunny": [
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "flaaffy"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

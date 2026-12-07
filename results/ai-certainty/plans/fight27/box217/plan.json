@@ -1,0 +1,22 @@
+{
+ "lead": "Masquerain",
+ "moves": {
+  "diggersby|hitmontop": "dig",
+  "masquerain|kubfu": "gust",
+  "tirtouga|combusken": "aquajet"
+ },
+ "escapes": {
+  "monferno|lopunny": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "tirtouga"
+  ],
+  "lopunny": [
+   "tirtouga"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

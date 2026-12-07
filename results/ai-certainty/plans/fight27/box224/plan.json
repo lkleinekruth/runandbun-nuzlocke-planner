@@ -1,0 +1,33 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "croagunk|hitmontop": "fakeout",
+  "croagunk|lopunny": "vacuumwave",
+  "masquerain|combusken": "scaryface",
+  "seadra|combusken": "bubblebeam"
+ },
+ "moves": {
+  "lombre|poliwhirl": "megadrain",
+  "masquerain|kubfu": "bubblebeam"
+ },
+ "escapes": {
+  "lombre|lopunny": "auto",
+  "salandit|lopunny": "auto",
+  "staravia|lopunny": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "seadra",
+   "croagunk"
+  ],
+  "lopunny": [
+   "salandit"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

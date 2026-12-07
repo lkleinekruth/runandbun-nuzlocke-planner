@@ -1,0 +1,31 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "monferno|scraggy": "machpunch"
+ },
+ "moves": {
+  "diggersby|combusken": "quickattack",
+  "diggersby|poliwhirl": "secretpower",
+  "lumineon|combusken": "waterpulse"
+ },
+ "escapes": {
+  "monferno|lopunny": "auto",
+  "salandit|lopunny": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "hitmontop": [
+   "lombre",
+   "salandit"
+  ],
+  "lopunny": [
+   "diggersby"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

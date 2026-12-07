@@ -1,0 +1,29 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "dottler|lopunny": "reflect",
+  "prinplup|kubfu": "pluck",
+  "seadra|hitmontop": "secretpower"
+ },
+ "moves": {
+  "seadra|hitmontop": "secretpower"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "seadra"
+  ],
+  "lopunny": [
+   "boltund"
+  ],
+  "poliwhirl": [
+   "palpitoad"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

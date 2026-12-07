@@ -1,0 +1,34 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "masquerain|kubfu": "gigadrain"
+ },
+ "moves": {
+  "seadra|lopunny": "hiddenpower",
+  "seadra|poliwhirl": "secretpower"
+ },
+ "escapes": {
+  "mightyena|lopunny": "auto",
+  "mightyena|poliwhirl": "auto",
+  "ponyta|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "ponyta"
+  ],
+  "hitmontop": [
+   "grotle",
+   "shellder"
+  ],
+  "poliwhirl": [
+   "masquerain",
+   "mightyena"
+  ],
+  "scraggy": [
+   "mightyena"
+  ]
+ }
+}

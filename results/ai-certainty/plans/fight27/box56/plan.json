@@ -1,0 +1,36 @@
+{
+ "lead": "Exeggcute",
+ "openings": {
+  "exeggcute|kubfu": "sleeppowder",
+  "exeggcute|lopunny": "sleeppowder",
+  "luxio|poliwhirl": "spark",
+  "prinplup|lopunny": "aquajet"
+ },
+ "moves": {
+  "prinplup|hitmontop": "aquajet",
+  "prinplup|lopunny": "bubblebeam",
+  "stufful|scraggy": "rocksmash"
+ },
+ "escapes": {
+  "luxio|lopunny": "auto",
+  "staravia|lopunny": "auto"
+ },
+ "baits": {
+  "tirtouga|hitmontop": "secretpower"
+ },
+ "rules": {
+  "escapeMargin": 1.25
+ },
+ "answers": {
+  "combusken": [
+   "prinplup",
+   "tirtouga"
+  ],
+  "poliwhirl": [
+   "luxio"
+  ],
+  "scraggy": [
+   "stufful"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "prinplup|lopunny": "aquajet"
+ },
+ "moves": {
+  "boltund|lopunny": "firefang",
+  "croagunk|scraggy": "secretpower",
+  "farfetchdgalar|scraggy": "rocksmash",
+  "ponyta|lopunny": "firespin"
+ },
+ "escapes": {
+  "boltund|scraggy": "auto",
+  "croagunk|hitmontop": "auto",
+  "seadra|scraggy": "auto"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "croagunk",
+   "seadra"
+  ],
+  "lopunny": [
+   "ponyta"
+  ]
+ }
+}

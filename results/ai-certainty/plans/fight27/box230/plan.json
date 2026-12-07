@@ -1,0 +1,30 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "monferno|hitmontop": "flamewheel",
+  "shellder|hitmontop": "confuseray"
+ },
+ "moves": {
+  "lumineon|combusken": "bounce",
+  "monferno|lopunny": "machpunch"
+ },
+ "escapes": {
+  "lumineon|lopunny": "auto",
+  "monferno|scraggy": "auto",
+  "shellder|hitmontop": "auto"
+ },
+ "baits": {
+  "lumineon|kubfu": "watergun"
+ },
+ "rules": {
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "hitmontop": [
+   "shellder"
+  ],
+  "poliwhirl": [
+   "kirlia"
+  ]
+ }
+}

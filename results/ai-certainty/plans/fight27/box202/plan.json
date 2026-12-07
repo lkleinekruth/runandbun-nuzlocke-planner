@@ -1,0 +1,28 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "lumineon|kubfu": "hiddenpower",
+  "ponyta|hitmontop": "bounce"
+ },
+ "moves": {
+  "flaaffy|lopunny": "shockwave",
+  "flaaffy|poliwhirl": "shockwave",
+  "lumineon|combusken": "hiddenpower",
+  "monferno|lopunny": "machpunch",
+  "seadra|combusken": "clearsmog"
+ },
+ "baits": {
+  "seadra|hitmontop": "bubblebeam"
+ },
+ "answers": {
+  "lopunny": [
+   "salandit"
+  ],
+  "poliwhirl": [
+   "flaaffy"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

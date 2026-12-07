@@ -1,0 +1,29 @@
+{
+ "lead": "Fletchinder",
+ "openings": {
+  "diggersby|poliwhirl": "dig"
+ },
+ "moves": {
+  "diggersby|hitmontop": "secretpower"
+ },
+ "escapes": {
+  "flaaffy|lopunny": "auto",
+  "monferno|lopunny": "auto",
+  "seadra|lopunny": "auto",
+  "staravia|lopunny": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "diggersby"
+  ],
+  "hitmontop": [
+   "staravia"
+  ],
+  "poliwhirl": [
+   "flaaffy"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

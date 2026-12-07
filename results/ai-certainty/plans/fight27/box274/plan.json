@@ -1,0 +1,30 @@
+{
+ "lead": "Krabby",
+ "openings": {
+  "eldegoss|lopunny": "sing",
+  "eldegoss|scraggy": "sing"
+ },
+ "moves": {
+  "krabby|combusken": "aquajet",
+  "krabby|kubfu": "aerialace",
+  "prinplup|scraggy": "growl",
+  "xatu|hitmontop": "psybeam"
+ },
+ "escapes": {
+  "eldegoss|scraggy": "auto",
+  "palpitoad|lopunny": "auto",
+  "palpitoad|poliwhirl": "auto",
+  "prinplup|scraggy": "auto",
+  "shellder|scraggy": "auto",
+  "xatu|lopunny": "auto"
+ },
+ "answers": {
+  "poliwhirl": [
+   "palpitoad"
+  ],
+  "scraggy": [
+   "prinplup",
+   "shellder"
+  ]
+ }
+}

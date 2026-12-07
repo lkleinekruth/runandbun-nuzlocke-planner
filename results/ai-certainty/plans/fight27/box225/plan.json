@@ -1,0 +1,33 @@
+{
+ "lead": "Seadra",
+ "openings": {
+  "croagunk|hitmontop": "fakeout",
+  "diggersby|lopunny": "dig"
+ },
+ "moves": {
+  "krabby|hitmontop": "aerialace",
+  "lombre|lopunny": "megadrain",
+  "seadra|kubfu": "bubblebeam"
+ },
+ "escapes": {
+  "diggersby|lopunny": "auto"
+ },
+ "rules": {
+  "koFirst": true
+ },
+ "answers": {
+  "combusken": [
+   "diggersby"
+  ],
+  "hitmontop": [
+   "krabby",
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

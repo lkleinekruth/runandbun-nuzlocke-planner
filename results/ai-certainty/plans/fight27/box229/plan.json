@@ -1,0 +1,34 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "boltund|hitmontop": "psychicfangs",
+  "boltund|lopunny": "psychicfangs",
+  "lumineon|poliwhirl": "secretpower"
+ },
+ "moves": {
+  "lopunny|scraggy": "covet",
+  "lumineon|lopunny": "waterpulse",
+  "staravia|kubfu": "aerialace"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "staravia",
+   "lumineon"
+  ],
+  "lopunny": [
+   "shellder",
+   "grotle"
+  ],
+  "scraggy": [
+   "lopunny"
+  ]
+ }
+}

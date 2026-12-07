@@ -1,0 +1,40 @@
+{
+ "lead": "Pidgeotto",
+ "openings": {
+  "fletchinder|lopunny": "quickattack",
+  "pidgeotto|kubfu": "airslash"
+ },
+ "moves": {
+  "fletchinder|lopunny": "flamecharge",
+  "pidgeotto|kubfu": "aircutter",
+  "roselia|poliwhirl": "megadrain"
+ },
+ "escapes": {
+  "roselia|poliwhirl": "auto",
+  "timburr|lopunny": "auto",
+  "tirtouga|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "tirtouga"
+  ],
+  "hitmontop": [
+   "lumineon",
+   "fletchinder"
+  ],
+  "lopunny": [
+   "fletchinder",
+   "tirtouga"
+  ],
+  "poliwhirl": [
+   "roselia",
+   "lumineon"
+  ],
+  "scraggy": [
+   "timburr"
+  ]
+ }
+}

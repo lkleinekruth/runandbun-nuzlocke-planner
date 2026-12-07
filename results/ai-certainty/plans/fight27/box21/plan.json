@@ -1,0 +1,26 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "vivillon|lopunny": "sleeppowder",
+  "vivillon|scraggy": "sleeppowder"
+ },
+ "moves": {
+  "prinplup|combusken": "aquajet",
+  "staravia|lopunny": "quickattack"
+ },
+ "escapes": {
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "staravia"
+  ],
+  "poliwhirl": [
+   "luxio",
+   "herdier"
+  ]
+ }
+}

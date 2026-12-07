@@ -1,0 +1,39 @@
+{
+ "lead": "Vivillon",
+ "openings": {
+  "monferno|scraggy": "machpunch",
+  "vivillon|kubfu": "sleeppowder"
+ },
+ "moves": {
+  "diggersby|lopunny": "quickattack",
+  "lumineon|poliwhirl": "aircutter",
+  "vivillon|kubfu": "drainingkiss"
+ },
+ "escapes": {
+  "lumineon|lopunny": "auto"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "diggersby"
+  ],
+  "hitmontop": [
+   "croagunk",
+   "vivillon"
+  ],
+  "lopunny": [
+   "qwilfish",
+   "monferno"
+  ],
+  "poliwhirl": [
+   "lumineon"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

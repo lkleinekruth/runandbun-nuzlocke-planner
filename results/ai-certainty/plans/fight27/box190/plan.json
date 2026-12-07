@@ -1,0 +1,32 @@
+{
+ "lead": "Seadra",
+ "openings": {
+  "eelektrik|hitmontop": "thunderwave",
+  "seadra|kubfu": "secretpower"
+ },
+ "moves": {
+  "palpitoad|combusken": "bubblebeam"
+ },
+ "escapes": {
+  "salandit|lopunny": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad"
+  ],
+  "hitmontop": [
+   "eelektrik",
+   "salandit"
+  ],
+  "kubfu": [
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "croagunk",
+   "eelektrik"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

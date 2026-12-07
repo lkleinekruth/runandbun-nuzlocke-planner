@@ -1,0 +1,29 @@
+{
+ "lead": "Seadra",
+ "openings": {
+  "drednaw|lopunny": "rocktomb"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "lumineon",
+   "eelektrik"
+  ],
+  "hitmontop": [
+   "mightyena"
+  ],
+  "lopunny": [
+   "drednaw",
+   "qwilfish"
+  ],
+  "poliwhirl": [
+   "lumineon"
+  ],
+  "scraggy": [
+   "qwilfish"
+  ]
+ }
+}

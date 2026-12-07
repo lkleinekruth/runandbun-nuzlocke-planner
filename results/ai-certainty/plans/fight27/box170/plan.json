@@ -1,0 +1,40 @@
+{
+ "lead": "Fletchinder",
+ "openings": {
+  "flaaffy|combusken": "shockwave",
+  "mightyena|lopunny": "babydolleyes",
+  "mightyena|scraggy": "covet"
+ },
+ "moves": {
+  "flaaffy|combusken": "thunderpunch",
+  "flaaffy|poliwhirl": "thunderwave",
+  "fletchinder|hitmontop": "aerialace",
+  "fletchinder|kubfu": "aerialace",
+  "monferno|combusken": "lowsweep",
+  "monferno|lopunny": "machpunch",
+  "pidgeotto|hitmontop": "airslash"
+ },
+ "escapes": {
+  "mightyena|lopunny": "auto",
+  "monferno|hitmontop": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "combusken": [
+   "flaaffy",
+   "monferno"
+  ],
+  "hitmontop": [
+   "pidgeotto"
+  ],
+  "poliwhirl": [
+   "flaaffy",
+   "monferno"
+  ],
+  "scraggy": [
+   "mightyena"
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "grotle|hitmontop": "sandtomb"
+ },
+ "moves": {
+  "eelektrik|poliwhirl": "thunderwave",
+  "masquerain|kubfu": "gigadrain"
+ },
+ "escapes": {
+  "eelektrik|lopunny": "auto",
+  "masquerain|lopunny": "auto",
+  "qwilfish|lopunny": "auto",
+  "qwilfish|scraggy": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "lombre",
+   "eelektrik"
+  ],
+  "hitmontop": [
+   "grotle",
+   "masquerain"
+  ],
+  "lopunny": [
+   "qwilfish",
+   "masquerain"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "qwilfish",
+   "masquerain"
+  ]
+ }
+}

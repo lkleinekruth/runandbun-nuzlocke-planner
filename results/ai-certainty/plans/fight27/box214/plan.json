@@ -1,0 +1,31 @@
+{
+ "lead": "Hitmonlee",
+ "openings": {
+  "shellder|hitmontop": "clamp",
+  "shellder|lopunny": "clamp"
+ },
+ "moves": {
+  "hitmonlee|kubfu": "doublekick",
+  "seadra|lopunny": "bubblebeam"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 1.25
+ },
+ "answers": {
+  "combusken": [
+   "kadabra"
+  ],
+  "hitmontop": [
+   "luxio",
+   "shellder"
+  ],
+  "lopunny": [
+   "hitmonlee",
+   "monferno"
+  ],
+  "poliwhirl": [
+   "luxio"
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "lead": "Vespiquen",
+ "openings": {
+  "luxio|poliwhirl": "nuzzle",
+  "staravia|lopunny": "endeavor",
+  "vespiquen|kubfu": "bugbite"
+ },
+ "moves": {
+  "monferno|lopunny": "machpunch",
+  "vespiquen|lopunny": "uturn"
+ },
+ "escapes": {
+  "luxio|hitmontop": "auto",
+  "luxio|lopunny": "auto",
+  "seadra|combusken": "auto",
+  "seadra|lopunny": "auto",
+  "vespiquen|lopunny": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "seadra"
+  ],
+  "hitmontop": [
+   "croagunk",
+   "luxio"
+  ],
+  "lopunny": [
+   "staravia"
+  ],
+  "poliwhirl": [
+   "luxio",
+   "monferno"
+  ],
+  "scraggy": [
+   "monferno",
+   "vespiquen"
+  ]
+ }
+}

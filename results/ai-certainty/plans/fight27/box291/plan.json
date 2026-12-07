@@ -1,0 +1,32 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "beedrill|poliwhirl": "pinmissile",
+  "luxio|hitmontop": "nuzzle"
+ },
+ "moves": {
+  "beedrill|poliwhirl": "pinmissile",
+  "masquerain|combusken": "gust",
+  "masquerain|kubfu": "gust",
+  "monferno|lopunny": "machpunch"
+ },
+ "answers": {
+  "combusken": [
+   "buizel",
+   "monferno"
+  ],
+  "hitmontop": [
+   "luxio"
+  ],
+  "lopunny": [
+   "buizel"
+  ],
+  "poliwhirl": [
+   "beedrill"
+  ],
+  "scraggy": [
+   "monferno",
+   "buizel"
+  ]
+ }
+}

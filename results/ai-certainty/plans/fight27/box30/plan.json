@@ -1,0 +1,29 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "luxio|scraggy": "babydolleyes",
+  "prinplup|lopunny": "aquajet",
+  "staryu|lopunny": "psywave"
+ },
+ "moves": {
+  "kirlia|scraggy": "disarmingvoice",
+  "luxio|poliwhirl": "spark",
+  "masquerain|combusken": "gust"
+ },
+ "escapes": {
+  "masquerain|kubfu": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "seadra",
+   "masquerain"
+  ],
+  "kubfu": [
+   "masquerain"
+  ],
+  "poliwhirl": [
+   "luxio",
+   "kirlia"
+  ]
+ }
+}

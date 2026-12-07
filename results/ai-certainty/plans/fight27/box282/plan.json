@@ -1,0 +1,28 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "lumineon|hitmontop": "waterpulse",
+  "shellder|scraggy": "clamp",
+  "yanmega|lopunny": "detect",
+  "yanmega|poliwhirl": "detect"
+ },
+ "escapes": {
+  "prinplup|scraggy": "auto",
+  "seadra|lopunny": "auto",
+  "yanmega|scraggy": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "lumineon"
+  ],
+  "lopunny": [
+   "seadra"
+  ],
+  "scraggy": [
+   "yanmega"
+  ]
+ }
+}

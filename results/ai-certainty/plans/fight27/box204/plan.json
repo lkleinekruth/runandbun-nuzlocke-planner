@@ -1,0 +1,37 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "yanmega|poliwhirl": "detect"
+ },
+ "moves": {
+  "drednaw|poliwhirl": "rockblast",
+  "yanmega|kubfu": "bugbite"
+ },
+ "escapes": {
+  "palpitoad|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad",
+   "staravia"
+  ],
+  "hitmontop": [
+   "luxio",
+   "yanmega"
+  ],
+  "lopunny": [
+   "drednaw",
+   "staravia"
+  ],
+  "poliwhirl": [
+   "yanmega"
+  ],
+  "scraggy": [
+   "stufful",
+   "staravia"
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "hitmonlee|poliwhirl": "fakeout",
+  "seadra|scraggy": "clearsmog"
+ },
+ "moves": {
+  "vespiquen|lopunny": "bugbite"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "qwilfish"
+  ],
+  "poliwhirl": [
+   "boltund"
+  ],
+  "scraggy": [
+   "hitmonlee"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "lead": "Vespiquen",
+ "openings": {
+  "grotle|scraggy": "sandtomb",
+  "shellder|hitmontop": "clamp",
+  "vespiquen|kubfu": "bugbite"
+ },
+ "moves": {
+  "vespiquen|lopunny": "uturn"
+ },
+ "escapes": {
+  "roselia|lopunny": "auto",
+  "salandit|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "shellder"
+  ],
+  "lopunny": [
+   "salandit"
+  ],
+  "poliwhirl": [
+   "roselia"
+  ],
+  "scraggy": [
+   "grotle"
+  ]
+ }
+}

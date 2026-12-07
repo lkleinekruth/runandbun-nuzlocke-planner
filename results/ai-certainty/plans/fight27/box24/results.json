@@ -1,0 +1,273 @@
+{
+ "final_setup": {
+  "format_id": "gen8runbun",
+  "trainer": "Leader Brawly",
+  "player_team": [
+   {
+    "name": "Lumineon (littleroot-town-fishing-encounter)",
+    "species": "Lumineon",
+    "ability": "Water Veil",
+    "nature": "Timid",
+    "level": 22,
+    "ivs": {
+     "hp": 7,
+     "atk": 30,
+     "def": 19,
+     "spa": 26,
+     "spd": 24,
+     "spe": 24
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Bounce",
+     "Water Pulse",
+     "Water Gun",
+     "Gust"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Monferno (littleroot-starter)",
+    "species": "Monferno",
+    "ability": "Iron Fist",
+    "nature": "Adamant",
+    "level": 21,
+    "ivs": {
+     "hp": 27,
+     "atk": 26,
+     "def": 18,
+     "spa": 1,
+     "spd": 23,
+     "spe": 22
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Low Sweep",
+     "Mach Punch",
+     "Flame Wheel",
+     "Secret Power"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Staravia (route-101-encounter)",
+    "species": "Staravia",
+    "ability": "Intimidate",
+    "nature": "Naive",
+    "level": 21,
+    "ivs": {
+     "hp": 10,
+     "atk": 9,
+     "def": 8,
+     "spa": 14,
+     "spd": 25,
+     "spe": 4
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Aerial Ace",
+     "Secret Power",
+     "Quick Attack",
+     "Hidden Power"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Corvisquire (route-102-encounter)",
+    "species": "Corvisquire",
+    "ability": "Unnerve",
+    "nature": "Serious",
+    "level": 21,
+    "ivs": {
+     "hp": 27,
+     "atk": 30,
+     "def": 28,
+     "spa": 5,
+     "spd": 4,
+     "spe": 2
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Pluck",
+     "Peck",
+     "Secret Power",
+     "Steel Wing"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Staryu (dewford-town-encounter)",
+    "species": "Staryu",
+    "ability": "Illuminate",
+    "nature": "Calm",
+    "level": 21,
+    "ivs": {
+     "hp": 27,
+     "atk": 1,
+     "def": 13,
+     "spa": 0,
+     "spd": 7,
+     "spe": 19
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "moves": [
+     "Psywave",
+     "Water Pulse",
+     "Hidden Power",
+     "Confuse Ray"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Shellder (route-106-encounter)",
+    "species": "Shellder",
+    "ability": "Shell Armor",
+    "nature": "Lax",
+    "level": 21,
+    "ivs": {
+     "hp": 13,
+     "atk": 31,
+     "def": 20,
+     "spa": 25,
+     "spd": 25,
+     "spe": 4
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Razor Shell",
+     "Rock Blast",
+     "Confuse Ray",
+     "Tackle"
+    ],
+    "item": "Oran Berry"
+   }
+  ],
+  "opponent_team": [
+   {
+    "species": "Kubfu",
+    "level": 20,
+    "moves": [
+     "Brick Break",
+     "Mega Punch",
+     "Zen Headbutt",
+     "Sucker Punch"
+    ],
+    "nature": "Jolly",
+    "ability": "Inner Focus",
+    "item": "Iapapa Berry"
+   },
+   {
+    "species": "Lopunny",
+    "level": 19,
+    "moves": [
+     "Retaliate",
+     "Headbutt",
+     "Drain Punch"
+    ],
+    "nature": "Jolly",
+    "ability": "Limber",
+    "item": "Eject Button"
+   },
+   {
+    "species": "Combusken",
+    "level": 20,
+    "moves": [
+     "Double Kick",
+     "Incinerate",
+     "Thunder Punch",
+     "Work Up"
+    ],
+    "nature": "Naughty",
+    "ability": "Speed Boost",
+    "item": "Lum Berry"
+   },
+   {
+    "species": "Hitmontop",
+    "level": 20,
+    "moves": [
+     "Mach Punch",
+     "Rock Slide",
+     "Fake Out",
+     "Pursuit"
+    ],
+    "nature": "Adamant",
+    "ability": "Technician",
+    "item": "Protective Pads"
+   },
+   {
+    "species": "Poliwhirl",
+    "level": 19,
+    "moves": [
+     "Bubble Beam",
+     "Ice Beam",
+     "Hidden Power Grass",
+     "Superpower"
+    ],
+    "nature": "Mild",
+    "ability": "Water Absorb",
+    "item": "Expert Belt"
+   },
+   {
+    "species": "Scraggy",
+    "level": 21,
+    "moves": [
+     "Feint Attack",
+     "Power Up Punch",
+     "Rock Tomb",
+     "Rest"
+    ],
+    "nature": "Impish",
+    "ability": "Shed Skin",
+    "item": "Eviolite"
+   }
+  ],
+  "max_turns": 100
+ }
+}

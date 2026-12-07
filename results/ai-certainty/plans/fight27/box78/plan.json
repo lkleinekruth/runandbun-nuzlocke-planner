@@ -1,0 +1,33 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "luxio|poliwhirl": "hiddenpower"
+ },
+ "moves": {
+  "lumineon|hitmontop": "aircutter",
+  "luxio|poliwhirl": "spark",
+  "monferno|scraggy": "lowsweep"
+ },
+ "escapes": {
+  "luxio|lopunny": "auto",
+  "monferno|scraggy": "auto",
+  "seadra|combusken": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "seadra",
+   "diggersby"
+  ],
+  "hitmontop": [
+   "lumineon",
+   "yanmega"
+  ],
+  "poliwhirl": [
+   "luxio",
+   "diggersby"
+  ],
+  "scraggy": [
+   "yanmega"
+  ]
+ }
+}

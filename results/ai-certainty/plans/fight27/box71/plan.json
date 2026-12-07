@@ -1,0 +1,36 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "eldegoss|lopunny": "leaftornado",
+  "eldegoss|scraggy": "leaftornado",
+  "grotle|hitmontop": "sandtomb"
+ },
+ "moves": {
+  "eldegoss|poliwhirl": "leaftornado",
+  "grotle|hitmontop": "razorleaf",
+  "makuhita|scraggy": "forcepalm",
+  "salandit|combusken": "dragonrage",
+  "salandit|lopunny": "dragonrage",
+  "shellder|scraggy": "razorshell"
+ },
+ "escapes": {
+  "shellder|scraggy": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "hitmontop": [
+   "grotle"
+  ],
+  "lopunny": [
+   "masquerain"
+  ],
+  "poliwhirl": [
+   "eldegoss"
+  ],
+  "scraggy": [
+   "shellder"
+  ]
+ }
+}

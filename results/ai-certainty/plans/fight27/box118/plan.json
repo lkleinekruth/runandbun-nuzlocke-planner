@@ -1,0 +1,34 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "boltund|lopunny": "bite"
+ },
+ "moves": {
+  "lombre|poliwhirl": "megadrain"
+ },
+ "escapes": {
+  "corvisquire|lopunny": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "ai"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "corvisquire",
+   "salandit"
+  ],
+  "lopunny": [
+   "seadra"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

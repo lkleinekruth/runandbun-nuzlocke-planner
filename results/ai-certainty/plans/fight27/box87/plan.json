@@ -1,0 +1,37 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "eelektrik|hitmontop": "thunderwave",
+  "lombre|hitmontop": "fakeout",
+  "meditite|lopunny": "detect"
+ },
+ "moves": {
+  "boltund|lopunny": "bite",
+  "lombre|lopunny": "megadrain"
+ },
+ "escapes": {
+  "meditite|poliwhirl": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "eelektrik",
+   "lombre"
+  ],
+  "lopunny": [
+   "buizel"
+  ],
+  "poliwhirl": [
+   "meditite"
+  ],
+  "scraggy": [
+   "lopunny",
+   "buizel"
+  ]
+ }
+}

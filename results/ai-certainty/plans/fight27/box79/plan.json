@@ -1,0 +1,25 @@
+{
+ "lead": "Corvisquire",
+ "openings": {
+  "palpitoad|poliwhirl": "bubblebeam"
+ },
+ "moves": {
+  "palpitoad|poliwhirl": "secretpower",
+  "qwilfish|poliwhirl": "revenge"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "qwilfish"
+  ],
+  "lopunny": [
+   "boltund"
+  ],
+  "poliwhirl": [
+   "palpitoad"
+  ]
+ }
+}

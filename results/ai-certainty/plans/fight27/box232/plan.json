@@ -1,0 +1,31 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "yanmega|kubfu": "detect"
+ },
+ "escapes": {
+  "boltund|hitmontop": "auto",
+  "boltund|lopunny": "auto",
+  "palpitoad|poliwhirl": "auto",
+  "pancham|lopunny": "auto",
+  "seadra|poliwhirl": "auto"
+ },
+ "rules": {
+  "fallback": "damage",
+  "koFirst": false
+ },
+ "answers": {
+  "hitmontop": [
+   "boltund"
+  ],
+  "kubfu": [
+   "yanmega"
+  ],
+  "poliwhirl": [
+   "palpitoad"
+  ],
+  "scraggy": [
+   "pancham"
+  ]
+ }
+}

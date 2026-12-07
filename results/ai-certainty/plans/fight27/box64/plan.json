@@ -1,0 +1,18 @@
+{
+ "lead": "Boltund",
+ "moves": {
+  "boltund|poliwhirl": "bite",
+  "seadra|hitmontop": "secretpower"
+ },
+ "escapes": {
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "lopunny"
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "lead": "Fletchinder",
+ "openings": {
+  "buizel|poliwhirl": "fakeout",
+  "fletchinder|combusken": "aerialace",
+  "masquerain|hitmontop": "gigadrain",
+  "monferno|scraggy": "hiddenpower",
+  "shellder|hitmontop": "clamp"
+ },
+ "moves": {
+  "masquerain|kubfu": "gigadrain",
+  "masquerain|lopunny": "gigadrain",
+  "monferno|lopunny": "machpunch",
+  "monferno|scraggy": "hiddenpower"
+ },
+ "escapes": {
+  "staryu|poliwhirl": "auto"
+ },
+ "rules": {
+  "escapeMargin": 1.25
+ },
+ "answers": {
+  "combusken": [
+   "buizel"
+  ],
+  "hitmontop": [
+   "shellder",
+   "fletchinder"
+  ],
+  "lopunny": [
+   "fletchinder"
+  ],
+  "poliwhirl": [
+   "staryu"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

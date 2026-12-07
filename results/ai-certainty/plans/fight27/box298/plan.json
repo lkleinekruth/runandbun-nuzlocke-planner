@@ -1,0 +1,33 @@
+{
+ "lead": "Fletchinder",
+ "openings": {
+  "monferno|scraggy": "machpunch"
+ },
+ "moves": {
+  "chinchou|combusken": "bubblebeam",
+  "chinchou|lopunny": "bubblebeam",
+  "masquerain|lopunny": "gigadrain"
+ },
+ "escapes": {
+  "eelektrik|poliwhirl": "auto"
+ },
+ "baits": {
+  "fletchinder|kubfu": "secretpower"
+ },
+ "answers": {
+  "combusken": [
+   "chinchou",
+   "eelektrik"
+  ],
+  "hitmontop": [
+   "seadra"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "monferno",
+   "fletchinder"
+  ]
+ }
+}

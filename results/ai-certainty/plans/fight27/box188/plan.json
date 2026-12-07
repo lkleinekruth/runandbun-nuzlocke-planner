@@ -1,0 +1,26 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "chewtle|poliwhirl": "bite",
+  "grotle|hitmontop": "sandtomb"
+ },
+ "moves": {
+  "grotle|hitmontop": "razorleaf",
+  "lumineon|kubfu": "bounce"
+ },
+ "escapes": {
+  "beedrill|lopunny": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "grotle",
+   "fletchinder"
+  ],
+  "poliwhirl": [
+   "chewtle"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "lead": "Corvisquire",
+ "moves": {
+  "corvisquire|combusken": "pluck",
+  "corvisquire|kubfu": "pluck",
+  "dottler|poliwhirl": "strugglebug"
+ },
+ "answers": {
+  "hitmontop": [
+   "staravia",
+   "croagunk"
+  ],
+  "lopunny": [
+   "ponyta"
+  ],
+  "poliwhirl": [
+   "dottler"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

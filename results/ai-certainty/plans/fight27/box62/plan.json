@@ -1,0 +1,29 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "prinplup|hitmontop": "bubblebeam",
+  "prinplup|kubfu": "bubblebeam"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad",
+   "prinplup"
+  ],
+  "hitmontop": [
+   "eelektrik",
+   "croagunk"
+  ],
+  "lopunny": [
+   "drednaw",
+   "croagunk"
+  ],
+  "scraggy": [
+   "qwilfish"
+  ]
+ }
+}

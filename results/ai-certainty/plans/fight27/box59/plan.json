@@ -1,0 +1,36 @@
+{
+ "lead": "Vivillon",
+ "openings": {
+  "vivillon|hitmontop": "sleeppowder"
+ },
+ "moves": {
+  "prinplup|hitmontop": "bubblebeam"
+ },
+ "escapes": {
+  "croagunk|scraggy": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "staryu"
+  ],
+  "hitmontop": [
+   "vivillon",
+   "croagunk"
+  ],
+  "lopunny": [
+   "drednaw"
+  ],
+  "poliwhirl": [
+   "togedemaru",
+   "prinplup"
+  ],
+  "scraggy": [
+   "croagunk",
+   "prinplup"
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "lead": "Seadra",
+ "openings": {
+  "parasect|lopunny": "spore",
+  "parasect|poliwhirl": "spore"
+ },
+ "moves": {
+  "krabby|combusken": "aquajet",
+  "krabby|lopunny": "aquajet",
+  "parasect|poliwhirl": "megadrain",
+  "seadra|kubfu": "hiddenpower",
+  "staravia|hitmontop": "quickattack"
+ },
+ "escapes": {
+  "parasect|scraggy": "auto",
+  "salandit|lopunny": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "staravia"
+  ],
+  "lopunny": [
+   "staravia"
+  ],
+  "poliwhirl": [
+   "parasect"
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "krabby|lopunny": "secretpower"
+ },
+ "moves": {
+  "masquerain|combusken": "gust",
+  "masquerain|kubfu": "gigadrain",
+  "skrelp|poliwhirl": "poisontail"
+ },
+ "escapes": {
+  "croagunk|scraggy": "auto",
+  "staravia|lopunny": "auto"
+ },
+ "baits": {
+  "masquerain|kubfu": "gust"
+ },
+ "answers": {
+  "lopunny": [
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "skrelp"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

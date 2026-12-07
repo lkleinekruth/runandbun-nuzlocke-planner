@@ -1,0 +1,32 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "yanmega|lopunny": "detect"
+ },
+ "moves": {
+  "qwilfish|hitmontop": "revenge"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "yanmega"
+  ],
+  "hitmontop": [
+   "luxio"
+  ],
+  "lopunny": [
+   "ponyta",
+   "qwilfish"
+  ],
+  "poliwhirl": [
+   "grotle",
+   "seadra"
+  ],
+  "scraggy": [
+   "qwilfish"
+  ]
+ }
+}

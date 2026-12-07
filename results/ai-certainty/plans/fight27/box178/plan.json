@@ -1,0 +1,39 @@
+{
+ "lead": "Vivillon",
+ "openings": {
+  "chinchou|poliwhirl": "thunderwave",
+  "pidgeotto|lopunny": "secretpower",
+  "prinplup|lopunny": "aquajet",
+  "vivillon|hitmontop": "sleeppowder",
+  "vivillon|kubfu": "sleeppowder",
+  "vivillon|lopunny": "sleeppowder"
+ },
+ "moves": {
+  "chinchou|lopunny": "bubblebeam",
+  "electrike|poliwhirl": "thunderfang"
+ },
+ "escapes": {
+  "pidgeotto|lopunny": "auto",
+  "prinplup|hitmontop": "auto"
+ },
+ "baits": {
+  "vivillon|kubfu": "sleeppowder"
+ },
+ "rules": {
+  "koFirst": false
+ },
+ "answers": {
+  "combusken": [
+   "staryu"
+  ],
+  "lopunny": [
+   "staryu"
+  ],
+  "poliwhirl": [
+   "chinchou"
+  ],
+  "scraggy": [
+   "staryu"
+  ]
+ }
+}

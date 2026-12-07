@@ -1,0 +1,32 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "lombre|lopunny": "fakeout",
+  "yanmega|kubfu": "quickattack"
+ },
+ "moves": {
+  "prinplup|lopunny": "aquajet"
+ },
+ "escapes": {
+  "salandit|lopunny": "auto",
+  "tirtouga|lopunny": "auto",
+  "yanmega|hitmontop": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "yanmega"
+  ],
+  "lopunny": [
+   "tirtouga"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "mightyena"
+  ]
+ }
+}

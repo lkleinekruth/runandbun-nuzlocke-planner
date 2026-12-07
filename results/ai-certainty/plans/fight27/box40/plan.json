@@ -1,0 +1,36 @@
+{
+ "lead": "Vivillon",
+ "openings": {
+  "monferno|scraggy": "machpunch",
+  "vivillon|hitmontop": "sleeppowder",
+  "vivillon|kubfu": "sleeppowder"
+ },
+ "moves": {
+  "boltund|lopunny": "psychicfangs",
+  "boltund|scraggy": "hiddenpower",
+  "monferno|combusken": "lowsweep",
+  "monferno|scraggy": "lowsweep"
+ },
+ "escapes": {
+  "boltund|poliwhirl": "auto",
+  "eldegoss|lopunny": "auto",
+  "salandit|lopunny": "auto",
+  "tirtouga|lopunny": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "lopunny": [
+   "boltund",
+   "tirtouga"
+  ],
+  "poliwhirl": [
+   "boltund",
+   "eldegoss"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

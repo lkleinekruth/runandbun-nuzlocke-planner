@@ -1,0 +1,30 @@
+{
+ "lead": "Grotle",
+ "openings": {
+  "beedrill|lopunny": "uturn",
+  "beedrill|scraggy": "uturn",
+  "grotle|kubfu": "sandtomb"
+ },
+ "moves": {
+  "beedrill|hitmontop": "uturn",
+  "farfetchdgalar|scraggy": "rocksmash",
+  "palpitoad|lopunny": "mudshot"
+ },
+ "escapes": {
+  "farfetchdgalar|poliwhirl": "auto"
+ },
+ "rules": {
+  "escapeMargin": 1.25,
+  "fallback": "damage"
+ },
+ "answers": {
+  "lopunny": [
+   "seadra",
+   "eelektrik"
+  ],
+  "poliwhirl": [
+   "beedrill",
+   "palpitoad"
+  ]
+ }
+}

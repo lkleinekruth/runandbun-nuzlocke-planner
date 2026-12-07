@@ -1,0 +1,31 @@
+{
+ "lead": "Exeggcute",
+ "openings": {
+  "exeggcute|lopunny": "sleeppowder",
+  "seadra|combusken": "bubblebeam"
+ },
+ "moves": {
+  "krabby|hitmontop": "aerialace",
+  "lombre|lopunny": "megadrain",
+  "seadra|combusken": "bubblebeam",
+  "vivillon|kubfu": "aircutter"
+ },
+ "answers": {
+  "hitmontop": [
+   "krabby"
+  ],
+  "kubfu": [
+   "vivillon"
+  ],
+  "lopunny": [
+   "exeggcute",
+   "monferno"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

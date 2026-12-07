@@ -1,0 +1,27 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "pancham|scraggy": "covet"
+ },
+ "moves": {
+  "kadabra|hitmontop": "confusion",
+  "masquerain|kubfu": "gust",
+  "pancham|scraggy": "circlethrow"
+ },
+ "escapes": {
+  "beedrill|lopunny": "auto",
+  "pancham|lopunny": "auto",
+  "ponyta|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "poliwhirl": [
+   "beedrill"
+  ],
+  "scraggy": [
+   "pancham"
+  ]
+ }
+}

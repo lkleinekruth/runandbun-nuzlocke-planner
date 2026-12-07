@@ -1,0 +1,25 @@
+{
+ "lead": "Boltund",
+ "moves": {
+  "croagunk|combusken": "seismictoss"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "farfetchdgalar"
+  ],
+  "scraggy": [
+   "herdier"
+  ]
+ }
+}

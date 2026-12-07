@@ -1,0 +1,29 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "seadra|lopunny": "hiddenpower",
+  "seadra|poliwhirl": "clearsmog"
+ },
+ "moves": {
+  "roselia|poliwhirl": "absorb",
+  "roselia|scraggy": "hiddenpower",
+  "seadra|scraggy": "hiddenpower"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "prinplup"
+  ],
+  "hitmontop": [
+   "sealeo"
+  ],
+  "poliwhirl": [
+   "roselia"
+  ],
+  "scraggy": [
+   "shellder"
+  ]
+ }
+}

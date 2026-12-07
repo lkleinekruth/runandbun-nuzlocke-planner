@@ -1,0 +1,34 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "fletchinder|lopunny": "quickattack",
+  "ponyta|combusken": "bounce"
+ },
+ "moves": {
+  "croagunk|combusken": "vacuumwave",
+  "croagunk|hitmontop": "seismictoss",
+  "croagunk|lopunny": "vacuumwave",
+  "masquerain|kubfu": "gust",
+  "ponyta|lopunny": "flamewheel"
+ },
+ "escapes": {
+  "fletchinder|lopunny": "auto",
+  "ponyta|lopunny": "auto",
+  "roselia|lopunny": "auto",
+  "roselia|poliwhirl": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "croagunk"
+  ],
+  "lopunny": [
+   "masquerain"
+  ],
+  "poliwhirl": [
+   "roselia"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

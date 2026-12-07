@@ -1,0 +1,24 @@
+{
+ "lead": "Xatu",
+ "openings": {
+  "hitmontop|poliwhirl": "rapidspin"
+ },
+ "escapes": {
+  "prinplup|lopunny": "auto",
+  "seadra|combusken": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "lopunny": [
+   "geodudealola",
+   "prinplup"
+  ],
+  "poliwhirl": [
+   "hitmontop"
+  ]
+ }
+}

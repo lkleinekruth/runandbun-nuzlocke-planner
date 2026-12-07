@@ -1,0 +1,37 @@
+{
+ "lead": "Vespiquen",
+ "openings": {
+  "krabby|lopunny": "aquajet",
+  "seadra|lopunny": "bubblebeam"
+ },
+ "moves": {
+  "vespiquen|kubfu": "airslash"
+ },
+ "escapes": {
+  "buizel|lopunny": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85,
+  "koFirst": false
+ },
+ "answers": {
+  "combusken": [
+   "buizel",
+   "seadra"
+  ],
+  "hitmontop": [
+   "lumineon"
+  ],
+  "lopunny": [
+   "krabby",
+   "seadra"
+  ],
+  "poliwhirl": [
+   "buizel"
+  ],
+  "scraggy": [
+   "pancham"
+  ]
+ }
+}

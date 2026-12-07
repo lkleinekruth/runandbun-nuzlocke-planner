@@ -1,0 +1,28 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "flaaffy|poliwhirl": "cottonspore",
+  "fletchinder|hitmontop": "secretpower"
+ },
+ "moves": {
+  "fletchinder|lopunny": "flamecharge",
+  "krabby|lopunny": "aquajet",
+  "lumineon|combusken": "watergun"
+ },
+ "escapes": {
+  "flaaffy|lopunny": "auto",
+  "krabby|lopunny": "auto",
+  "shellder|scraggy": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "lopunny": [
+   "seadra"
+  ],
+  "poliwhirl": [
+   "flaaffy"
+  ]
+ }
+}

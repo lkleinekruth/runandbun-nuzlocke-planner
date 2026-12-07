@@ -1,0 +1,39 @@
+{
+ "lead": "Eelektrik",
+ "openings": {
+  "flaaffy|combusken": "shockwave",
+  "shellder|combusken": "razorshell"
+ },
+ "moves": {
+  "croagunk|hitmontop": "seismictoss",
+  "drednaw|combusken": "rocktomb",
+  "drednaw|kubfu": "secretpower",
+  "eelektrik|kubfu": "spark",
+  "flaaffy|lopunny": "thunderpunch",
+  "flaaffy|poliwhirl": "thunderpunch",
+  "monferno|lopunny": "machpunch"
+ },
+ "escapes": {
+  "croagunk|scraggy": "auto",
+  "flaaffy|hitmontop": "auto",
+  "shellder|hitmontop": "auto"
+ },
+ "rules": {
+  "escapeMargin": 1.25
+ },
+ "answers": {
+  "hitmontop": [
+   "croagunk",
+   "shellder"
+  ],
+  "lopunny": [
+   "drednaw"
+  ],
+  "poliwhirl": [
+   "flaaffy"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "lombre|poliwhirl": "megadrain",
+  "phanpy|lopunny": "bulldoze"
+ },
+ "moves": {
+  "croagunk|hitmontop": "seismictoss",
+  "croagunk|lopunny": "vacuumwave",
+  "lopunny|scraggy": "covet"
+ },
+ "escapes": {
+  "boltund|lopunny": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "croagunk",
+   "lombre"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "lopunny",
+   "croagunk"
+  ]
+ }
+}

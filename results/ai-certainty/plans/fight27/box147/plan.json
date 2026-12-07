@@ -1,0 +1,30 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "lumineon|combusken": "gust"
+ },
+ "moves": {
+  "eldegoss|combusken": "leaftornado"
+ },
+ "escapes": {
+  "eelektrik|lopunny": "auto",
+  "eldegoss|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "arbok"
+  ],
+  "lopunny": [
+   "eldegoss"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

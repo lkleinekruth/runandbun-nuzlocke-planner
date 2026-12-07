@@ -1,0 +1,28 @@
+{
+ "lead": "Corvisquire",
+ "openings": {
+  "exeggcute|lopunny": "sleeppowder",
+  "lombre|poliwhirl": "megadrain"
+ },
+ "moves": {
+  "buizel|combusken": "waterpulse",
+  "buizel|hitmontop": "sonicboom",
+  "corvisquire|kubfu": "pluck",
+  "eelektrik|lopunny": "spark",
+  "lombre|hitmontop": "bubblebeam"
+ },
+ "answers": {
+  "combusken": [
+   "buizel"
+  ],
+  "lopunny": [
+   "buizel"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

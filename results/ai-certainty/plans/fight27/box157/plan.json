@@ -1,0 +1,26 @@
+{
+ "lead": "Masquerain",
+ "moves": {
+  "luxio|poliwhirl": "nuzzle",
+  "prinplup|combusken": "aquajet"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "prinplup",
+   "salandit"
+  ],
+  "hitmontop": [
+   "salandit"
+  ],
+  "lopunny": [
+   "masquerain"
+  ],
+  "poliwhirl": [
+   "masquerain"
+  ]
+ }
+}

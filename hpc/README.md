@@ -26,7 +26,7 @@ of Osnabrück University with these scripts.
    python hpc/bundle.py
    ```
 
-   About 64 MB. `--allow-dirty` builds a test bundle of the working tree; `BUNDLE.json` then lists the
+   About 38 MB. `--allow-dirty` builds a test bundle of the working tree; `BUNDLE.json` then lists the
    uncommitted files.
 
 2. **Copy the bundle** to the cluster:

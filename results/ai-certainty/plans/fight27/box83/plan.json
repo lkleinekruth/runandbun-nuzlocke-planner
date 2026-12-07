@@ -1,0 +1,33 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "luxio|hitmontop": "nuzzle",
+  "seadra|hitmontop": "hiddenpower",
+  "seadra|lopunny": "bubblebeam"
+ },
+ "moves": {
+  "lombre|poliwhirl": "megadrain",
+  "lombre|scraggy": "growl",
+  "masquerain|combusken": "bubblebeam",
+  "masquerain|kubfu": "icebeam"
+ },
+ "escapes": {
+  "grotle|scraggy": "auto",
+  "growlithe|scraggy": "auto",
+  "lombre|scraggy": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "hitmontop": [
+   "luxio"
+  ],
+  "lopunny": [
+   "masquerain"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ]
+ }
+}

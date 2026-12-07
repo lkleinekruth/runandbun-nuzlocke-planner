@@ -1,0 +1,37 @@
+{
+ "lead": "Eelektrik",
+ "openings": {
+  "drednaw|combusken": "rocktomb",
+  "drednaw|lopunny": "rockblast"
+ },
+ "moves": {
+  "drednaw|combusken": "rockblast",
+  "drednaw|lopunny": "rockblast",
+  "grotle|hitmontop": "secretpower",
+  "lombre|poliwhirl": "megadrain",
+  "staravia|hitmontop": "aerialace"
+ },
+ "escapes": {
+  "herdier|lopunny": "auto",
+  "lombre|lopunny": "auto",
+  "staravia|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 1.25
+ },
+ "answers": {
+  "hitmontop": [
+   "grotle",
+   "staravia"
+  ],
+  "lopunny": [
+   "staravia"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "herdier"
+  ]
+ }
+}

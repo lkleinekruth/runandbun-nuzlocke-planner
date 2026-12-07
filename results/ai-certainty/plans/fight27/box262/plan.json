@@ -1,0 +1,38 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "flaaffy|poliwhirl": "thundershock"
+ },
+ "escapes": {
+  "flaaffy|scraggy": "auto",
+  "krabby|scraggy": "auto",
+  "seadra|scraggy": "auto"
+ },
+ "baits": {
+  "prinplup|kubfu": "aquajet"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "seadra",
+   "salandit"
+  ],
+  "hitmontop": [
+   "krabby"
+  ],
+  "kubfu": [
+   "salandit"
+  ],
+  "lopunny": [
+   "drednaw"
+  ],
+  "poliwhirl": [
+   "flaaffy"
+  ],
+  "scraggy": [
+   "prinplup"
+  ]
+ }
+}

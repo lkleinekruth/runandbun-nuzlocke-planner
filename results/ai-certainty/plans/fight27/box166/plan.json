@@ -1,0 +1,34 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "masquerain|hitmontop": "gust",
+  "masquerain|kubfu": "gust",
+  "staravia|lopunny": "endeavor"
+ },
+ "moves": {
+  "eelektrik|combusken": "spark",
+  "eelektrik|poliwhirl": "spark",
+  "masquerain|kubfu": "gigadrain",
+  "salandit|combusken": "dragonrage",
+  "salandit|hitmontop": "dragonrage",
+  "staravia|poliwhirl": "aerialace"
+ },
+ "escapes": {
+  "croagunk|scraggy": "auto",
+  "salandit|lopunny": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "salandit"
+  ],
+  "lopunny": [
+   "staravia"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "lead": "Xatu",
+ "moves": {
+  "grotle|lopunny": "razorleaf",
+  "skrelp|poliwhirl": "poisontail",
+  "timburr|scraggy": "wakeupslap"
+ },
+ "escapes": {
+  "palpitoad|lopunny": "auto",
+  "timburr|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "ai"
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad",
+   "timburr"
+  ],
+  "hitmontop": [
+   "grotle"
+  ],
+  "kubfu": [
+   "fletchinder"
+  ],
+  "poliwhirl": [
+   "skrelp"
+  ],
+  "scraggy": [
+   "timburr"
+  ]
+ }
+}

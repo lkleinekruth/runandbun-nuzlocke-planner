@@ -1,0 +1,34 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "diggersby|poliwhirl": "dig",
+  "drednaw|lopunny": "headsmash"
+ },
+ "moves": {
+  "farfetchdgalar|scraggy": "rocksmash",
+  "prinplup|hitmontop": "hiddenpower"
+ },
+ "escapes": {
+  "diggersby|lopunny": "auto",
+  "drednaw|lopunny": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "diggersby",
+   "buizel"
+  ],
+  "hitmontop": [
+   "prinplup",
+   "yanmega"
+  ],
+  "lopunny": [
+   "drednaw"
+  ],
+  "poliwhirl": [
+   "diggersby"
+  ],
+  "scraggy": [
+   "farfetchdgalar"
+  ]
+ }
+}

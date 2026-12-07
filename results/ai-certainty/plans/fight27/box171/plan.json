@@ -1,0 +1,30 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "lopunny|poliwhirl": "dizzypunch",
+  "ponyta|lopunny": "flamewheel"
+ },
+ "moves": {
+  "masquerain|kubfu": "gust",
+  "monferno|lopunny": "machpunch",
+  "ponyta|combusken": "bounce",
+  "staravia|hitmontop": "aerialace"
+ },
+ "escapes": {
+  "croagunk|scraggy": "auto",
+  "lopunny|poliwhirl": "auto",
+  "masquerain|kubfu": "auto",
+  "ponyta|lopunny": "auto"
+ },
+ "answers": {
+  "lopunny": [
+   "monferno"
+  ],
+  "poliwhirl": [
+   "lopunny"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

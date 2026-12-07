@@ -1,0 +1,32 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "monferno|scraggy": "machpunch"
+ },
+ "moves": {
+  "diggersby|hitmontop": "dig"
+ },
+ "escapes": {
+  "boltund|hitmontop": "auto",
+  "diggersby|poliwhirl": "auto",
+  "lumineon|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "shellder"
+  ],
+  "poliwhirl": [
+   "lumineon"
+  ],
+  "scraggy": [
+   "monferno",
+   "stufful"
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "lead": "Drednaw",
+ "openings": {
+  "prinplup|combusken": "aquajet"
+ },
+ "moves": {
+  "drednaw|lopunny": "headsmash",
+  "fletchinder|kubfu": "aerialace",
+  "lopunny|scraggy": "covet",
+  "prinplup|poliwhirl": "secretpower",
+  "shellder|hitmontop": "razorshell"
+ },
+ "baits": {
+  "fletchinder|kubfu": "secretpower"
+ },
+ "answers": {
+  "hitmontop": [
+   "shellder",
+   "staravia"
+  ],
+  "kubfu": [
+   "fletchinder"
+  ],
+  "lopunny": [
+   "drednaw",
+   "staravia"
+  ],
+  "poliwhirl": [
+   "prinplup"
+  ],
+  "scraggy": [
+   "lopunny"
+  ]
+ }
+}

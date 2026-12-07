@@ -1,0 +1,36 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "chinchou|poliwhirl": "thunderwave",
+  "masquerain|kubfu": "gust",
+  "monferno|hitmontop": "firespin",
+  "staravia|combusken": "aerialace"
+ },
+ "moves": {
+  "chinchou|combusken": "bubblebeam",
+  "chinchou|lopunny": "electroball",
+  "masquerain|kubfu": "gigadrain",
+  "monferno|poliwhirl": "lowsweep"
+ },
+ "escapes": {
+  "chinchou|combusken": "auto",
+  "salandit|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "combusken": [
+   "staravia"
+  ],
+  "hitmontop": [
+   "masquerain"
+  ],
+  "lopunny": [
+   "masquerain"
+  ],
+  "poliwhirl": [
+   "chinchou"
+  ]
+ }
+}

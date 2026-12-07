@@ -1,0 +1,35 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "krabby|hitmontop": "aerialace",
+  "masquerain|kubfu": "gust"
+ },
+ "moves": {
+  "masquerain|combusken": "gigadrain",
+  "qwilfish|scraggy": "revenge",
+  "togedemaru|combusken": "tickle",
+  "togedemaru|poliwhirl": "fakeout"
+ },
+ "escapes": {
+  "krabby|hitmontop": "auto",
+  "masquerain|kubfu": "auto",
+  "qwilfish|lopunny": "auto",
+  "qwilfish|scraggy": "auto",
+  "seadra|scraggy": "auto",
+  "togedemaru|scraggy": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "krabby"
+  ],
+  "lopunny": [
+   "qwilfish"
+  ],
+  "poliwhirl": [
+   "togedemaru"
+  ],
+  "scraggy": [
+   "qwilfish"
+  ]
+ }
+}

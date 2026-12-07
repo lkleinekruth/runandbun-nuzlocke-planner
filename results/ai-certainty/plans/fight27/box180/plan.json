@@ -1,0 +1,31 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "eldegoss|scraggy": "sing"
+ },
+ "moves": {
+  "boltund|scraggy": "firefang",
+  "eldegoss|lopunny": "leaftornado",
+  "krabby|hitmontop": "aerialace",
+  "staravia|scraggy": "aerialace"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "krabby"
+  ],
+  "lopunny": [
+   "prinplup"
+  ],
+  "poliwhirl": [
+   "boltund"
+  ],
+  "scraggy": [
+   "staravia",
+   "qwilfish"
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "lead": "Lumineon",
+ "moves": {
+  "lumineon|combusken": "bounce",
+  "lumineon|kubfu": "bounce"
+ },
+ "escapes": {
+  "lumineon|lopunny": "auto",
+  "mienfoo|poliwhirl": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "lopunny": [
+   "monferno",
+   "seadra"
+  ],
+  "poliwhirl": [
+   "mienfoo"
+  ],
+  "scraggy": [
+   "mightyena"
+  ]
+ }
+}

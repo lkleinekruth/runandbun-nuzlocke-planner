@@ -1,0 +1,32 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "flaaffy|combusken": "thunderwave",
+  "phanpy|hitmontop": "charm",
+  "prinplup|hitmontop": "secretpower"
+ },
+ "moves": {
+  "psyduck|hitmontop": "psybeam"
+ },
+ "escapes": {
+  "prinplup|scraggy": "auto",
+  "seadra|scraggy": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "combusken": [
+   "flaaffy"
+  ],
+  "hitmontop": [
+   "phanpy"
+  ],
+  "poliwhirl": [
+   "masquerain"
+  ],
+  "scraggy": [
+   "phanpy"
+  ]
+ }
+}

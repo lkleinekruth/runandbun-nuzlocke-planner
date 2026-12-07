@@ -1,0 +1,29 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "mienfoo|scraggy": "rocksmash"
+ },
+ "escapes": {
+  "seadra|hitmontop": "auto"
+ },
+ "rules": {
+  "escapeMargin": 1.25,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad",
+   "eelektrik"
+  ],
+  "hitmontop": [
+   "seadra",
+   "qwilfish"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "mienfoo"
+  ]
+ }
+}

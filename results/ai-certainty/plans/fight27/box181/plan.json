@@ -1,0 +1,31 @@
+{
+ "lead": "Seadra",
+ "moves": {
+  "flaaffy|combusken": "thunderpunch",
+  "flaaffy|poliwhirl": "thunderpunch",
+  "monferno|hitmontop": "machpunch",
+  "monferno|lopunny": "machpunch"
+ },
+ "escapes": {
+  "croagunk|lopunny": "auto",
+  "croagunk|scraggy": "auto",
+  "growlithe|scraggy": "auto",
+  "monferno|poliwhirl": "auto",
+  "palpitoad|hitmontop": "auto",
+  "palpitoad|lopunny": "auto"
+ },
+ "baits": {
+  "seadra|kubfu": "bubblebeam"
+ },
+ "answers": {
+  "hitmontop": [
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "flaaffy"
+  ],
+  "scraggy": [
+   "growlithe"
+  ]
+ }
+}

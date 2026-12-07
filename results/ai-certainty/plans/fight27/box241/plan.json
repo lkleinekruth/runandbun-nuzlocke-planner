@@ -1,0 +1,30 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "seadra|scraggy": "clearsmog"
+ },
+ "moves": {
+  "boltund|poliwhirl": "bite"
+ },
+ "escapes": {
+  "salandit|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "tirtouga",
+   "shellder"
+  ],
+  "hitmontop": [
+   "boltund"
+  ],
+  "poliwhirl": [
+   "grotle"
+  ],
+  "scraggy": [
+   "seadra"
+  ]
+ }
+}

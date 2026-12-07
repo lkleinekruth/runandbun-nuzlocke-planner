@@ -1,0 +1,35 @@
+{
+ "lead": "Lumineon",
+ "moves": {
+  "krabby|combusken": "aquajet",
+  "qwilfish|poliwhirl": "revenge"
+ },
+ "escapes": {
+  "krabby|lopunny": "auto",
+  "seadra|lopunny": "auto",
+  "xatu|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "krabby",
+   "seadra"
+  ],
+  "hitmontop": [
+   "xatu"
+  ],
+  "lopunny": [
+   "seadra"
+  ],
+  "poliwhirl": [
+   "qwilfish",
+   "lumineon"
+  ],
+  "scraggy": [
+   "croagunk",
+   "qwilfish"
+  ]
+ }
+}

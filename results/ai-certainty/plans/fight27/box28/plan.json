@@ -1,0 +1,39 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "kadabra|lopunny": "confusion",
+  "masquerain|kubfu": "gust",
+  "masquerain|lopunny": "gigadrain",
+  "tirtouga|combusken": "brine",
+  "tirtouga|lopunny": "rockblast"
+ },
+ "moves": {
+  "grotle|hitmontop": "razorleaf",
+  "lumineon|poliwhirl": "secretpower",
+  "masquerain|kubfu": "gigadrain",
+  "seadra|scraggy": "hiddenpower"
+ },
+ "escapes": {
+  "lumineon|lopunny": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "tirtouga"
+  ],
+  "hitmontop": [
+   "grotle"
+  ],
+  "lopunny": [
+   "tirtouga",
+   "masquerain"
+  ],
+  "poliwhirl": [
+   "lumineon"
+  ],
+  "scraggy": [
+   "seadra",
+   "masquerain"
+  ]
+ }
+}

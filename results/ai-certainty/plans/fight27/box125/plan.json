@@ -1,0 +1,33 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "boltund|combusken": "psychicfangs"
+ },
+ "moves": {
+  "boltund|combusken": "firefang",
+  "herdier|scraggy": "covet",
+  "seadra|poliwhirl": "clearsmog"
+ },
+ "baits": {
+  "qwilfish|hitmontop": "revenge"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "staravia"
+  ],
+  "hitmontop": [
+   "qwilfish",
+   "staravia"
+  ],
+  "lopunny": [
+   "staravia"
+  ],
+  "poliwhirl": [
+   "boltund"
+  ]
+ }
+}

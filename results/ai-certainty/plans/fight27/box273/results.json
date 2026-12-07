@@ -1,0 +1,274 @@
+{
+ "final_setup": {
+  "format_id": "gen8runbun",
+  "trainer": "Leader Brawly",
+  "player_team": [
+   {
+    "name": "Lopunny (route-101-encounter)",
+    "species": "Lopunny",
+    "ability": "Cute Charm",
+    "nature": "Adamant",
+    "level": 22,
+    "ivs": {
+     "hp": 4,
+     "atk": 19,
+     "def": 3,
+     "spa": 16,
+     "spd": 20,
+     "spe": 7
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Bounce",
+     "Covet",
+     "Secret Power",
+     "Quick Attack"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Farfetch\u2019d-Galar (dewford-town-encounter)",
+    "species": "Farfetch\u2019d-Galar",
+    "ability": "Inner Focus",
+    "nature": "Adamant",
+    "level": 21,
+    "ivs": {
+     "hp": 20,
+     "atk": 30,
+     "def": 0,
+     "spa": 29,
+     "spd": 4,
+     "spe": 3
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Pluck",
+     "Rock Smash",
+     "Secret Power",
+     "Brutal Swing"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Fletchinder (route-102-encounter)",
+    "species": "Fletchinder",
+    "ability": "Flame Body",
+    "nature": "Mild",
+    "level": 21,
+    "ivs": {
+     "hp": 27,
+     "atk": 9,
+     "def": 30,
+     "spa": 26,
+     "spd": 5,
+     "spe": 15
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Aerial Ace",
+     "Quick Attack",
+     "Secret Power",
+     "Flame Charge"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Monferno (littleroot-starter)",
+    "species": "Monferno",
+    "ability": "Iron Fist",
+    "nature": "Docile",
+    "level": 21,
+    "ivs": {
+     "hp": 18,
+     "atk": 3,
+     "def": 27,
+     "spa": 2,
+     "spd": 8,
+     "spe": 3
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Low Sweep",
+     "Mach Punch",
+     "Flame Wheel",
+     "Secret Power"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Buizel (slateport-city-encounter)",
+    "species": "Buizel",
+    "ability": "Water Veil",
+    "nature": "Bashful",
+    "level": 21,
+    "ivs": {
+     "hp": 17,
+     "atk": 24,
+     "def": 28,
+     "spa": 23,
+     "spd": 25,
+     "spe": 12
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Sonic Boom",
+     "Water Pulse",
+     "Aqua Jet",
+     "Secret Power"
+    ],
+    "item": "Black Glasses"
+   },
+   {
+    "name": "Shellder (route-106-encounter)",
+    "species": "Shellder",
+    "ability": "Shell Armor",
+    "nature": "Careful",
+    "level": 21,
+    "ivs": {
+     "hp": 17,
+     "atk": 7,
+     "def": 29,
+     "spa": 19,
+     "spd": 16,
+     "spe": 26
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Razor Shell",
+     "Rock Blast",
+     "Confuse Ray",
+     "Clamp"
+    ],
+    "item": "Oran Berry"
+   }
+  ],
+  "opponent_team": [
+   {
+    "species": "Kubfu",
+    "level": 20,
+    "moves": [
+     "Brick Break",
+     "Mega Punch",
+     "Zen Headbutt",
+     "Sucker Punch"
+    ],
+    "nature": "Jolly",
+    "ability": "Inner Focus",
+    "item": "Iapapa Berry"
+   },
+   {
+    "species": "Lopunny",
+    "level": 19,
+    "moves": [
+     "Retaliate",
+     "Headbutt",
+     "Drain Punch"
+    ],
+    "nature": "Jolly",
+    "ability": "Limber",
+    "item": "Eject Button"
+   },
+   {
+    "species": "Combusken",
+    "level": 20,
+    "moves": [
+     "Double Kick",
+     "Incinerate",
+     "Thunder Punch",
+     "Work Up"
+    ],
+    "nature": "Naughty",
+    "ability": "Speed Boost",
+    "item": "Lum Berry"
+   },
+   {
+    "species": "Hitmontop",
+    "level": 20,
+    "moves": [
+     "Mach Punch",
+     "Rock Slide",
+     "Fake Out",
+     "Pursuit"
+    ],
+    "nature": "Adamant",
+    "ability": "Technician",
+    "item": "Protective Pads"
+   },
+   {
+    "species": "Poliwhirl",
+    "level": 19,
+    "moves": [
+     "Bubble Beam",
+     "Ice Beam",
+     "Hidden Power Grass",
+     "Superpower"
+    ],
+    "nature": "Mild",
+    "ability": "Water Absorb",
+    "item": "Expert Belt"
+   },
+   {
+    "species": "Scraggy",
+    "level": 21,
+    "moves": [
+     "Feint Attack",
+     "Power Up Punch",
+     "Rock Tomb",
+     "Rest"
+    ],
+    "nature": "Impish",
+    "ability": "Shed Skin",
+    "item": "Eviolite"
+   }
+  ],
+  "max_turns": 100
+ }
+}

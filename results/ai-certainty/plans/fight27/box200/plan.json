@@ -1,0 +1,36 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "flaaffy|hitmontop": "thunderwave",
+  "pancham|lopunny": "armthrust",
+  "whirlipede|lopunny": "protect"
+ },
+ "moves": {
+  "kadabra|combusken": "hiddenpower",
+  "kadabra|hitmontop": "hiddenpower",
+  "masquerain|combusken": "gust",
+  "whirlipede|poliwhirl": "secretpower"
+ },
+ "escapes": {
+  "grotle|lopunny": "auto",
+  "kadabra|lopunny": "auto",
+  "masquerain|kubfu": "auto",
+  "whirlipede|poliwhirl": "auto"
+ },
+ "rules": {
+  "fallback": "damage",
+  "koFirst": false
+ },
+ "answers": {
+  "hitmontop": [
+   "flaaffy",
+   "kadabra"
+  ],
+  "poliwhirl": [
+   "whirlipede"
+  ],
+  "scraggy": [
+   "pancham"
+  ]
+ }
+}

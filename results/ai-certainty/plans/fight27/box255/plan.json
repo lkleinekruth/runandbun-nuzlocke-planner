@@ -1,0 +1,29 @@
+{
+ "lead": "Vivillon",
+ "openings": {
+  "drednaw|lopunny": "headsmash",
+  "vivillon|hitmontop": "sleeppowder"
+ },
+ "moves": {
+  "drednaw|poliwhirl": "headsmash",
+  "eelektrik|hitmontop": "spark",
+  "herdier|scraggy": "covet",
+  "vivillon|kubfu": "drainingkiss"
+ },
+ "escapes": {
+  "nuzleaf|poliwhirl": "auto",
+  "prinplup|combusken": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "eelektrik",
+   "vivillon"
+  ],
+  "lopunny": [
+   "drednaw"
+  ],
+  "scraggy": [
+   "herdier"
+  ]
+ }
+}

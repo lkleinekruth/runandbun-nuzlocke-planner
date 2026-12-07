@@ -1,0 +1,29 @@
+{
+ "lead": "Pidgeotto",
+ "openings": {
+  "lumineon|combusken": "waterpulse",
+  "prinplup|lopunny": "aquajet",
+  "prinplup|poliwhirl": "secretpower"
+ },
+ "moves": {
+  "luxio|hitmontop": "spark"
+ },
+ "escapes": {
+  "pidgeotto|kubfu": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "luxio"
+  ],
+  "lopunny": [
+   "tirtouga",
+   "prinplup"
+  ],
+  "poliwhirl": [
+   "lumineon"
+  ],
+  "scraggy": [
+   "makuhita"
+  ]
+ }
+}

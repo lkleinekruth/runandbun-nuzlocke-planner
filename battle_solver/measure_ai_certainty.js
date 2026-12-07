@@ -22,11 +22,25 @@
  * without the online engine, which costs about 4,000 core-seconds per Brawly
  * battle and overrides the plan in about 8% of its decisions there.
  *
- * Usage:
- *   node battle_solver/measure_ai_certainty.js --unit fight27 --boxes 1-300 \
- *     --samples 1000 --workers 10 --out outputs/ai-certainty
- * Writes `decisions.jsonl` (one line per AI decision) and `summary.json` /
- * `summary.md` to `--out`.
+ * Usage (the measurement of the thesis):
+ *   node battle_solver/measure_ai_certainty.js --run results/ai-certainty/plans \
+ *     --unit fight27 --boxes 1-300 --seeds-per-box 1 --samples 1000 --workers 10 \
+ *     --out outputs/ai-certainty
+ *
+ * Options:
+ *   --run            a finished run folder; it reads `<unit>/box<N>/plan.json` and the
+ *                    `final_setup` of `<unit>/box<N>/results.json`. `results/ai-certainty/plans`
+ *                    holds exactly these files of final-v1's fight 27, boxes 1-300.
+ *                    Default `outputs/hpc/final-v1`.
+ *   --unit           the fight unit (default fight27)
+ *   --boxes          a box range, e.g. 1-300 (default)
+ *   --seeds-per-box  held-out battles per box, from seed 1,500,000,000 (default 1)
+ *   --samples        AI re-runs per decision (default 1000)
+ *   --workers        worker processes (default 10); the results do not depend on it
+ *   --out            output folder (default outputs/ai-certainty)
+ * Writes `decisions.jsonl` (one line per AI decision, with every legal option) and
+ * `summary.json` / `summary.md` to `--out`. `battle_solver/ai_certainty_figures.py`
+ * prints the figures of Section 4.3 from `decisions.jsonl`.
  */
 
 const path = require('path');

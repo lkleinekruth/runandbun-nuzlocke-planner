@@ -1,0 +1,28 @@
+{
+ "lead": "Masquerain",
+ "moves": {
+  "fletchinder|lopunny": "flamecharge"
+ },
+ "escapes": {
+  "luxio|lopunny": "auto",
+  "pancham|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "seadra"
+  ],
+  "lopunny": [
+   "seadra"
+  ],
+  "poliwhirl": [
+   "luxio"
+  ],
+  "scraggy": [
+   "herdier",
+   "pancham"
+  ]
+ }
+}

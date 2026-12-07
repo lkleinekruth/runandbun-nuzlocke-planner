@@ -1,0 +1,35 @@
+{
+ "lead": "Vivillon",
+ "openings": {
+  "drednaw|lopunny": "rocktomb",
+  "prinplup|combusken": "aquajet",
+  "qwilfish|hitmontop": "revenge",
+  "vivillon|scraggy": "sleeppowder"
+ },
+ "moves": {
+  "drednaw|combusken": "rockblast"
+ },
+ "escapes": {
+  "prinplup|kubfu": "auto",
+  "salandit|hitmontop": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "salandit",
+   "qwilfish"
+  ],
+  "lopunny": [
+   "drednaw",
+   "prinplup"
+  ],
+  "poliwhirl": [
+   "prinplup"
+  ],
+  "scraggy": [
+   "stufful"
+  ]
+ }
+}

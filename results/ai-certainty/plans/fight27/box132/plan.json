@@ -1,0 +1,35 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "beedrill|poliwhirl": "pinmissile",
+  "croagunk|hitmontop": "fakeout",
+  "masquerain|combusken": "gigadrain",
+  "masquerain|kubfu": "gigadrain"
+ },
+ "moves": {
+  "croagunk|hitmontop": "seismictoss",
+  "monferno|lopunny": "machpunch"
+ },
+ "escapes": {
+  "croagunk|lopunny": "auto",
+  "monferno|scraggy": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "combusken": [
+   "staravia"
+  ],
+  "hitmontop": [
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "beedrill"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

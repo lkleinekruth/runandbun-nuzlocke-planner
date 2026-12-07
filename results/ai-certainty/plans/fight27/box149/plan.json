@@ -1,0 +1,33 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "luxio|hitmontop": "nuzzle",
+  "prinplup|poliwhirl": "bubblebeam",
+  "yanmega|lopunny": "detect"
+ },
+ "moves": {
+  "luxio|hitmontop": "babydolleyes",
+  "seadra|hitmontop": "bubblebeam",
+  "yanmega|lopunny": "silverwind",
+  "yanmega|poliwhirl": "silverwind"
+ },
+ "rules": {
+  "escape": true
+ },
+ "answers": {
+  "combusken": [
+   "prinplup"
+  ],
+  "hitmontop": [
+   "luxio",
+   "seadra"
+  ],
+  "lopunny": [
+   "seadra"
+  ],
+  "scraggy": [
+   "yanmega",
+   "seadra"
+  ]
+ }
+}

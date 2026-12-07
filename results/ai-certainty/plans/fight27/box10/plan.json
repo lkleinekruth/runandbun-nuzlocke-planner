@@ -1,0 +1,32 @@
+{
+ "lead": "Fletchinder",
+ "moves": {
+  "drednaw|combusken": "waterpulse",
+  "grotle|hitmontop": "absorb",
+  "nuzleaf|lopunny": "explosion",
+  "qwilfish|poliwhirl": "revenge"
+ },
+ "escapes": {
+  "drednaw|lopunny": "auto",
+  "grotle|hitmontop": "auto"
+ },
+ "rules": {
+  "escapeMargin": 1.25
+ },
+ "answers": {
+  "hitmontop": [
+   "grotle",
+   "qwilfish"
+  ],
+  "lopunny": [
+   "nuzleaf"
+  ],
+  "poliwhirl": [
+   "qwilfish"
+  ],
+  "scraggy": [
+   "herdier",
+   "qwilfish"
+  ]
+ }
+}

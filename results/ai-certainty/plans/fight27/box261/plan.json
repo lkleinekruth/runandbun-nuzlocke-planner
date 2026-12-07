@@ -1,0 +1,30 @@
+{
+ "lead": "Xatu",
+ "escapes": {
+  "growlithe|scraggy": "auto",
+  "krabby|scraggy": "auto",
+  "lumineon|scraggy": "auto",
+  "seadra|scraggy": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "xatu"
+  ],
+  "kubfu": [
+   "krabby"
+  ],
+  "lopunny": [
+   "qwilfish"
+  ],
+  "poliwhirl": [
+   "lumineon",
+   "growlithe"
+  ],
+  "scraggy": [
+   "xatu"
+  ]
+ }
+}

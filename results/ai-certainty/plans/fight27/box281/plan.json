@@ -1,0 +1,32 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "eldegoss|lopunny": "leafage",
+  "meditite|hitmontop": "bide",
+  "monferno|scraggy": "machpunch"
+ },
+ "moves": {
+  "qwilfish|poliwhirl": "bubblebeam"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "meditite",
+   "qwilfish"
+  ],
+  "lopunny": [
+   "qwilfish",
+   "ponyta"
+  ],
+  "poliwhirl": [
+   "boltund"
+  ],
+  "scraggy": [
+   "monferno",
+   "ponyta"
+  ]
+ }
+}

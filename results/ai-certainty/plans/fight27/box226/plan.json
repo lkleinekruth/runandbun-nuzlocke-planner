@@ -1,0 +1,26 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "grotle|lopunny": "sandtomb",
+  "shellder|hitmontop": "clamp"
+ },
+ "moves": {
+  "masquerain|kubfu": "gust",
+  "pidgeotto|scraggy": "airslash",
+  "shellder|hitmontop": "razorshell"
+ },
+ "escapes": {
+  "grotle|scraggy": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "buizel"
+  ],
+  "hitmontop": [
+   "shellder"
+  ],
+  "poliwhirl": [
+   "luxio"
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "diggersby|poliwhirl": "dig",
+  "diggersby|scraggy": "doublekick",
+  "farfetchdgalar|scraggy": "rocksmash"
+ },
+ "moves": {
+  "boltund|poliwhirl": "psychicfangs",
+  "diggersby|combusken": "dig",
+  "farfetchdgalar|scraggy": "rocksmash"
+ },
+ "escapes": {
+  "boltund|scraggy": "auto",
+  "corphish|hitmontop": "auto",
+  "diggersby|scraggy": "auto",
+  "salandit|poliwhirl": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "diggersby"
+  ],
+  "hitmontop": [
+   "corphish"
+  ]
+ }
+}

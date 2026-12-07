@@ -1,0 +1,27 @@
+{
+ "lead": "Prinplup",
+ "moves": {
+  "qwilfish|poliwhirl": "revenge"
+ },
+ "escapes": {
+  "croagunk|lopunny": "auto",
+  "ponyta|lopunny": "auto",
+  "qwilfish|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "lopunny": [
+   "croagunk",
+   "qwilfish"
+  ],
+  "poliwhirl": [
+   "qwilfish"
+  ],
+  "scraggy": [
+   "croagunk",
+   "ponyta"
+  ]
+ }
+}

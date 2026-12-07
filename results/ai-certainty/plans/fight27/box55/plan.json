@@ -1,0 +1,36 @@
+{
+ "lead": "Ponyta",
+ "openings": {
+  "croagunk|hitmontop": "fakeout",
+  "mienfoo|scraggy": "rocksmash",
+  "palpitoad|poliwhirl": "mudshot"
+ },
+ "moves": {
+  "palpitoad|poliwhirl": "secretpower"
+ },
+ "escapes": {
+  "diggersby|lopunny": "auto",
+  "diggersby|scraggy": "auto",
+  "mienfoo|combusken": "auto",
+  "palpitoad|lopunny": "auto",
+  "ponyta|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "kadabra"
+  ],
+  "hitmontop": [
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "palpitoad",
+   "diggersby"
+  ],
+  "scraggy": [
+   "mienfoo"
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "eelektrik|hitmontop": "spark",
+  "prinplup|kubfu": "pluck"
+ },
+ "moves": {
+  "prinplup|kubfu": "pluck",
+  "prinplup|poliwhirl": "secretpower",
+  "whirlipede|lopunny": "poisontail"
+ },
+ "rules": {
+  "escape": true
+ },
+ "answers": {
+  "hitmontop": [
+   "eelektrik",
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "boltund"
+  ]
+ }
+}

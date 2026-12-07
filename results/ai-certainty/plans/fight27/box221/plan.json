@@ -1,0 +1,35 @@
+{
+ "lead": "Lumineon",
+ "moves": {
+  "beedrill|scraggy": "uturn"
+ },
+ "escapes": {
+  "beedrill|lopunny": "auto",
+  "eelektrik|lopunny": "auto",
+  "lumineon|combusken": "auto",
+  "prinplup|hitmontop": "auto"
+ },
+ "rules": {
+  "escapeMargin": 1.25,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "eelektrik",
+   "prinplup"
+  ],
+  "hitmontop": [
+   "prinplup",
+   "qwilfish"
+  ],
+  "lopunny": [
+   "qwilfish"
+  ],
+  "poliwhirl": [
+   "beedrill"
+  ],
+  "scraggy": [
+   "timburr"
+  ]
+ }
+}

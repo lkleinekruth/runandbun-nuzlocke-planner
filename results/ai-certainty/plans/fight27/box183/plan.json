@@ -1,0 +1,33 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "lopunny|lopunny": "quickattack",
+  "lumineon|hitmontop": "secretpower",
+  "qwilfish|hitmontop": "poisonfang"
+ },
+ "moves": {
+  "masquerain|combusken": "bubblebeam",
+  "qwilfish|lopunny": "revenge",
+  "qwilfish|poliwhirl": "revenge",
+  "timburr|poliwhirl": "wakeupslap"
+ },
+ "escapes": {
+  "qwilfish|lopunny": "auto",
+  "timburr|poliwhirl": "auto"
+ },
+ "rules": {
+  "fallback": "ai"
+ },
+ "answers": {
+  "hitmontop": [
+   "lumineon",
+   "qwilfish"
+  ],
+  "poliwhirl": [
+   "timburr"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

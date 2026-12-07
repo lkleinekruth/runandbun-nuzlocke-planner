@@ -1,0 +1,27 @@
+{
+ "lead": "Ponyta",
+ "openings": {
+  "togedemaru|hitmontop": "fakeout"
+ },
+ "moves": {
+  "drednaw|poliwhirl": "waterpulse",
+  "togedemaru|poliwhirl": "fakeout"
+ },
+ "baits": {
+  "ponyta|hitmontop": "stomp"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "buizel"
+  ],
+  "lopunny": [
+   "drednaw"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

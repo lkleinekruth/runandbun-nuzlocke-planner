@@ -1,0 +1,35 @@
+{
+ "lead": "Vespiquen",
+ "openings": {
+  "vespiquen|kubfu": "airslash"
+ },
+ "moves": {
+  "fletchinder|combusken": "aerialace",
+  "fletchinder|lopunny": "roost"
+ },
+ "escapes": {
+  "fletchinder|lopunny": "auto",
+  "luxio|hitmontop": "auto",
+  "seadra|lopunny": "auto",
+  "seadra|poliwhirl": "auto"
+ },
+ "rules": {
+  "koFirst": false
+ },
+ "answers": {
+  "hitmontop": [
+   "luxio"
+  ],
+  "lopunny": [
+   "fletchinder",
+   "staravia"
+  ],
+  "poliwhirl": [
+   "seadra"
+  ],
+  "scraggy": [
+   "monferno",
+   "seadra"
+  ]
+ }
+}

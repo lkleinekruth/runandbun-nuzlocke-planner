@@ -1,0 +1,34 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "lombre|lopunny": "growl",
+  "lombre|poliwhirl": "absorb",
+  "prinplup|kubfu": "pluck",
+  "shellder|hitmontop": "razorshell",
+  "shellder|lopunny": "razorshell",
+  "tirtouga|combusken": "brine"
+ },
+ "moves": {
+  "palpitoad|kubfu": "mudshot",
+  "stufful|scraggy": "rocksmash"
+ },
+ "escapes": {
+  "shellder|scraggy": "auto"
+ },
+ "rules": {
+  "koFirst": true
+ },
+ "answers": {
+  "combusken": [
+   "tirtouga",
+   "palpitoad"
+  ],
+  "lopunny": [
+   "prinplup",
+   "palpitoad"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ]
+ }
+}

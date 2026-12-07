@@ -1,0 +1,34 @@
+{
+ "lead": "Fletchinder",
+ "openings": {
+  "diggersby|lopunny": "dig",
+  "monferno|scraggy": "machpunch"
+ },
+ "moves": {
+  "diggersby|combusken": "dig",
+  "diggersby|lopunny": "quickattack",
+  "diggersby|poliwhirl": "dig",
+  "fletchinder|kubfu": "aerialace",
+  "monferno|lopunny": "machpunch"
+ },
+ "escapes": {
+  "boltund|lopunny": "auto",
+  "diggersby|lopunny": "auto",
+  "monferno|lopunny": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "diggersby"
+  ],
+  "hitmontop": [
+   "boltund",
+   "diggersby"
+  ],
+  "lopunny": [
+   "salandit"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

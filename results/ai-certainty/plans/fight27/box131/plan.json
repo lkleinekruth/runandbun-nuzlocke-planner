@@ -1,0 +1,38 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "eelektrik|poliwhirl": "thunderwave",
+  "shellder|hitmontop": "razorshell"
+ },
+ "moves": {
+  "eelektrik|lopunny": "shockwave",
+  "monferno|lopunny": "machpunch",
+  "tirtouga|combusken": "brine",
+  "tirtouga|lopunny": "aquajet"
+ },
+ "escapes": {
+  "seadra|lopunny": "auto",
+  "shellder|hitmontop": "auto",
+  "shellder|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "combusken": [
+   "tirtouga"
+  ],
+  "hitmontop": [
+   "shellder",
+   "seadra"
+  ],
+  "poliwhirl": [
+   "eelektrik",
+   "masquerain"
+  ],
+  "scraggy": [
+   "monferno",
+   "seadra"
+  ]
+ }
+}

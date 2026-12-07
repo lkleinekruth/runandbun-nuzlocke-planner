@@ -1,0 +1,39 @@
+{
+ "lead": "Vivillon",
+ "openings": {
+  "croagunk|hitmontop": "fakeout",
+  "monferno|scraggy": "machpunch",
+  "tirtouga|lopunny": "aquajet"
+ },
+ "moves": {
+  "croagunk|hitmontop": "seismictoss",
+  "monferno|lopunny": "machpunch",
+  "tirtouga|combusken": "brine",
+  "vivillon|kubfu": "aircutter"
+ },
+ "escapes": {
+  "croagunk|lopunny": "auto",
+  "masquerain|lopunny": "auto",
+  "monferno|lopunny": "auto",
+  "pidgeotto|lopunny": "auto",
+  "tirtouga|lopunny": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "tirtouga",
+   "monferno"
+  ],
+  "hitmontop": [
+   "croagunk"
+  ],
+  "lopunny": [
+   "tirtouga"
+  ],
+  "poliwhirl": [
+   "masquerain"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

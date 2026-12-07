@@ -1,0 +1,30 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "croagunk|hitmontop": "fakeout"
+ },
+ "moves": {
+  "croagunk|hitmontop": "sludge",
+  "qwilfish|poliwhirl": "revenge",
+  "seadra|poliwhirl": "clearsmog"
+ },
+ "rules": {
+  "escape": true
+ },
+ "answers": {
+  "combusken": [
+   "boltund",
+   "monferno"
+  ],
+  "hitmontop": [
+   "croagunk",
+   "seadra"
+  ],
+  "poliwhirl": [
+   "mienfoo"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

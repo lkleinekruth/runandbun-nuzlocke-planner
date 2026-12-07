@@ -1,0 +1,43 @@
+{
+ "lead": "Fletchinder",
+ "openings": {
+  "boltund|scraggy": "firefang"
+ },
+ "moves": {
+  "boltund|lopunny": "psychicfangs",
+  "boltund|scraggy": "spark",
+  "lumineon|scraggy": "aircutter"
+ },
+ "escapes": {
+  "boltund|hitmontop": "auto",
+  "eldegoss|lopunny": "auto",
+  "fletchinder|lopunny": "auto",
+  "fletchinder|poliwhirl": "auto",
+  "grotle|lopunny": "auto",
+  "grotle|poliwhirl": "auto",
+  "lumineon|combusken": "auto"
+ },
+ "rules": {
+  "escapeMargin": 1.25,
+  "koFirst": false
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "eldegoss"
+  ],
+  "lopunny": [
+   "boltund",
+   "grotle"
+  ],
+  "poliwhirl": [
+   "boltund"
+  ],
+  "scraggy": [
+   "lumineon",
+   "fletchinder"
+  ]
+ }
+}

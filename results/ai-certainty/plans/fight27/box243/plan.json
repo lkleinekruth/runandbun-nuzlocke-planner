@@ -1,0 +1,32 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "mightyena|lopunny": "bite"
+ },
+ "moves": {
+  "boltund|lopunny": "spark",
+  "croagunk|hitmontop": "seismictoss",
+  "eldegoss|lopunny": "magicalleaf",
+  "eldegoss|poliwhirl": "leaftornado",
+  "mightyena|scraggy": "covet",
+  "seadra|lopunny": "bubblebeam"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "eldegoss"
+  ],
+  "scraggy": [
+   "mightyena"
+  ]
+ }
+}

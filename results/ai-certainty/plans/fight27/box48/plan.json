@@ -1,0 +1,29 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "diggersby|hitmontop": "dig",
+  "diggersby|poliwhirl": "takedown",
+  "ponyta|scraggy": "bounce",
+  "prinplup|hitmontop": "pluck",
+  "yanmega|lopunny": "detect"
+ },
+ "moves": {
+  "skrelp|scraggy": "waterpulse",
+  "yanmega|lopunny": "aircutter"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "combusken": [
+   "yanmega"
+  ],
+  "lopunny": [
+   "yanmega"
+  ],
+  "poliwhirl": [
+   "diggersby"
+  ]
+ }
+}

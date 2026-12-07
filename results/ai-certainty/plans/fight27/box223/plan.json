@@ -1,0 +1,37 @@
+{
+ "lead": "Fletchinder",
+ "openings": {
+  "vivillon|lopunny": "sleeppowder"
+ },
+ "moves": {
+  "fletchinder|kubfu": "flamecharge",
+  "fletchinder|lopunny": "flamecharge",
+  "monferno|combusken": "lowsweep",
+  "seadra|hitmontop": "secretpower"
+ },
+ "escapes": {
+  "seadra|hitmontop": "auto"
+ },
+ "rules": {
+  "escapeMargin": 1.25,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "seadra",
+   "boltund"
+  ],
+  "lopunny": [
+   "vivillon"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "lead": "Drednaw",
+ "openings": {
+  "flaaffy|combusken": "thunderwave",
+  "shellder|hitmontop": "clamp"
+ },
+ "moves": {
+  "drednaw|combusken": "rocktomb",
+  "monferno|hitmontop": "flamewheel",
+  "monferno|lopunny": "machpunch"
+ },
+ "escapes": {
+  "stufful|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "shellder",
+   "stufful"
+  ],
+  "poliwhirl": [
+   "flaaffy"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

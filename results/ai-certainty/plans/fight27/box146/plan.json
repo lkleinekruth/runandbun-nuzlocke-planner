@@ -1,0 +1,29 @@
+{
+ "lead": "Vivillon",
+ "openings": {
+  "hitmonlee|poliwhirl": "fakeout"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 1.25,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "seadra"
+  ],
+  "hitmontop": [
+   "qwilfish",
+   "prinplup"
+  ],
+  "lopunny": [
+   "drednaw"
+  ],
+  "poliwhirl": [
+   "hitmonlee"
+  ],
+  "scraggy": [
+   "hitmonlee"
+  ]
+ }
+}

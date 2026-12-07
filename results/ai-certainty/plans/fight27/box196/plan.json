@@ -1,0 +1,32 @@
+{
+ "lead": "Xatu",
+ "openings": {
+  "pancham|scraggy": "circlethrow"
+ },
+ "moves": {
+  "croagunk|combusken": "vacuumwave",
+  "croagunk|hitmontop": "seismictoss",
+  "linoonegalar|lopunny": "secretpower"
+ },
+ "baits": {
+  "xatu|kubfu": "flash"
+ },
+ "rules": {
+  "koFirst": false
+ },
+ "answers": {
+  "hitmontop": [
+   "croagunk"
+  ],
+  "lopunny": [
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "lumineon"
+  ],
+  "scraggy": [
+   "pancham",
+   "xatu"
+  ]
+ }
+}

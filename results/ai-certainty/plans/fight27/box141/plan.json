@@ -1,0 +1,30 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "qwilfish|lopunny": "revenge",
+  "seadra|lopunny": "bubblebeam"
+ },
+ "moves": {
+  "masquerain|kubfu": "icebeam",
+  "palpitoad|combusken": "bubblebeam"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad"
+  ],
+  "hitmontop": [
+   "qwilfish"
+  ],
+  "lopunny": [
+   "seadra",
+   "monferno"
+  ],
+  "poliwhirl": [
+   "kirlia"
+  ]
+ }
+}

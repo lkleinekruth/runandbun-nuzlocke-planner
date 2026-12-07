@@ -1,7 +1,8 @@
 # Reproducing the results
 
 This guide explains how to rerun the results of chapters 6 and 7 of the thesis: the production run of
-the planner, the baseline grid and the ablation arms. The raw outputs of these runs (about 105 GB) are
+the planner, the baseline grid and the ablation arms. Its last section covers the measurement of the
+opponent AI's certainty in Section 4.3. The raw outputs of these runs (about 105 GB) are
 not included. They are not needed, because every battle can be played again and comes out the same:
 
 - the seeds are fixed in the code;
@@ -17,6 +18,7 @@ its logs the *override search* (Section 6.5).
 |---|---|
 | `results/<run>/` | each run's tables: `table.md` and `summary.json` |
 | `results/ablation-report.*`, `results/death-report.*` | the two reports that chapter 7 cites |
+| `results/ai-certainty/` | the measurement of the opponent AI's certainty (Section 4.3) and its inputs |
 | `check_rerun.py` | compares rerun units with a published run |
 
 | run | in the thesis | units |
@@ -134,20 +136,20 @@ On Windows (PowerShell), the same with `python`.
 
 ## Rebuilding the reports
 
-With the run folders in `runs/`:
+With the run folders in `outputs/hpc/`, where `hpc/sync_down.sh` puts them:
 
 ```bash
-python3 -m team_composition.ablation_report --run runs/final-v1 \
-    --extras runs/final-v1-extras --extras runs/final-v1-extras-fix \
-    --arm reference=runs/abl-reference \
-    --arm no-moves=runs/abl-no-moves --arm no-items=runs/abl-no-items \
-    --arm no-plan=runs/abl-no-plan --arm no-plan=runs/abl-no-plan-ext \
-    --arm no-death-price=runs/abl-no-death-price --arm no-death-price=runs/abl-no-death-price-ext \
-    --arm no-party-screen=runs/abl-no-party-screen --arm no-party-screen=runs/abl-no-party-screen-ext \
-    --arm budget-half=runs/abl-budget-half --arm budget-double=runs/abl-budget-double \
+python3 -m team_composition.ablation_report --run outputs/hpc/final-v1 \
+    --extras outputs/hpc/final-v1-extras --extras outputs/hpc/final-v1-extras-fix \
+    --arm reference=outputs/hpc/abl-reference \
+    --arm no-moves=outputs/hpc/abl-no-moves --arm no-items=outputs/hpc/abl-no-items \
+    --arm no-plan=outputs/hpc/abl-no-plan --arm no-plan=outputs/hpc/abl-no-plan-ext \
+    --arm no-death-price=outputs/hpc/abl-no-death-price --arm no-death-price=outputs/hpc/abl-no-death-price-ext \
+    --arm no-party-screen=outputs/hpc/abl-no-party-screen --arm no-party-screen=outputs/hpc/abl-no-party-screen-ext \
+    --arm budget-half=outputs/hpc/abl-budget-half --arm budget-double=outputs/hpc/abl-budget-double \
     --output ablation-report.md
 
-python3 -m team_composition.death_report --run runs/final-v1 --units fight27 fight18 fight19-20 \
+python3 -m team_composition.death_report --run outputs/hpc/final-v1 --units fight27 fight18 fight19-20 \
     --traces 10 --workers 10 --output death-report.md
 ```
 
@@ -155,6 +157,28 @@ python3 -m team_composition.death_report --run runs/final-v1 --units fight27 fig
   `-ext` folder.
 - **The death report replays** its sampled battles and checks each replay against the battle's record:
   the same winner and the same deaths.
+
+## The opponent AI's certainty (Section 4.3)
+
+The measurement plays one held-out battle against Brawly (seed 1,500,000,000) for each of boxes 1-300 of
+`final-v1`, with each box's final plan and without the override search. At every decision of the
+opponent AI it runs the AI 1,000 times more from the same state, with fresh seeds. It needs only each
+box's plan and setup from the run, and `results/ai-certainty/plans/` holds exactly these: per box the
+`plan.json` and the `final_setup` of `results.json`. So it reruns without the raw outputs:
+
+```bash
+node battle_solver/measure_ai_certainty.js --run results/ai-certainty/plans --unit fight27 \
+    --boxes 1-300 --seeds-per-box 1 --samples 1000 --workers 10 --out outputs/ai-certainty
+python3 battle_solver/ai_certainty_figures.py outputs/ai-certainty/decisions.jsonl
+```
+
+- **Cost:** about 9 core-hours; with 10 workers it took 54 minutes.
+- **What to compare:** `decisions.jsonl` must equal `results/ai-certainty/decisions.jsonl` line for line,
+  apart from the order of the lines. The second command prints the section's figures: the 8,621
+  decisions, the certain share of the turn actions (40.9 ± 1.6%), the mean probability of the most
+  likely action (79.4 ± 0.7%), and the options the AI ever picks.
+- **Checked:** boxes 1-5 rerun from `results/ai-certainty/plans/` gave all 131 decisions of the published
+  file unchanged.
 
 ## Not covered here
 

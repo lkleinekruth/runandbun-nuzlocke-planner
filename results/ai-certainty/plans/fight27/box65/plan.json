@@ -1,0 +1,33 @@
+{
+ "lead": "Vespiquen",
+ "openings": {
+  "shellder|scraggy": "clamp",
+  "shelloseast|scraggy": "mudshot",
+  "vespiquen|kubfu": "gust"
+ },
+ "moves": {
+  "lumineon|lopunny": "waterpulse",
+  "vespiquen|combusken": "uturn"
+ },
+ "escapes": {
+  "lumineon|scraggy": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "lumineon"
+  ],
+  "lopunny": [
+   "seadra",
+   "prinplup"
+  ],
+  "poliwhirl": [
+   "shelloseast"
+  ],
+  "scraggy": [
+   "lumineon"
+  ]
+ }
+}

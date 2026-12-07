@@ -1,0 +1,33 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "masquerain|kubfu": "gigadrain",
+  "qwilfish|hitmontop": "poisonfang"
+ },
+ "moves": {
+  "palpitoad|combusken": "bubblebeam",
+  "qwilfish|hitmontop": "poisonfang",
+  "qwilfish|poliwhirl": "revenge"
+ },
+ "rules": {
+  "escape": true
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad"
+  ],
+  "hitmontop": [
+   "mienfoo",
+   "qwilfish"
+  ],
+  "lopunny": [
+   "fletchinder"
+  ],
+  "poliwhirl": [
+   "mienfoo"
+  ],
+  "scraggy": [
+   "qwilfish"
+  ]
+ }
+}

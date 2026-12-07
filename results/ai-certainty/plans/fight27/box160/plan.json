@@ -1,0 +1,25 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "mightyena|hitmontop": "yawn",
+  "skrelp|poliwhirl": "secretpower"
+ },
+ "moves": {
+  "masquerain|kubfu": "gust",
+  "monferno|lopunny": "machpunch",
+  "ponyta|lopunny": "bounce",
+  "skrelp|poliwhirl": "secretpower",
+  "staryu|hitmontop": "psywave"
+ },
+ "answers": {
+  "hitmontop": [
+   "mightyena"
+  ],
+  "poliwhirl": [
+   "skrelp"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

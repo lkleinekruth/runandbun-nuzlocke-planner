@@ -1,0 +1,33 @@
+{
+ "lead": "Xatu",
+ "openings": {
+  "eldegoss|kubfu": "magicalleaf",
+  "meditite|hitmontop": "detect"
+ },
+ "moves": {
+  "eldegoss|lopunny": "magicalleaf"
+ },
+ "escapes": {
+  "seadra|scraggy": "auto",
+  "xatu|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "meditite",
+   "xatu"
+  ],
+  "kubfu": [
+   "eldegoss",
+   "seadra"
+  ],
+  "poliwhirl": [
+   "xatu"
+  ],
+  "scraggy": [
+   "seadra"
+  ]
+ }
+}

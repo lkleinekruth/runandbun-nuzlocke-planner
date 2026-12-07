@@ -1,0 +1,35 @@
+{
+ "lead": "Masquerain",
+ "moves": {
+  "croagunk|lopunny": "vacuumwave",
+  "eelektrik|poliwhirl": "thunderwave",
+  "timburr|scraggy": "bide"
+ },
+ "escapes": {
+  "croagunk|scraggy": "auto",
+  "eelektrik|lopunny": "auto",
+  "masquerain|hitmontop": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "eldegoss",
+   "masquerain"
+  ],
+  "hitmontop": [
+   "croagunk"
+  ],
+  "lopunny": [
+   "eldegoss"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "timburr"
+  ]
+ }
+}

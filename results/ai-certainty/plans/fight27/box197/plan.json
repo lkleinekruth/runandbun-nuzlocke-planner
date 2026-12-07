@@ -1,0 +1,27 @@
+{
+ "lead": "Boltund",
+ "escapes": {
+  "croagunk|hitmontop": "auto",
+  "herdier|lopunny": "auto",
+  "qwilfish|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "croagunk",
+   "qwilfish"
+  ],
+  "poliwhirl": [
+   "boltund"
+  ],
+  "scraggy": [
+   "herdier"
+  ]
+ }
+}

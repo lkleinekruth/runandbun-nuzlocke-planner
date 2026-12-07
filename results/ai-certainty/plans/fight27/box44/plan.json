@@ -1,0 +1,35 @@
+{
+ "lead": "Nuzleaf",
+ "openings": {
+  "lumineon|combusken": "bounce",
+  "vespiquen|kubfu": "bugbite"
+ },
+ "moves": {
+  "qwilfish|hitmontop": "revenge"
+ },
+ "escapes": {
+  "luxio|hitmontop": "auto",
+  "vespiquen|poliwhirl": "auto"
+ },
+ "rules": {
+  "escapeMargin": 1.25,
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "luxio",
+   "qwilfish"
+  ],
+  "kubfu": [
+   "vespiquen"
+  ],
+  "poliwhirl": [
+   "qwilfish",
+   "vespiquen"
+  ],
+  "scraggy": [
+   "monferno",
+   "lumineon"
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "vivillon|hitmontop": "sleeppowder",
+  "vivillon|lopunny": "sleeppowder"
+ },
+ "moves": {
+  "boltund|kubfu": "psychicfangs",
+  "lumineon|hitmontop": "waterpulse"
+ },
+ "escapes": {
+  "eelektrik|poliwhirl": "auto",
+  "vivillon|lopunny": "auto"
+ },
+ "rules": {
+  "koFirst": false
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "lumineon",
+   "vivillon"
+  ],
+  "lopunny": [
+   "monferno",
+   "vivillon"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "staravia",
+   "monferno"
+  ]
+ }
+}

@@ -1,0 +1,274 @@
+{
+ "final_setup": {
+  "format_id": "gen8runbun",
+  "trainer": "Leader Brawly",
+  "player_team": [
+   {
+    "name": "Yanmega (route-104-south-encounter)",
+    "species": "Yanmega",
+    "ability": "Tinted Lens",
+    "nature": "Careful",
+    "level": 22,
+    "ivs": {
+     "hp": 2,
+     "atk": 23,
+     "def": 13,
+     "spa": 29,
+     "spd": 2,
+     "spe": 10
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Air Cutter",
+     "Quick Attack",
+     "Detect",
+     "Silver Wind"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Salandit (oldale-town-encounter)",
+    "species": "Salandit",
+    "ability": "Corrosion",
+    "nature": "Adamant",
+    "level": 21,
+    "ivs": {
+     "hp": 14,
+     "atk": 26,
+     "def": 10,
+     "spa": 0,
+     "spd": 31,
+     "spe": 17
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Dragon Rage",
+     "Flame Burst",
+     "Secret Power",
+     "Hidden Power"
+    ],
+    "item": "Black Glasses"
+   },
+   {
+    "name": "Mightyena (route-101-encounter)",
+    "species": "Mightyena",
+    "ability": "Intimidate",
+    "nature": "Quirky",
+    "level": 21,
+    "ivs": {
+     "hp": 4,
+     "atk": 6,
+     "def": 2,
+     "spa": 17,
+     "spd": 17,
+     "spe": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Covet",
+     "Bite",
+     "Secret Power",
+     "Hidden Power"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Lombre (littleroot-town-fishing-encounter)",
+    "species": "Lombre",
+    "ability": "Swift Swim",
+    "nature": "Lax",
+    "level": 21,
+    "ivs": {
+     "hp": 27,
+     "atk": 26,
+     "def": 21,
+     "spa": 31,
+     "spd": 7,
+     "spe": 25
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Bubble",
+     "Mega Drain",
+     "Fake Out",
+     "Absorb"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Prinplup (littleroot-starter)",
+    "species": "Prinplup",
+    "ability": "Torrent",
+    "nature": "Hardy",
+    "level": 21,
+    "ivs": {
+     "hp": 4,
+     "atk": 15,
+     "def": 29,
+     "spa": 8,
+     "spd": 12,
+     "spe": 6
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Bubble Beam",
+     "Pluck",
+     "Aqua Jet",
+     "Hidden Power"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Tirtouga (route-109-encounter)",
+    "species": "Tirtouga",
+    "ability": "Swift Swim",
+    "nature": "Relaxed",
+    "level": 21,
+    "ivs": {
+     "hp": 26,
+     "atk": 19,
+     "def": 28,
+     "spa": 0,
+     "spd": 23,
+     "spe": 9
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Rock Blast",
+     "Brine",
+     "Aqua Jet",
+     "Secret Power"
+    ],
+    "item": "Oran Berry"
+   }
+  ],
+  "opponent_team": [
+   {
+    "species": "Kubfu",
+    "level": 20,
+    "moves": [
+     "Brick Break",
+     "Mega Punch",
+     "Zen Headbutt",
+     "Sucker Punch"
+    ],
+    "nature": "Jolly",
+    "ability": "Inner Focus",
+    "item": "Iapapa Berry"
+   },
+   {
+    "species": "Lopunny",
+    "level": 19,
+    "moves": [
+     "Retaliate",
+     "Headbutt",
+     "Drain Punch"
+    ],
+    "nature": "Jolly",
+    "ability": "Limber",
+    "item": "Eject Button"
+   },
+   {
+    "species": "Combusken",
+    "level": 20,
+    "moves": [
+     "Double Kick",
+     "Incinerate",
+     "Thunder Punch",
+     "Work Up"
+    ],
+    "nature": "Naughty",
+    "ability": "Speed Boost",
+    "item": "Lum Berry"
+   },
+   {
+    "species": "Hitmontop",
+    "level": 20,
+    "moves": [
+     "Mach Punch",
+     "Rock Slide",
+     "Fake Out",
+     "Pursuit"
+    ],
+    "nature": "Adamant",
+    "ability": "Technician",
+    "item": "Protective Pads"
+   },
+   {
+    "species": "Poliwhirl",
+    "level": 19,
+    "moves": [
+     "Bubble Beam",
+     "Ice Beam",
+     "Hidden Power Grass",
+     "Superpower"
+    ],
+    "nature": "Mild",
+    "ability": "Water Absorb",
+    "item": "Expert Belt"
+   },
+   {
+    "species": "Scraggy",
+    "level": 21,
+    "moves": [
+     "Feint Attack",
+     "Power Up Punch",
+     "Rock Tomb",
+     "Rest"
+    ],
+    "nature": "Impish",
+    "ability": "Shed Skin",
+    "item": "Eviolite"
+   }
+  ],
+  "max_turns": 100
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "croagunk|hitmontop": "fakeout",
+  "seadra|scraggy": "bubblebeam",
+  "tentacool|scraggy": "confuseray"
+ },
+ "moves": {
+  "seadra|hitmontop": "bubblebeam",
+  "tentacool|poliwhirl": "acid"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "croagunk",
+   "seadra"
+  ],
+  "lopunny": [
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "tentacool"
+  ],
+  "scraggy": [
+   "staravia",
+   "croagunk"
+  ]
+ }
+}

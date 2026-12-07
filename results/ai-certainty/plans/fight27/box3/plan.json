@@ -1,0 +1,37 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "yanmega|hitmontop": "detect",
+  "yanmega|kubfu": "bugbite"
+ },
+ "moves": {
+  "palpitoad|lopunny": "mudslap"
+ },
+ "escapes": {
+  "corvisquire|lopunny": "auto",
+  "eldegoss|lopunny": "auto",
+  "mightyena|lopunny": "auto",
+  "palpitoad|lopunny": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad"
+  ],
+  "lopunny": [
+   "seadra",
+   "corvisquire"
+  ],
+  "poliwhirl": [
+   "eldegoss",
+   "mightyena"
+  ],
+  "scraggy": [
+   "mightyena"
+  ]
+ }
+}

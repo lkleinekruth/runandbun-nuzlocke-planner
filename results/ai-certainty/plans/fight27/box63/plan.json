@@ -1,0 +1,36 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "prinplup|lopunny": "aquajet",
+  "tirtouga|combusken": "brine"
+ },
+ "moves": {
+  "luxio|poliwhirl": "spark",
+  "prinplup|combusken": "bubblebeam",
+  "prinplup|kubfu": "pluck",
+  "seadra|hitmontop": "bubblebeam"
+ },
+ "escapes": {
+  "luxio|lopunny": "auto",
+  "luxio|poliwhirl": "auto",
+  "masquerain|lopunny": "auto",
+  "pancham|lopunny": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "tirtouga",
+   "prinplup"
+  ],
+  "lopunny": [
+   "prinplup"
+  ],
+  "poliwhirl": [
+   "luxio",
+   "prinplup"
+  ],
+  "scraggy": [
+   "pancham"
+  ]
+ }
+}

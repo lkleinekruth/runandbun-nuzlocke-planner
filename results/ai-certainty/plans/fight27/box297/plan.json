@@ -1,0 +1,34 @@
+{
+ "lead": "Ponyta",
+ "openings": {
+  "monferno|scraggy": "lowsweep"
+ },
+ "moves": {
+  "monferno|lopunny": "machpunch",
+  "seadra|lopunny": "leer"
+ },
+ "escapes": {
+  "corphish|lopunny": "auto",
+  "kadabra|lopunny": "auto",
+  "ponyta|kubfu": "auto",
+  "ponyta|lopunny": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "kadabra"
+  ],
+  "hitmontop": [
+   "kadabra"
+  ],
+  "kubfu": [
+   "ponyta"
+  ],
+  "poliwhirl": [
+   "croagunk"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

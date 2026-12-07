@@ -1,0 +1,37 @@
+{
+ "lead": "Dottler",
+ "openings": {
+  "dottler|kubfu": "reflect",
+  "makuhita|scraggy": "forcepalm",
+  "masquerain|poliwhirl": "gigadrain",
+  "prinplup|combusken": "hiddenpower"
+ },
+ "moves": {
+  "croagunk|hitmontop": "seismictoss",
+  "dottler|kubfu": "psybeam",
+  "masquerain|lopunny": "gigadrain",
+  "salandit|scraggy": "dragonrage"
+ },
+ "escapes": {
+  "masquerain|lopunny": "auto",
+  "salandit|lopunny": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "prinplup",
+   "salandit"
+  ],
+  "hitmontop": [
+   "croagunk",
+   "prinplup"
+  ],
+  "poliwhirl": [
+   "masquerain",
+   "dottler"
+  ],
+  "scraggy": [
+   "makuhita",
+   "salandit"
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "yanmega|lopunny": "detect"
+ },
+ "moves": {
+  "monferno|lopunny": "machpunch"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "combusken": [
+   "yanmega"
+  ],
+  "hitmontop": [
+   "croagunk",
+   "monferno"
+  ],
+  "lopunny": [
+   "monferno"
+  ],
+  "poliwhirl": [
+   "hitmontop"
+  ],
+  "scraggy": [
+   "hitmontop"
+  ]
+ }
+}

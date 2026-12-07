@@ -1,0 +1,26 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "buizel|hitmontop": "sonicboom"
+ },
+ "moves": {
+  "farfetchdgalar|poliwhirl": "secretpower",
+  "growlithe|lopunny": "firefang",
+  "lumineon|combusken": "waterpulse",
+  "luxio|scraggy": "covet",
+  "prinplup|combusken": "aquajet",
+  "prinplup|kubfu": "pluck"
+ },
+ "rules": {
+  "koFirst": false
+ },
+ "answers": {
+  "lopunny": [
+   "growlithe",
+   "farfetchdgalar"
+  ],
+  "poliwhirl": [
+   "farfetchdgalar"
+  ]
+ }
+}

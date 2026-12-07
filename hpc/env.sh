@@ -45,6 +45,6 @@ if [ -z "$planner_node" ] || ! "$planner_node" -e 'process.exit(Number(process.v
 fi
 unset planner_node
 
-# The bundle's two roots replace the Windows venv's thesis_repo_layout.pth.
+# Both roots of the bundle go on the Python path.
 export PYTHONPATH="$PLANNER_CODE:$PLANNER_CODE/pokemon-showdown-runandbun${PYTHONPATH:+:$PYTHONPATH}"
 export PYTHONUNBUFFERED=1

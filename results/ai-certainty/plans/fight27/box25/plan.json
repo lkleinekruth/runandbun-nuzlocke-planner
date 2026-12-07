@@ -1,0 +1,38 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "boltund|lopunny": "bite",
+  "lumineon|poliwhirl": "secretpower",
+  "natu|scraggy": "aircutter",
+  "prinplup|kubfu": "pluck",
+  "prinplup|scraggy": "bubblebeam"
+ },
+ "moves": {
+  "prinplup|kubfu": "pluck",
+  "seadra|hitmontop": "bubblebeam"
+ },
+ "escapes": {
+  "boltund|hitmontop": "auto",
+  "natu|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "ai"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "seadra"
+  ],
+  "lopunny": [
+   "prinplup"
+  ],
+  "poliwhirl": [
+   "lumineon"
+  ],
+  "scraggy": [
+   "natu"
+  ]
+ }
+}

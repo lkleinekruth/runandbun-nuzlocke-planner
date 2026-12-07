@@ -1,0 +1,34 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "eldegoss|hitmontop": "sing",
+  "eldegoss|lopunny": "sing",
+  "lumineon|kubfu": "aircutter"
+ },
+ "moves": {
+  "eldegoss|combusken": "leaftornado",
+  "lumineon|combusken": "waterpulse",
+  "monferno|lopunny": "machpunch"
+ },
+ "escapes": {
+  "lombre|lopunny": "auto",
+  "monferno|lopunny": "auto",
+  "shellder|lopunny": "auto",
+  "staravia|hitmontop": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "staravia"
+  ],
+  "hitmontop": [
+   "staravia"
+  ],
+  "poliwhirl": [
+   "lombre",
+   "staravia"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

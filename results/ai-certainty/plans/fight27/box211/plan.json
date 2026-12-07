@@ -1,0 +1,30 @@
+{
+ "lead": "Staryu",
+ "openings": {
+  "hitmonlee|combusken": "rollingkick",
+  "vivillon|lopunny": "sleeppowder"
+ },
+ "moves": {
+  "vivillon|kubfu": "drainingkiss"
+ },
+ "escapes": {
+  "hitmonlee|lopunny": "auto",
+  "staryu|hitmontop": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "eldegoss",
+   "vivillon"
+  ],
+  "kubfu": [
+   "vivillon",
+   "staravia"
+  ],
+  "poliwhirl": [
+   "kirlia"
+  ]
+ }
+}

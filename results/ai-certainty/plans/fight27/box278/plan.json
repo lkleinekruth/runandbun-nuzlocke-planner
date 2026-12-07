@@ -1,0 +1,36 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "shellder|lopunny": "razorshell"
+ },
+ "moves": {
+  "chinchou|combusken": "bubblebeam",
+  "monferno|lopunny": "machpunch",
+  "monferno|scraggy": "lowsweep",
+  "seadra|lopunny": "bubblebeam"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "combusken": [
+   "chinchou",
+   "monferno"
+  ],
+  "hitmontop": [
+   "shellder",
+   "masquerain"
+  ],
+  "lopunny": [
+   "monferno",
+   "masquerain"
+  ],
+  "poliwhirl": [
+   "beedrill"
+  ],
+  "scraggy": [
+   "masquerain"
+  ]
+ }
+}

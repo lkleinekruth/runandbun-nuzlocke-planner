@@ -1,0 +1,32 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "eldegoss|poliwhirl": "leaftornado",
+  "seadra|hitmontop": "hiddenpower",
+  "seadra|scraggy": "twister"
+ },
+ "moves": {
+  "eldegoss|lopunny": "leaftornado",
+  "seadra|hitmontop": "bubblebeam",
+  "yanmega|lopunny": "silverwind"
+ },
+ "rules": {
+  "escape": true
+ },
+ "answers": {
+  "combusken": [
+   "yanmega"
+  ],
+  "hitmontop": [
+   "croagunk"
+  ],
+  "lopunny": [
+   "mienfoo",
+   "palpitoad"
+  ],
+  "poliwhirl": [
+   "eldegoss",
+   "mienfoo"
+  ]
+ }
+}

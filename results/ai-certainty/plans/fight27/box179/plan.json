@@ -1,0 +1,27 @@
+{
+ "lead": "Lumineon",
+ "moves": {
+  "kadabra|combusken": "psybeam",
+  "lopunny|scraggy": "covet",
+  "lumineon|kubfu": "aircutter"
+ },
+ "rules": {
+  "escape": true
+ },
+ "answers": {
+  "hitmontop": [
+   "kadabra",
+   "luxio"
+  ],
+  "kubfu": [
+   "stufful"
+  ],
+  "lopunny": [
+   "stufful",
+   "luxio"
+  ],
+  "poliwhirl": [
+   "prinplup"
+  ]
+ }
+}

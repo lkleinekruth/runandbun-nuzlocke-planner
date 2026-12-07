@@ -1,0 +1,35 @@
+{
+ "lead": "Fletchinder",
+ "openings": {
+  "croagunk|hitmontop": "seismictoss",
+  "eelektrik|poliwhirl": "thunderwave",
+  "prinplup|scraggy": "pluck"
+ },
+ "moves": {
+  "croagunk|hitmontop": "seismictoss",
+  "eelektrik|combusken": "spark",
+  "eelektrik|lopunny": "spark"
+ },
+ "escapes": {
+  "fletchinder|kubfu": "auto",
+  "masquerain|combusken": "auto",
+  "prinplup|lopunny": "auto",
+  "prinplup|scraggy": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "eelektrik"
+  ],
+  "hitmontop": [
+   "croagunk",
+   "masquerain"
+  ],
+  "poliwhirl": [
+   "masquerain"
+  ],
+  "scraggy": [
+   "prinplup",
+   "farfetchdgalar"
+  ]
+ }
+}

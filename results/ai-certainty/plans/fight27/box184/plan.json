@@ -1,0 +1,26 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "timburr|scraggy": "bide"
+ },
+ "escapes": {
+  "grotle|hitmontop": "auto",
+  "lumineon|combusken": "auto",
+  "lumineon|lopunny": "auto",
+  "timburr|lopunny": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "shellos"
+  ],
+  "lopunny": [
+   "buizel"
+  ],
+  "poliwhirl": [
+   "lumineon"
+  ],
+  "scraggy": [
+   "timburr"
+  ]
+ }
+}

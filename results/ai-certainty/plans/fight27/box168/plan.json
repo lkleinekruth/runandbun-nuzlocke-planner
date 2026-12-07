@@ -1,0 +1,26 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "grotle|scraggy": "absorb"
+ },
+ "moves": {
+  "grotle|scraggy": "sandtomb"
+ },
+ "escapes": {
+  "surskit|poliwhirl": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "grotle"
+  ],
+  "poliwhirl": [
+   "surskit"
+  ],
+  "scraggy": [
+   "grotle"
+  ]
+ }
+}

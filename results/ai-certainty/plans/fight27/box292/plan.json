@@ -1,0 +1,32 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "lumineon|kubfu": "aircutter"
+ },
+ "moves": {
+  "kadabra|scraggy": "secretpower"
+ },
+ "escapes": {
+  "prinplup|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad"
+  ],
+  "hitmontop": [
+   "kadabra",
+   "lumineon"
+  ],
+  "lopunny": [
+   "seadra",
+   "prinplup"
+  ],
+  "poliwhirl": [
+   "eldegoss"
+  ]
+ }
+}

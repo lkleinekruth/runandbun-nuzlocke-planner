@@ -1,0 +1,34 @@
+{
+ "lead": "Fletchinder",
+ "openings": {
+  "luxio|scraggy": "leer",
+  "xatu|lopunny": "tailwind"
+ },
+ "moves": {
+  "beedrill|poliwhirl": "uturn",
+  "monferno|lopunny": "machpunch",
+  "xatu|hitmontop": "psybeam"
+ },
+ "escapes": {
+  "lumineon|scraggy": "auto",
+  "luxio|scraggy": "auto",
+  "monferno|hitmontop": "auto",
+  "monferno|scraggy": "auto",
+  "xatu|lopunny": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "xatu"
+  ],
+  "lopunny": [
+   "monferno",
+   "fletchinder"
+  ],
+  "poliwhirl": [
+   "beedrill"
+  ],
+  "scraggy": [
+   "luxio"
+  ]
+ }
+}

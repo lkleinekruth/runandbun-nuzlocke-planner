@@ -1,0 +1,31 @@
+{
+ "lead": "Boltund",
+ "moves": {
+  "boltund|lopunny": "bite",
+  "monferno|scraggy": "lowsweep",
+  "seadra|poliwhirl": "hiddenpower"
+ },
+ "escapes": {
+  "boltund|lopunny": "auto",
+  "monferno|combusken": "auto",
+  "ponyta|lopunny": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "palpitoad",
+   "ponyta"
+  ],
+  "poliwhirl": [
+   "boltund",
+   "monferno"
+  ],
+  "scraggy": [
+   "monferno",
+   "seadra"
+  ]
+ }
+}

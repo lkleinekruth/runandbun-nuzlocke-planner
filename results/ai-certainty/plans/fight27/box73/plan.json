@@ -1,0 +1,30 @@
+{
+ "lead": "Xatu",
+ "openings": {
+  "tirtouga|combusken": "brine",
+  "tirtouga|lopunny": "aquajet"
+ },
+ "moves": {
+  "dwebble|lopunny": "rocktomb",
+  "xatu|hitmontop": "drillpeck",
+  "xatu|kubfu": "leer"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "combusken": [
+   "tirtouga"
+  ],
+  "lopunny": [
+   "buizel"
+  ],
+  "poliwhirl": [
+   "buizel"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

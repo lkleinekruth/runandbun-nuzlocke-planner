@@ -1,0 +1,33 @@
+{
+ "lead": "Seadra",
+ "moves": {
+  "seadra|hitmontop": "hiddenpower"
+ },
+ "escapes": {
+  "eelektrik|scraggy": "auto",
+  "monferno|scraggy": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad",
+   "croagunk"
+  ],
+  "hitmontop": [
+   "seadra",
+   "croagunk"
+  ],
+  "lopunny": [
+   "drednaw",
+   "monferno"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

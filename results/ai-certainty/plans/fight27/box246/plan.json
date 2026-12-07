@@ -1,0 +1,39 @@
+{
+ "lead": "Seadra",
+ "openings": {
+  "drednaw|lopunny": "rocktomb",
+  "eelektrik|hitmontop": "spark",
+  "seadra|hitmontop": "hiddenpower"
+ },
+ "moves": {
+  "croagunk|hitmontop": "seismictoss",
+  "croagunk|scraggy": "seismictoss",
+  "palpitoad|poliwhirl": "mudshot",
+  "prinplup|combusken": "aquajet",
+  "seadra|kubfu": "hiddenpower"
+ },
+ "escapes": {
+  "palpitoad|poliwhirl": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "prinplup",
+   "palpitoad"
+  ],
+  "hitmontop": [
+   "eelektrik",
+   "croagunk"
+  ],
+  "lopunny": [
+   "drednaw"
+  ],
+  "poliwhirl": [
+   "palpitoad",
+   "eelektrik"
+  ],
+  "scraggy": [
+   "croagunk",
+   "seadra"
+  ]
+ }
+}

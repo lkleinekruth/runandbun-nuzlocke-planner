@@ -1,0 +1,29 @@
+{
+ "lead": "Vespiquen",
+ "openings": {
+  "grotle|hitmontop": "sandtomb"
+ },
+ "moves": {
+  "eelektrik|kubfu": "thunderwave",
+  "eelektrik|scraggy": "shockwave"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "mightyena"
+  ],
+  "kubfu": [
+   "eelektrik"
+  ],
+  "lopunny": [
+   "mightyena",
+   "masquerain"
+  ],
+  "scraggy": [
+   "grotle"
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "lead": "Seadra",
+ "openings": {
+  "flaaffy|combusken": "thunderpunch"
+ },
+ "rules": {
+  "assign": false,
+  "escape": true,
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad"
+  ],
+  "hitmontop": [
+   "croagunk"
+  ],
+  "lopunny": [
+   "drednaw",
+   "beedrill"
+  ],
+  "scraggy": [
+   "beedrill",
+   "seadra"
+  ]
+ }
+}

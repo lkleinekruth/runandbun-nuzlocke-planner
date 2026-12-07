@@ -1,0 +1,36 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "qwilfish|lopunny": "revenge"
+ },
+ "moves": {
+  "lumineon|poliwhirl": "hiddenpower",
+  "qwilfish|hitmontop": "revenge"
+ },
+ "escapes": {
+  "boltund|lopunny": "auto",
+  "lumineon|poliwhirl": "auto",
+  "monferno|poliwhirl": "auto"
+ },
+ "rules": {
+  "escapeMargin": 1.25
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "staravia"
+  ],
+  "lopunny": [
+   "makuhita"
+  ],
+  "poliwhirl": [
+   "lumineon",
+   "boltund"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

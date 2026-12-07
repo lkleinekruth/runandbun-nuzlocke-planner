@@ -1,0 +1,25 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "masquerain|hitmontop": "gust"
+ },
+ "moves": {
+  "fletchinder|lopunny": "flamecharge",
+  "lombre|poliwhirl": "absorb",
+  "prinplup|combusken": "aquajet",
+  "prinplup|kubfu": "bubblebeam",
+  "shellder|scraggy": "razorshell"
+ },
+ "escapes": {
+  "fletchinder|lopunny": "auto"
+ },
+ "answers": {
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "shellder",
+   "fletchinder"
+  ]
+ }
+}

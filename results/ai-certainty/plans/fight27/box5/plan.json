@@ -1,0 +1,21 @@
+{
+ "lead": "Boltund",
+ "moves": {
+  "boltund|poliwhirl": "hiddenpower",
+  "boltund|scraggy": "hiddenpower",
+  "monferno|lopunny": "machpunch",
+  "shellder|hitmontop": "razorshell"
+ },
+ "answers": {
+  "hitmontop": [
+   "shellder",
+   "monferno"
+  ],
+  "poliwhirl": [
+   "lumineon"
+  ],
+  "scraggy": [
+   "lumineon"
+  ]
+ }
+}

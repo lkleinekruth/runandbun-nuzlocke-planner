@@ -21,10 +21,17 @@ record what was planned, what the player saw and played, and what happened.
 
 ## A fight folder
 
-Each fight has a folder `fightNN` (the Museum's two battles share `fight19-20`). Where the plan that
-spends nothing lost a Pokémon in more than 5% of its battles and the bag held something,
-`fightNN-spend` holds the plan that may use Heart Scales, TMs or the Rare Candy. Only the folder with a
-`mirror-log.jsonl` was played; in fight 24 that is the `-spend` plan.
+Each fight has a folder `fightNN` (the Museum's two battles share `fight19-20`) with the plan that spends
+nothing. A folder `fightNN-spend` holds the plan that may use Heart Scales, TMs or the Rare Candy:
+
+- **Fights 1 to 8** were planned on a PC, one plan at a time. There the spending plan was made only
+  where the plan that spends nothing lost a Pokémon in more than 5% of its battles (`spend_threshold` in
+  `run.json`) and the bag held something to spend. That was fight 8.
+- **From fight 9 on**, the cluster planned both at once wherever the bag held something
+  (`hpc/real_sync.sh`), so these fights have a `-spend` folder even where the plan that spends nothing
+  already won every battle without a death, as in fights 13 and 15.
+
+Only the folder with a `mirror-log.jsonl` was played. The run played a spending plan only in fight 24.
 
 Planned by `team_composition/run_real_fight.py`:
 

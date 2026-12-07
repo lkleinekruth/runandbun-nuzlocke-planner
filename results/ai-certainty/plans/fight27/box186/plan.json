@@ -1,0 +1,28 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "electrike|poliwhirl": "thunderfang"
+ },
+ "moves": {
+  "buizel|combusken": "fakeout",
+  "masquerain|lopunny": "gigadrain",
+  "mienfoo|scraggy": "rocksmash",
+  "prinplup|combusken": "aquajet",
+  "prinplup|kubfu": "bubblebeam"
+ },
+ "escapes": {
+  "buizel|combusken": "auto",
+  "buizel|lopunny": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "buizel"
+  ],
+  "poliwhirl": [
+   "electrike"
+  ],
+  "scraggy": [
+   "mienfoo"
+  ]
+ }
+}

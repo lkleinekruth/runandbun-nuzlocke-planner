@@ -1,0 +1,25 @@
+{
+ "lead": "Lumineon",
+ "moves": {
+  "monferno|lopunny": "machpunch"
+ },
+ "escapes": {
+  "lumineon|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage",
+  "koFirst": false
+ },
+ "answers": {
+  "hitmontop": [
+   "eelektrik",
+   "staravia"
+  ],
+  "poliwhirl": [
+   "meditite"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "lead": "Buizel",
+ "openings": {
+  "monferno|scraggy": "machpunch",
+  "tentacool|scraggy": "confuseray"
+ },
+ "moves": {
+  "monferno|combusken": "lowsweep",
+  "pidgeotto|lopunny": "secretpower",
+  "shellder|hitmontop": "razorshell",
+  "tentacool|poliwhirl": "hiddenpower"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 1.25
+ },
+ "answers": {
+  "combusken": [
+   "yanmega"
+  ],
+  "lopunny": [
+   "pidgeotto",
+   "monferno"
+  ],
+  "poliwhirl": [
+   "buizel"
+  ]
+ }
+}

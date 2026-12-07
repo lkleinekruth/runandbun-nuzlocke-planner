@@ -1,0 +1,32 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "fletchinder|kubfu": "flamecharge",
+  "seadra|hitmontop": "hiddenpower"
+ },
+ "baits": {
+  "seadra|hitmontop": "clearsmog"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad",
+   "mightyena"
+  ],
+  "kubfu": [
+   "fletchinder"
+  ],
+  "lopunny": [
+   "seadra",
+   "yanmega"
+  ],
+  "poliwhirl": [
+   "luxio"
+  ],
+  "scraggy": [
+   "mightyena"
+  ]
+ }
+}

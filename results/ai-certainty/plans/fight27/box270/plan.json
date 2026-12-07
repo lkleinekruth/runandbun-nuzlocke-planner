@@ -1,0 +1,29 @@
+{
+ "lead": "Parasect",
+ "openings": {
+  "parasect|kubfu": "bugbite"
+ },
+ "moves": {
+  "pancham|lopunny": "circlethrow",
+  "pancham|poliwhirl": "karatechop"
+ },
+ "escapes": {
+  "qwilfish|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "qwilfish",
+   "monferno"
+  ],
+  "lopunny": [
+   "qwilfish"
+  ],
+  "poliwhirl": [
+   "pancham",
+   "remoraid"
+  ]
+ }
+}

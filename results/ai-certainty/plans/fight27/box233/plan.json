@@ -1,0 +1,28 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "eelektrik|hitmontop": "spark",
+  "lumineon|combusken": "bounce"
+ },
+ "moves": {
+  "lumineon|combusken": "waterpulse",
+  "staravia|scraggy": "aerialace",
+  "tirtouga|lopunny": "rockblast"
+ },
+ "escapes": {
+  "staravia|lopunny": "auto",
+  "tirtouga|lopunny": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "eelektrik"
+  ],
+  "lopunny": [
+   "pidgeotto",
+   "tirtouga"
+  ],
+  "scraggy": [
+   "staravia"
+  ]
+ }
+}

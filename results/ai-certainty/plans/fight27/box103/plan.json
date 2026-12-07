@@ -1,0 +1,32 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "lombre|poliwhirl": "fakeout",
+  "lopunny|lopunny": "quickattack",
+  "masquerain|kubfu": "gigadrain",
+  "prinplup|hitmontop": "pluck"
+ },
+ "moves": {
+  "lombre|poliwhirl": "megadrain",
+  "lopunny|scraggy": "covet",
+  "masquerain|combusken": "hiddenpower",
+  "seadra|lopunny": "bubblebeam"
+ },
+ "escapes": {
+  "lombre|scraggy": "auto",
+  "lopunny|lopunny": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "prinplup",
+   "seadra"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "lopunny"
+  ]
+ }
+}

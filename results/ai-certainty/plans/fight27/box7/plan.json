@@ -1,0 +1,25 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "prinplup|kubfu": "pluck",
+  "vivillon|hitmontop": "sleeppowder"
+ },
+ "moves": {
+  "prinplup|combusken": "aquajet"
+ },
+ "escapes": {
+  "croagunk|lopunny": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "answers": {
+  "lopunny": [
+   "masquerain"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

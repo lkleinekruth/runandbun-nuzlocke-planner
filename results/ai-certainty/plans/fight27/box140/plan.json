@@ -1,0 +1,35 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "seadra|hitmontop": "bubblebeam"
+ },
+ "moves": {
+  "boltund|lopunny": "firefang",
+  "seadra|hitmontop": "hiddenpower",
+  "tirtouga|combusken": "aquajet"
+ },
+ "escapes": {
+  "boltund|poliwhirl": "auto",
+  "lopunny|poliwhirl": "auto",
+  "seadra|lopunny": "auto",
+  "tirtouga|combusken": "auto",
+  "tirtouga|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "tirtouga"
+  ],
+  "hitmontop": [
+   "seadra"
+  ],
+  "poliwhirl": [
+   "boltund"
+  ],
+  "scraggy": [
+   "lopunny"
+  ]
+ }
+}

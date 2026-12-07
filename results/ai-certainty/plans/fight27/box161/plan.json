@@ -1,0 +1,26 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "croagunk|hitmontop": "seismictoss",
+  "lombre|poliwhirl": "fakeout"
+ },
+ "moves": {
+  "monferno|lopunny": "machpunch",
+  "yanmega|scraggy": "aircutter"
+ },
+ "escapes": {
+  "lombre|lopunny": "auto",
+  "salandit|combusken": "auto",
+  "salandit|lopunny": "auto",
+  "salandit|scraggy": "auto",
+  "yanmega|lopunny": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ]
+ }
+}

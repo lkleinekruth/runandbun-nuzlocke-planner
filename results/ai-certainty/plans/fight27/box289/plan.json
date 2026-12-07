@@ -1,0 +1,28 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "monferno|scraggy": "machpunch"
+ },
+ "moves": {
+  "lumineon|combusken": "watergun",
+  "monferno|lopunny": "machpunch"
+ },
+ "escapes": {
+  "monferno|hitmontop": "auto",
+  "sealeo|hitmontop": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

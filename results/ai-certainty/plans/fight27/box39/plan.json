@@ -1,0 +1,28 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "flaaffy|hitmontop": "thunderwave",
+  "flaaffy|poliwhirl": "thundershock"
+ },
+ "moves": {
+  "masquerain|kubfu": "icebeam",
+  "prinplup|lopunny": "bubblebeam",
+  "prinplup|poliwhirl": "secretpower"
+ },
+ "answers": {
+  "kubfu": [
+   "masquerain"
+  ],
+  "lopunny": [
+   "growlithe",
+   "flaaffy"
+  ],
+  "poliwhirl": [
+   "flaaffy"
+  ],
+  "scraggy": [
+   "pancham",
+   "growlithe"
+  ]
+ }
+}

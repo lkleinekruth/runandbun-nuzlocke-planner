@@ -1,0 +1,28 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "shellos|poliwhirl": "mudshot"
+ },
+ "escapes": {
+  "pidgeotto|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage",
+  "koFirst": false
+ },
+ "answers": {
+  "combusken": [
+   "pidgeotto"
+  ],
+  "hitmontop": [
+   "luxio",
+   "grotle"
+  ],
+  "lopunny": [
+   "pidgeotto"
+  ],
+  "poliwhirl": [
+   "shellos"
+  ]
+ }
+}

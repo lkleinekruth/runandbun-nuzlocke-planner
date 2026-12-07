@@ -1,0 +1,34 @@
+{
+ "lead": "Masquerain",
+ "moves": {
+  "luxio|combusken": "nuzzle",
+  "staravia|lopunny": "endeavor"
+ },
+ "escapes": {
+  "masquerain|lopunny": "auto",
+  "qwilfish|lopunny": "auto",
+  "qwilfish|scraggy": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "luxio",
+   "ponyta"
+  ],
+  "hitmontop": [
+   "qwilfish"
+  ],
+  "lopunny": [
+   "staravia"
+  ],
+  "poliwhirl": [
+   "masquerain"
+  ],
+  "scraggy": [
+   "qwilfish",
+   "meditite"
+  ]
+ }
+}

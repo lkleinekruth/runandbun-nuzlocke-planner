@@ -1,0 +1,28 @@
+{
+ "lead": "Staryu",
+ "openings": {
+  "lombre|poliwhirl": "absorb",
+  "seadra|hitmontop": "bubblebeam"
+ },
+ "moves": {
+  "monferno|hitmontop": "lowsweep",
+  "monferno|lopunny": "machpunch",
+  "palpitoad|lopunny": "mudshot",
+  "staryu|kubfu": "psybeam"
+ },
+ "answers": {
+  "hitmontop": [
+   "seadra",
+   "monferno"
+  ],
+  "lopunny": [
+   "monferno"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "mienfoo"
+  ]
+ }
+}

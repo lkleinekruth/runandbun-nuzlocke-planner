@@ -1,0 +1,36 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "beedrill|poliwhirl": "twineedle",
+  "croagunk|hitmontop": "fakeout"
+ },
+ "moves": {
+  "boltund|kubfu": "psychicfangs",
+  "boltund|lopunny": "firefang",
+  "seadra|hitmontop": "bubblebeam"
+ },
+ "escapes": {
+  "croagunk|scraggy": "auto",
+  "lumineon|scraggy": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "boltund",
+   "lumineon"
+  ],
+  "hitmontop": [
+   "seadra",
+   "croagunk"
+  ],
+  "lopunny": [
+   "boltund",
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "beedrill"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

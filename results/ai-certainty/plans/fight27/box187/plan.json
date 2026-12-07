@@ -1,0 +1,26 @@
+{
+ "lead": "Exeggcute",
+ "escapes": {
+  "lumineon|scraggy": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "diggersby",
+   "buizel"
+  ],
+  "hitmontop": [
+   "grotle",
+   "buizel"
+  ],
+  "lopunny": [
+   "drednaw",
+   "buizel"
+  ],
+  "poliwhirl": [
+   "lumineon"
+  ]
+ }
+}

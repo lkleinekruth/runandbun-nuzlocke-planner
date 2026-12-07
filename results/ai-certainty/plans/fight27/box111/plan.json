@@ -1,0 +1,40 @@
+{
+ "lead": "Vespiquen",
+ "openings": {
+  "croagunk|hitmontop": "fakeout",
+  "croagunk|scraggy": "fakeout",
+  "drednaw|lopunny": "headsmash",
+  "togedemaru|hitmontop": "fakeout",
+  "vespiquen|kubfu": "gust"
+ },
+ "moves": {
+  "croagunk|hitmontop": "seismictoss",
+  "seadra|combusken": "bubblebeam"
+ },
+ "escapes": {
+  "prinplup|poliwhirl": "auto",
+  "togedemaru|scraggy": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85,
+  "koFirst": false
+ },
+ "answers": {
+  "combusken": [
+   "seadra",
+   "prinplup"
+  ],
+  "hitmontop": [
+   "croagunk"
+  ],
+  "lopunny": [
+   "drednaw"
+  ],
+  "poliwhirl": [
+   "prinplup"
+  ],
+  "scraggy": [
+   "togedemaru"
+  ]
+ }
+}

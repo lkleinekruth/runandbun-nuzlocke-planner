@@ -136,6 +136,45 @@ options:
   --output OUTPUT
 ```
 
+### Tools for one fixed team
+
+The next three tools plan, replay or choose moves for one given team against one opponent, outside the
+pipeline. No result of the thesis needs them: `run_all_fights` builds every team itself and calls the
+same planner and online engine directly. They read their team from a **teams file**, which no script in
+this repository writes. A unit folder's `results.json` holds everything it needs in `final_setup`, for
+example one of the 300 Brawly setups in `results/ai-certainty/plans/`:
+
+```python
+import json
+setup = json.load(open("results/ai-certainty/plans/fight27/box1/results.json"))["final_setup"]
+teams = {key: setup[key] for key in ("format_id", "trainer", "opponent_team")}
+teams["teams"] = [{"index": 1, "showdown_team": setup["player_team"]}]
+json.dump(teams, open("teams.json", "w"), indent=1)
+```
+
+`teams` may list several teams; `--team-index` picks one by its `index`. `run_moveset_planner` also reads a
+**moveset-space file**, the move pools to choose from:
+
+```json
+{
+  "single_use": {"rocktomb": 1},
+  "items": {"Oran Berry": null, "Soft Sand": 1},
+  "names": {"rocktomb": "Rock Tomb"},
+  "teams": [{"index": 1, "members": [
+    {"species": "Geodude", "level": 21, "item": "Soft Sand",
+     "moves": ["tackle", "rocktomb", "defensecurl", "rockthrow"],
+     "legal": ["tackle", "rocktomb", "defensecurl", "rockthrow", "magnitude"]}
+  ]}]
+}
+```
+
+Per member, `moves` are the moves it starts from and `legal` every move it may know by then (Showdown
+ids). Optional: `relearn`, the part of `legal` that costs a Heart Scale per move, and `scales`, the Heart
+Scales its evolution already spent. `single_use` gives how many copies of a TM the bag holds (shared by
+the team), `items` the held items in the bag (`null` = unlimited, an empty `items` leaves items out of the
+search), and `names` the moves' display names. `heart_scales` (optional) caps the Heart Scales the team
+may spend.
+
 ### `python -m battle_solver.run_fight_planner`
 
 The fight planner on one given team: plan search and evaluation.
@@ -770,4 +809,6 @@ options:
 ## The opponent AI's certainty
 
 `battle_solver/measure_ai_certainty.js` measures how often the opponent AI's choice is certain in the
-production run's battles (chapter 4). Its options are in the comment at the top of the file.
+production run's battles (Section 4.3). Its options are in the comment at the top of the file, and
+`REPRODUCE.md` gives the thesis's command. `battle_solver/ai_certainty_figures.py <decisions.jsonl>`
+prints the section's figures from its output.

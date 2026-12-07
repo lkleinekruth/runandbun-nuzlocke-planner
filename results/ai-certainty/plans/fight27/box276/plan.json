@@ -1,0 +1,28 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "qwilfish|scraggy": "poisonfang",
+  "vespiquen|kubfu": "bugbite",
+  "vespiquen|lopunny": "airslash"
+ },
+ "moves": {
+  "boltund|poliwhirl": "bite"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "boltund",
+   "salandit"
+  ],
+  "hitmontop": [
+   "qwilfish"
+  ],
+  "poliwhirl": [
+   "boltund",
+   "kirlia"
+  ]
+ }
+}

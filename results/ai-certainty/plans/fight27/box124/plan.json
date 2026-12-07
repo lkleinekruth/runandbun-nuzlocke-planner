@@ -1,0 +1,36 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "croagunk|hitmontop": "sludge",
+  "eldegoss|lopunny": "leaftornado"
+ },
+ "moves": {
+  "eldegoss|lopunny": "magicalleaf"
+ },
+ "escapes": {
+  "lumineon|lopunny": "auto"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "croagunk",
+   "seadra"
+  ],
+  "lopunny": [
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "lumineon"
+  ],
+  "scraggy": [
+   "meditite",
+   "seadra"
+  ]
+ }
+}

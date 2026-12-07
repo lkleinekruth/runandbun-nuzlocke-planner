@@ -1,0 +1,31 @@
+{
+ "lead": "Xatu",
+ "moves": {
+  "togedemaru|lopunny": "fakeout",
+  "xatu|hitmontop": "psybeam"
+ },
+ "escapes": {
+  "qwilfish|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "xatu"
+  ],
+  "hitmontop": [
+   "croagunk"
+  ],
+  "lopunny": [
+   "qwilfish",
+   "togedemaru"
+  ],
+  "poliwhirl": [
+   "lumineon"
+  ],
+  "scraggy": [
+   "pancham"
+  ]
+ }
+}

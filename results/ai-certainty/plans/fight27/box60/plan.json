@@ -1,0 +1,31 @@
+{
+ "lead": "Eldegoss",
+ "openings": {
+  "drednaw|poliwhirl": "headsmash",
+  "eldegoss|kubfu": "round",
+  "grotle|hitmontop": "sandtomb"
+ },
+ "moves": {
+  "luxio|combusken": "spark",
+  "timburr|scraggy": "wakeupslap"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad",
+   "luxio"
+  ],
+  "hitmontop": [
+   "grotle",
+   "luxio"
+  ],
+  "lopunny": [
+   "drednaw"
+  ],
+  "scraggy": [
+   "timburr"
+  ]
+ }
+}

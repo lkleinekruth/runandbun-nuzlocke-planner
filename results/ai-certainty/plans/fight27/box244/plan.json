@@ -1,0 +1,29 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "luxio|hitmontop": "nuzzle"
+ },
+ "moves": {
+  "lumineon|combusken": "bounce",
+  "monferno|lopunny": "machpunch"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "luxio",
+   "monferno"
+  ],
+  "lopunny": [
+   "monferno",
+   "seadra"
+  ],
+  "poliwhirl": [
+   "beedrill"
+  ],
+  "scraggy": [
+   "stufful"
+  ]
+ }
+}

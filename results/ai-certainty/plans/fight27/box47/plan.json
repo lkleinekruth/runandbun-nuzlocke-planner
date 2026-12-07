@@ -1,0 +1,27 @@
+{
+ "lead": "Vespiquen",
+ "openings": {
+  "eldegoss|scraggy": "leaftornado"
+ },
+ "rules": {
+  "escape": true
+ },
+ "answers": {
+  "hitmontop": [
+   "croagunk"
+  ],
+  "kubfu": [
+   "vespiquen"
+  ],
+  "lopunny": [
+   "croagunk",
+   "vespiquen"
+  ],
+  "poliwhirl": [
+   "eldegoss"
+  ],
+  "scraggy": [
+   "staravia"
+  ]
+ }
+}

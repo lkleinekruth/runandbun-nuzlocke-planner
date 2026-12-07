@@ -1,0 +1,33 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "shellder|hitmontop": "razorshell"
+ },
+ "moves": {
+  "prinplup|poliwhirl": "secretpower",
+  "seadra|scraggy": "bubblebeam",
+  "shellder|hitmontop": "clamp"
+ },
+ "escapes": {
+  "boltund|scraggy": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad"
+  ],
+  "hitmontop": [
+   "shellder"
+  ],
+  "lopunny": [
+   "boltund"
+  ],
+  "poliwhirl": [
+   "prinplup",
+   "palpitoad"
+  ]
+ }
+}

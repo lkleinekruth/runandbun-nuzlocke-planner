@@ -1,0 +1,35 @@
+{
+ "lead": "Luxio",
+ "openings": {
+  "monferno|scraggy": "machpunch"
+ },
+ "moves": {
+  "seadra|hitmontop": "hiddenpower"
+ },
+ "escapes": {
+  "lombre|hitmontop": "auto",
+  "qwilfish|lopunny": "auto",
+  "seadra|combusken": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "qwilfish"
+  ],
+  "kubfu": [
+   "salandit"
+  ],
+  "lopunny": [
+   "qwilfish"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

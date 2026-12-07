@@ -1,0 +1,33 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "eldegoss|lopunny": "sing"
+ },
+ "moves": {
+  "boltund|lopunny": "psychicfangs",
+  "eldegoss|poliwhirl": "leaftornado",
+  "prinplup|poliwhirl": "secretpower"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "qwilfish",
+   "croagunk"
+  ],
+  "lopunny": [
+   "boltund"
+  ],
+  "poliwhirl": [
+   "eldegoss"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

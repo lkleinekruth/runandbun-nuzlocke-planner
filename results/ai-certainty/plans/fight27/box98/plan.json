@@ -1,0 +1,37 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "eldegoss|lopunny": "sing",
+  "palpitoad|poliwhirl": "mudshot",
+  "prinplup|kubfu": "pluck",
+  "seadra|hitmontop": "bubblebeam",
+  "staryu|lopunny": "psywave"
+ },
+ "moves": {
+  "palpitoad|combusken": "bubblebeam",
+  "seadra|poliwhirl": "clearsmog"
+ },
+ "escapes": {
+  "palpitoad|lopunny": "auto",
+  "pancham|poliwhirl": "auto"
+ },
+ "rules": {
+  "koFirst": false
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad",
+   "prinplup"
+  ],
+  "hitmontop": [
+   "eldegoss",
+   "staryu"
+  ],
+  "poliwhirl": [
+   "eldegoss"
+  ],
+  "scraggy": [
+   "pancham"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "lead": "Fletchinder",
+ "openings": {
+  "nuzleaf|scraggy": "fakeout"
+ },
+ "baits": {
+  "fletchinder|kubfu": "secretpower"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "qwilfish"
+  ],
+  "scraggy": [
+   "lopunny"
+  ]
+ }
+}

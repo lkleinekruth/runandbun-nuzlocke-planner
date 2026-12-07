@@ -1,0 +1,31 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "boltund|poliwhirl": "firefang",
+  "qwilfish|scraggy": "revenge"
+ },
+ "moves": {
+  "boltund|poliwhirl": "tackle",
+  "krabby|hitmontop": "aerialace",
+  "palpitoad|combusken": "bubblebeam"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "krabby",
+   "seadra"
+  ],
+  "lopunny": [
+   "boltund"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

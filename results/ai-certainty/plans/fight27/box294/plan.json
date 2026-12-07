@@ -1,0 +1,28 @@
+{
+ "lead": "Lumineon",
+ "moves": {
+  "corvisquire|scraggy": "pluck",
+  "lumineon|combusken": "bounce",
+  "lumineon|kubfu": "bounce",
+  "lumineon|lopunny": "waterpulse"
+ },
+ "escapes": {
+  "buizel|poliwhirl": "auto",
+  "corvisquire|scraggy": "auto",
+  "lumineon|lopunny": "auto",
+  "seadra|lopunny": "auto",
+  "staravia|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "hitmontop": [
+   "staravia",
+   "corvisquire"
+  ],
+  "poliwhirl": [
+   "buizel"
+  ]
+ }
+}

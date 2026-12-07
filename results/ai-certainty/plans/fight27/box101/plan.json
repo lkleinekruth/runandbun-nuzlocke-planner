@@ -1,0 +1,28 @@
+{
+ "lead": "Pidgeotto",
+ "openings": {
+  "eelektrik|poliwhirl": "thunderwave",
+  "flaaffy|hitmontop": "thunderwave"
+ },
+ "moves": {
+  "monferno|lopunny": "machpunch",
+  "seadra|lopunny": "bubblebeam"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "flaaffy"
+  ],
+  "lopunny": [
+   "seadra"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "seadra"
+  ]
+ }
+}

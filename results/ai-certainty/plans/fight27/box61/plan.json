@@ -1,0 +1,34 @@
+{
+ "lead": "Boltund",
+ "moves": {
+  "croagunk|hitmontop": "seismictoss",
+  "monferno|combusken": "lowsweep",
+  "monferno|lopunny": "machpunch"
+ },
+ "escapes": {
+  "boltund|lopunny": "auto",
+  "boltund|scraggy": "auto",
+  "buizel|poliwhirl": "auto",
+  "croagunk|hitmontop": "auto",
+  "monferno|poliwhirl": "auto",
+  "staravia|lopunny": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "croagunk"
+  ],
+  "lopunny": [
+   "boltund"
+  ],
+  "poliwhirl": [
+   "buizel"
+  ],
+  "scraggy": [
+   "monferno",
+   "staravia"
+  ]
+ }
+}

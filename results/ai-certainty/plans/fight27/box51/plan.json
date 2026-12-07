@@ -1,0 +1,30 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "exeggcute|hitmontop": "sleeppowder",
+  "luxio|poliwhirl": "nuzzle",
+  "meditite|lopunny": "detect"
+ },
+ "moves": {
+  "lopunny|combusken": "dizzypunch",
+  "meditite|hitmontop": "forcepalm",
+  "monferno|lopunny": "machpunch"
+ },
+ "escapes": {
+  "luxio|lopunny": "auto",
+  "monferno|scraggy": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "exeggcute",
+   "meditite"
+  ],
+  "poliwhirl": [
+   "luxio",
+   "meditite"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

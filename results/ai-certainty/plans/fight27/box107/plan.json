@@ -1,0 +1,21 @@
+{
+ "lead": "Grotle",
+ "openings": {
+  "grotle|kubfu": "sandtomb",
+  "shellder|hitmontop": "confuseray"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "shellder"
+  ],
+  "lopunny": [
+   "togedemaru"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "grotle|hitmontop": "absorb",
+  "masquerain|kubfu": "gigadrain"
+ },
+ "moves": {
+  "clauncher|lopunny": "aquajet",
+  "grotle|lopunny": "razorleaf",
+  "luxio|hitmontop": "spark",
+  "palpitoad|combusken": "bubblebeam",
+  "palpitoad|lopunny": "bubblebeam"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad",
+   "clauncher"
+  ],
+  "hitmontop": [
+   "luxio"
+  ],
+  "lopunny": [
+   "clauncher",
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "masquerain"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

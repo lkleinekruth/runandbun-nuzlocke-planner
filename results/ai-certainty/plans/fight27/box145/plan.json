@@ -1,0 +1,35 @@
+{
+ "lead": "Hitmonchan",
+ "openings": {
+  "diggersby|combusken": "dig",
+  "diggersby|poliwhirl": "dig",
+  "diggersby|scraggy": "doublekick",
+  "qwilfish|poliwhirl": "revenge"
+ },
+ "moves": {
+  "hitmonchan|kubfu": "secretpower",
+  "hitmonchan|scraggy": "machpunch",
+  "monferno|scraggy": "lowsweep",
+  "qwilfish|hitmontop": "poisonfang"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 1.25
+ },
+ "answers": {
+  "combusken": [
+   "diggersby",
+   "corvisquire"
+  ],
+  "hitmontop": [
+   "qwilfish",
+   "monferno"
+  ],
+  "poliwhirl": [
+   "diggersby"
+  ],
+  "scraggy": [
+   "hitmonchan"
+  ]
+ }
+}

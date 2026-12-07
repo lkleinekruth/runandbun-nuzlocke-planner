@@ -1,0 +1,32 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "croagunk|hitmontop": "fakeout",
+  "lumineon|lopunny": "bounce",
+  "monferno|lopunny": "machpunch"
+ },
+ "moves": {
+  "lopunny|lopunny": "dizzypunch"
+ },
+ "escapes": {
+  "croagunk|lopunny": "auto",
+  "eldegoss|scraggy": "auto",
+  "lopunny|lopunny": "auto",
+  "monferno|scraggy": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "eldegoss",
+   "meditite"
+  ],
+  "scraggy": [
+   "lopunny"
+  ]
+ }
+}

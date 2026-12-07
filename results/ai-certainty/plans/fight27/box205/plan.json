@@ -1,0 +1,35 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "skrelp|poliwhirl": "waterpulse"
+ },
+ "moves": {
+  "boltund|lopunny": "bite"
+ },
+ "escapes": {
+  "salandit|lopunny": "auto",
+  "skrelp|combusken": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "farfetchdgalar",
+   "boltund"
+  ],
+  "lopunny": [
+   "salandit"
+  ],
+  "poliwhirl": [
+   "skrelp"
+  ],
+  "scraggy": [
+   "phanpy",
+   "salandit"
+  ]
+ }
+}

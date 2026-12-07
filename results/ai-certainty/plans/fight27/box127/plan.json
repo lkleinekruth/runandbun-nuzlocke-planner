@@ -1,0 +1,33 @@
+{
+ "lead": "Masquerain",
+ "moves": {
+  "eelektrik|poliwhirl": "spark",
+  "herdier|scraggy": "covet",
+  "masquerain|combusken": "hiddenpower"
+ },
+ "escapes": {
+  "herdier|lopunny": "auto",
+  "qwilfish|lopunny": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "baits": {
+  "masquerain|kubfu": "hiddenpower"
+ },
+ "answers": {
+  "combusken": [
+   "masquerain",
+   "meditite"
+  ],
+  "hitmontop": [
+   "qwilfish",
+   "seadra"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "herdier",
+   "meditite"
+  ]
+ }
+}

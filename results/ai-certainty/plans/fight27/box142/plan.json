@@ -1,0 +1,33 @@
+{
+ "lead": "Seadra",
+ "openings": {
+  "qwilfish|hitmontop": "revenge"
+ },
+ "escapes": {
+  "croagunk|scraggy": "auto",
+  "drednaw|kubfu": "auto",
+  "drednaw|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "eelektrik",
+   "prinplup"
+  ],
+  "hitmontop": [
+   "qwilfish",
+   "croagunk"
+  ],
+  "lopunny": [
+   "drednaw"
+  ],
+  "poliwhirl": [
+   "prinplup"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

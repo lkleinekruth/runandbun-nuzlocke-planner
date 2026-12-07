@@ -1,0 +1,34 @@
+{
+ "lead": "Krabby",
+ "moves": {
+  "farfetchdgalar|scraggy": "rocksmash",
+  "lopunny|combusken": "secretpower"
+ },
+ "escapes": {
+  "qwilfish|lopunny": "auto",
+  "qwilfish|scraggy": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "krabby"
+  ],
+  "hitmontop": [
+   "qwilfish",
+   "farfetchdgalar"
+  ],
+  "lopunny": [
+   "lopunny",
+   "pidgeotto"
+  ],
+  "poliwhirl": [
+   "prinplup",
+   "farfetchdgalar"
+  ],
+  "scraggy": [
+   "farfetchdgalar"
+  ]
+ }
+}

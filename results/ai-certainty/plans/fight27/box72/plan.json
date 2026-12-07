@@ -1,0 +1,36 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "lombre|poliwhirl": "megadrain"
+ },
+ "moves": {
+  "lombre|lopunny": "bubblebeam",
+  "lombre|poliwhirl": "megadrain",
+  "pancham|scraggy": "covet",
+  "seadra|hitmontop": "hiddenpower"
+ },
+ "escapes": {
+  "lombre|lopunny": "auto",
+  "yanmega|hitmontop": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "combusken": [
+   "yanmega"
+  ],
+  "hitmontop": [
+   "staravia"
+  ],
+  "lopunny": [
+   "staravia"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "pancham"
+  ]
+ }
+}

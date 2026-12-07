@@ -1,0 +1,27 @@
+{
+ "lead": "Yanmega",
+ "moves": {
+  "timburr|hitmontop": "bide"
+ },
+ "escapes": {
+  "clauncher|lopunny": "auto",
+  "clauncher|poliwhirl": "auto",
+  "diggersby|lopunny": "auto",
+  "yanmega|hitmontop": "auto",
+  "yanmega|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "lopunny": [
+   "diggersby"
+  ],
+  "poliwhirl": [
+   "clauncher"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

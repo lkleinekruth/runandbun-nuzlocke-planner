@@ -1,0 +1,25 @@
+{
+ "lead": "Vespiquen",
+ "openings": {
+  "grotle|hitmontop": "sandtomb"
+ },
+ "moves": {
+  "eelektrik|poliwhirl": "thunderwave"
+ },
+ "escapes": {
+  "salandit|lopunny": "auto",
+  "vespiquen|hitmontop": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "lopunny": [
+   "rhyhorn",
+   "buizel"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ]
+ }
+}

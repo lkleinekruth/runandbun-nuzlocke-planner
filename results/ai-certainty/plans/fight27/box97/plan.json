@@ -1,0 +1,38 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "farfetchdgalar|scraggy": "rocksmash",
+  "krabby|hitmontop": "aerialace",
+  "masquerain|kubfu": "gigadrain"
+ },
+ "moves": {
+  "buizel|combusken": "fakeout",
+  "farfetchdgalar|scraggy": "rocksmash",
+  "krabby|hitmontop": "aerialace",
+  "tentacool|poliwhirl": "secretpower"
+ },
+ "escapes": {
+  "buizel|lopunny": "auto",
+  "grotle|lopunny": "auto",
+  "tentacool|lopunny": "auto",
+  "tentacool|scraggy": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "buizel"
+  ],
+  "hitmontop": [
+   "krabby"
+  ],
+  "lopunny": [
+   "buizel",
+   "grotle"
+  ],
+  "poliwhirl": [
+   "tentacool"
+  ],
+  "scraggy": [
+   "farfetchdgalar"
+  ]
+ }
+}

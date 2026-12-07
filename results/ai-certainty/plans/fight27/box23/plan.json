@@ -1,0 +1,25 @@
+{
+ "lead": "Lumineon",
+ "escapes": {
+  "luxio|hitmontop": "auto",
+  "qwilfish|lopunny": "auto"
+ },
+ "baits": {
+  "lumineon|kubfu": "aircutter"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "luxio"
+  ],
+  "poliwhirl": [
+   "qwilfish",
+   "corphish"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

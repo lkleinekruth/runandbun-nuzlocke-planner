@@ -1,0 +1,36 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "diggersby|combusken": "dig",
+  "monferno|scraggy": "machpunch",
+  "qwilfish|lopunny": "revenge"
+ },
+ "moves": {
+  "boltund|kubfu": "tailwhip"
+ },
+ "escapes": {
+  "boltund|hitmontop": "auto",
+  "boltund|lopunny": "auto",
+  "diggersby|lopunny": "auto",
+  "surskit|lopunny": "auto",
+  "surskit|poliwhirl": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "diggersby"
+  ],
+  "hitmontop": [
+   "qwilfish"
+  ],
+  "poliwhirl": [
+   "surskit"
+  ],
+  "scraggy": [
+   "monferno",
+   "salandit"
+  ]
+ }
+}

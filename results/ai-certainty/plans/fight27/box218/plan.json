@@ -1,0 +1,33 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "beedrill|poliwhirl": "twineedle"
+ },
+ "moves": {
+  "boltund|hitmontop": "bite",
+  "prinplup|lopunny": "aquajet"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "qwilfish"
+  ],
+  "lopunny": [
+   "boltund",
+   "prinplup"
+  ],
+  "poliwhirl": [
+   "beedrill"
+  ],
+  "scraggy": [
+   "mightyena"
+  ]
+ }
+}

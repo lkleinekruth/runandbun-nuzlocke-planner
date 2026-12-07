@@ -1,0 +1,39 @@
+{
+ "lead": "Xatu",
+ "openings": {
+  "lombre|lopunny": "fakeout"
+ },
+ "moves": {
+  "xatu|kubfu": "drillpeck"
+ },
+ "escapes": {
+  "lombre|lopunny": "auto",
+  "lombre|poliwhirl": "auto",
+  "palpitoad|lopunny": "auto",
+  "xatu|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "tirtouga"
+  ],
+  "hitmontop": [
+   "seadra",
+   "xatu"
+  ],
+  "lopunny": [
+   "tirtouga",
+   "palpitoad"
+  ],
+  "poliwhirl": [
+   "lombre",
+   "stufful"
+  ],
+  "scraggy": [
+   "stufful"
+  ]
+ }
+}

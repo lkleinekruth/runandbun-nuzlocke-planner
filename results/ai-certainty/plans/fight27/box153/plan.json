@@ -1,0 +1,32 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "luxio|poliwhirl": "nuzzle",
+  "prinplup|combusken": "aquajet",
+  "prinplup|kubfu": "bubblebeam"
+ },
+ "moves": {
+  "lumineon|lopunny": "waterpulse",
+  "luxio|lopunny": "spark",
+  "luxio|scraggy": "covet",
+  "ponyta|combusken": "bounce",
+  "ponyta|hitmontop": "bounce",
+  "prinplup|kubfu": "pluck",
+  "salandit|lopunny": "dragonrage"
+ },
+ "escapes": {
+  "luxio|lopunny": "auto",
+  "salandit|lopunny": "auto"
+ },
+ "rules": {
+  "koFirst": false
+ },
+ "answers": {
+  "lopunny": [
+   "salandit"
+  ],
+  "poliwhirl": [
+   "luxio"
+  ]
+ }
+}

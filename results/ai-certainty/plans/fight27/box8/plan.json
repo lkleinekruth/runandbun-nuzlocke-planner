@@ -1,0 +1,18 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "timburr|scraggy": "wakeupslap"
+ },
+ "answers": {
+  "lopunny": [
+   "tirtouga"
+  ],
+  "poliwhirl": [
+   "grotle",
+   "tirtouga"
+  ],
+  "scraggy": [
+   "timburr"
+  ]
+ }
+}

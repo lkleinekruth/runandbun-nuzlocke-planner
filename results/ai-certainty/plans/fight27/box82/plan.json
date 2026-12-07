@@ -1,0 +1,36 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "qwilfish|scraggy": "spikes"
+ },
+ "moves": {
+  "boltund|kubfu": "psychicfangs",
+  "boltund|lopunny": "psychicfangs",
+  "qwilfish|lopunny": "revenge"
+ },
+ "escapes": {
+  "croagunk|lopunny": "auto",
+  "qwilfish|combusken": "auto",
+  "qwilfish|lopunny": "auto",
+  "qwilfish|scraggy": "auto",
+  "whirlipede|poliwhirl": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "croagunk",
+   "staravia"
+  ],
+  "lopunny": [
+   "qwilfish"
+  ],
+  "poliwhirl": [
+   "boltund"
+  ],
+  "scraggy": [
+   "qwilfish"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "lead": "Boltund",
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "qwilfish"
+  ],
+  "poliwhirl": [
+   "boltund",
+   "croagunk"
+  ],
+  "scraggy": [
+   "growlithe",
+   "croagunk"
+  ]
+ }
+}

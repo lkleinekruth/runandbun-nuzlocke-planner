@@ -1,0 +1,32 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "boltund|scraggy": "firefang",
+  "qwilfish|hitmontop": "bubblebeam",
+  "vespiquen|kubfu": "bugbite",
+  "vespiquen|lopunny": "bugbite"
+ },
+ "moves": {
+  "pancham|scraggy": "covet",
+  "qwilfish|hitmontop": "revenge",
+  "qwilfish|lopunny": "revenge"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "corphish"
+  ],
+  "poliwhirl": [
+   "lumineon"
+  ],
+  "scraggy": [
+   "pancham"
+  ]
+ }
+}

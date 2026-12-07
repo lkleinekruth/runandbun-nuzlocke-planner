@@ -1,0 +1,40 @@
+{
+ "lead": "Eldegoss",
+ "openings": {
+  "eldegoss|kubfu": "sing"
+ },
+ "moves": {
+  "beedrill|poliwhirl": "pinmissile",
+  "krabby|lopunny": "aquajet",
+  "palpitoad|combusken": "bubblebeam"
+ },
+ "baits": {
+  "eldegoss|kubfu": "sing"
+ },
+ "rules": {
+  "fallback": "ai"
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad",
+   "krabby"
+  ],
+  "hitmontop": [
+   "krabby"
+  ],
+  "kubfu": [
+   "croagunk"
+  ],
+  "lopunny": [
+   "buizel",
+   "krabby"
+  ],
+  "poliwhirl": [
+   "beedrill"
+  ],
+  "scraggy": [
+   "croagunk",
+   "beedrill"
+  ]
+ }
+}

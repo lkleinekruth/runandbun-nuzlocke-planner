@@ -1,0 +1,27 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "timburr|scraggy": "bide"
+ },
+ "moves": {
+  "eelektrik|lopunny": "spark"
+ },
+ "escapes": {
+  "masquerain|kubfu": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "fletchinder",
+   "salandit"
+  ],
+  "lopunny": [
+   "salandit"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "timburr"
+  ]
+ }
+}

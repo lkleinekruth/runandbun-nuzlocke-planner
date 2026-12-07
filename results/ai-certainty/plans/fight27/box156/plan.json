@@ -1,0 +1,38 @@
+{
+ "lead": "Pidgeotto",
+ "openings": {
+  "seadra|lopunny": "hiddenpower",
+  "tirtouga|lopunny": "aquajet"
+ },
+ "moves": {
+  "lumineon|scraggy": "aircutter",
+  "pidgeotto|kubfu": "aircutter",
+  "pidgeotto|scraggy": "airslash",
+  "prinplup|poliwhirl": "secretpower"
+ },
+ "escapes": {
+  "lumineon|lopunny": "auto",
+  "lumineon|scraggy": "auto",
+  "prinplup|scraggy": "auto",
+  "seadra|lopunny": "auto",
+  "tirtouga|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "ai"
+ },
+ "answers": {
+  "combusken": [
+   "tirtouga"
+  ],
+  "hitmontop": [
+   "luxio",
+   "prinplup"
+  ],
+  "lopunny": [
+   "tirtouga"
+  ],
+  "poliwhirl": [
+   "prinplup"
+  ]
+ }
+}

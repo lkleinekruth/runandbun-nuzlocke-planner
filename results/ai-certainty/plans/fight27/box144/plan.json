@@ -1,0 +1,27 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "yanmega|kubfu": "detect",
+  "yanmega|lopunny": "detect"
+ },
+ "moves": {
+  "seadra|poliwhirl": "hiddenpower",
+  "shellder|hitmontop": "clamp",
+  "yanmega|poliwhirl": "silverwind"
+ },
+ "escapes": {
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "ai",
+  "koFirst": false
+ },
+ "answers": {
+  "hitmontop": [
+   "shellder"
+  ],
+  "lopunny": [
+   "seadra"
+  ]
+ }
+}

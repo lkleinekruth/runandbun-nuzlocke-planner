@@ -1,0 +1,37 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "croagunk|hitmontop": "fakeout",
+  "diggersby|combusken": "dig",
+  "diggersby|poliwhirl": "dig",
+  "masquerain|kubfu": "gust"
+ },
+ "moves": {
+  "croagunk|hitmontop": "seismictoss",
+  "diggersby|lopunny": "doublekick",
+  "masquerain|kubfu": "gigadrain",
+  "monferno|lopunny": "machpunch"
+ },
+ "escapes": {
+  "diggersby|lopunny": "auto",
+  "monferno|scraggy": "auto",
+  "ponyta|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "hitmontop": [
+   "croagunk",
+   "ponyta"
+  ],
+  "lopunny": [
+   "diggersby",
+   "masquerain"
+  ],
+  "scraggy": [
+   "monferno",
+   "ponyta"
+  ]
+ }
+}

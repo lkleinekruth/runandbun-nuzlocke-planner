@@ -1,0 +1,38 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "eelektrik|poliwhirl": "thunderwave",
+  "mienfoo|scraggy": "rocksmash"
+ },
+ "moves": {
+  "buizel|combusken": "aquajet"
+ },
+ "escapes": {
+  "buizel|lopunny": "auto",
+  "lumineon|combusken": "auto",
+  "lumineon|lopunny": "auto",
+  "mienfoo|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "eelektrik",
+   "lumineon"
+  ],
+  "lopunny": [
+   "buizel"
+  ],
+  "poliwhirl": [
+   "boltund",
+   "lumineon"
+  ],
+  "scraggy": [
+   "mienfoo"
+  ]
+ }
+}

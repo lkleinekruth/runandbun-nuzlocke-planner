@@ -1,0 +1,33 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "prinplup|lopunny": "aquajet"
+ },
+ "moves": {
+  "buizel|combusken": "waterpulse",
+  "mightyena|scraggy": "covet",
+  "prinplup|combusken": "aquajet",
+  "yanmega|hitmontop": "aircutter",
+  "yanmega|kubfu": "silverwind"
+ },
+ "escapes": {
+  "mightyena|lopunny": "auto",
+  "prinplup|poliwhirl": "auto",
+  "timburr|lopunny": "auto"
+ },
+ "rules": {
+  "koFirst": false
+ },
+ "answers": {
+  "lopunny": [
+   "buizel"
+  ],
+  "poliwhirl": [
+   "prinplup",
+   "luxio"
+  ],
+  "scraggy": [
+   "mightyena"
+  ]
+ }
+}

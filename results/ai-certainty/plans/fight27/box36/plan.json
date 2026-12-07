@@ -1,0 +1,28 @@
+{
+ "lead": "Ponyta",
+ "moves": {
+  "lombre|poliwhirl": "megadrain",
+  "monferno|lopunny": "machpunch"
+ },
+ "escapes": {
+  "lombre|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "seadra",
+   "salandit"
+  ],
+  "lopunny": [
+   "mienfoo"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

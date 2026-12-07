@@ -1,0 +1,35 @@
+{
+ "lead": "Vespiquen",
+ "openings": {
+  "exeggcute|lopunny": "sleeppowder",
+  "lombre|combusken": "fakeout"
+ },
+ "moves": {
+  "croagunk|lopunny": "vacuumwave",
+  "exeggcute|hitmontop": "sleeppowder",
+  "makuhita|scraggy": "forcepalm",
+  "vespiquen|combusken": "uturn",
+  "vespiquen|kubfu": "gust"
+ },
+ "escapes": {
+  "croagunk|scraggy": "auto",
+  "exeggcute|hitmontop": "auto"
+ },
+ "baits": {
+  "flaaffy|hitmontop": "thunderpunch"
+ },
+ "answers": {
+  "hitmontop": [
+   "exeggcute",
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "flaaffy",
+   "makuhita"
+  ],
+  "scraggy": [
+   "croagunk",
+   "makuhita"
+  ]
+ }
+}

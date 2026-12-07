@@ -1,0 +1,30 @@
+{
+ "lead": "Fletchinder",
+ "openings": {
+  "eelektrik|hitmontop": "thunderwave",
+  "fletchinder|combusken": "aerialace",
+  "fletchinder|kubfu": "flamecharge",
+  "lombre|poliwhirl": "fakeout"
+ },
+ "moves": {
+  "lombre|poliwhirl": "megadrain",
+  "monferno|lopunny": "machpunch"
+ },
+ "escapes": {
+  "corphish|lopunny": "auto",
+  "monferno|hitmontop": "auto",
+  "pidgeotto|lopunny": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "eelektrik",
+   "corphish"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

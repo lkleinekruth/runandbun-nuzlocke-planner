@@ -1,0 +1,36 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "lopunny|lopunny": "secretpower",
+  "luxio|hitmontop": "nuzzle",
+  "meditite|poliwhirl": "forcepalm",
+  "prinplup|kubfu": "pluck"
+ },
+ "moves": {
+  "lopunny|scraggy": "covet",
+  "meditite|poliwhirl": "forcepalm",
+  "prinplup|combusken": "aquajet",
+  "prinplup|kubfu": "pluck"
+ },
+ "escapes": {
+  "luxio|hitmontop": "auto"
+ },
+ "rules": {
+  "escapeMargin": 1.25,
+  "koFirst": true
+ },
+ "answers": {
+  "hitmontop": [
+   "luxio",
+   "seadra"
+  ],
+  "poliwhirl": [
+   "meditite",
+   "lopunny"
+  ],
+  "scraggy": [
+   "lopunny",
+   "meditite"
+  ]
+ }
+}

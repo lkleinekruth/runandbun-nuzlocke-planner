@@ -1,0 +1,20 @@
+{
+ "lead": "Boltund",
+ "moves": {
+  "diggersby|hitmontop": "quickattack",
+  "seadra|hitmontop": "hiddenpower",
+  "tirtouga|lopunny": "rockblast"
+ },
+ "rules": {
+  "escape": true
+ },
+ "answers": {
+  "lopunny": [
+   "tirtouga"
+  ],
+  "poliwhirl": [
+   "boltund",
+   "diggersby"
+  ]
+ }
+}

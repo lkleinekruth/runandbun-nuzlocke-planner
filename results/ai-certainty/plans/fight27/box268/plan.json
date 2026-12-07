@@ -1,0 +1,25 @@
+{
+ "lead": "Seadra",
+ "openings": {
+  "dottler|hitmontop": "reflect",
+  "makuhita|scraggy": "fakeout"
+ },
+ "escapes": {
+  "croagunk|poliwhirl": "auto",
+  "croagunk|scraggy": "auto",
+  "eldegoss|lopunny": "auto",
+  "ponyta|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "eldegoss",
+   "dottler"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

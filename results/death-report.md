@@ -1,6 +1,6 @@
 # Where and why our Pokémon die
 
-Run: `runs/final-v1`. Built by `team_composition/death_report.py` (units fight27, fight18, fight19-20; 10 replayed seeds per box).
+Run: `outputs/hpc/final-v1`. Built by `team_composition/death_report.py` (units fight27, fight18, fight19-20; 10 replayed seeds per box).
 
 - *final* = the run's final team and plan on its 1,000 held-out battles per box (without the online engine, as in the main figures); *plan-free* = the screened party under the plan-free default its search started from, on the same seeds.
 - A killer is the opponent on the field at the start of the turn our Pokémon fainted in, so residual damage counts against whoever is out; the replayed sample separates it.

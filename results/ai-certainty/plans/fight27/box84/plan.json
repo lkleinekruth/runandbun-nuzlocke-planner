@@ -1,0 +1,33 @@
+{
+ "lead": "Seadra",
+ "openings": {
+  "tirtouga|lopunny": "aquajet",
+  "tirtouga|scraggy": "whirlpool"
+ },
+ "escapes": {
+  "growlithe|scraggy": "auto",
+  "masquerain|lopunny": "auto",
+  "masquerain|poliwhirl": "auto",
+  "tirtouga|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "tirtouga"
+  ],
+  "hitmontop": [
+   "lumineon"
+  ],
+  "lopunny": [
+   "tirtouga"
+  ],
+  "poliwhirl": [
+   "masquerain"
+  ],
+  "scraggy": [
+   "growlithe"
+  ]
+ }
+}

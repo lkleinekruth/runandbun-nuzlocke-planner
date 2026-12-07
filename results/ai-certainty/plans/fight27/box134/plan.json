@@ -1,0 +1,27 @@
+{
+ "lead": "Fletchinder",
+ "moves": {
+  "croagunk|hitmontop": "seismictoss",
+  "drednaw|combusken": "rocktomb",
+  "drednaw|poliwhirl": "rocktomb"
+ },
+ "escapes": {
+  "drednaw|poliwhirl": "auto",
+  "lopunny|lopunny": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "croagunk"
+  ],
+  "lopunny": [
+   "salandit",
+   "lombre"
+  ],
+  "poliwhirl": [
+   "drednaw"
+  ],
+  "scraggy": [
+   "lopunny"
+  ]
+ }
+}

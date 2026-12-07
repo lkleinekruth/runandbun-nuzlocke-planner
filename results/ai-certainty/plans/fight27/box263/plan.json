@@ -1,0 +1,30 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "diggersby|lopunny": "doublekick",
+  "masquerain|kubfu": "quickattack"
+ },
+ "moves": {
+  "masquerain|kubfu": "gigadrain"
+ },
+ "escapes": {
+  "diggersby|lopunny": "auto",
+  "growlithe|scraggy": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "lopunny": [
+   "seadra"
+  ],
+  "poliwhirl": [
+   "eldegoss",
+   "lombre"
+  ],
+  "scraggy": [
+   "growlithe",
+   "diggersby"
+  ]
+ }
+}

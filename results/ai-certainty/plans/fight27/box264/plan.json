@@ -1,0 +1,36 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "eldegoss|hitmontop": "leaftornado",
+  "monferno|combusken": "lowsweep"
+ },
+ "moves": {
+  "boltund|poliwhirl": "bite",
+  "tirtouga|lopunny": "rockblast"
+ },
+ "escapes": {
+  "eldegoss|hitmontop": "auto",
+  "eldegoss|lopunny": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85,
+  "fallback": "ai"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "eldegoss",
+   "seadra"
+  ],
+  "lopunny": [
+   "boltund"
+  ],
+  "scraggy": [
+   "monferno",
+   "boltund"
+  ]
+ }
+}

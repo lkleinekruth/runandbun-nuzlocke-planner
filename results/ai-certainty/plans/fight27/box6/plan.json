@@ -1,0 +1,27 @@
+{
+ "lead": "Prinplup",
+ "moves": {
+  "prinplup|combusken": "aquajet"
+ },
+ "escapes": {
+  "eelektrik|lopunny": "auto",
+  "eelektrik|scraggy": "auto",
+  "xatu|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "krabby",
+   "xatu"
+  ],
+  "lopunny": [
+   "salandit"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ]
+ }
+}

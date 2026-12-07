@@ -1,0 +1,29 @@
+{
+ "lead": "Kirlia",
+ "escapes": {
+  "hitmontop|combusken": "auto",
+  "palpitoad|poliwhirl": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad"
+  ],
+  "hitmontop": [
+   "seadra"
+  ],
+  "lopunny": [
+   "hitmontop"
+  ],
+  "poliwhirl": [
+   "beedrill",
+   "mightyena"
+  ],
+  "scraggy": [
+   "mightyena"
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "lead": "Vespiquen",
+ "moves": {
+  "corvisquire|hitmontop": "pluck",
+  "diggersby|poliwhirl": "dig"
+ },
+ "escapes": {
+  "vespiquen|combusken": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "corvisquire"
+  ],
+  "scraggy": [
+   "mienfoo"
+  ]
+ }
+}

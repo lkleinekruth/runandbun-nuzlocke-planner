@@ -1,0 +1,31 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "seadra|scraggy": "clearsmog"
+ },
+ "moves": {
+  "boltund|lopunny": "bite",
+  "seadra|scraggy": "bubble"
+ },
+ "escapes": {
+  "eelektrik|lopunny": "auto",
+  "salandit|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "grotle"
+  ],
+  "lopunny": [
+   "salandit"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "seadra"
+  ]
+ }
+}

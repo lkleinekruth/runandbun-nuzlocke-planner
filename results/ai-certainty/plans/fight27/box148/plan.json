@@ -1,0 +1,35 @@
+{
+ "lead": "Eelektrik",
+ "openings": {
+  "croagunk|hitmontop": "fakeout",
+  "drednaw|kubfu": "rocktomb",
+  "drednaw|lopunny": "headsmash",
+  "eelektrik|kubfu": "secretpower",
+  "lombre|combusken": "fakeout",
+  "pancham|scraggy": "covet"
+ },
+ "moves": {
+  "croagunk|hitmontop": "seismictoss",
+  "drednaw|lopunny": "rocktomb",
+  "lombre|poliwhirl": "megadrain",
+  "monferno|combusken": "hiddenpower",
+  "monferno|scraggy": "hiddenpower",
+  "pancham|combusken": "circlethrow"
+ },
+ "answers": {
+  "hitmontop": [
+   "croagunk",
+   "monferno"
+  ],
+  "lopunny": [
+   "drednaw",
+   "monferno"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "pancham"
+  ]
+ }
+}

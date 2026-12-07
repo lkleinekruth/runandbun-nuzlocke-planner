@@ -1,0 +1,30 @@
+{
+ "lead": "Ponyta",
+ "openings": {
+  "ponyta|kubfu": "bounce"
+ },
+ "moves": {
+  "eelektrik|lopunny": "spark",
+  "krabby|combusken": "aquajet",
+  "krabby|hitmontop": "aerialace",
+  "monferno|combusken": "lowsweep"
+ },
+ "escapes": {
+  "lombre|lopunny": "auto",
+  "mienfoo|scraggy": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "hitmontop": [
+   "krabby"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "mienfoo"
+  ]
+ }
+}

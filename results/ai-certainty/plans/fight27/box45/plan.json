@@ -1,0 +1,32 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "shellder|hitmontop": "confuseray"
+ },
+ "moves": {
+  "boltund|lopunny": "bite",
+  "skrelp|poliwhirl": "poisontail"
+ },
+ "escapes": {
+  "croagunk|combusken": "auto",
+  "shellder|hitmontop": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "shellder",
+   "prinplup"
+  ],
+  "lopunny": [
+   "boltund"
+  ],
+  "poliwhirl": [
+   "skrelp"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

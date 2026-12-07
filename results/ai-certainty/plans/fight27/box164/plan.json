@@ -1,0 +1,22 @@
+{
+ "lead": "Masquerain",
+ "moves": {
+  "flaaffy|lopunny": "thunderpunch",
+  "flaaffy|poliwhirl": "thunderpunch",
+  "monferno|lopunny": "machpunch"
+ },
+ "escapes": {
+  "masquerain|combusken": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "masquerain"
+  ],
+  "poliwhirl": [
+   "flaaffy"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

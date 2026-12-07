@@ -1,0 +1,36 @@
+{
+ "lead": "Vespiquen",
+ "moves": {
+  "seadra|hitmontop": "hiddenpower",
+  "vespiquen|kubfu": "gust",
+  "vespiquen|lopunny": "uturn"
+ },
+ "escapes": {
+  "eelektrik|lopunny": "auto",
+  "masquerain|lopunny": "auto",
+  "monferno|lopunny": "auto",
+  "tirtouga|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "tirtouga"
+  ],
+  "hitmontop": [
+   "seadra"
+  ],
+  "lopunny": [
+   "masquerain",
+   "vespiquen"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "monferno",
+   "vespiquen"
+  ]
+ }
+}

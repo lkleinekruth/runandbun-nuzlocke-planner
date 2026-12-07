@@ -1,0 +1,28 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "krabby|lopunny": "aquajet",
+  "timburr|hitmontop": "bide"
+ },
+ "moves": {
+  "masquerain|combusken": "bubble",
+  "monferno|lopunny": "machpunch"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "timburr"
+  ],
+  "lopunny": [
+   "masquerain"
+  ],
+  "poliwhirl": [
+   "flaaffy"
+  ],
+  "scraggy": [
+   "lopunny"
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "lead": "Pidgeotto",
+ "openings": {
+  "pidgeotto|kubfu": "secretpower"
+ },
+ "moves": {
+  "nuzleaf|poliwhirl": "razorleaf",
+  "prinplup|poliwhirl": "hiddenpower",
+  "qwilfish|poliwhirl": "secretpower"
+ },
+ "rules": {
+  "assign": false,
+  "escape": true,
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "prinplup"
+  ],
+  "hitmontop": [
+   "qwilfish"
+  ],
+  "kubfu": [
+   "prinplup"
+  ],
+  "lopunny": [
+   "prinplup"
+  ],
+  "poliwhirl": [
+   "prinplup"
+  ],
+  "scraggy": [
+   "pidgeotto",
+   "seadra"
+  ]
+ }
+}

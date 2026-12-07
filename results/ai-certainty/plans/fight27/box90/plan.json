@@ -1,0 +1,35 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "prinplup|hitmontop": "bubblebeam",
+  "tirtouga|combusken": "brine",
+  "tirtouga|lopunny": "aquajet",
+  "yamper|poliwhirl": "nuzzle",
+  "yanmega|lopunny": "aircutter"
+ },
+ "moves": {
+  "stufful|scraggy": "rocksmash"
+ },
+ "escapes": {
+  "tirtouga|lopunny": "auto",
+  "yamper|scraggy": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "yanmega"
+  ],
+  "hitmontop": [
+   "prinplup"
+  ],
+  "lopunny": [
+   "tirtouga",
+   "yanmega"
+  ],
+  "poliwhirl": [
+   "yamper"
+  ],
+  "scraggy": [
+   "stufful"
+  ]
+ }
+}

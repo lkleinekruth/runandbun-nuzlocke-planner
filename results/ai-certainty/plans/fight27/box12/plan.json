@@ -1,0 +1,29 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "prinplup|kubfu": "bubblebeam"
+ },
+ "moves": {
+  "croagunk|lopunny": "vacuumwave"
+ },
+ "escapes": {
+  "lopunny|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "croagunk"
+  ],
+  "lopunny": [
+   "seadra"
+  ],
+  "poliwhirl": [
+   "tentacool"
+  ],
+  "scraggy": [
+   "lopunny"
+  ]
+ }
+}

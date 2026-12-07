@@ -1,0 +1,31 @@
+{
+ "lead": "Masquerain",
+ "moves": {
+  "fletchinder|hitmontop": "aerialace",
+  "grotle|hitmontop": "sandtomb",
+  "masquerain|combusken": "gust",
+  "masquerain|kubfu": "gust",
+  "pancham|lopunny": "circlethrow",
+  "pancham|scraggy": "covet"
+ },
+ "escapes": {
+  "beedrill|lopunny": "auto",
+  "pancham|lopunny": "auto",
+  "seadra|hitmontop": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "lopunny": [
+   "masquerain"
+  ],
+  "poliwhirl": [
+   "beedrill"
+  ],
+  "scraggy": [
+   "pancham"
+  ]
+ }
+}

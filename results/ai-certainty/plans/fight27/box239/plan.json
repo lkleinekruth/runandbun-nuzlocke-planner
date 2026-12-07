@@ -1,0 +1,28 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "croagunk|scraggy": "seismictoss",
+  "grotle|hitmontop": "sandtomb"
+ },
+ "moves": {
+  "boltund|lopunny": "bite",
+  "croagunk|combusken": "vacuumwave",
+  "croagunk|lopunny": "vacuumwave"
+ },
+ "escapes": {
+  "boltund|poliwhirl": "auto",
+  "eelektrik|hitmontop": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "grotle",
+   "eelektrik"
+  ],
+  "scraggy": [
+   "croagunk"
+  ]
+ }
+}

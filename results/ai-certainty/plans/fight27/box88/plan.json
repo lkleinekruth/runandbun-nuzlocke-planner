@@ -1,0 +1,32 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "buizel|scraggy": "fakeout"
+ },
+ "moves": {
+  "buizel|poliwhirl": "doublehit"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "buizel"
+  ],
+  "hitmontop": [
+   "corphish",
+   "phanpy"
+  ],
+  "lopunny": [
+   "buizel"
+  ],
+  "poliwhirl": [
+   "buizel"
+  ],
+  "scraggy": [
+   "croagunk",
+   "buizel"
+  ]
+ }
+}

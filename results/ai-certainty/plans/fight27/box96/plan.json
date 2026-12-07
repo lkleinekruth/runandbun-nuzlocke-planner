@@ -1,0 +1,30 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "boltund|lopunny": "bite"
+ },
+ "moves": {
+  "prinplup|lopunny": "aquajet",
+  "seadra|scraggy": "hiddenpower"
+ },
+ "escapes": {
+  "shellos|poliwhirl": "auto",
+  "tirtouga|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "lopunny": [
+   "boltund",
+   "tirtouga"
+  ],
+  "poliwhirl": [
+   "shellos"
+  ],
+  "scraggy": [
+   "seadra",
+   "salandit"
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "lead": "Fletchinder",
+ "openings": {
+  "fletchinder|kubfu": "roost",
+  "luxio|hitmontop": "nuzzle",
+  "palpitoad|combusken": "bubblebeam",
+  "timburr|lopunny": "bide"
+ },
+ "moves": {
+  "fletchinder|lopunny": "roost",
+  "mightyena|scraggy": "covet",
+  "prinplup|poliwhirl": "secretpower"
+ },
+ "escapes": {
+  "fletchinder|combusken": "auto",
+  "luxio|lopunny": "auto",
+  "mightyena|lopunny": "auto",
+  "timburr|lopunny": "auto"
+ },
+ "baits": {
+  "fletchinder|kubfu": "roost"
+ },
+ "rules": {
+  "koFirst": false
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad",
+   "prinplup"
+  ],
+  "hitmontop": [
+   "luxio",
+   "timburr"
+  ],
+  "lopunny": [
+   "fletchinder",
+   "timburr"
+  ],
+  "poliwhirl": [
+   "prinplup"
+  ],
+  "scraggy": [
+   "mightyena"
+  ]
+ }
+}

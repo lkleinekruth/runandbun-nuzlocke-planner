@@ -1,0 +1,38 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "lumineon|kubfu": "aircutter"
+ },
+ "moves": {
+  "lumineon|combusken": "bounce"
+ },
+ "escapes": {
+  "grotle|lopunny": "auto",
+  "kadabra|lopunny": "auto",
+  "kadabra|poliwhirl": "auto",
+  "lumineon|lopunny": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "krabby",
+   "croagunk"
+  ],
+  "kubfu": [
+   "croagunk"
+  ],
+  "lopunny": [
+   "seadra"
+  ],
+  "poliwhirl": [
+   "kadabra"
+  ],
+  "scraggy": [
+   "croagunk",
+   "kadabra"
+  ]
+ }
+}

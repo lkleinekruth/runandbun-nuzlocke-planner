@@ -1,0 +1,34 @@
+{
+ "lead": "Ponyta",
+ "openings": {
+  "pancham|scraggy": "circlethrow"
+ },
+ "escapes": {
+  "lombre|lopunny": "auto",
+  "lombre|poliwhirl": "auto",
+  "lombre|scraggy": "auto",
+  "pancham|combusken": "auto",
+  "pancham|scraggy": "auto",
+  "qwilfish|hitmontop": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "xatu",
+   "monferno"
+  ],
+  "lopunny": [
+   "qwilfish",
+   "monferno"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "pancham"
+  ]
+ }
+}

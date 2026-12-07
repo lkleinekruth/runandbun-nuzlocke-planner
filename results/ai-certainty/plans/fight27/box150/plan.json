@@ -1,0 +1,32 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "flaaffy|poliwhirl": "thunderpunch",
+  "masquerain|kubfu": "gust"
+ },
+ "moves": {
+  "krabby|hitmontop": "aerialace",
+  "krabby|lopunny": "aquajet",
+  "masquerain|combusken": "gust",
+  "pancham|scraggy": "covet"
+ },
+ "escapes": {
+  "krabby|lopunny": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "krabby"
+  ],
+  "lopunny": [
+   "masquerain"
+  ],
+  "poliwhirl": [
+   "flaaffy"
+  ],
+  "scraggy": [
+   "pancham",
+   "prinplup"
+  ]
+ }
+}

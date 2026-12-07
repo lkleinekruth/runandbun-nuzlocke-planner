@@ -1,0 +1,27 @@
+{
+ "lead": "Prinplup",
+ "moves": {
+  "lumineon|hitmontop": "waterpulse",
+  "prinplup|kubfu": "pluck",
+  "rhyhorn|lopunny": "bulldoze"
+ },
+ "rules": {
+  "assign": false,
+  "escape": true
+ },
+ "answers": {
+  "hitmontop": [
+   "croagunk",
+   "staravia"
+  ],
+  "kubfu": [
+   "staravia"
+  ],
+  "lopunny": [
+   "staravia"
+  ],
+  "scraggy": [
+   "staravia"
+  ]
+ }
+}

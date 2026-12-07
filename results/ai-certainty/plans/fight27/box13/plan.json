@@ -1,0 +1,32 @@
+{
+ "lead": "Boltund",
+ "escapes": {
+  "boltund|combusken": "auto",
+  "croagunk|combusken": "auto",
+  "croagunk|poliwhirl": "auto",
+  "monferno|scraggy": "auto",
+  "qwilfish|hitmontop": "auto",
+  "qwilfish|lopunny": "auto",
+  "qwilfish|poliwhirl": "auto",
+  "seadra|poliwhirl": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "qwilfish",
+   "seadra"
+  ],
+  "lopunny": [
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "croagunk"
+  ],
+  "scraggy": [
+   "monferno",
+   "seadra"
+  ]
+ }
+}

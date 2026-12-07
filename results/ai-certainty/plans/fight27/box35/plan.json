@@ -1,0 +1,33 @@
+{
+ "lead": "Corvisquire",
+ "moves": {
+  "drednaw|combusken": "waterpulse",
+  "eldegoss|poliwhirl": "leaftornado",
+  "mienfoo|scraggy": "rocksmash",
+  "monferno|lopunny": "machpunch"
+ },
+ "escapes": {
+  "drednaw|lopunny": "auto",
+  "eldegoss|combusken": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "ai"
+ },
+ "answers": {
+  "hitmontop": [
+   "eldegoss",
+   "seadra"
+  ],
+  "lopunny": [
+   "monferno",
+   "mienfoo"
+  ],
+  "poliwhirl": [
+   "eldegoss"
+  ],
+  "scraggy": [
+   "mienfoo"
+  ]
+ }
+}

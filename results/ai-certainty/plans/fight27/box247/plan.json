@@ -1,0 +1,35 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "croagunk|hitmontop": "sludge",
+  "kadabra|poliwhirl": "secretpower",
+  "lumineon|combusken": "bounce",
+  "mienfoo|scraggy": "rocksmash"
+ },
+ "moves": {
+  "kadabra|scraggy": "secretpower"
+ },
+ "escapes": {
+  "croagunk|lopunny": "auto",
+  "kadabra|poliwhirl": "auto",
+  "lumineon|lopunny": "auto",
+  "ponyta|lopunny": "auto",
+  "vespiquen|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "croagunk",
+   "kadabra"
+  ],
+  "poliwhirl": [
+   "kadabra",
+   "mienfoo"
+  ],
+  "scraggy": [
+   "mienfoo"
+  ]
+ }
+}

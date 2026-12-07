@@ -1,0 +1,33 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "togedemaru|scraggy": "fakeout"
+ },
+ "moves": {
+  "lumineon|poliwhirl": "secretpower"
+ },
+ "escapes": {
+  "qwilfish|lopunny": "auto",
+  "staravia|hitmontop": "auto"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "prinplup",
+   "masquerain"
+  ],
+  "hitmontop": [
+   "staravia",
+   "lumineon"
+  ],
+  "lopunny": [
+   "qwilfish"
+  ],
+  "scraggy": [
+   "qwilfish"
+  ]
+ }
+}

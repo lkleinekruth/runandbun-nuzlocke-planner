@@ -1,0 +1,24 @@
+{
+ "lead": "Fletchinder",
+ "openings": {
+  "electrike|poliwhirl": "shockwave",
+  "fletchinder|kubfu": "aerialace",
+  "meditite|hitmontop": "bide"
+ },
+ "moves": {
+  "monferno|lopunny": "machpunch",
+  "palpitoad|combusken": "bubblebeam",
+  "palpitoad|lopunny": "mudshot"
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad"
+  ],
+  "hitmontop": [
+   "meditite"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

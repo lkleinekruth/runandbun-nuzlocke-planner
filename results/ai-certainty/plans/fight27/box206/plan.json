@@ -1,0 +1,33 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "lumineon|combusken": "waterpulse"
+ },
+ "moves": {
+  "monferno|lopunny": "machpunch"
+ },
+ "escapes": {
+  "lombre|lopunny": "auto",
+  "togedemaru|lopunny": "auto"
+ },
+ "baits": {
+  "lumineon|kubfu": "aircutter"
+ },
+ "rules": {
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "hitmontop": [
+   "seadra"
+  ],
+  "lopunny": [
+   "togedemaru"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

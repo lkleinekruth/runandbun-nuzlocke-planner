@@ -1,0 +1,36 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "mightyena|scraggy": "covet",
+  "yanmega|lopunny": "detect"
+ },
+ "moves": {
+  "mightyena|combusken": "secretpower",
+  "mightyena|scraggy": "covet",
+  "prinplup|hitmontop": "pluck",
+  "seadra|combusken": "bubblebeam",
+  "yanmega|hitmontop": "aircutter"
+ },
+ "escapes": {
+  "eldegoss|lopunny": "auto",
+  "eldegoss|poliwhirl": "auto",
+  "seadra|lopunny": "auto",
+  "yanmega|lopunny": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "lumineon",
+   "prinplup"
+  ],
+  "lopunny": [
+   "prinplup"
+  ],
+  "poliwhirl": [
+   "eldegoss",
+   "mightyena"
+  ],
+  "scraggy": [
+   "mightyena"
+  ]
+ }
+}

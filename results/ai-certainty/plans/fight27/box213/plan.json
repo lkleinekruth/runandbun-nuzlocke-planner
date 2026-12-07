@@ -1,0 +1,32 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "lumineon|kubfu": "aircutter",
+  "seadra|scraggy": "bubblebeam"
+ },
+ "moves": {
+  "diggersby|lopunny": "quickattack",
+  "seadra|lopunny": "hiddenpower",
+  "seadra|scraggy": "hiddenpower"
+ },
+ "escapes": {
+  "roselia|hitmontop": "auto",
+  "roselia|lopunny": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "diggersby"
+  ],
+  "hitmontop": [
+   "lumineon",
+   "ponyta"
+  ],
+  "lopunny": [
+   "roselia"
+  ]
+ }
+}

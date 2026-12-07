@@ -1,0 +1,30 @@
+{
+ "lead": "Vespiquen",
+ "openings": {
+  "qwilfish|poliwhirl": "revenge",
+  "vespiquen|kubfu": "bugbite"
+ },
+ "escapes": {
+  "lumineon|lopunny": "auto",
+  "vespiquen|lopunny": "auto"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "kadabra",
+   "qwilfish"
+  ],
+  "hitmontop": [
+   "qwilfish"
+  ],
+  "poliwhirl": [
+   "lumineon"
+  ],
+  "scraggy": [
+   "pancham"
+  ]
+ }
+}

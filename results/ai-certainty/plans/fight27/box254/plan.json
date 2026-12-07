@@ -1,0 +1,31 @@
+{
+ "lead": "Xatu",
+ "openings": {
+  "croagunk|hitmontop": "sludge",
+  "luxio|poliwhirl": "nuzzle",
+  "monferno|scraggy": "machpunch"
+ },
+ "escapes": {
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "croagunk",
+   "xatu"
+  ],
+  "lopunny": [
+   "seadra",
+   "xatu"
+  ],
+  "poliwhirl": [
+   "luxio"
+  ],
+  "scraggy": [
+   "monferno",
+   "xatu"
+  ]
+ }
+}

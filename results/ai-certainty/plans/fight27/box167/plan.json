@@ -1,0 +1,36 @@
+{
+ "lead": "Vivillon",
+ "openings": {
+  "fletchinder|lopunny": "quickattack",
+  "palpitoad|scraggy": "mudshot",
+  "skrelp|poliwhirl": "secretpower",
+  "vivillon|hitmontop": "sleeppowder",
+  "vivillon|kubfu": "sleeppowder",
+  "vivillon|scraggy": "sleeppowder"
+ },
+ "moves": {
+  "palpitoad|combusken": "bubblebeam"
+ },
+ "escapes": {
+  "corvisquire|lopunny": "auto",
+  "fletchinder|lopunny": "auto",
+  "palpitoad|lopunny": "auto",
+  "shellder|lopunny": "auto",
+  "skrelp|lopunny": "auto"
+ },
+ "rules": {
+  "koFirst": false
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad"
+  ],
+  "lopunny": [
+   "fletchinder",
+   "vivillon"
+  ],
+  "poliwhirl": [
+   "skrelp"
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "luxio|hitmontop": "covet",
+  "prinplup|kubfu": "pluck",
+  "seadra|lopunny": "bubblebeam"
+ },
+ "moves": {
+  "prinplup|kubfu": "secretpower"
+ },
+ "escapes": {
+  "lombre|hitmontop": "auto",
+  "luxio|lopunny": "auto",
+  "ponyta|hitmontop": "auto"
+ },
+ "rules": {
+  "koFirst": true
+ },
+ "answers": {
+  "hitmontop": [
+   "luxio",
+   "ponyta"
+  ],
+  "kubfu": [
+   "prinplup"
+  ],
+  "lopunny": [
+   "salandit"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "ponyta"
+  ]
+ }
+}

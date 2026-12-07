@@ -1,0 +1,27 @@
+{
+ "lead": "Seadra",
+ "openings": {
+  "chinchou|poliwhirl": "thunderwave",
+  "seadra|kubfu": "bubblebeam"
+ },
+ "moves": {
+  "ponyta|hitmontop": "bounce",
+  "seadra|kubfu": "hiddenpower"
+ },
+ "escapes": {
+  "chinchou|lopunny": "auto",
+  "ponyta|lopunny": "auto",
+  "seadra|hitmontop": "auto"
+ },
+ "rules": {
+  "koFirst": true
+ },
+ "answers": {
+  "poliwhirl": [
+   "chinchou"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

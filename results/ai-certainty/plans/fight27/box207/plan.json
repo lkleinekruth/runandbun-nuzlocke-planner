@@ -1,0 +1,35 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "monferno|lopunny": "lowsweep",
+  "monferno|scraggy": "lowsweep"
+ },
+ "moves": {
+  "croagunk|hitmontop": "seismictoss",
+  "kirlia|poliwhirl": "growl",
+  "masquerain|lopunny": "quickattack",
+  "monferno|scraggy": "lowsweep",
+  "staryu|lopunny": "waterpulse"
+ },
+ "escapes": {
+  "monferno|scraggy": "auto",
+  "staravia|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "hitmontop": [
+   "croagunk"
+  ],
+  "lopunny": [
+   "staravia"
+  ],
+  "poliwhirl": [
+   "kirlia"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

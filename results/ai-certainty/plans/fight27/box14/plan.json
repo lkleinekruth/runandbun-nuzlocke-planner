@@ -1,0 +1,36 @@
+{
+ "lead": "Seadra",
+ "openings": {
+  "masquerain|lopunny": "gigadrain",
+  "palpitoad|hitmontop": "bubblebeam",
+  "seadra|kubfu": "bubblebeam",
+  "tirtouga|combusken": "whirlpool"
+ },
+ "moves": {
+  "mightyena|scraggy": "covet",
+  "palpitoad|hitmontop": "mudshot",
+  "seadra|kubfu": "bubblebeam",
+  "tirtouga|combusken": "aquajet",
+  "tirtouga|lopunny": "aquajet"
+ },
+ "escapes": {
+  "masquerain|hitmontop": "auto",
+  "masquerain|lopunny": "auto",
+  "mightyena|lopunny": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "palpitoad"
+  ],
+  "lopunny": [
+   "tirtouga",
+   "masquerain"
+  ],
+  "poliwhirl": [
+   "lombre"
+  ],
+  "scraggy": [
+   "mightyena"
+  ]
+ }
+}

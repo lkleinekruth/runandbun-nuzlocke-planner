@@ -1,0 +1,28 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "masquerain|kubfu": "gigadrain"
+ },
+ "moves": {
+  "buizel|lopunny": "aquajet",
+  "pancham|lopunny": "circlethrow"
+ },
+ "escapes": {
+  "pancham|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "grotle"
+  ],
+  "poliwhirl": [
+   "masquerain",
+   "lombre"
+  ],
+  "scraggy": [
+   "pancham"
+  ]
+ }
+}

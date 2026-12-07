@@ -1,0 +1,35 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "yanmega|lopunny": "detect"
+ },
+ "moves": {
+  "prinplup|lopunny": "aquajet",
+  "timburr|scraggy": "bide"
+ },
+ "escapes": {
+  "eelektrik|lopunny": "auto",
+  "eelektrik|poliwhirl": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "prinplup"
+  ],
+  "hitmontop": [
+   "staravia"
+  ],
+  "lopunny": [
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "timburr"
+  ]
+ }
+}

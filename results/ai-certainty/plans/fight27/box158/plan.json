@@ -1,0 +1,24 @@
+{
+ "lead": "Seadra",
+ "openings": {
+  "lopunny|combusken": "dizzypunch",
+  "monferno|lopunny": "machpunch",
+  "seadra|kubfu": "clearsmog"
+ },
+ "moves": {
+  "lopunny|combusken": "bounce",
+  "monferno|hitmontop": "lowsweep"
+ },
+ "escapes": {
+  "eelektrik|hitmontop": "auto",
+  "lopunny|lopunny": "auto"
+ },
+ "baits": {
+  "seadra|kubfu": "clearsmog"
+ },
+ "answers": {
+  "poliwhirl": [
+   "eelektrik"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "masquerain|combusken": "gust",
+  "monferno|hitmontop": "lowsweep",
+  "roselia|poliwhirl": "magicalleaf",
+  "timburr|lopunny": "wakeupslap"
+ },
+ "moves": {
+  "croagunk|hitmontop": "seismictoss",
+  "monferno|lopunny": "machpunch"
+ },
+ "escapes": {
+  "croagunk|scraggy": "auto",
+  "roselia|poliwhirl": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "eelektrik",
+   "croagunk"
+  ],
+  "lopunny": [
+   "timburr",
+   "monferno"
+  ],
+  "poliwhirl": [
+   "roselia"
+  ],
+  "scraggy": [
+   "croagunk",
+   "monferno"
+  ]
+ }
+}

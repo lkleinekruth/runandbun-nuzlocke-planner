@@ -1,0 +1,25 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "yanmega|lopunny": "detect"
+ },
+ "moves": {
+  "lumineon|hitmontop": "waterpulse"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "lumineon",
+   "yanmega"
+  ],
+  "lopunny": [
+   "seadra",
+   "yanmega"
+  ],
+  "scraggy": [
+   "pancham"
+  ]
+ }
+}

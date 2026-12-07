@@ -1,0 +1,32 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "boltund|lopunny": "bite"
+ },
+ "moves": {
+  "shelloseast|poliwhirl": "secretpower"
+ },
+ "escapes": {
+  "boltund|hitmontop": "auto",
+  "fletchinder|lopunny": "auto",
+  "seadra|lopunny": "auto",
+  "shelloseast|poliwhirl": "auto",
+  "staravia|kubfu": "auto",
+  "staravia|lopunny": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "boltund",
+   "fletchinder"
+  ],
+  "hitmontop": [
+   "staravia"
+  ],
+  "poliwhirl": [
+   "shelloseast"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

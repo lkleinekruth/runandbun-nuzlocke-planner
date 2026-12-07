@@ -1,0 +1,40 @@
+{
+ "lead": "Eldegoss",
+ "openings": {
+  "lumineon|hitmontop": "secretpower"
+ },
+ "moves": {
+  "lumineon|hitmontop": "waterpulse",
+  "qwilfish|hitmontop": "revenge"
+ },
+ "escapes": {
+  "luxio|scraggy": "auto",
+  "qwilfish|combusken": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "seadra"
+  ],
+  "hitmontop": [
+   "lumineon",
+   "qwilfish"
+  ],
+  "kubfu": [
+   "eldegoss"
+  ],
+  "lopunny": [
+   "shellder",
+   "qwilfish"
+  ],
+  "poliwhirl": [
+   "qwilfish"
+  ],
+  "scraggy": [
+   "luxio"
+  ]
+ }
+}

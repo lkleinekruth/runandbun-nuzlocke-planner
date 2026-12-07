@@ -1,6 +1,6 @@
 # Ablation and baseline report
 
-Run runs/final-v1: 26000 units in 1000 boxes; extra battles runs/final-v1-extras, runs/final-v1-extras-fix.
+Run outputs/hpc/final-v1: 26000 units in 1000 boxes; extra battles outputs/hpc/final-v1-extras, outputs/hpc/final-v1-extras-fix.
 
 ## Baselines (sub-question 1)
 

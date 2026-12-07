@@ -1,0 +1,32 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "grotle|hitmontop": "sandtomb",
+  "staryu|scraggy": "confuseray"
+ },
+ "moves": {
+  "boltund|lopunny": "psychicfangs",
+  "grotle|hitmontop": "razorleaf",
+  "seadra|scraggy": "bubblebeam"
+ },
+ "escapes": {
+  "eelektrik|hitmontop": "auto",
+  "staryu|combusken": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "boltund"
+  ],
+  "hitmontop": [
+   "grotle",
+   "boltund"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "seadra",
+   "staryu"
+  ]
+ }
+}

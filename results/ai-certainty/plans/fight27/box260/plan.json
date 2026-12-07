@@ -1,0 +1,35 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "masquerain|combusken": "gust",
+  "monferno|lopunny": "machpunch"
+ },
+ "moves": {
+  "beedrill|poliwhirl": "bugbite",
+  "croagunk|combusken": "vacuumwave",
+  "croagunk|hitmontop": "seismictoss",
+  "masquerain|kubfu": "gigadrain",
+  "seadra|combusken": "bubblebeam",
+  "seadra|lopunny": "bubblebeam"
+ },
+ "escapes": {
+  "masquerain|lopunny": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "koFirst": true
+ },
+ "answers": {
+  "hitmontop": [
+   "croagunk",
+   "masquerain"
+  ],
+  "poliwhirl": [
+   "beedrill"
+  ],
+  "scraggy": [
+   "monferno",
+   "pidgeotto"
+  ]
+ }
+}

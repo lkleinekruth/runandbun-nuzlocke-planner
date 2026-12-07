@@ -1,0 +1,28 @@
+{
+ "lead": "Ponyta",
+ "moves": {
+  "monferno|lopunny": "machpunch"
+ },
+ "escapes": {
+  "ponyta|lopunny": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "baits": {
+  "ponyta|kubfu": "flamewheel"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "krabby",
+   "luxio"
+  ],
+  "poliwhirl": [
+   "beedrill"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

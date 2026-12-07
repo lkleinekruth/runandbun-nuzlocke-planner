@@ -1,0 +1,31 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "lombre|poliwhirl": "megadrain",
+  "masquerain|kubfu": "icebeam"
+ },
+ "moves": {
+  "masquerain|combusken": "scaryface"
+ },
+ "escapes": {
+  "mienfoo|scraggy": "auto",
+  "monferno|poliwhirl": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "lumineon",
+   "seadra"
+  ],
+  "lopunny": [
+   "masquerain",
+   "monferno"
+  ],
+  "poliwhirl": [
+   "lombre",
+   "mienfoo"
+  ],
+  "scraggy": [
+   "mienfoo"
+  ]
+ }
+}

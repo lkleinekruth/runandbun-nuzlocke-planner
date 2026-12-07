@@ -1,0 +1,33 @@
+{
+ "lead": "Fletchinder",
+ "openings": {
+  "seadra|lopunny": "hiddenpower"
+ },
+ "moves": {
+  "seadra|lopunny": "hiddenpower",
+  "seadra|scraggy": "hiddenpower"
+ },
+ "escapes": {
+  "lumineon|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "krabby",
+   "fletchinder"
+  ],
+  "lopunny": [
+   "eelektrik",
+   "seadra"
+  ],
+  "poliwhirl": [
+   "lumineon",
+   "meditite"
+  ],
+  "scraggy": [
+   "meditite"
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "seadra|poliwhirl": "clearsmog",
+  "yanmega|kubfu": "quickattack",
+  "yanmega|lopunny": "detect"
+ },
+ "moves": {
+  "lopunny|scraggy": "covet",
+  "ponyta|hitmontop": "bounce",
+  "seadra|hitmontop": "bubblebeam",
+  "yanmega|hitmontop": "aircutter",
+  "yanmega|poliwhirl": "silverwind"
+ },
+ "rules": {
+  "koFirst": false
+ },
+ "answers": {
+  "hitmontop": [
+   "ponyta",
+   "seadra"
+  ],
+  "lopunny": [
+   "yanmega"
+  ],
+  "scraggy": [
+   "lopunny"
+  ]
+ }
+}

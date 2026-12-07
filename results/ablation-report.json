@@ -1,5 +1,5 @@
 {
- "run": "runs/final-v1",
+ "run": "outputs/hpc/final-v1",
  "units": 26000,
  "boxes": 1000,
  "baseline": {

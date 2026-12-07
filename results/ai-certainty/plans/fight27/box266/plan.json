@@ -1,0 +1,36 @@
+{
+ "lead": "Yanmega",
+ "openings": {
+  "yanmega|lopunny": "detect"
+ },
+ "moves": {
+  "palpitoad|poliwhirl": "mudshot",
+  "yanmega|lopunny": "silverwind"
+ },
+ "escapes": {
+  "palpitoad|poliwhirl": "auto",
+  "yanmega|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "yanmega"
+  ],
+  "hitmontop": [
+   "eelektrik",
+   "yanmega"
+  ],
+  "lopunny": [
+   "yanmega"
+  ],
+  "poliwhirl": [
+   "palpitoad"
+  ],
+  "scraggy": [
+   "eldegoss",
+   "yanmega"
+  ]
+ }
+}

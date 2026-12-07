@@ -1,0 +1,24 @@
+{
+ "lead": "Fletchinder",
+ "openings": {
+  "eelektrik|combusken": "thunderwave",
+  "skrelp|poliwhirl": "waterpulse"
+ },
+ "moves": {
+  "drednaw|lopunny": "rockblast"
+ },
+ "escapes": {
+  "croagunk|scraggy": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "eelektrik"
+  ],
+  "hitmontop": [
+   "croagunk"
+  ],
+  "poliwhirl": [
+   "skrelp"
+  ]
+ }
+}

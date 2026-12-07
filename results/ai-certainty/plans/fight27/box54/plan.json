@@ -1,0 +1,28 @@
+{
+ "lead": "Masquerain",
+ "openings": {
+  "masquerain|kubfu": "icebeam"
+ },
+ "moves": {
+  "masquerain|combusken": "hiddenpower",
+  "masquerain|hitmontop": "hiddenpower",
+  "ponyta|hitmontop": "bounce",
+  "ponyta|lopunny": "flamewheel",
+  "roselia|lopunny": "sludge",
+  "shellder|scraggy": "razorshell"
+ },
+ "baits": {
+  "masquerain|kubfu": "quickattack"
+ },
+ "answers": {
+  "hitmontop": [
+   "ponyta"
+  ],
+  "poliwhirl": [
+   "prinplup"
+  ],
+  "scraggy": [
+   "shellder"
+  ]
+ }
+}

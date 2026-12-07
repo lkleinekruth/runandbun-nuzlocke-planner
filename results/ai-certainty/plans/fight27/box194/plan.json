@@ -1,0 +1,34 @@
+{
+ "lead": "Vespiquen",
+ "openings": {
+  "vespiquen|kubfu": "bugbite"
+ },
+ "moves": {
+  "eelektrik|poliwhirl": "secretpower",
+  "monferno|lopunny": "machpunch",
+  "palpitoad|combusken": "bubblebeam",
+  "seadra|hitmontop": "bubblebeam"
+ },
+ "escapes": {
+  "palpitoad|lopunny": "auto",
+  "vespiquen|combusken": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad"
+  ],
+  "hitmontop": [
+   "seadra",
+   "buizel"
+  ],
+  "lopunny": [
+   "monferno"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "monferno"
+  ]
+ }
+}

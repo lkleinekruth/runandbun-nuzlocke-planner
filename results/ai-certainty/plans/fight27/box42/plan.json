@@ -1,0 +1,28 @@
+{
+ "lead": "Lumineon",
+ "moves": {
+  "lumineon|combusken": "watergun"
+ },
+ "escapes": {
+  "eelektrik|hitmontop": "auto",
+  "lumineon|lopunny": "auto",
+  "ponyta|combusken": "auto",
+  "ponyta|lopunny": "auto",
+  "qwilfish|lopunny": "auto"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "qwilfish",
+   "prinplup"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "stufful"
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "lead": "Prinplup",
+ "openings": {
+  "buizel|poliwhirl": "fakeout",
+  "prinplup|kubfu": "pluck"
+ },
+ "moves": {
+  "lumineon|lopunny": "waterpulse",
+  "palpitoad|combusken": "bubblebeam"
+ },
+ "escapes": {
+  "buizel|poliwhirl": "auto",
+  "buizel|scraggy": "auto",
+  "corvisquire|scraggy": "auto",
+  "lumineon|hitmontop": "auto",
+  "lumineon|lopunny": "auto",
+  "mightyena|lopunny": "auto"
+ },
+ "rules": {
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "combusken": [
+   "palpitoad"
+  ],
+  "hitmontop": [
+   "prinplup"
+  ],
+  "lopunny": [
+   "mightyena",
+   "prinplup"
+  ],
+  "poliwhirl": [
+   "buizel",
+   "lumineon"
+  ]
+ }
+}

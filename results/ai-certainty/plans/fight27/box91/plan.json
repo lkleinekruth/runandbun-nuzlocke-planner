@@ -1,0 +1,28 @@
+{
+ "lead": "Ponyta",
+ "moves": {
+  "eelektrik|poliwhirl": "thunderwave"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "hitmontop": [
+   "qwilfish",
+   "salandit"
+  ],
+  "lopunny": [
+   "drednaw",
+   "monferno"
+  ],
+  "poliwhirl": [
+   "eelektrik",
+   "ponyta"
+  ],
+  "scraggy": [
+   "salandit"
+  ]
+ }
+}

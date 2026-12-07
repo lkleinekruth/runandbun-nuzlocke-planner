@@ -1,0 +1,39 @@
+{
+ "lead": "Boltund",
+ "openings": {
+  "diggersby|lopunny": "dig"
+ },
+ "moves": {
+  "qwilfish|poliwhirl": "revenge"
+ },
+ "escapes": {
+  "qwilfish|lopunny": "auto",
+  "qwilfish|scraggy": "auto",
+  "seadra|lopunny": "auto"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 0.85,
+  "fallback": "damage"
+ },
+ "answers": {
+  "combusken": [
+   "diggersby",
+   "boltund"
+  ],
+  "hitmontop": [
+   "croagunk",
+   "ponyta"
+  ],
+  "lopunny": [
+   "qwilfish"
+  ],
+  "poliwhirl": [
+   "boltund",
+   "qwilfish"
+  ],
+  "scraggy": [
+   "qwilfish"
+  ]
+ }
+}

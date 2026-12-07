@@ -1,0 +1,20 @@
+{
+ "lead": "Lumineon",
+ "moves": {
+  "krabby|hitmontop": "aerialace",
+  "monferno|lopunny": "machpunch",
+  "seadra|lopunny": "hiddenpower"
+ },
+ "escapes": {
+  "vivillon|lopunny": "auto"
+ },
+ "answers": {
+  "hitmontop": [
+   "krabby",
+   "vivillon"
+  ],
+  "poliwhirl": [
+   "flaaffy"
+  ]
+ }
+}

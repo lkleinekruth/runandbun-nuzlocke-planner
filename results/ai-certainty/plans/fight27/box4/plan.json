@@ -1,0 +1,31 @@
+{
+ "lead": "Corvisquire",
+ "openings": {
+  "prinplup|scraggy": "bubblebeam",
+  "shellder|hitmontop": "clamp"
+ },
+ "moves": {
+  "corvisquire|kubfu": "pluck",
+  "prinplup|hitmontop": "pluck",
+  "shellder|hitmontop": "razorshell",
+  "staravia|combusken": "aerialace"
+ },
+ "answers": {
+  "combusken": [
+   "staravia"
+  ],
+  "hitmontop": [
+   "shellder"
+  ],
+  "lopunny": [
+   "drednaw"
+  ],
+  "poliwhirl": [
+   "eelektrik"
+  ],
+  "scraggy": [
+   "prinplup",
+   "staravia"
+  ]
+ }
+}
