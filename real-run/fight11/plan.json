@@ -1,0 +1,12 @@
+{
+ "lead": "Horsea",
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "munchlax": [
+   "monferno"
+  ]
+ }
+}

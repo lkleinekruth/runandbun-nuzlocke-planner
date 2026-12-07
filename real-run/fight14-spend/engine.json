@@ -1,0 +1,279 @@
+{
+ "unit": "fight14",
+ "box_seed": 0,
+ "seeds": 30,
+ "plan": {
+  "battles": 30,
+  "wins": 30,
+  "win_rate": 1.0,
+  "win_rate_95ci": [
+   0.8864829086095221,
+   1.0
+  ],
+  "deathless_wins": 27,
+  "mean_removed": 3.0,
+  "soft_win": 1.0,
+  "removed_fraction": 1.0,
+  "mean_player_fainted": 0.16666666666666666,
+  "errors": 0,
+  "death_histogram": {
+   "0": 27,
+   "1": 2,
+   "3": 1
+  },
+  "removed_histogram": {
+   "3": 30
+  },
+  "win_death_histogram": {
+   "0": 27,
+   "1": 2,
+   "3": 1
+  },
+  "win_within_deaths": {
+   "0": 0.9,
+   "1": 0.9666666666666667,
+   "2": 0.9666666666666667,
+   "3": 1.0,
+   "4": 1.0,
+   "5": 1.0
+  },
+  "nuzlocke_value": 0.9640625
+ },
+ "engine": {
+  "battles": 30,
+  "wins": 30,
+  "win_rate": 1.0,
+  "win_rate_95ci": [
+   0.8864829086095221,
+   1.0
+  ],
+  "deathless_wins": 30,
+  "mean_removed": 3.0,
+  "soft_win": 1.0,
+  "removed_fraction": 1.0,
+  "mean_player_fainted": 0.0,
+  "errors": 0,
+  "death_histogram": {
+   "0": 30
+  },
+  "removed_histogram": {
+   "3": 30
+  },
+  "win_death_histogram": {
+   "0": 30
+  },
+  "win_within_deaths": {
+   "0": 1.0,
+   "1": 1.0,
+   "2": 1.0,
+   "3": 1.0,
+   "4": 1.0,
+   "5": 1.0
+  },
+  "nuzlocke_value": 1.0
+ },
+ "paired": {
+  "seeds": 30,
+  "nuzlocke_value_difference": 0.0359375,
+  "nuzlocke_value_difference_se": 0.021984409272882137,
+  "wins_gained": 0,
+  "wins_lost": 0,
+  "wins_sign_test_p": 1.0,
+  "wins_within_2_gained": 1,
+  "wins_within_2_lost": 0,
+  "wins_within_2_sign_test_p": 1.0,
+  "mean_deaths_difference": -0.16666666666666666,
+  "identical_outcomes": 27
+ },
+ "usage": {
+  "battles": 30,
+  "searched_decisions": 390,
+  "deviations": 11,
+  "candidates": 22,
+  "candidates_not_confirmed": 11,
+  "rollouts": 257824,
+  "searched_per_battle": 13.0,
+  "deviations_per_battle": 0.36666666666666664,
+  "rollouts_per_decision": 661.0871794871795,
+  "deviation_kinds": {
+   "paras|palpitoad: megadrain -> switch:houndour": 2,
+   "pancham|palpitoad: switch:tentacool -> switch:paras": 2,
+   "chewtle|buizel: switch:steenee -> switch:tentacool": 1,
+   "tentacool|wingull: acid -> confuseray": 1,
+   "tentacool|buizel: switch:chewtle -> switch:paras": 1,
+   "steenee|palpitoad: switch:chewtle -> switch:pancham": 1,
+   "chewtle|buizel: switch:steenee -> switch:pancham": 1,
+   "pancham|palpitoad: switch:tentacool -> switch:steenee": 1,
+   "tentacool|palpitoad: waterpulse -> switch:paras": 1
+  }
+ },
+ "overrides": [
+  {
+   "seed": 1500000000,
+   "turn": 14,
+   "pair": "paras|palpitoad",
+   "replacement": false,
+   "plan": "megadrain",
+   "planRule": "fallback-damage",
+   "chosen": "switch:houndour",
+   "gain": 0.25,
+   "se": 0,
+   "confirmGain": 0.25,
+   "confirmSe": 0
+  },
+  {
+   "seed": 1500000007,
+   "turn": 5,
+   "pair": "chewtle|buizel",
+   "replacement": false,
+   "plan": "switch:steenee",
+   "planRule": "escape",
+   "chosen": "switch:tentacool",
+   "gain": 0.0185394287109375,
+   "se": 0.005992430757493698,
+   "confirmGain": 0.0078125,
+   "confirmSe": 0.0038598374611345946
+  },
+  {
+   "seed": 1500000012,
+   "turn": 3,
+   "pair": "tentacool|wingull",
+   "replacement": false,
+   "plan": "acid",
+   "planRule": "fallback-damage",
+   "chosen": "confuseray",
+   "gain": 0.03108978271484375,
+   "se": 0.012900444677260361,
+   "confirmGain": 0.0726461410522461,
+   "confirmSe": 0.01838629778451516
+  },
+  {
+   "seed": 1500000012,
+   "turn": 5,
+   "pair": "tentacool|buizel",
+   "replacement": false,
+   "plan": "switch:chewtle",
+   "planRule": "assign",
+   "chosen": "switch:paras",
+   "gain": 0.06366348266601562,
+   "se": 0.015438786700350825,
+   "confirmGain": 0.08160400390625,
+   "confirmSe": 0.020978616825232707
+  },
+  {
+   "seed": 1500000012,
+   "turn": 9,
+   "pair": "steenee|palpitoad",
+   "replacement": false,
+   "plan": "switch:chewtle",
+   "planRule": "escape",
+   "chosen": "switch:pancham",
+   "gain": 0.0496826171875,
+   "se": 0.007497312369644346,
+   "confirmGain": 0.05126953125,
+   "confirmSe": 0.011682730358663398
+  },
+  {
+   "seed": 1500000015,
+   "turn": 13,
+   "pair": "paras|palpitoad",
+   "replacement": false,
+   "plan": "megadrain",
+   "planRule": "fallback-damage",
+   "chosen": "switch:houndour",
+   "gain": 0.3263559341430664,
+   "se": 0.02786447783978725,
+   "confirmGain": 0.3724527359008789,
+   "confirmSe": 0.023465522046480957
+  },
+  {
+   "seed": 1500000019,
+   "turn": 11,
+   "pair": "pancham|palpitoad",
+   "replacement": false,
+   "plan": "switch:tentacool",
+   "planRule": "escape",
+   "chosen": "switch:paras",
+   "gain": 0.06438064575195312,
+   "se": 0.014353868080467048,
+   "confirmGain": 0.05098724365234375,
+   "confirmSe": 0.015990912499485886
+  },
+  {
+   "seed": 1500000020,
+   "turn": 6,
+   "pair": "chewtle|buizel",
+   "replacement": false,
+   "plan": "switch:steenee",
+   "planRule": "escape",
+   "chosen": "switch:pancham",
+   "gain": 0.0220794677734375,
+   "se": 0.008744243076939896,
+   "confirmGain": 0.029541015625,
+   "confirmSe": 0.012817149380080476
+  },
+  {
+   "seed": 1500000020,
+   "turn": 8,
+   "pair": "pancham|palpitoad",
+   "replacement": false,
+   "plan": "switch:tentacool",
+   "planRule": "escape",
+   "chosen": "switch:steenee",
+   "gain": 0.0078125,
+   "se": 0.0030552886284181363,
+   "confirmGain": 0.015625,
+   "confirmSe": 0.0053698702861208645
+  },
+  {
+   "seed": 1500000023,
+   "turn": 12,
+   "pair": "tentacool|palpitoad",
+   "replacement": false,
+   "plan": "waterpulse",
+   "planRule": "fallback-damage",
+   "chosen": "switch:paras",
+   "gain": 0.191650390625,
+   "se": 0.044503070325335466,
+   "confirmGain": 0.20684814453125,
+   "confirmSe": 0.012292840883439904
+  },
+  {
+   "seed": 1500000026,
+   "turn": 11,
+   "pair": "pancham|palpitoad",
+   "replacement": false,
+   "plan": "switch:tentacool",
+   "planRule": "escape",
+   "chosen": "switch:paras",
+   "gain": 0.047943115234375,
+   "se": 0.01099827982733234,
+   "confirmGain": 0.06688690185546875,
+   "confirmSe": 0.01773395037280401
+  }
+ ],
+ "config": {
+  "objective": "nuzlocke",
+  "base": 2.0,
+  "deathFactor": 0.75,
+  "batches": [
+   16,
+   16,
+   32,
+   64,
+   128
+  ],
+  "zDrop": 2.0,
+  "zSelect": 2.0,
+  "confirm": 128,
+  "zConfirm": 2.0,
+  "minGain": 0.0,
+  "maxRollouts": 1500,
+  "horizon": 0,
+  "replacements": true,
+  "redrawHidden": true
+ },
+ "seconds_this_session": 682,
+ "workers": 30,
+ "host": "hpc3-46"
+}

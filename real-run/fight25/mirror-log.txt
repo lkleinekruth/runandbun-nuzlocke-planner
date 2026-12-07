@@ -1,0 +1,236 @@
+Black Belt Takao (Dewford Gym): lead Lumineon; online engine on
+
+=== Turn 1: Lumineon 68/68  vs  Breloom 100%
+  Trainer AI predicted (200 draws): Mach Punch 100%, Bullet Seed 0%
+  (online engine searching, up to about a minute ...)
+  Plan: Bounce (plan rule: ko-first). Engine: keep the plan. [1472 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                          256  100.0%     100.0%    0.04  (plan's choice)        -
+    Secret Power                    256  100.0%     100.0%    0.04  +0.002 +/- 0.004       -
+    Air Cutter                      256  100.0%     100.0%    0.02  +0.005 +/- 0.004       Lumineon 0%
+    Gust                            256  100.0%     100.0%    0.04  +0.002 +/- 0.004       Lumineon 0%
+    switch to Monferno               64  100.0%     100.0%    0.23  -0.042 +/- 0.016 x     -
+    switch to Corvisquire           256  100.0%     100.0%    0.05  -0.001 +/- 0.005       -
+    switch to Pancham                64  100.0%      98.4%    0.25  -0.042 +/- 0.019 x     -
+    switch to Diggersby              32  100.0%      96.9%    0.38  -0.073 +/- 0.029 x     -
+    switch to Croagunk               32  100.0%     100.0%    0.31  -0.061 +/- 0.027 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Secret Power   3) Air Cutter   4) Gust   5) switch to Monferno   6) switch to Corvisquire   7) switch to Pancham   8) switch to Diggersby   9) switch to Croagunk
+  You played [Enter = Bounce]: 1
+    options: 1) Wake Up Slap   2) Bullet Seed   3) Mach Punch   4) Spore   5) switch to Mienfoo   6) switch to Buneary   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Breloom's Mach Punch: a critical hit (from your HP, read by the script)
+    Lumineon's HP after Mach Punch: 43/68 (read by the script)
+      the foe's Breloom used Mach Punch
+      a critical hit
+      Lumineon: 43/68 HP
+      Lumineon used Bounce
+      Lumineon is preparing Bounce
+      the foe's Breloom was badly poisoned (Toxic Orb)
+  -> Lumineon 43/68  vs  Breloom 100% (tox)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Lumineon 43/68  vs  Breloom 100% (tox)
+  Trainer AI predicted (200 draws): Mach Punch 80%, Bullet Seed 20%
+  Plan: Bounce (plan rule: ko-first).
+    options: 1) Bounce
+  You played [Enter = Bounce]: 1
+    options: 1) Wake Up Slap   2) Bullet Seed   3) Mach Punch   4) Spore   5) switch to Mienfoo   6) switch to Buneary   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Lumineon's Bounce: hit (from its HP bar, read by the script)
+    Critical hit (Lumineon's Bounce on Breloom)? [y/N]: n
+    Breloom's HP bar after Bounce: fainted (read by the script)
+      the foe's Breloom used Mach Punch
+      the foe's Breloom missed
+      Lumineon used Bounce
+      super effective
+      the foe's Breloom: fainted
+      the foe's Breloom fainted
+  -> Lumineon 43/68  vs  Breloom fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Lumineon 43/68  vs  Breloom fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Buneary 100%
+    options: 1) switch to Mienfoo   2) switch to Buneary   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+      the foe's Buneary came in (55/55 HP)
+  -> Lumineon 43/68  vs  Buneary 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Lumineon 43/68  vs  Buneary 100%
+  Trainer AI predicted (200 draws): Fake Out 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Secret Power (plan rule: move). Engine: keep the plan. [736 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                           16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Secret Power                    256  100.0%     100.0%    0.01  (plan's choice)        -
+    Air Cutter                       16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Gust                             16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Monferno               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Corvisquire            16  100.0%     100.0%    0.50  -0.121 +/- 0.037 x     -
+    switch to Pancham               256  100.0%     100.0%    0.07  -0.016 +/- 0.004 x     -
+    switch to Diggersby             128  100.0%     100.0%    0.07  -0.014 +/- 0.006 x     -
+    switch to Croagunk               16  100.0%     100.0%    0.69  -0.172 +/- 0.030 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Secret Power   3) Air Cutter   4) Gust   5) switch to Monferno   6) switch to Corvisquire   7) switch to Pancham   8) switch to Diggersby   9) switch to Croagunk
+  You played [Enter = Secret Power]: 2
+    options: 1) Fake Out   2) Jump Kick   3) Triple Axel   4) switch to Mienfoo   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Buneary's Fake Out: no critical hit (from your HP, read by the script)
+    Lumineon's HP after Fake Out: 34/68 (read by the script)
+      the foe's Buneary used Fake Out
+      Lumineon: 34/68 HP
+      Lumineon used up its Oran Berry
+      Lumineon: 44/68 HP (Oran Berry)
+      Lumineon flinched
+  -> Lumineon 44/68  vs  Buneary 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Lumineon 44/68  vs  Buneary 100%
+  Trainer AI predicted (200 draws): Jump Kick 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Secret Power (plan rule: move). Engine: keep the plan. [992 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                           16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Secret Power                    256  100.0%     100.0%    0.02  (plan's choice)        -
+    Air Cutter                      256  100.0%     100.0%    0.02  +0.000 +/- 0.003       -
+    Gust                            256  100.0%     100.0%    0.01  +0.002 +/- 0.003       -
+    switch to Monferno               32  100.0%     100.0%    0.12  -0.031 +/- 0.015 x     -
+    switch to Corvisquire            16  100.0%     100.0%    0.44  -0.105 +/- 0.037 x     -
+    switch to Pancham               128  100.0%     100.0%    0.09  -0.018 +/- 0.007 x     -
+    switch to Diggersby              16  100.0%     100.0%    0.25  -0.062 +/- 0.028 x     -
+    switch to Croagunk               16  100.0%     100.0%    0.81  -0.203 +/- 0.025 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Secret Power   3) Air Cutter   4) Gust   5) switch to Monferno   6) switch to Corvisquire   7) switch to Pancham   8) switch to Diggersby   9) switch to Croagunk
+  You played [Enter = Secret Power]: 2
+    options: 1) Fake Out   2) Jump Kick   3) Triple Axel   4) switch to Mienfoo   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Lumineon's Secret Power: no critical hit (from its HP bar, read by the script)
+    Buneary's HP bar after Secret Power: 31/48 px (read by the script)
+    Did this happen (secondary effect, Secret Power, 30%): the foe's Buneary was paralysed? [y/N]: n
+    Buneary's Jump Kick: no critical hit (from your HP, read by the script)
+    Lumineon's HP after Jump Kick: 30/68 (read by the script)
+      Lumineon used Secret Power
+      the foe's Buneary: 36/55 HP
+      the foe's Buneary used Jump Kick
+      Lumineon: 30/68 HP
+  -> Lumineon 30/68  vs  Buneary 65%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Lumineon 30/68  vs  Buneary 65%
+  Trainer AI predicted (200 draws): Jump Kick 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Secret Power (plan rule: move). Engine: keep the plan. [864 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                           16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Secret Power                    256  100.0%     100.0%    0.02  (plan's choice)        -
+    Air Cutter                       16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Gust                            256  100.0%     100.0%    0.01  +0.001 +/- 0.003       -
+    switch to Monferno               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Corvisquire            16  100.0%     100.0%    0.81  -0.188 +/- 0.046 x     -
+    switch to Pancham               256  100.0%     100.0%    0.02  -0.001 +/- 0.003       -
+    switch to Diggersby              16  100.0%     100.0%    0.25  -0.062 +/- 0.028 x     -
+    switch to Croagunk               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Secret Power   3) Air Cutter   4) Gust   5) switch to Monferno   6) switch to Corvisquire   7) switch to Pancham   8) switch to Diggersby   9) switch to Croagunk
+  You played [Enter = Secret Power]: 2
+    options: 1) Fake Out   2) Jump Kick   3) Triple Axel   4) switch to Mienfoo   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Lumineon's Secret Power: no critical hit (from its HP bar, read by the script)
+    Buneary's HP bar after Secret Power: 15/48 px (read by the script)
+    Did this happen (secondary effect, Secret Power, 30%): the foe's Buneary was paralysed? [y/N]: n
+    Buneary's Jump Kick: no critical hit (from your HP, read by the script)
+    Lumineon's HP after Jump Kick: 17/68 (read by the script)
+      Lumineon used Secret Power
+      the foe's Buneary: 18/55 HP
+      the foe's Buneary used Jump Kick
+      Lumineon: 17/68 HP
+  -> Lumineon 17/68  vs  Buneary 33%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Lumineon 17/68  vs  Buneary 33%
+  Trainer AI predicted (200 draws): Jump Kick 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Bounce (plan rule: ko-first). Engine: keep the plan. [912 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                          256  100.0%     100.0%    0.00  (plan's choice)        -
+    Secret Power                     16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Air Cutter                      128  100.0%     100.0%    0.09  -0.023 +/- 0.006 x     Lumineon 8%
+    Gust                            128  100.0%     100.0%    0.10  -0.025 +/- 0.007 x     Lumineon 9%
+    switch to Monferno               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Corvisquire            32  100.0%     100.0%    0.22  -0.055 +/- 0.019 x     -
+    switch to Pancham               256  100.0%     100.0%    0.02  -0.004 +/- 0.002 x     -
+    switch to Diggersby              64  100.0%     100.0%    0.11  -0.027 +/- 0.010 x     -
+    switch to Croagunk               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Secret Power   3) Air Cutter   4) Gust   5) switch to Monferno   6) switch to Corvisquire   7) switch to Pancham   8) switch to Diggersby   9) switch to Croagunk
+  You played [Enter = Bounce]: 1
+    options: 1) Fake Out   2) Jump Kick   3) Triple Axel   4) switch to Mienfoo   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+      Lumineon used Bounce
+      Lumineon is preparing Bounce
+      the foe's Buneary used Jump Kick
+      the foe's Buneary missed
+      the foe's Buneary: fainted (jumpkick)
+      the foe's Buneary fainted
+    the bar shows 15/48 px, the mirror has 0 px: correct it with 'foe hp 15px' if the game agrees
+  -> Lumineon 17/68  vs  Buneary fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Lumineon 17/68  vs  Buneary fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Mienfoo 100%
+    options: 1) switch to Mienfoo   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Mienfoo came in (49/49 HP)
+  -> Lumineon 17/68  vs  Mienfoo 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Lumineon 17/68  vs  Mienfoo 100%
+  Trainer AI predicted (200 draws): Fake Out 100%
+  Plan: Bounce (plan rule: fallback-ai).
+    options: 1) Bounce
+  You played [Enter = Bounce]: 1
+    options: 1) Drain Punch   2) Rock Slide   3) Fake Out   4) Detect   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Lumineon's Bounce: hit (from its HP bar, read by the script)
+    Lumineon's Bounce: no critical hit (from its HP bar, read by the script)
+    Mienfoo's HP bar after Bounce: 2/48 px (read by the script)
+    Did this happen (secondary effect, Bounce, 30%): the foe's Mienfoo was paralysed? [y/N]: n
+      the foe's Mienfoo used Fake Out
+      the foe's Mienfoo missed
+      Lumineon used Bounce
+      super effective
+      the foe's Mienfoo: 3/49 HP
+  -> Lumineon 17/68  vs  Mienfoo 6%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 8: Lumineon 17/68  vs  Mienfoo 6%
+  Trainer AI predicted (200 draws): Drain Punch 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Secret Power (plan rule: ko-first). Engine: keep the plan. [288 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                           16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Secret Power                     64  100.0%     100.0%    0.00  (plan's choice)        -
+    Air Cutter                       16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Gust                             16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Monferno               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Corvisquire            16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Pancham                64  100.0%     100.0%    0.09  -0.023 +/- 0.009 x     -
+    switch to Diggersby              64  100.0%     100.0%    0.09  -0.023 +/- 0.009 x     Diggersby 9%
+    switch to Croagunk               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Secret Power   3) Air Cutter   4) Gust   5) switch to Monferno   6) switch to Corvisquire   7) switch to Pancham   8) switch to Diggersby   9) switch to Croagunk
+  You played [Enter = Secret Power]: 2
+    options: 1) Drain Punch   2) Rock Slide   3) Fake Out   4) Detect   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Drain Punch)
+    Critical hit (Lumineon's Secret Power on Mienfoo)? [y/N]: n
+      Lumineon used Secret Power
+      the foe's Mienfoo: fainted
+      the foe's Mienfoo fainted
+      the battle is won
+  -> Lumineon 17/68  vs  Mienfoo fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 100.0%, no death 94.3%, deaths per battle 0.06.

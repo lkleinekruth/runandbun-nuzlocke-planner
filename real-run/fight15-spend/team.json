@@ -1,0 +1,188 @@
+[
+ {
+  "name": "Monferno (real-6)",
+  "species": "Monferno",
+  "ability": "Vital Spirit",
+  "nature": "Calm",
+  "level": 17,
+  "ivs": {
+   "hp": 25,
+   "atk": 31,
+   "def": 31,
+   "spa": 31,
+   "spd": 21,
+   "spe": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Flame Wheel",
+   "Mach Punch",
+   "Ember",
+   "Low Sweep"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Togedemaru (real-11)",
+  "species": "Togedemaru",
+  "ability": "Iron Barbs",
+  "nature": "Careful",
+  "level": 17,
+  "ivs": {
+   "hp": 27,
+   "atk": 7,
+   "def": 16,
+   "spa": 20,
+   "spd": 13,
+   "spe": 16
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Steel Roller",
+   "Fake Out",
+   "Spark",
+   "Metal Claw"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Rookidee (real-9)",
+  "species": "Rookidee",
+  "ability": "Unnerve",
+  "nature": "Lonely",
+  "level": 17,
+  "ivs": {
+   "hp": 26,
+   "atk": 24,
+   "def": 6,
+   "spa": 18,
+   "spd": 1,
+   "spe": 12
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Pluck",
+   "Peck",
+   "Fury Attack",
+   "Defog"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Houndour (real-12)",
+  "species": "Houndour",
+  "ability": "Early Bird",
+  "nature": "Hardy",
+  "level": 17,
+  "ivs": {
+   "hp": 8,
+   "atk": 20,
+   "def": 11,
+   "spa": 8,
+   "spd": 24,
+   "spe": 14
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Fire Fang",
+   "Ember",
+   "Bite",
+   "Smog"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Croagunk (real-13)",
+  "species": "Croagunk",
+  "ability": "Poison Touch",
+  "nature": "Hardy",
+  "level": 17,
+  "ivs": {
+   "hp": 16,
+   "atk": 29,
+   "def": 21,
+   "spa": 0,
+   "spd": 31,
+   "spe": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Sludge",
+   "Fake Out",
+   "Mud Shot",
+   "Poison Sting"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Tentacool (real-5)",
+  "species": "Tentacool",
+  "ability": "Liquid Ooze",
+  "nature": "Timid",
+  "level": 17,
+  "ivs": {
+   "hp": 24,
+   "atk": 19,
+   "def": 28,
+   "spa": 23,
+   "spd": 19,
+   "spe": 26
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Water Pulse",
+   "Confuse Ray",
+   "Acid",
+   "Poison Sting"
+  ],
+  "item": "Oran Berry"
+ }
+]

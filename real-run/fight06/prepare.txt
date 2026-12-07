@@ -1,0 +1,7 @@
+Rookidee: nothing to change.  [Peck / Fury Attack / Leer / Sand Attack]
+Chimchar: nothing to change.  [Ember / Mach Punch / Scratch / Leer]
+Finneon: nothing to change.  [Gust / Water Gun / Pound]
+Croagunk: level 5 -> 12; learn Vacuum Wave (level-up); learn Fake Out (level-up); hold Oran Berry.  [Vacuum Wave / Fake Out / Poison Sting / Mud-Slap]
+Bunnelby: nothing to change.  [Double Slap / Quick Attack / Tackle / Leer]
+Paras: level 5 -> 12; learn Bug Bite (level-up); learn Stun Spore (level-up); learn Poison Powder (level-up); hold Oran Berry.  [Absorb / Bug Bite / Stun Spore / Poison Powder]
+Uses up: nothing.

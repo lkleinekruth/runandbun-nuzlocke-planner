@@ -1,0 +1,413 @@
+{
+ "unit": "fight26",
+ "box_seed": 0,
+ "seeds": 30,
+ "plan": {
+  "battles": 30,
+  "wins": 30,
+  "win_rate": 1.0,
+  "win_rate_95ci": [
+   0.8864829086095221,
+   1.0
+  ],
+  "deathless_wins": 23,
+  "mean_removed": 4.0,
+  "soft_win": 1.0,
+  "removed_fraction": 1.0,
+  "mean_player_fainted": 0.26666666666666666,
+  "errors": 0,
+  "death_histogram": {
+   "0": 23,
+   "1": 6,
+   "2": 1
+  },
+  "removed_histogram": {
+   "4": 30
+  },
+  "win_death_histogram": {
+   "0": 23,
+   "1": 6,
+   "2": 1
+  },
+  "win_within_deaths": {
+   "0": 0.7666666666666667,
+   "1": 0.9666666666666667,
+   "2": 1.0,
+   "3": 1.0,
+   "4": 1.0,
+   "5": 1.0
+  },
+  "nuzlocke_value": 0.9354166666666667
+ },
+ "engine": {
+  "battles": 30,
+  "wins": 30,
+  "win_rate": 1.0,
+  "win_rate_95ci": [
+   0.8864829086095221,
+   1.0
+  ],
+  "deathless_wins": 29,
+  "mean_removed": 4.0,
+  "soft_win": 1.0,
+  "removed_fraction": 1.0,
+  "mean_player_fainted": 0.03333333333333333,
+  "errors": 0,
+  "death_histogram": {
+   "0": 29,
+   "1": 1
+  },
+  "removed_histogram": {
+   "4": 30
+  },
+  "win_death_histogram": {
+   "0": 29,
+   "1": 1
+  },
+  "win_within_deaths": {
+   "0": 0.9666666666666667,
+   "1": 1.0,
+   "2": 1.0,
+   "3": 1.0,
+   "4": 1.0,
+   "5": 1.0
+  },
+  "nuzlocke_value": 0.9916666666666667
+ },
+ "paired": {
+  "seeds": 30,
+  "nuzlocke_value_difference": 0.05625,
+  "nuzlocke_value_difference_se": 0.01903518747133754,
+  "wins_gained": 0,
+  "wins_lost": 0,
+  "wins_sign_test_p": 1.0,
+  "wins_within_2_gained": 0,
+  "wins_within_2_lost": 0,
+  "wins_within_2_sign_test_p": 1.0,
+  "mean_deaths_difference": -0.23333333333333334,
+  "identical_outcomes": 23
+ },
+ "usage": {
+  "battles": 30,
+  "searched_decisions": 437,
+  "deviations": 21,
+  "candidates": 32,
+  "candidates_not_confirmed": 11,
+  "rollouts": 311152,
+  "searched_per_battle": 14.566666666666666,
+  "deviations_per_battle": 0.7,
+  "rollouts_per_decision": 712.0183066361556,
+  "deviation_kinds": {
+   "lumineon|pignite: aircutter -> switch:corvisquire": 8,
+   "monferno|golett: flamewheel -> switch:lumineon": 3,
+   "eelektrik|pignite: spark -> switch:corvisquire": 2,
+   "monferno|hakamoo: secretpower -> switch:tentacool": 1,
+   "monferno|hakamoo: secretpower -> switch:corvisquire": 1,
+   "lumineon|pignite: switch:eelektrik -> switch:tentacool": 1,
+   "eelektrik|hakamoo: hiddenpower -> thunderwave": 1,
+   "monferno|hakamoo: secretpower -> switch:croagunk": 1,
+   "lumineon|hakamoo: aircutter -> switch:eelektrik": 1,
+   "lumineon|pignite: switch:eelektrik -> switch:corvisquire": 1,
+   "monferno|golett: flamewheel -> switch:corvisquire": 1
+  }
+ },
+ "overrides": [
+  {
+   "seed": 1500000000,
+   "turn": 16,
+   "pair": "monferno|hakamoo",
+   "replacement": false,
+   "plan": "secretpower",
+   "planRule": "move",
+   "chosen": "switch:tentacool",
+   "gain": 0.12890625,
+   "se": 0.011759688989318218,
+   "confirmGain": 0.11376953125,
+   "confirmSe": 0.012865922214416025
+  },
+  {
+   "seed": 1500000001,
+   "turn": 5,
+   "pair": "monferno|golett",
+   "replacement": false,
+   "plan": "flamewheel",
+   "planRule": "fallback-damage",
+   "chosen": "switch:lumineon",
+   "gain": 0.048828125,
+   "se": 0.008794614251604367,
+   "confirmGain": 0.025390625,
+   "confirmSe": 0.008244616431062722
+  },
+  {
+   "seed": 1500000003,
+   "turn": 13,
+   "pair": "lumineon|pignite",
+   "replacement": false,
+   "plan": "aircutter",
+   "planRule": "ko-first",
+   "chosen": "switch:corvisquire",
+   "gain": 0.07763671875,
+   "se": 0.012512030031561467,
+   "confirmGain": 0.0712890625,
+   "confirmSe": 0.013685873651013467
+  },
+  {
+   "seed": 1500000004,
+   "turn": 4,
+   "pair": "monferno|golett",
+   "replacement": false,
+   "plan": "flamewheel",
+   "planRule": "fallback-damage",
+   "chosen": "switch:lumineon",
+   "gain": 0.041015625,
+   "se": 0.009103408445287257,
+   "confirmGain": 0.03125,
+   "confirmSe": 0.007843197564226983
+  },
+  {
+   "seed": 1500000005,
+   "turn": 16,
+   "pair": "monferno|hakamoo",
+   "replacement": false,
+   "plan": "secretpower",
+   "planRule": "move",
+   "chosen": "switch:corvisquire",
+   "gain": 0.15380859375,
+   "se": 0.013828542809865086,
+   "confirmGain": 0.17919921875,
+   "confirmSe": 0.012311163867712686
+  },
+  {
+   "seed": 1500000006,
+   "turn": 11,
+   "pair": "lumineon|pignite",
+   "replacement": false,
+   "plan": "aircutter",
+   "planRule": "ko-first",
+   "chosen": "switch:corvisquire",
+   "gain": 0.033203125,
+   "se": 0.007288451781652132,
+   "confirmGain": 0.0546875,
+   "confirmSe": 0.00997409137564345
+  },
+  {
+   "seed": 1500000007,
+   "turn": 14,
+   "pair": "eelektrik|pignite",
+   "replacement": false,
+   "plan": "spark",
+   "planRule": "fallback-damage",
+   "chosen": "switch:corvisquire",
+   "gain": 0.119140625,
+   "se": 0.015286849045910692,
+   "confirmGain": 0.117523193359375,
+   "confirmSe": 0.016241339562305165
+  },
+  {
+   "seed": 1500000009,
+   "turn": 11,
+   "pair": "lumineon|pignite",
+   "replacement": false,
+   "plan": "aircutter",
+   "planRule": "ko-first",
+   "chosen": "switch:corvisquire",
+   "gain": 0.0390625,
+   "se": 0.0081718811508806,
+   "confirmGain": 0.037109375,
+   "confirmSe": 0.010032643781032082
+  },
+  {
+   "seed": 1500000011,
+   "turn": 11,
+   "pair": "lumineon|pignite",
+   "replacement": false,
+   "plan": "aircutter",
+   "planRule": "ko-first",
+   "chosen": "switch:corvisquire",
+   "gain": 0.03125,
+   "se": 0.007190296770444098,
+   "confirmGain": 0.033203125,
+   "confirmSe": 0.0108717772816448
+  },
+  {
+   "seed": 1500000012,
+   "turn": 15,
+   "pair": "lumineon|pignite",
+   "replacement": false,
+   "plan": "switch:eelektrik",
+   "planRule": "escape",
+   "chosen": "switch:tentacool",
+   "gain": 0.021045684814453125,
+   "se": 0.010452264848824685,
+   "confirmGain": 0.03916168212890625,
+   "confirmSe": 0.013560939622942622
+  },
+  {
+   "seed": 1500000017,
+   "turn": 17,
+   "pair": "eelektrik|hakamoo",
+   "replacement": false,
+   "plan": "hiddenpower",
+   "planRule": "fallback-damage",
+   "chosen": "thunderwave",
+   "gain": 0.04248046875,
+   "se": 0.014818857238185096,
+   "confirmGain": 0.02880859375,
+   "confirmSe": 0.014018384566016444
+  },
+  {
+   "seed": 1500000017,
+   "turn": 20,
+   "pair": "monferno|hakamoo",
+   "replacement": false,
+   "plan": "secretpower",
+   "planRule": "move",
+   "chosen": "switch:croagunk",
+   "gain": 0.142578125,
+   "se": 0.011986113034715605,
+   "confirmGain": 0.13818359375,
+   "confirmSe": 0.01159304179593785
+  },
+  {
+   "seed": 1500000017,
+   "turn": 21,
+   "pair": "lumineon|hakamoo",
+   "replacement": false,
+   "plan": "aircutter",
+   "planRule": "fallback-damage",
+   "chosen": "switch:eelektrik",
+   "gain": 0.109375,
+   "se": 0.01434201110306065,
+   "confirmGain": 0.1015625,
+   "confirmSe": 0.013424675715302162
+  },
+  {
+   "seed": 1500000020,
+   "turn": 14,
+   "pair": "lumineon|pignite",
+   "replacement": false,
+   "plan": "switch:eelektrik",
+   "planRule": "escape",
+   "chosen": "switch:corvisquire",
+   "gain": 0.031497955322265625,
+   "se": 0.014377818136295984,
+   "confirmGain": 0.052337646484375,
+   "confirmSe": 0.020743519675909608
+  },
+  {
+   "seed": 1500000021,
+   "turn": 5,
+   "pair": "monferno|golett",
+   "replacement": false,
+   "plan": "flamewheel",
+   "planRule": "fallback-damage",
+   "chosen": "switch:lumineon",
+   "gain": 0.05859375,
+   "se": 0.009397273000711514,
+   "confirmGain": 0.03515625,
+   "confirmSe": 0.0077118890656011
+  },
+  {
+   "seed": 1500000023,
+   "turn": 11,
+   "pair": "lumineon|pignite",
+   "replacement": false,
+   "plan": "aircutter",
+   "planRule": "ko-first",
+   "chosen": "switch:corvisquire",
+   "gain": 0.023193359375,
+   "se": 0.006978055236397467,
+   "confirmGain": 0.02734375,
+   "confirmSe": 0.010823319580409023
+  },
+  {
+   "seed": 1500000024,
+   "turn": 5,
+   "pair": "monferno|golett",
+   "replacement": false,
+   "plan": "flamewheel",
+   "planRule": "fallback-damage",
+   "chosen": "switch:corvisquire",
+   "gain": 0.041015625,
+   "se": 0.008670788707942915,
+   "confirmGain": 0.0390625,
+   "confirmSe": 0.008054805429181298
+  },
+  {
+   "seed": 1500000025,
+   "turn": 16,
+   "pair": "eelektrik|pignite",
+   "replacement": false,
+   "plan": "spark",
+   "planRule": "fallback-damage",
+   "chosen": "switch:corvisquire",
+   "gain": 0.143310546875,
+   "se": 0.021770102088174245,
+   "confirmGain": 0.14481353759765625,
+   "confirmSe": 0.016464605460351216
+  },
+  {
+   "seed": 1500000026,
+   "turn": 12,
+   "pair": "lumineon|pignite",
+   "replacement": false,
+   "plan": "aircutter",
+   "planRule": "ko-first",
+   "chosen": "switch:corvisquire",
+   "gain": 0.0380859375,
+   "se": 0.007519543683940573,
+   "confirmGain": 0.029296875,
+   "confirmSe": 0.011660936376511208
+  },
+  {
+   "seed": 1500000027,
+   "turn": 14,
+   "pair": "lumineon|pignite",
+   "replacement": false,
+   "plan": "aircutter",
+   "planRule": "ko-first",
+   "chosen": "switch:corvisquire",
+   "gain": 0.06787109375,
+   "se": 0.01280214586199059,
+   "confirmGain": 0.083984375,
+   "confirmSe": 0.011187677242992886
+  },
+  {
+   "seed": 1500000028,
+   "turn": 11,
+   "pair": "lumineon|pignite",
+   "replacement": false,
+   "plan": "aircutter",
+   "planRule": "ko-first",
+   "chosen": "switch:corvisquire",
+   "gain": 0.03271484375,
+   "se": 0.007435203842700098,
+   "confirmGain": 0.03076171875,
+   "confirmSe": 0.01194712860032419
+  }
+ ],
+ "config": {
+  "objective": "nuzlocke",
+  "base": 2.0,
+  "deathFactor": 0.75,
+  "batches": [
+   16,
+   16,
+   32,
+   64,
+   128
+  ],
+  "zDrop": 2.0,
+  "zSelect": 2.0,
+  "confirm": 128,
+  "zConfirm": 2.0,
+  "minGain": 0.0,
+  "maxRollouts": 1500,
+  "horizon": 0,
+  "replacements": true,
+  "redrawHidden": true
+ },
+ "seconds_this_session": 1101,
+ "workers": 30,
+ "host": "hpc3-31"
+}

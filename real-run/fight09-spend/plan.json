@@ -1,0 +1,21 @@
+{
+ "lead": "Paras",
+ "openings": {
+  "houndour|exeggcute": "bite"
+ },
+ "moves": {
+  "croagunk|carvanha": "fakeout"
+ },
+ "rules": {
+  "escape": true
+ },
+ "answers": {
+  "carvanha": [
+   "croagunk",
+   "paras"
+  ],
+  "croagunk": [
+   "rookidee"
+  ]
+ }
+}

@@ -1,0 +1,112 @@
+{
+  "format": "gen8runbun",
+  "seed": 103102104,
+  "starter": {
+    "location": "Littleroot Town",
+    "species": "Mudkip",
+    "ability": "Torrent"
+  },
+  "catches": {
+    "Route 101": {
+      "species": "Lillipup",
+      "ability": "Vital Spirit"
+    },
+    "Oldale Town": {
+      "species": "Growlithe",
+      "ability": "Intimidate"
+    },
+    "Route 103": {
+      "species": "Gossifleur",
+      "ability": "Regenerator"
+    },
+    "Route 102": {
+      "species": "Starly",
+      "ability": "Keen Eye"
+    },
+    "Route 104 (South)": {
+      "species": "Paras",
+      "ability": "Effect Spore"
+    },
+    "Dewford Town": {
+      "species": "Tyrogue",
+      "ability": "Guts"
+    },
+    "Route 106": {
+      "species": "Staryu",
+      "ability": "Natural Cure"
+    }
+  },
+  "fights": [
+    {
+      "number": 1,
+      "location": "Route 103",
+      "trainer": "Pokemon Trainer May",
+      "lead_species": "Treecko",
+      "unlocks": ["Route 101", "Oldale Town", "Route 103"],
+      "level_cap": 12
+    },
+    {
+      "number": 2,
+      "location": "Route 102",
+      "trainer": "Youngster Calvin",
+      "unlocks": ["Route 102"],
+      "level_cap": 12
+    },
+    {
+      "number": 3,
+      "location": "Route 102",
+      "trainer": "Bug Catcher Rick",
+      "unlocks": [],
+      "level_cap": 12
+    },
+    {
+      "number": 4,
+      "location": "Route 102",
+      "trainer": "Youngster Allen",
+      "unlocks": [],
+      "level_cap": 12
+    },
+    {
+      "number": 5,
+      "location": "Route 102",
+      "trainer": "Lass Tiana",
+      "unlocks": [],
+      "level_cap": 12
+    },
+    {
+      "number": 6,
+      "location": "Route 104 (South)",
+      "trainer": "Triathlete Mikey",
+      "unlocks": ["Route 104 (South)"],
+      "level_cap": 12
+    },
+    {
+      "number": 7,
+      "location": "Route 104 (South)",
+      "trainer": "Fisherman Darian",
+      "unlocks": [],
+      "level_cap": 12
+    },
+    {
+      "number": 8,
+      "location": "Route 104 (South)",
+      "trainer": "Lady Cindy",
+      "unlocks": [],
+      "level_cap": 12
+    },
+    {
+      "number": 9,
+      "location": "Route 104 (South)",
+      "trainer": "Team Aqua Grunt",
+      "unlocks": [],
+      "level_cap": 12
+    },
+    {
+      "number": 10,
+      "location": "Route 106",
+      "trainer": "Fisherman Elliot",
+      "unlocks": ["Dewford Town", "Route 106"],
+      "level_cap": 17
+    }
+  ]
+}

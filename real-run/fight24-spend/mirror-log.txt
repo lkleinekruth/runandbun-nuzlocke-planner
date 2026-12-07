@@ -1,0 +1,397 @@
+Black Belt Cristian (Dewford Gym): lead Lumineon; online engine on
+
+=== Turn 1: Lumineon 68/68  vs  Meditite 100%
+  Trainer AI predicted (200 draws): Fake Out 100%
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Seadra (plan rule: assign). Engine: keep the plan. [816 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                           64  100.0%     100.0%    0.22  -0.038 +/- 0.017 x     -
+    Air Cutter                       64  100.0%     100.0%    0.22  -0.038 +/- 0.017 x     -
+    Water Pulse                      64  100.0%     100.0%    0.22  -0.038 +/- 0.017 x     -
+    Gust                             64  100.0%     100.0%    0.22  -0.038 +/- 0.017 x     -
+    switch to Corvisquire            16  100.0%     100.0%    0.38  -0.078 +/- 0.038 x     -
+    switch to Togedemaru             16  100.0%     100.0%    0.81  -0.184 +/- 0.041 x     -
+    switch to Seadra                256  100.0%     100.0%    0.07  (plan's choice)        -
+    switch to Pancham               256  100.0%     100.0%    0.06  +0.002 +/- 0.006       -
+    switch to Diggersby              16  100.0%     100.0%    0.38  -0.078 +/- 0.038 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Air Cutter   3) Water Pulse   4) Gust   5) switch to Corvisquire   6) switch to Togedemaru   7) switch to Seadra   8) switch to Pancham   9) switch to Diggersby
+Black Belt Cristian (Dewford Gym): lead Lumineon; online engine on
+
+=== Turn 1: Lumineon 68/68  vs  Meditite 100%
+  Trainer AI predicted (200 draws): Fake Out 100%
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Seadra (plan rule: assign). Engine: keep the plan. [816 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                           64  100.0%     100.0%    0.22  -0.038 +/- 0.017 x     -
+    Air Cutter                       64  100.0%     100.0%    0.22  -0.038 +/- 0.017 x     -
+    Water Pulse                      64  100.0%     100.0%    0.22  -0.038 +/- 0.017 x     -
+    Gust                             64  100.0%     100.0%    0.22  -0.038 +/- 0.017 x     -
+    switch to Corvisquire            16  100.0%     100.0%    0.38  -0.078 +/- 0.038 x     -
+    switch to Togedemaru             16  100.0%     100.0%    0.81  -0.184 +/- 0.041 x     -
+    switch to Seadra                256  100.0%     100.0%    0.07  (plan's choice)        -
+    switch to Pancham               256  100.0%     100.0%    0.06  +0.002 +/- 0.006       -
+    switch to Diggersby              16  100.0%     100.0%    0.38  -0.078 +/- 0.038 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Air Cutter   3) Water Pulse   4) Gust   5) switch to Corvisquire   6) switch to Togedemaru   7) switch to Seadra   8) switch to Pancham   9) switch to Diggersby
+Black Belt Cristian (Dewford Gym): lead Lumineon; online engine on
+
+=== Turn 1: Lumineon 68/68  vs  Meditite 100%
+  Trainer AI predicted (200 draws): Fake Out 100%
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Seadra (plan rule: assign). Engine: keep the plan. [816 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                           64  100.0%     100.0%    0.22  -0.038 +/- 0.017 x     -
+    Air Cutter                       64  100.0%     100.0%    0.22  -0.038 +/- 0.017 x     -
+    Water Pulse                      64  100.0%     100.0%    0.22  -0.038 +/- 0.017 x     -
+    Gust                             64  100.0%     100.0%    0.22  -0.038 +/- 0.017 x     -
+    switch to Corvisquire            16  100.0%     100.0%    0.38  -0.078 +/- 0.038 x     -
+    switch to Togedemaru             16  100.0%     100.0%    0.81  -0.184 +/- 0.041 x     -
+    switch to Seadra                256  100.0%     100.0%    0.07  (plan's choice)        -
+    switch to Pancham               256  100.0%     100.0%    0.06  +0.002 +/- 0.006       -
+    switch to Diggersby              16  100.0%     100.0%    0.38  -0.078 +/- 0.038 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Air Cutter   3) Water Pulse   4) Gust   5) switch to Corvisquire   6) switch to Togedemaru   7) switch to Seadra   8) switch to Pancham   9) switch to Diggersby
+  You played [Enter = switch to Seadra]: 7
+    options: 1) Brick Break   2) Rock Throw   3) Fake Out   4) Detect   5) switch to Machoke   6) switch to Gurdurr   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Meditite's Fake Out: no critical hit (from your HP, read by the script)
+    Seadra's HP after Fake Out: 48/56 (read by the script)
+      Seadra came in (56/56 HP)
+      the foe's Meditite used Fake Out
+      Seadra: 48/56 HP
+  -> Seadra 48/56  vs  Meditite 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Seadra 48/56  vs  Meditite 100%
+  Trainer AI predicted (200 draws): Brick Break 59%, Detect 41%
+  (online engine searching, up to about a minute ...)
+  Plan: Bubble Beam (plan rule: fallback-damage). Engine: keep the plan. [864 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bubble Beam                     256  100.0%     100.0%    0.07  (plan's choice)        -
+    Bubble                           16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Hidden Power                    256  100.0%      99.6%    0.09  -0.005 +/- 0.005       -
+    Secret Power                     16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Corvisquire           256  100.0%     100.0%    0.08  -0.004 +/- 0.006       -
+    switch to Togedemaru             16  100.0%     100.0%    0.88  -0.215 +/- 0.029 x     Togedemaru 12%
+    switch to Lumineon               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Pancham                16  100.0%     100.0%    0.25  -0.062 +/- 0.028 x     -
+    switch to Diggersby              16  100.0%     100.0%    0.81  -0.199 +/- 0.032 x     Diggersby 6%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bubble Beam   2) Bubble   3) Hidden Power   4) Secret Power   5) switch to Corvisquire   6) switch to Togedemaru   7) switch to Lumineon   8) switch to Pancham   9) switch to Diggersby
+  You played [Enter = Bubble Beam]: 1
+    options: 1) Brick Break   2) Rock Throw   3) Fake Out   4) Detect   5) switch to Machoke   6) switch to Gurdurr   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+      the foe's Meditite used Detect
+      the foe's Meditite protected itself
+      Seadra used Bubble Beam
+      the foe's Meditite protected itself
+  -> Seadra 48/56  vs  Meditite 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Seadra 48/56  vs  Meditite 100%
+  Trainer AI predicted (200 draws): Brick Break 80%, Detect 20%
+  (online engine searching, up to about a minute ...)
+  Plan: Bubble Beam (plan rule: fallback-damage). Engine: keep the plan. [1200 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bubble Beam                     256  100.0%     100.0%    0.07  (plan's choice)        -
+    Bubble                          256  100.0%     100.0%    0.09  -0.007 +/- 0.005       -
+    Hidden Power                    256  100.0%      99.6%    0.13  -0.014 +/- 0.007 x     -
+    Secret Power                     64  100.0%     100.0%    0.20  -0.030 +/- 0.015 x     -
+    switch to Corvisquire            16  100.0%     100.0%    0.44  -0.090 +/- 0.043 x     -
+    switch to Togedemaru             16  100.0%     100.0%    0.75  -0.168 +/- 0.029 x     Togedemaru 19%
+    switch to Lumineon              256  100.0%      99.6%    0.15  -0.019 +/- 0.007 x     -
+    switch to Pancham                64  100.0%     100.0%    0.31  -0.058 +/- 0.018 x     -
+    switch to Diggersby              16  100.0%     100.0%    0.69  -0.156 +/- 0.031 x     Diggersby 12%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bubble Beam   2) Bubble   3) Hidden Power   4) Secret Power   5) switch to Corvisquire   6) switch to Togedemaru   7) switch to Lumineon   8) switch to Pancham   9) switch to Diggersby
+  You played [Enter = Bubble Beam]: 1
+    options: 1) Brick Break   2) Rock Throw   3) Fake Out   4) Detect   5) switch to Machoke   6) switch to Gurdurr   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Seadra's Bubble Beam: no critical hit (from its HP bar, read by the script)
+    Meditite's HP bar after Bubble Beam: 19/48 px (read by the script)
+    Did this happen (secondary effect, Bubble Beam, 10%): the foe's Meditite: spe -1? [y/N]: n
+    Meditite's Brick Break: no critical hit (from your HP, read by the script)
+    Seadra's HP after Brick Break: 24/56 (read by the script)
+      Seadra used Bubble Beam
+      the foe's Meditite: 19/46 HP
+      the foe's Meditite used Brick Break
+      Seadra: 24/56 HP
+      Seadra used up its Oran Berry
+      Seadra: 34/56 HP (Oran Berry)
+  -> Seadra 34/56  vs  Meditite 41%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Seadra 34/56  vs  Meditite 41%
+  Trainer AI predicted (200 draws): Brick Break 64%, Detect 36%
+  (online engine searching, up to about a minute ...)
+  Plan: Bubble Beam (plan rule: ko-first). Engine: keep the plan. [1264 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bubble Beam                     256  100.0%     100.0%    0.06  (plan's choice)        -
+    Bubble                          256  100.0%     100.0%    0.10  -0.008 +/- 0.005       Seadra 1%
+    Hidden Power                     32  100.0%      96.9%    0.28  -0.049 +/- 0.023 x     Seadra 3%
+    Secret Power                    256  100.0%     100.0%    0.10  -0.009 +/- 0.005       -
+    switch to Corvisquire           256  100.0%     100.0%    0.09  -0.006 +/- 0.006       -
+    switch to Togedemaru            128  100.0%      99.2%    0.21  -0.034 +/- 0.011 x     Togedemaru 7%
+    switch to Lumineon               16  100.0%     100.0%    0.50  -0.109 +/- 0.032 x     -
+    switch to Pancham                32  100.0%      96.9%    0.31  -0.055 +/- 0.027 x     -
+    switch to Diggersby              32  100.0%     100.0%    0.25  -0.047 +/- 0.018 x     Diggersby 3%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bubble Beam   2) Bubble   3) Hidden Power   4) Secret Power   5) switch to Corvisquire   6) switch to Togedemaru   7) switch to Lumineon   8) switch to Pancham   9) switch to Diggersby
+  You played [Enter = Bubble Beam]: 1
+    options: 1) Brick Break   2) Rock Throw   3) Fake Out   4) Detect   5) switch to Machoke   6) switch to Gurdurr   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Brick Break)
+    Critical hit (Seadra's Bubble Beam on Meditite)? [y/N]: n
+      Seadra used Bubble Beam
+      the foe's Meditite: fainted
+      the foe's Meditite fainted
+  -> Seadra 34/56  vs  Meditite fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Seadra 34/56  vs  Meditite fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Machoke 100%
+    options: 1) switch to Machoke   2) switch to Gurdurr   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Machoke came in (62/62 HP)
+  -> Seadra 34/56  vs  Machoke 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Seadra 34/56  vs  Machoke 100%
+  Trainer AI predicted (200 draws): Vital Throw 60%, Bulk Up 40%
+  (online engine searching, up to about a minute ...)
+  Plan: Bubble Beam (plan rule: fallback-damage). Engine: keep the plan. [880 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bubble Beam                     256  100.0%     100.0%    0.06  (plan's choice)        -
+    Bubble                          128  100.0%     100.0%    0.09  -0.014 +/- 0.006 x     -
+    Hidden Power                    256  100.0%     100.0%    0.07  -0.002 +/- 0.006       -
+    Secret Power                     32  100.0%     100.0%    0.41  -0.074 +/- 0.029 x     Seadra 3%
+    switch to Corvisquire            32  100.0%     100.0%    0.41  -0.078 +/- 0.026 x     -
+    switch to Togedemaru             16  100.0%     100.0%    1.06  -0.246 +/- 0.020 x     -
+    switch to Lumineon               64  100.0%      98.4%    0.27  -0.045 +/- 0.019 x     -
+    switch to Pancham                64  100.0%     100.0%    0.20  -0.034 +/- 0.016 x     -
+    switch to Diggersby              32  100.0%      96.9%    0.44  -0.079 +/- 0.033 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bubble Beam   2) Bubble   3) Hidden Power   4) Secret Power   5) switch to Corvisquire   6) switch to Togedemaru   7) switch to Lumineon   8) switch to Pancham   9) switch to Diggersby
+  You played [Enter = Bubble Beam]: 1
+    options: 1) Vital Throw   2) Facade   3) Bulk Up   4) Protect   5) switch to Gurdurr   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Seadra's Bubble Beam: no critical hit (from its HP bar, read by the script)
+    Machoke's HP bar after Bubble Beam: 28/48 px (read by the script)
+    Did this happen (secondary effect, Bubble Beam, 10%): the foe's Machoke: spe -1? [y/N]: n
+      Seadra used Bubble Beam
+      the foe's Machoke: 37/62 HP
+      the foe's Machoke used Bulk Up
+      the foe's Machoke: atk +1
+      the foe's Machoke: def +1
+      the foe's Machoke: 40/62 HP (Leftovers)
+    the bar shows 28/48 px, the mirror has 30 px: correct it with 'foe hp 28px' if the game agrees
+  -> Seadra 34/56  vs  Machoke 65% (atk +1, def +1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Seadra 34/56  vs  Machoke 65% (atk +1, def +1)
+  Trainer AI predicted (200 draws): Vital Throw 60%, Protect 40%
+  (online engine searching, up to about a minute ...)
+  Plan: Bubble Beam (plan rule: fallback-damage). Engine: keep the plan. [1152 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bubble Beam                     256  100.0%     100.0%    0.11  (plan's choice)        Seadra 6%
+    Bubble                           16  100.0%     100.0%    0.19  +0.000 +/- 0.000 x     Seadra 6%
+    Hidden Power                    256  100.0%      99.6%    0.19  -0.020 +/- 0.007 x     Seadra 7%
+    Secret Power                     16  100.0%     100.0%    0.56  -0.082 +/- 0.039 x     Seadra 19%
+    switch to Corvisquire           256  100.0%     100.0%    0.16  -0.014 +/- 0.008       -
+    switch to Togedemaru             16  100.0%     100.0%    1.00  -0.203 +/- 0.025 x     Togedemaru 56%
+    switch to Lumineon              256  100.0%     100.0%    0.13  -0.005 +/- 0.008       -
+    switch to Pancham                64  100.0%      98.4%    0.56  -0.116 +/- 0.022 x     -
+    switch to Diggersby              16  100.0%     100.0%    0.62  -0.109 +/- 0.045 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bubble Beam   2) Bubble   3) Hidden Power   4) Secret Power   5) switch to Corvisquire   6) switch to Togedemaru   7) switch to Lumineon   8) switch to Pancham   9) switch to Diggersby
+  You played [Enter = Bubble Beam]: 1
+    options: 1) Vital Throw   2) Facade   3) Bulk Up   4) Protect   5) switch to Gurdurr   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Critical hit (Seadra's Bubble Beam on Machoke)? [y/N]: n
+    Machoke's HP bar after Bubble Beam: 30/48 px (read by the script)
+    the simulator cannot leave 30 px here; it takes 13 px (logged)
+    Did this happen (secondary effect, Bubble Beam, 10%): the foe's Machoke: spe -1? [y/N]: n
+    Machoke's Vital Throw: a critical hit (from your HP, read by the script)
+      Seadra used Bubble Beam
+      the foe's Machoke: 18/62 HP
+      the foe's Machoke used Vital Throw
+      a critical hit
+      Seadra: fainted
+      Seadra fainted
+      the foe's Machoke: 21/62 HP (Leftovers)
+    the bar shows 12/48 px, the mirror has 16 px: correct it with 'foe hp 12px' if the game agrees
+  -> Seadra fainted  vs  Machoke 34% (atk +1, def +1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Seadra fainted  vs  Machoke 34% (atk +1, def +1)   (your Pokemon is down: who comes in?)
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Corvisquire (plan rule: replace-ai). Engine: keep the plan. [688 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    switch to Corvisquire           256  100.0%     100.0%    1.02  (plan's choice)        -
+    switch to Togedemaru             16  100.0%     100.0%    1.69  -0.129 +/- 0.022 x     -
+    switch to Lumineon              256  100.0%     100.0%    1.04  -0.004 +/- 0.003       -
+    switch to Pancham               128  100.0%     100.0%    1.06  -0.010 +/- 0.004 x     -
+    switch to Diggersby              32  100.0%     100.0%    1.12  -0.023 +/- 0.011 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) switch to Corvisquire   2) switch to Togedemaru   3) switch to Lumineon   4) switch to Pancham   5) switch to Diggersby
+  You played [Enter = switch to Corvisquire]: 1
+      Corvisquire came in (65/65 HP)
+      Corvisquire's Unnerve
+    the bar shows 14/48 px, the mirror has 16 px: correct it with 'foe hp 14px' if the game agrees
+  -> Corvisquire 65/65  vs  Machoke 34% (atk +1, def +1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Corvisquire 65/65  vs  Machoke 34% (atk +1, def +1)
+  Trainer AI predicted (200 draws): Facade 64%, Protect 36%
+  (online engine searching, up to about a minute ...)
+  Plan: Pluck (plan rule: ko-first). Engine: keep the plan. [256 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Pluck                            64  100.0%     100.0%    1.00  (plan's choice)        -
+    Peck                             32  100.0%     100.0%    1.16  -0.029 +/- 0.012 x     -
+    Secret Power                     16  100.0%     100.0%    1.31  -0.059 +/- 0.022 x     Corvisquire 12%
+    Steel Wing                       32  100.0%     100.0%    1.16  -0.029 +/- 0.012 x     -
+    switch to Togedemaru             16  100.0%     100.0%    1.50  -0.094 +/- 0.024 x     -
+    switch to Lumineon               64  100.0%     100.0%    1.08  -0.015 +/- 0.006 x     -
+    switch to Pancham                16  100.0%     100.0%    1.25  -0.047 +/- 0.021 x     -
+    switch to Diggersby              16  100.0%     100.0%    1.75  -0.141 +/- 0.021 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Pluck   2) Peck   3) Secret Power   4) Steel Wing   5) switch to Togedemaru   6) switch to Lumineon   7) switch to Pancham   8) switch to Diggersby
+  You played [Enter = Pluck]: 1
+    options: 1) Vital Throw   2) Facade   3) Bulk Up   4) Protect   5) switch to Gurdurr   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+      the foe's Machoke used Protect
+      the foe's Machoke protected itself
+      Corvisquire used Pluck
+      the foe's Machoke protected itself
+      the foe's Machoke: 24/62 HP (Leftovers)
+    the bar shows 14/48 px, the mirror has 18 px: correct it with 'foe hp 14px' if the game agrees
+  -> Corvisquire 65/65  vs  Machoke 39% (atk +1, def +1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 8: Corvisquire 65/65  vs  Machoke 39% (atk +1, def +1)
+  Trainer AI predicted (200 draws): Facade 74%, Protect 26%
+  (online engine searching, up to about a minute ...)
+  Plan: Pluck (plan rule: ko-first). Engine: keep the plan. [128 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Pluck                            16  100.0%     100.0%    1.00  (plan's choice)        -
+    Peck                             16  100.0%     100.0%    1.25  -0.047 +/- 0.021 x     -
+    Secret Power                     16  100.0%     100.0%    1.25  -0.047 +/- 0.021 x     Corvisquire 25%
+    Steel Wing                       16  100.0%     100.0%    1.00  +0.000 +/- 0.000 x     -
+    switch to Togedemaru             16  100.0%     100.0%    1.88  -0.164 +/- 0.016 x     -
+    switch to Lumineon               16  100.0%     100.0%    1.00  +0.000 +/- 0.000 x     -
+    switch to Pancham                16  100.0%     100.0%    1.38  -0.070 +/- 0.023 x     -
+    switch to Diggersby              16  100.0%     100.0%    1.81  -0.152 +/- 0.019 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Pluck   2) Peck   3) Secret Power   4) Steel Wing   5) switch to Togedemaru   6) switch to Lumineon   7) switch to Pancham   8) switch to Diggersby
+  You played [Enter = Pluck]: 1
+    options: 1) Vital Throw   2) Facade   3) Bulk Up   4) Protect   5) switch to Gurdurr   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Facade)
+    Critical hit (Corvisquire's Pluck on Machoke)? [y/N]: n
+      Corvisquire used Pluck
+      super effective
+      the foe's Machoke: fainted
+      the foe's Machoke fainted
+  -> Corvisquire 65/65  vs  Machoke fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 8: Corvisquire 65/65  vs  Machoke fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Gurdurr 100%
+    options: 1) switch to Gurdurr   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Gurdurr came in (64/64 HP)
+  -> Corvisquire 65/65  vs  Gurdurr 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 9: Corvisquire 65/65  vs  Gurdurr 100%
+  Trainer AI predicted (200 draws): Rock Throw 78%, Low Sweep 22%
+  (online engine searching, up to about a minute ...)
+  Plan: Pluck (plan rule: fallback-damage). Engine: keep the plan. [480 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Pluck                           128  100.0%     100.0%    1.00  (plan's choice)        -
+    Peck                            128  100.0%     100.0%    1.06  -0.012 +/- 0.004 x     -
+    Secret Power                     64  100.0%     100.0%    1.11  -0.021 +/- 0.007 x     Corvisquire 2%
+    Steel Wing                       32  100.0%     100.0%    1.12  -0.023 +/- 0.011 x     -
+    switch to Togedemaru             16  100.0%     100.0%    1.75  -0.141 +/- 0.021 x     -
+    switch to Lumineon               16  100.0%     100.0%    1.00  +0.000 +/- 0.000 x     -
+    switch to Pancham                32  100.0%     100.0%    1.19  -0.035 +/- 0.013 x     -
+    switch to Diggersby              64  100.0%     100.0%    1.14  -0.026 +/- 0.008 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Pluck   2) Peck   3) Secret Power   4) Steel Wing   5) switch to Togedemaru   6) switch to Lumineon   7) switch to Pancham   8) switch to Diggersby
+  You played [Enter = Pluck]: 1
+    options: 1) Low Sweep   2) Mach Punch   3) Bulldoze   4) Rock Throw   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Corvisquire's Pluck: no critical hit (from its HP bar, read by the script)
+    Gurdurr's HP bar after Pluck: 21/48 px (read by the script)
+    Gurdurr's Low Sweep: no critical hit (from your HP, read by the script)
+    Corvisquire's HP after Low Sweep: 45/65 (read by the script)
+      Corvisquire used Pluck
+      super effective
+      the foe's Gurdurr: 28/64 HP
+      the foe's Gurdurr used Low Sweep
+      not very effective
+      Corvisquire: 45/65 HP
+      Corvisquire: spe -1
+  -> Corvisquire 45/65 (spe -1)  vs  Gurdurr 44%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 10: Corvisquire 45/65 (spe -1)  vs  Gurdurr 44%
+  Trainer AI predicted (200 draws): Rock Throw 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Pluck (plan rule: fallback-damage). Engine: override: switch to Lumineon, gain +0.003 (confirmed +0.006 +/- 0.003 on 128 fresh rollouts). [1408 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Pluck                           256  100.0%     100.0%    1.02  (plan's choice)        Corvisquire 2%
+    Peck                             16  100.0%     100.0%    1.06  +0.000 +/- 0.000 x     Corvisquire 6%
+    Secret Power                     64  100.0%     100.0%    1.08  -0.012 +/- 0.006 x     Corvisquire 8%
+    Steel Wing                       16  100.0%     100.0%    1.06  +0.000 +/- 0.000 x     Corvisquire 6%
+    switch to Togedemaru             32  100.0%     100.0%    1.22  -0.035 +/- 0.016 x     -
+    switch to Lumineon              256  100.0%     100.0%    1.00  +0.003 +/- 0.001       -
+    switch to Pancham               256  100.0%     100.0%    1.00  +0.003 +/- 0.001       -
+    switch to Diggersby             256  100.0%     100.0%    1.00  +0.003 +/- 0.001       -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Pluck   2) Peck   3) Secret Power   4) Steel Wing   5) switch to Togedemaru   6) switch to Lumineon   7) switch to Pancham   8) switch to Diggersby
+  You played [Enter = switch to Lumineon]: 6
+    options: 1) Low Sweep   2) Mach Punch   3) Bulldoze   4) Rock Throw   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Gurdurr's Rock Throw: no critical hit (from your HP, read by the script)
+    Lumineon's HP after Rock Throw: 57/68 (read by the script)
+      Lumineon came in (68/68 HP)
+      the foe's Gurdurr used Rock Throw
+      Lumineon: 57/68 HP
+  -> Lumineon 57/68  vs  Gurdurr 44%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 11: Lumineon 57/68  vs  Gurdurr 44%
+  Trainer AI predicted (200 draws): Mach Punch 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Air Cutter (plan rule: ko-first). Engine: keep the plan. [128 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                           16  100.0%     100.0%    1.00  +0.000 +/- 0.000 x     -
+    Air Cutter                       16  100.0%     100.0%    1.00  (plan's choice)        -
+    Water Pulse                      16  100.0%     100.0%    1.00  +0.000 +/- 0.000 x     -
+    Gust                             16  100.0%     100.0%    1.00  +0.000 +/- 0.000 x     -
+    switch to Togedemaru             16  100.0%     100.0%    1.69  -0.129 +/- 0.022 x     -
+    switch to Corvisquire            16  100.0%     100.0%    1.00  +0.000 +/- 0.000 x     -
+    switch to Pancham                16  100.0%     100.0%    1.00  +0.000 +/- 0.000 x     -
+    switch to Diggersby              16  100.0%     100.0%    1.00  +0.000 +/- 0.000 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Air Cutter   3) Water Pulse   4) Gust   5) switch to Togedemaru   6) switch to Corvisquire   7) switch to Pancham   8) switch to Diggersby
+  You played [Enter = Air Cutter]: 2
+    options: 1) Low Sweep   2) Mach Punch   3) Bulldoze   4) Rock Throw   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Gurdurr's Mach Punch: no critical hit (from your HP, read by the script)
+    Lumineon's HP after Mach Punch: 42/68 (read by the script)
+    Critical hit (Lumineon's Air Cutter on Gurdurr)? [y/N]: n
+      the foe's Gurdurr used Mach Punch
+      Lumineon: 42/68 HP
+      Lumineon used Air Cutter
+      super effective
+      the foe's Gurdurr: fainted
+      the foe's Gurdurr fainted
+      the battle is won
+  -> Lumineon 42/68  vs  Gurdurr fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: Seadra.
+Predicted by the plan alone: win 100.0%, no death 92.0%, deaths per battle 0.08.

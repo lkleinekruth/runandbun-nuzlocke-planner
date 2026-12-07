@@ -1,0 +1,7 @@
+Corvisquire: hold Cheri Berry.  [Pluck / Peck / Secret Power / Steel Wing]
+Bunnelby: level 12 -> 21; evolve into Diggersby; learn Take Down (level-up); teach Secret Power (tutor); learn Dig (level-up); forget Tackle, Leer, Double Slap.  [Take Down / Secret Power / Quick Attack / Dig]
+Lumineon: teach Hidden Power (tutor); forget Water Gun.  [Air Cutter / Water Pulse / Secret Power / Hidden Power]
+Horsea: level 17 -> 21; evolve into Seadra; teach Hidden Power (tutor); teach Secret Power (tutor); forget Leer, Twister; hold Oran Berry.  [Bubble Beam / Bubble / Hidden Power / Secret Power]
+Monferno: nothing to change.  [Low Sweep / Ember / Mach Punch / Flame Wheel]
+Pancham: level 17 -> 21; learn Circle Throw (level-up); forget Feint Attack; hold Oran Berry.  [Covet / Circle Throw / Karate Chop / Secret Power]
+Uses up: nothing.

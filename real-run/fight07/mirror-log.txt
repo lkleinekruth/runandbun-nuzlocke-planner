@@ -1,0 +1,126 @@
+Fisherman Darian (Route 104 (South)): lead Finneon; online engine off
+
+=== Turn 1: Finneon 37/37  vs  Magikarp 100%
+  Trainer AI predicted (200 draws): Bounce 100%
+  Plan: Gust (plan rule: fallback-ai).
+    options: 1) Gust   2) Water Gun   3) Pound   4) switch to Croagunk   5) switch to Houndour   6) switch to Bunnelby   7) switch to Rookidee   8) switch to Chimchar
+  You played [Enter = Gust]: 1
+    options: 1) Bounce   2) switch to Magikarp   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    (no reading from the script: answer from the bar yourself)
+    Critical hit (Finneon's Gust on Magikarp)? [y/N]: n
+    Magikarp's HP bar after Gust: 25/48 px (read by the script)
+      the foe's Magikarp used Bounce
+      the foe's Magikarp is preparing Bounce
+      Finneon used Gust
+      the foe's Magikarp: 16/30 HP
+  -> Finneon 37/37  vs  Magikarp 53%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Finneon 37/37  vs  Magikarp 53%
+  Trainer AI predicted (200 draws): Bounce 100%
+  Plan: Gust (plan rule: fallback-ai).
+    options: 1) Gust   2) Water Gun   3) Pound   4) switch to Croagunk   5) switch to Houndour   6) switch to Bunnelby   7) switch to Rookidee   8) switch to Chimchar
+  You played [Enter = Gust]: 1
+    options: 1) Bounce   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Magikarp's Bounce: hit (from your HP, read by the script)
+    Magikarp's Bounce: no critical hit (from your HP, read by the script)
+    Finneon's HP after Bounce: 28/37 (read by the script)
+    Did this happen (secondary effect, Bounce, 30%): Finneon was paralysed? [y/N]: n
+    Finneon's Gust: no critical hit (from its HP bar, read by the script)
+    Magikarp's HP bar after Gust: 14/48 px (read by the script)
+      the foe's Magikarp used Bounce
+      Finneon: 28/37 HP
+      Finneon used Gust
+      the foe's Magikarp: 9/30 HP
+  -> Finneon 28/37  vs  Magikarp 30%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Finneon 28/37  vs  Magikarp 30%
+  Trainer AI predicted (200 draws): Bounce 100%
+  Plan: Gust (plan rule: fallback-ai).
+    options: 1) Gust   2) Water Gun   3) Pound   4) switch to Croagunk   5) switch to Houndour   6) switch to Bunnelby   7) switch to Rookidee   8) switch to Chimchar
+  You played [Enter = Gust]: 1
+    options: 1) Bounce   2) switch to Magikarp   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Critical hit (Finneon's Gust on Magikarp)? [y/N]: n
+      the foe's Magikarp used Bounce
+      the foe's Magikarp is preparing Bounce
+      Finneon used Gust
+      the foe's Magikarp: fainted
+      the foe's Magikarp fainted
+  -> Finneon 28/37  vs  Magikarp fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Finneon 28/37  vs  Magikarp fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Magikarp 100%
+    options: 1) switch to Magikarp   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Magikarp came in (26/26 HP)
+  -> Finneon 28/37  vs  Magikarp 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Finneon 28/37  vs  Magikarp 100%
+  Trainer AI predicted (200 draws): Hydro Pump 100%
+  Plan: Gust (plan rule: fallback-ai).
+    options: 1) Gust   2) Water Gun   3) Pound   4) switch to Croagunk   5) switch to Houndour   6) switch to Bunnelby   7) switch to Rookidee   8) switch to Chimchar
+  You played [Enter = Gust]: 1
+    options: 1) Hydro Pump   2) Tackle   3) Flail   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Magikarp's Hydro Pump: hit (from your HP, read by the script)
+    Magikarp's Hydro Pump: no critical hit (from your HP, read by the script)
+    Finneon's HP after Hydro Pump: 22/37 (read by the script)
+    Critical hit (Finneon's Gust on Magikarp)? [y/N]: n
+    Magikarp's HP bar after Gust: 31/48 px (read by the script)
+      the foe's Magikarp used Hydro Pump
+      not very effective
+      Finneon: 22/37 HP
+      Finneon used Gust
+      the foe's Magikarp: 17/26 HP
+  -> Finneon 22/37  vs  Magikarp 65%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Finneon 22/37  vs  Magikarp 65%
+  Trainer AI predicted (200 draws): Hydro Pump 100%
+  Plan: Gust (plan rule: fallback-ai).
+    options: 1) Gust   2) Water Gun   3) Pound   4) switch to Croagunk   5) switch to Houndour   6) switch to Bunnelby   7) switch to Rookidee   8) switch to Chimchar
+  You played [Enter = Gust]: 1
+    options: 1) Hydro Pump   2) Tackle   3) Flail   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Magikarp's Hydro Pump: hit (from your HP, read by the script)
+    Magikarp's Hydro Pump: no critical hit (from your HP, read by the script)
+    Finneon's HP after Hydro Pump: 17/37 (read by the script)
+    Critical hit (Finneon's Gust on Magikarp)? [y/N]: n
+    Magikarp's HP bar after Gust: 14/48 px (read by the script)
+      the foe's Magikarp used Hydro Pump
+      not very effective
+      Finneon: 17/37 HP
+      Finneon used up its Oran Berry
+      Finneon: 27/37 HP (Oran Berry)
+      Finneon used Gust
+      the foe's Magikarp: 8/26 HP
+  -> Finneon 27/37  vs  Magikarp 31%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Finneon 27/37  vs  Magikarp 31%
+  Trainer AI predicted (200 draws): Flail 60%, Hydro Pump 40%
+  Plan: Gust (plan rule: fallback-ai).
+    options: 1) Gust   2) Water Gun   3) Pound   4) switch to Croagunk   5) switch to Houndour   6) switch to Bunnelby   7) switch to Rookidee   8) switch to Chimchar
+  You played [Enter = Gust]: 1
+    options: 1) Hydro Pump   2) Tackle   3) Flail   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Magikarp's Flail: no critical hit (from your HP, read by the script)
+    Finneon's HP after Flail: 21/37 (read by the script)
+    Critical hit (Finneon's Gust on Magikarp)? [y/N]: n
+      the foe's Magikarp used Flail
+      Finneon: 21/37 HP
+      Finneon used Gust
+      the foe's Magikarp: fainted
+      the foe's Magikarp fainted
+      the battle is won
+  -> Finneon 21/37  vs  Magikarp fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 100.0%, no death 99.3%, deaths per battle 0.01.

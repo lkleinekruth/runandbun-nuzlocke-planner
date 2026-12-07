@@ -1,0 +1,84 @@
+[fight02 real box] Youngster Calvin (Route 102); box: Chimchar, Finneon, Bunnelby, Steenee, Houndour, Rookidee
+  note: Bag before this fight: 0 Heart Scales, TMs none, no Rare Candy (the campaign data).
+  party: Houndour, Chimchar, Bunnelby, Rookidee, Finneon, Steenee
+  screened-ai     win 100.0% [99.6%, 100.0%]  wins with deaths <=0:94.0% <=1:99.9% <=2:100.0% <=3:100.0%  removed 100.0%  deaths 0.06  errors 0
+  screened-damage win 100.0% [99.6%, 100.0%]  wins with deaths <=0:96.6% <=1:100.0% <=2:100.0% <=3:100.0%  removed 100.0%  deaths 0.03  errors 0
+round 1: moves
+round 1: plan
+round 1
+  lead: 5 options, current 0.990 -> kept
+  rules: 6 options, current 0.990 -> kept
+  answer[Poochyena]: 6 options, current 0.990 -> accepted answer[Poochyena]=Chimchar (0.994)
+  answer[Lillipup]: 6 options, current 0.993 -> kept
+  answer[Rookidee]: 6 options, current 0.990 -> accepted answer[Rookidee]=Finneon (0.997)
+  pair[finneon|rookidee]: 7 options, current 0.997 -> kept
+  pair[chimchar|lillipup]: 9 options, current 0.994 -> accepted moves[chimchar|lillipup]=ember (0.997)
+  pair[chimchar|poochyena]: 9 options, current 0.993 -> kept
+  pair[houndour|poochyena]: 9 options, current 0.995 -> kept
+  pair[chimchar|rookidee]: 9 options, current 0.993 -> kept
+  pair[houndour|rookidee]: 9 options, current 0.997 -> kept
+  check after round 1: deathless 97.7%
+round 2: moves
+round 2: plan
+round 1
+  lead: 5 options, current 0.995 -> kept
+  rules: 6 options, current 0.997 -> kept
+  answer[Poochyena]: 11 options, current 0.994 -> accepted answer[Poochyena]=Steenee (0.997)
+  answer[Lillipup]: 6 options, current 0.997 -> kept
+  answer[Rookidee]: 11 options, current 0.999 -> kept
+  pair[finneon|rookidee]: 7 options, current 0.995 -> kept
+  pair[steenee|lillipup]: 9 options, current 0.994 -> accepted openings[steenee|lillipup]=playnice (0.997)
+  pair[steenee|poochyena]: 9 options, current 0.995 -> kept
+  pair[houndour|poochyena]: 9 options, current 0.994 -> kept
+  pair[steenee|rookidee]: 9 options, current 0.998 -> kept
+  check after round 2: deathless 98.3%
+round 3: moves
+round 3: plan
+round 1
+  lead: 5 options, current 0.997 -> kept
+  rules: 6 options, current 0.997 -> kept
+  answer[Poochyena]: 11 options, current 0.997 -> kept
+  answer[Lillipup]: 6 options, current 0.998 -> kept
+  answer[Rookidee]: 11 options, current 0.997 -> kept
+  pair[steenee|lillipup]: 9 options, current 0.997 -> kept
+  pair[finneon|rookidee]: 7 options, current 0.996 -> kept
+  pair[steenee|poochyena]: 9 options, current 0.996 -> kept
+  pair[houndour|poochyena]: 9 options, current 0.998 -> kept
+  pair[steenee|rookidee]: 9 options, current 0.999 -> kept
+  check searched: deathless 98.3%
+  final           win 100.0% [99.6%, 100.0%]  wins with deaths <=0:99.1% <=1:100.0% <=2:100.0% <=3:100.0%  removed 100.0%  deaths 0.01  errors 0
+    Houndour (Early Bird): Ember / Bite / Smog / Leer
+    Chimchar (Vital Spirit): Ember / Mach Punch / Scratch / Leer
+    Bunnelby (Cheek Pouch): Double Slap / Quick Attack / Tackle / Leer
+    Rookidee (Unnerve): Fury Attack / Peck / Leer / Sand Attack
+    Finneon (Water Veil): Water Gun / Gust / Pound
+    Steenee (Oblivious): Razor Leaf / Rapid Spin / Play Nice / Splash
+    * = changed by the search
+    Lead: Houndour
+    Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+      Poochyena -> Steenee
+      Rookidee -> Finneon
+    Matchup orders:
+      Chimchar vs Lillipup: use Ember
+      Steenee vs Lillipup: open with Play Nice
+    Everything else: take a sure KO when moving first; otherwise use the highest expected-damage move.
+  done in 5.8 min: tier searched, final win 100.0%, deathless 99.1%
+Youngster Calvin (Route 102): tier searched, level cap 12
+  plan alone, 1000 battles: win 100.0%, without a death 99.1%, deaths per battle 0.01
+
+Before the fight:
+  Houndour: level 2 -> 12; learn Bite (level-up); learn Smog (level-up).  [Ember / Bite / Smog / Leer]
+  Chimchar: nothing to change.  [Ember / Mach Punch / Scratch / Leer]
+  Bunnelby: level 2 -> 12; learn Double Slap (level-up); learn Quick Attack (level-up).  [Double Slap / Quick Attack / Tackle / Leer]
+  Rookidee: level 5 -> 12; learn Sand Attack (level-up).  [Fury Attack / Peck / Leer / Sand Attack]
+  Finneon: level 3 -> 12; learn Water Gun (level-up); learn Gust (level-up).  [Water Gun / Gust / Pound]
+  Bounsweet: level 3 -> 12; evolve into Steenee; learn Razor Leaf (level-up); learn Rapid Spin (level-up); learn Play Nice (level-up).  [Razor Leaf / Rapid Spin / Play Nice / Splash]
+  Uses up: nothing.
+  Lead: Houndour.
+  Then export the box again into the run's box.txt: the fight app checks the team against it.
+
+Notes:
+  Bag before this fight: 0 Heart Scales, TMs none, no Rare Candy (the campaign data).
+
+Play it with:  python -m team_composition.real_run_app --fight-folder "real-run/fight02"
+(in the terminal: python -m battle_solver.run_battle_mirror --fight-folder "real-run/fight02")

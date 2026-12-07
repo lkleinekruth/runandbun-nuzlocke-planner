@@ -1,0 +1,1162 @@
+[
+ {
+  "key": "real-4:candy:lumineon",
+  "species": "Lumineon",
+  "caught": "Lumineon",
+  "catch_level": 21,
+  "level": 22,
+  "candy": true,
+  "scales": 0,
+  "gender": "F",
+  "solo_score": 4.243,
+  "starting_moves": [
+   "Bounce",
+   "Air Cutter",
+   "Water Pulse",
+   "Gust"
+  ],
+  "legal": [
+   "Air Cutter",
+   "Bounce",
+   "Defog",
+   "Flash",
+   "Hidden Power",
+   "Secret Power",
+   "Swagger",
+   "Water Gun",
+   "Water Pulse"
+  ],
+  "relearn": [
+   "Gust",
+   "Pound"
+  ],
+  "set": {
+   "name": "Lumineon (real-4)",
+   "species": "Lumineon",
+   "ability": "Water Veil",
+   "nature": "Docile",
+   "level": 22,
+   "ivs": {
+    "hp": 29,
+    "atk": 12,
+    "def": 25,
+    "spa": 14,
+    "spd": 17,
+    "spe": 20
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "F"
+  }
+ },
+ {
+  "key": "real-5",
+  "species": "Corvisquire",
+  "caught": "Corvisquire",
+  "catch_level": 21,
+  "level": 21,
+  "candy": false,
+  "scales": 0,
+  "gender": "M",
+  "solo_score": 4.099,
+  "starting_moves": [
+   "Pluck",
+   "Peck",
+   "Secret Power",
+   "Steel Wing"
+  ],
+  "legal": [
+   "Defog",
+   "Hidden Power",
+   "Peck",
+   "Pluck",
+   "Secret Power",
+   "Steel Wing",
+   "Swagger"
+  ],
+  "relearn": [
+   "Fury Attack",
+   "Leer",
+   "Sand Attack"
+  ],
+  "set": {
+   "name": "Corvisquire (real-5)",
+   "species": "Corvisquire",
+   "ability": "Unnerve",
+   "nature": "Lonely",
+   "level": 21,
+   "ivs": {
+    "hp": 26,
+    "atk": 24,
+    "def": 6,
+    "spa": 18,
+    "spd": 1,
+    "spe": 12
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "M"
+  }
+ },
+ {
+  "key": "real-7:candy:diggersby",
+  "species": "Diggersby",
+  "caught": "Bunnelby",
+  "catch_level": 12,
+  "level": 22,
+  "candy": true,
+  "scales": 0,
+  "gender": "M",
+  "solo_score": 4.085,
+  "starting_moves": [
+   "Bounce",
+   "Secret Power",
+   "Quick Attack",
+   "Take Down"
+  ],
+  "legal": [
+   "Bounce",
+   "Dig",
+   "Double Kick",
+   "Double Slap",
+   "Hidden Power",
+   "Leer",
+   "Mud Shot",
+   "Mud-Slap",
+   "Quick Attack",
+   "Secret Power",
+   "Swagger",
+   "Tackle",
+   "Take Down"
+  ],
+  "relearn": [
+   "Flail",
+   "Hammer Arm"
+  ],
+  "set": {
+   "name": "Diggersby (real-7)",
+   "species": "Diggersby",
+   "ability": "Cheek Pouch",
+   "nature": "Quirky",
+   "level": 22,
+   "ivs": {
+    "hp": 15,
+    "atk": 20,
+    "def": 13,
+    "spa": 14,
+    "spd": 1,
+    "spe": 26
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "M"
+  }
+ },
+ {
+  "key": "real-10:candy:drednaw",
+  "species": "Drednaw",
+  "caught": "Chewtle",
+  "catch_level": 17,
+  "level": 22,
+  "candy": true,
+  "scales": 0,
+  "gender": "M",
+  "solo_score": 3.951,
+  "starting_moves": [
+   "Ice Fang",
+   "Secret Power",
+   "Head Smash",
+   "Headbutt"
+  ],
+  "legal": [
+   "Bite",
+   "Headbutt",
+   "Hidden Power",
+   "Ice Fang",
+   "Rock Blast",
+   "Rock Tomb",
+   "Secret Power",
+   "Tackle",
+   "Water Pulse"
+  ],
+  "relearn": [
+   "Head Smash"
+  ],
+  "set": {
+   "name": "Drednaw (real-10)",
+   "species": "Drednaw",
+   "ability": "Strong Jaw",
+   "nature": "Bashful",
+   "level": 22,
+   "ivs": {
+    "hp": 16,
+    "atk": 8,
+    "def": 1,
+    "spa": 3,
+    "spd": 31,
+    "spe": 3
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "M"
+  }
+ },
+ {
+  "key": "real-7",
+  "species": "Diggersby",
+  "caught": "Bunnelby",
+  "catch_level": 12,
+  "level": 21,
+  "candy": false,
+  "scales": 0,
+  "gender": "M",
+  "solo_score": 3.912,
+  "starting_moves": [
+   "Take Down",
+   "Secret Power",
+   "Quick Attack",
+   "Dig"
+  ],
+  "legal": [
+   "Dig",
+   "Double Kick",
+   "Double Slap",
+   "Hidden Power",
+   "Leer",
+   "Mud Shot",
+   "Mud-Slap",
+   "Quick Attack",
+   "Secret Power",
+   "Swagger",
+   "Tackle",
+   "Take Down"
+  ],
+  "relearn": [
+   "Flail",
+   "Hammer Arm"
+  ],
+  "set": {
+   "name": "Diggersby (real-7)",
+   "species": "Diggersby",
+   "ability": "Cheek Pouch",
+   "nature": "Quirky",
+   "level": 21,
+   "ivs": {
+    "hp": 15,
+    "atk": 20,
+    "def": 13,
+    "spa": 14,
+    "spd": 1,
+    "spe": 26
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "M"
+  }
+ },
+ {
+  "key": "real-4",
+  "species": "Lumineon",
+  "caught": "Lumineon",
+  "catch_level": 21,
+  "level": 21,
+  "candy": false,
+  "scales": 0,
+  "gender": "F",
+  "solo_score": 3.86,
+  "starting_moves": [
+   "Air Cutter",
+   "Water Pulse",
+   "Gust",
+   "Secret Power"
+  ],
+  "legal": [
+   "Air Cutter",
+   "Defog",
+   "Flash",
+   "Hidden Power",
+   "Secret Power",
+   "Swagger",
+   "Water Gun",
+   "Water Pulse"
+  ],
+  "relearn": [
+   "Gust",
+   "Pound"
+  ],
+  "set": {
+   "name": "Lumineon (real-4)",
+   "species": "Lumineon",
+   "ability": "Water Veil",
+   "nature": "Docile",
+   "level": 21,
+   "ivs": {
+    "hp": 29,
+    "atk": 12,
+    "def": 25,
+    "spa": 14,
+    "spd": 17,
+    "spe": 20
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "F"
+  }
+ },
+ {
+  "key": "real-1",
+  "species": "Togedemaru",
+  "caught": "Togedemaru",
+  "catch_level": 21,
+  "level": 21,
+  "candy": false,
+  "scales": 0,
+  "gender": "F",
+  "solo_score": 3.843,
+  "starting_moves": [
+   "Steel Roller",
+   "Fake Out",
+   "Spark",
+   "Metal Claw"
+  ],
+  "legal": [
+   "Fake Out",
+   "Hidden Power",
+   "Pin Missile",
+   "Secret Power",
+   "Spark",
+   "Swagger"
+  ],
+  "relearn": [
+   "Metal Claw",
+   "Nuzzle",
+   "Steel Roller",
+   "Tickle",
+   "Twineedle",
+   "U-turn"
+  ],
+  "set": {
+   "name": "Togedemaru (real-1)",
+   "species": "Togedemaru",
+   "ability": "Iron Barbs",
+   "nature": "Careful",
+   "level": 21,
+   "ivs": {
+    "hp": 27,
+    "atk": 7,
+    "def": 16,
+    "spa": 20,
+    "spd": 13,
+    "spe": 16
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "F"
+  }
+ },
+ {
+  "key": "real-11",
+  "species": "Seadra",
+  "caught": "Horsea",
+  "catch_level": 17,
+  "level": 21,
+  "candy": false,
+  "scales": 0,
+  "gender": "M",
+  "solo_score": 3.834,
+  "starting_moves": [
+   "Bubble Beam",
+   "Bubble",
+   "Hidden Power",
+   "Secret Power"
+  ],
+  "legal": [
+   "Bubble",
+   "Bubble Beam",
+   "Clear Smog",
+   "Hidden Power",
+   "Leer",
+   "Secret Power",
+   "Swagger",
+   "Twister"
+  ],
+  "relearn": [
+   "Smokescreen"
+  ],
+  "set": {
+   "name": "Seadra (real-11)",
+   "species": "Seadra",
+   "ability": "Sniper",
+   "nature": "Impish",
+   "level": 21,
+   "ivs": {
+    "hp": 10,
+    "atk": 9,
+    "def": 7,
+    "spa": 29,
+    "spd": 20,
+    "spe": 19
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "M"
+  }
+ },
+ {
+  "key": "real-2",
+  "species": "Monferno",
+  "caught": "Monferno",
+  "catch_level": 21,
+  "level": 21,
+  "candy": false,
+  "scales": 0,
+  "gender": "M",
+  "solo_score": 3.753,
+  "starting_moves": [
+   "Low Sweep",
+   "Ember",
+   "Mach Punch",
+   "Flame Wheel"
+  ],
+  "legal": [
+   "Ember",
+   "Flame Wheel",
+   "Hidden Power",
+   "Low Sweep",
+   "Mach Punch",
+   "Secret Power",
+   "Swagger"
+  ],
+  "relearn": [
+   "Fire Spin",
+   "Leer",
+   "Scratch"
+  ],
+  "set": {
+   "name": "Monferno (real-2)",
+   "species": "Monferno",
+   "ability": "Vital Spirit",
+   "nature": "Calm",
+   "level": 21,
+   "ivs": {
+    "hp": 25,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 21,
+    "spe": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "M"
+  }
+ },
+ {
+  "key": "real-9",
+  "species": "Pancham",
+  "caught": "Pancham",
+  "catch_level": 17,
+  "level": 21,
+  "candy": false,
+  "scales": 0,
+  "gender": "F",
+  "solo_score": 3.508,
+  "starting_moves": [
+   "Covet",
+   "Circle Throw",
+   "Arm Thrust",
+   "Karate Chop"
+  ],
+  "legal": [
+   "Circle Throw",
+   "Covet",
+   "Feint Attack",
+   "Hidden Power",
+   "Karate Chop",
+   "Secret Power",
+   "Swagger"
+  ],
+  "relearn": [
+   "Arm Thrust",
+   "Leer",
+   "Tackle"
+  ],
+  "set": {
+   "name": "Pancham (real-9)",
+   "species": "Pancham",
+   "ability": "Iron Fist",
+   "nature": "Quirky",
+   "level": 21,
+   "ivs": {
+    "hp": 0,
+    "atk": 31,
+    "def": 23,
+    "spa": 1,
+    "spd": 2,
+    "spe": 30
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "F"
+  }
+ },
+ {
+  "key": "real-14:candy:remoraid",
+  "species": "Remoraid",
+  "caught": "Remoraid",
+  "catch_level": 10,
+  "level": 22,
+  "candy": true,
+  "scales": 0,
+  "gender": "M",
+  "solo_score": 3.395,
+  "starting_moves": [
+   "Psybeam",
+   "Secret Power",
+   "Bubble Beam",
+   "Aurora Beam"
+  ],
+  "legal": [
+   "Aurora Beam",
+   "Bubble Beam",
+   "Focus Energy",
+   "Hidden Power",
+   "Lock-On",
+   "Psybeam",
+   "Rock Blast",
+   "Secret Power",
+   "Swagger",
+   "Water Gun"
+  ],
+  "relearn": [],
+  "set": {
+   "name": "Remoraid (real-14)",
+   "species": "Remoraid",
+   "ability": "Hustle",
+   "nature": "Hasty",
+   "level": 22,
+   "ivs": {
+    "hp": 20,
+    "atk": 1,
+    "def": 27,
+    "spa": 2,
+    "spd": 3,
+    "spe": 11
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "M"
+  }
+ },
+ {
+  "key": "real-15",
+  "species": "Eelektrik",
+  "caught": "Tynamo",
+  "catch_level": 12,
+  "level": 21,
+  "candy": false,
+  "scales": 0,
+  "gender": "M",
+  "solo_score": 3.038,
+  "starting_moves": [
+   "Spark",
+   "Shock Wave",
+   "Thunder Wave",
+   "Headbutt"
+  ],
+  "legal": [
+   "Crunch",
+   "Flash",
+   "Hidden Power",
+   "Secret Power",
+   "Shock Wave",
+   "Spark",
+   "Swagger",
+   "Thunder Wave"
+  ],
+  "relearn": [
+   "Bind",
+   "Headbutt",
+   "Sludge"
+  ],
+  "set": {
+   "name": "Eelektrik (real-15)",
+   "species": "Eelektrik",
+   "ability": "Levitate",
+   "nature": "Relaxed",
+   "level": 21,
+   "ivs": {
+    "hp": 14,
+    "atk": 29,
+    "def": 1,
+    "spa": 28,
+    "spd": 12,
+    "spe": 5
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "M"
+  }
+ },
+ {
+  "key": "real-14",
+  "species": "Remoraid",
+  "caught": "Remoraid",
+  "catch_level": 10,
+  "level": 21,
+  "candy": false,
+  "scales": 0,
+  "gender": "M",
+  "solo_score": 2.945,
+  "starting_moves": [
+   "Psybeam",
+   "Secret Power",
+   "Bubble Beam",
+   "Aurora Beam"
+  ],
+  "legal": [
+   "Aurora Beam",
+   "Bubble Beam",
+   "Hidden Power",
+   "Lock-On",
+   "Psybeam",
+   "Rock Blast",
+   "Secret Power",
+   "Swagger",
+   "Water Gun"
+  ],
+  "relearn": [],
+  "set": {
+   "name": "Remoraid (real-14)",
+   "species": "Remoraid",
+   "ability": "Hustle",
+   "nature": "Hasty",
+   "level": 21,
+   "ivs": {
+    "hp": 20,
+    "atk": 1,
+    "def": 27,
+    "spa": 2,
+    "spd": 3,
+    "spe": 11
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "M"
+  }
+ },
+ {
+  "key": "real-13:candy:parasect",
+  "species": "Parasect",
+  "caught": "Paras",
+  "catch_level": 17,
+  "level": 22,
+  "candy": true,
+  "scales": 0,
+  "gender": "F",
+  "solo_score": 2.832,
+  "starting_moves": [
+   "Secret Power",
+   "Spore",
+   "Stun Spore",
+   "Cross Poison"
+  ],
+  "legal": [
+   "Bug Bite",
+   "Flash",
+   "Hidden Power",
+   "Mega Drain",
+   "Poison Powder",
+   "Secret Power",
+   "Spore",
+   "Stun Spore",
+   "Swagger"
+  ],
+  "relearn": [
+   "Absorb",
+   "Cross Poison"
+  ],
+  "set": {
+   "name": "Parasect (real-13)",
+   "species": "Parasect",
+   "ability": "Effect Spore",
+   "nature": "Docile",
+   "level": 22,
+   "ivs": {
+    "hp": 1,
+    "atk": 28,
+    "def": 26,
+    "spa": 18,
+    "spd": 1,
+    "spe": 15
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "F"
+  }
+ },
+ {
+  "key": "real-6:candy:tentacool",
+  "species": "Tentacool",
+  "caught": "Tentacool",
+  "catch_level": 21,
+  "level": 22,
+  "candy": true,
+  "scales": 0,
+  "gender": "F",
+  "solo_score": 2.748,
+  "starting_moves": [
+   "Water Pulse",
+   "Confuse Ray",
+   "Acid",
+   "Acid Spray"
+  ],
+  "legal": [
+   "Acid",
+   "Acid Spray",
+   "Confuse Ray",
+   "Hidden Power",
+   "Secret Power",
+   "Swagger",
+   "Water Pulse"
+  ],
+  "relearn": [
+   "Constrict",
+   "Poison Sting",
+   "Supersonic",
+   "Wrap"
+  ],
+  "set": {
+   "name": "Tentacool (real-6)",
+   "species": "Tentacool",
+   "ability": "Liquid Ooze",
+   "nature": "Timid",
+   "level": 22,
+   "ivs": {
+    "hp": 24,
+    "atk": 19,
+    "def": 28,
+    "spa": 23,
+    "spd": 19,
+    "spe": 26
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "F"
+  }
+ },
+ {
+  "key": "real-6",
+  "species": "Tentacool",
+  "caught": "Tentacool",
+  "catch_level": 21,
+  "level": 21,
+  "candy": false,
+  "scales": 0,
+  "gender": "F",
+  "solo_score": 2.657,
+  "starting_moves": [
+   "Water Pulse",
+   "Confuse Ray",
+   "Acid",
+   "Hidden Power"
+  ],
+  "legal": [
+   "Acid",
+   "Confuse Ray",
+   "Hidden Power",
+   "Secret Power",
+   "Swagger",
+   "Water Pulse"
+  ],
+  "relearn": [
+   "Constrict",
+   "Poison Sting",
+   "Supersonic",
+   "Wrap"
+  ],
+  "set": {
+   "name": "Tentacool (real-6)",
+   "species": "Tentacool",
+   "ability": "Liquid Ooze",
+   "nature": "Timid",
+   "level": 21,
+   "ivs": {
+    "hp": 24,
+    "atk": 19,
+    "def": 28,
+    "spa": 23,
+    "spd": 19,
+    "spe": 26
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "F"
+  }
+ },
+ {
+  "key": "real-8",
+  "species": "Houndour",
+  "caught": "Houndour",
+  "catch_level": 17,
+  "level": 21,
+  "candy": false,
+  "scales": 0,
+  "gender": "M",
+  "solo_score": 2.592,
+  "starting_moves": [
+   "Flame Burst",
+   "Fire Fang",
+   "Ember",
+   "Secret Power"
+  ],
+  "legal": [
+   "Bite",
+   "Ember",
+   "Fire Fang",
+   "Flame Burst",
+   "Hidden Power",
+   "Secret Power",
+   "Swagger"
+  ],
+  "relearn": [
+   "Leer",
+   "Smog"
+  ],
+  "set": {
+   "name": "Houndour (real-8)",
+   "species": "Houndour",
+   "ability": "Early Bird",
+   "nature": "Hardy",
+   "level": 21,
+   "ivs": {
+    "hp": 8,
+    "atk": 20,
+    "def": 11,
+    "spa": 8,
+    "spd": 24,
+    "spe": 14
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "M"
+  }
+ },
+ {
+  "key": "real-3",
+  "species": "Croagunk",
+  "caught": "Croagunk",
+  "catch_level": 21,
+  "level": 21,
+  "candy": false,
+  "scales": 0,
+  "gender": "M",
+  "solo_score": 2.455,
+  "starting_moves": [
+   "Sludge",
+   "Vacuum Wave",
+   "Seismic Toss",
+   "Secret Power"
+  ],
+  "legal": [
+   "Hidden Power",
+   "Mud Shot",
+   "Secret Power",
+   "Seismic Toss",
+   "Sludge",
+   "Swagger",
+   "Vacuum Wave"
+  ],
+  "relearn": [
+   "Fake Out",
+   "Mud-Slap",
+   "Poison Sting"
+  ],
+  "set": {
+   "name": "Croagunk (real-3)",
+   "species": "Croagunk",
+   "ability": "Poison Touch",
+   "nature": "Hardy",
+   "level": 21,
+   "ivs": {
+    "hp": 16,
+    "atk": 29,
+    "def": 21,
+    "spa": 0,
+    "spd": 31,
+    "spe": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "M"
+  }
+ },
+ {
+  "key": "real-10",
+  "species": "Chewtle",
+  "caught": "Chewtle",
+  "catch_level": 17,
+  "level": 21,
+  "candy": false,
+  "scales": 0,
+  "gender": "M",
+  "solo_score": 2.178,
+  "starting_moves": [
+   "Ice Fang",
+   "Secret Power",
+   "Headbutt",
+   "Water Pulse"
+  ],
+  "legal": [
+   "Bite",
+   "Headbutt",
+   "Hidden Power",
+   "Ice Fang",
+   "Secret Power",
+   "Tackle",
+   "Water Pulse"
+  ],
+  "relearn": [],
+  "set": {
+   "name": "Chewtle (real-10)",
+   "species": "Chewtle",
+   "ability": "Strong Jaw",
+   "nature": "Bashful",
+   "level": 21,
+   "ivs": {
+    "hp": 16,
+    "atk": 8,
+    "def": 1,
+    "spa": 3,
+    "spd": 31,
+    "spe": 3
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "M"
+  }
+ },
+ {
+  "key": "real-12",
+  "species": "Steenee",
+  "caught": "Steenee",
+  "catch_level": 17,
+  "level": 21,
+  "candy": false,
+  "scales": 0,
+  "gender": "F",
+  "solo_score": 2.176,
+  "starting_moves": [
+   "Razor Leaf",
+   "Magical Leaf",
+   "Secret Power",
+   "Double Slap"
+  ],
+  "legal": [
+   "Hidden Power",
+   "Magical Leaf",
+   "Rapid Spin",
+   "Razor Leaf",
+   "Secret Power",
+   "Swagger"
+  ],
+  "relearn": [
+   "Double Slap",
+   "Play Nice",
+   "Sweet Scent"
+  ],
+  "set": {
+   "name": "Steenee (real-12)",
+   "species": "Steenee",
+   "ability": "Oblivious",
+   "nature": "Quiet",
+   "level": 21,
+   "ivs": {
+    "hp": 12,
+    "atk": 15,
+    "def": 24,
+    "spa": 2,
+    "spd": 18,
+    "spe": 17
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "F"
+  }
+ },
+ {
+  "key": "real-13",
+  "species": "Paras",
+  "caught": "Paras",
+  "catch_level": 17,
+  "level": 21,
+  "candy": false,
+  "scales": 0,
+  "gender": "F",
+  "solo_score": 2.132,
+  "starting_moves": [
+   "Secret Power",
+   "Spore",
+   "Stun Spore",
+   "Mega Drain"
+  ],
+  "legal": [
+   "Bug Bite",
+   "Flash",
+   "Hidden Power",
+   "Mega Drain",
+   "Poison Powder",
+   "Secret Power",
+   "Spore",
+   "Stun Spore",
+   "Swagger"
+  ],
+  "relearn": [
+   "Absorb"
+  ],
+  "set": {
+   "name": "Paras (real-13)",
+   "species": "Paras",
+   "ability": "Effect Spore",
+   "nature": "Docile",
+   "level": 21,
+   "ivs": {
+    "hp": 1,
+    "atk": 28,
+    "def": 26,
+    "spa": 18,
+    "spd": 1,
+    "spe": 15
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "F"
+  }
+ }
+]

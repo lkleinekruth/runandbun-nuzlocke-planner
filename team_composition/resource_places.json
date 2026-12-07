@@ -1,0 +1,360 @@
+{
+ "source": "runbun_checkpoint_audit_to_brawly_verified.xlsx, sheets Resource Checkpoints and Encounter Checkpoints",
+ "resources": {
+  "R016": {
+   "resource": "Super Rod acquisition",
+   "location": "Unknown",
+   "trigger": "Old Rod and Good Rod removed; only Super Rod tables remain"
+  },
+  "R022": {
+   "resource": "Silk Scarf",
+   "location": "Dewford Town NPC house",
+   "trigger": "Talk to NPC"
+  },
+  "R023": {
+   "resource": "Heart Scale",
+   "location": "Route 106 NW beach rock",
+   "trigger": "Hidden item; beach connected to Dewford"
+  },
+  "R023b": {
+   "resource": "Heart Scale",
+   "location": "Route 104 (South) NW beach corner",
+   "trigger": "Hidden item; accessible after the first two Route 104 (South) battles"
+  },
+  "R024": {
+   "resource": "HM05 Flash",
+   "location": "Granite Cave",
+   "trigger": "Talk to NPC"
+  },
+  "R025": {
+   "resource": "TM45 Rock Blast",
+   "location": "Granite Cave",
+   "trigger": "Ground item / cave access"
+  },
+  "R026": {
+   "resource": "TM20 Defog",
+   "location": "Granite Cave",
+   "trigger": "Given by Steven"
+  },
+  "R027": {
+   "resource": "Nevermelt Ice",
+   "location": "Granite Cave",
+   "trigger": "Pick up item"
+  },
+  "R028": {
+   "resource": "Everstone",
+   "location": "Granite Cave ice floor",
+   "trigger": "Hidden item on the accessible ice floor"
+  },
+  "R030": {
+   "resource": "Soft Sand",
+   "location": "Route 109 beach",
+   "trigger": "Talk to NPC"
+  },
+  "R032": {
+   "resource": "Hidden Power tutor",
+   "location": "Slateport open market",
+   "trigger": "Talk to tutor"
+  },
+  "R033": {
+   "resource": "Secret Power tutor",
+   "location": "Slateport open market",
+   "trigger": "Talk to tutor"
+  },
+  "R034": {
+   "resource": "Black Glasses",
+   "location": "Slateport Battle Tent",
+   "trigger": "Obtain inside Battle Tent"
+  },
+  "R035": {
+   "resource": "Rare Candy",
+   "location": "Route 110 by Cycling Road south gate",
+   "trigger": "Guarded by Camper Gavi; overleveling ignored in current model"
+  },
+  "R037": {
+   "resource": "TM37 Swagger",
+   "location": "Slateport Museum",
+   "trigger": "Given by the Grunt in the Museum's first room"
+  },
+  "R038": {
+   "resource": "TM16 Seismic Toss",
+   "location": "Dewford Gym",
+   "trigger": "Given by Brawly after defeat"
+  },
+  "R041a": {
+   "resource": "Oran Berry tree",
+   "location": "Route 102",
+   "trigger": "Harvest the tree"
+  },
+  "R041b": {
+   "resource": "Oran Berry tree",
+   "location": "Route 104 South",
+   "trigger": "Harvest the tree"
+  },
+  "R042a": {
+   "resource": "Pecha Berry tree",
+   "location": "Route 102",
+   "trigger": "Harvest the tree"
+  },
+  "R043": {
+   "resource": "Cheri Berry tree",
+   "location": "Route 104 South",
+   "trigger": "Harvest the tree"
+  },
+  "R044": {
+   "resource": "10 Chesto Berries",
+   "location": "Route 104 South NPC",
+   "trigger": "Talk to NPC"
+  }
+ },
+ "encounters": [
+  {
+   "location": "Littleroot Town",
+   "method": "Fishing",
+   "species": [
+    "Surskit",
+    "Lotad",
+    "Finneon",
+    "Tympole"
+   ]
+  },
+  {
+   "location": "Route 101",
+   "method": "Land",
+   "species": [
+    "Lillipup",
+    "Bunnelby",
+    "Buneary",
+    "Skitty",
+    "Zigzagoon-G",
+    "Poochyena",
+    "Starly",
+    "Pidgey",
+    "Litleo",
+    "Deerling",
+    "Deerling-A"
+   ]
+  },
+  {
+   "location": "Oldale Town",
+   "method": "Land",
+   "species": [
+    "Ponyta",
+    "Growlithe",
+    "Houndour",
+    "Fletchling",
+    "Sizzlipede",
+    "Salandit",
+    "Litleo"
+   ]
+  },
+  {
+   "location": "Route 103",
+   "method": "Land",
+   "species": [
+    "Gossifleur",
+    "Bounsweet",
+    "Exeggcute",
+    "Budew",
+    "Seedot",
+    "Lotad",
+    "Deerling",
+    "Deerling-S"
+   ]
+  },
+  {
+   "location": "Route 103",
+   "method": "Fishing",
+   "species": [
+    "Tentacool",
+    "Skrelp",
+    "Chinchou",
+    "Lotad"
+   ]
+  },
+  {
+   "location": "Route 102",
+   "method": "Land",
+   "species": [
+    "Starly",
+    "Pidgey",
+    "Rookidee",
+    "Fletchling",
+    "Natu",
+    "Abra",
+    "Ralts"
+   ]
+  },
+  {
+   "location": "Route 102",
+   "method": "Fishing",
+   "species": [
+    "Surskit",
+    "Psyduck",
+    "Remoraid",
+    "Carvanha"
+   ]
+  },
+  {
+   "location": "Petalburg City",
+   "method": "Fishing",
+   "species": [
+    "Croagunk",
+    "Shellos",
+    "Surskit",
+    "Tympole",
+    "Lotad",
+    "Shellos-East"
+   ]
+  },
+  {
+   "location": "Route 104",
+   "method": "Land",
+   "species": [
+    "Paras",
+    "Weedle",
+    "Scatterbug",
+    "Blipbug",
+    "Sizzlipede",
+    "Ekans",
+    "Salandit",
+    "Venipede",
+    "Combee",
+    "Yanma",
+    "Ledyba"
+   ]
+  },
+  {
+   "location": "Route 104",
+   "method": "Fishing",
+   "species": [
+    "Horsea",
+    "Remoraid",
+    "Buizel",
+    "Krabby",
+    "Clauncher"
+   ]
+  },
+  {
+   "location": "Dewford Town",
+   "method": "Land",
+   "species": [
+    "Tyrogue",
+    "Timburr",
+    "Makuhita",
+    "Farfetch'd-G",
+    "Mienfoo",
+    "Pancham",
+    "Meditite",
+    "Stufful",
+    "Croagunk"
+   ]
+  },
+  {
+   "location": "Dewford Town",
+   "method": "Fishing",
+   "species": [
+    "Remoraid",
+    "Horsea",
+    "Carvanha",
+    "Spheal",
+    "Chewtle",
+    "Shellder",
+    "Staryu"
+   ]
+  },
+  {
+   "location": "Route 107",
+   "method": "Fishing",
+   "species": [
+    "Remoraid",
+    "Horsea",
+    "Carvanha"
+   ]
+  },
+  {
+   "location": "Route 106",
+   "method": "Fishing",
+   "species": [
+    "Spheal",
+    "Chewtle",
+    "Shellder",
+    "Staryu"
+   ]
+  },
+  {
+   "location": "Granite Cave 1F",
+   "method": "Land",
+   "species": [
+    "Phanpy",
+    "Cufant",
+    "Rhyhorn",
+    "Onix",
+    "Aron",
+    "Togedemaru",
+    "Sandile"
+   ]
+  },
+  {
+   "location": "Granite Cave B1F",
+   "method": "Land",
+   "species": [
+    "Cufant",
+    "Geodude-A",
+    "Dwebble",
+    "Nosepass",
+    "Togedemaru",
+    "Amaura",
+    "Sandshrew-A"
+   ]
+  },
+  {
+   "location": "Granite Cave B2F",
+   "method": "Land",
+   "species": [
+    "Amaura",
+    "Sandshrew-A",
+    "Sneasel",
+    "Snover",
+    "Spheal",
+    "Snorunt",
+    "Swinub",
+    "Bergmite"
+   ]
+  },
+  {
+   "location": "Route 109",
+   "method": "Fishing",
+   "species": [
+    "Chewtle",
+    "Tirtouga",
+    "Krabby",
+    "Corphish",
+    "Clauncher",
+    "Tentacool",
+    "Tynamo"
+   ]
+  },
+  {
+   "location": "Slateport City",
+   "method": "Fishing",
+   "species": [
+    "Horsea",
+    "Remoraid",
+    "Buizel",
+    "Qwilfish"
+   ]
+  },
+  {
+   "location": "Route 110",
+   "method": "Land",
+   "species": [
+    "Shinx",
+    "Mareep",
+    "Tynamo",
+    "Yamper",
+    "Electrike"
+   ]
+  }
+ ]
+}

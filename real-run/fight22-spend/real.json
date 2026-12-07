@@ -1,0 +1,56 @@
+{
+ "fight": 22,
+ "unit": "fight22",
+ "spend": [
+  "heart-scales",
+  "tms",
+  "rare-candy"
+ ],
+ "smoke": false,
+ "engine": false,
+ "online": {
+  "objective": "nuzlocke",
+  "base": 2.0,
+  "deathFactor": 0.75,
+  "batches": [
+   16,
+   16,
+   32,
+   64,
+   128
+  ],
+  "zDrop": 2.0,
+  "zSelect": 2.0,
+  "confirm": 128,
+  "zConfirm": 2.0,
+  "minGain": 0.0,
+  "maxRollouts": 1500,
+  "horizon": 0,
+  "replacements": true,
+  "redrawHidden": true
+ },
+ "notes": [
+  "Bag before this fight: 2 Heart Scales, TMs Defog, Flash, Rock Blast, Swagger, the Rare Candy (the campaign data).",
+  "Held items assumed owned (no 'Items:' line): Black Glasses, Cheri Berry, Chesto Berry, Never-Melt Ice, Oran Berry, Pecha Berry, Silk Scarf, Soft Sand."
+ ],
+ "preparation": [
+  "Corvisquire: hold Oran Berry.  [Pluck / Peck / Secret Power / Steel Wing]",
+  "Togedemaru: relearn Steel Roller (Heart Scale); relearn Metal Claw (Heart Scale); forget Secret Power, Pin Missile; hold Oran Berry.  [Steel Roller / Fake Out / Spark / Metal Claw]",
+  "Chewtle: level 17 -> 22 (Rare Candy); evolve into Drednaw; teach Rock Blast (TM); learn Headbutt (level-up); teach Secret Power (tutor); forget Tackle, Water Pulse, Bite.  [Ice Fang / Rock Blast / Headbutt / Secret Power]",
+  "Diggersby: level 21 -> 22 (Rare Candy).  [Take Down / Quick Attack / Dig / Secret Power]",
+  "Monferno: nothing to change.  [Flame Wheel / Mach Punch / Low Sweep / Ember]",
+  "Seadra: nothing to change.  [Bubble Beam / Bubble / Hidden Power / Secret Power]",
+  "Uses up: 2 Heart Scales, TM Rock Blast (Drednaw), the Rare Candy (Diggersby)."
+ ],
+ "spent": {
+  "heart_scales": 2,
+  "tms": [
+   "Rock Blast (Drednaw)"
+  ],
+  "rare_candy": "Diggersby"
+ },
+ "level_cap": 21,
+ "played_after": null,
+ "campaign": "value_estimator/progression_to_brawly.json",
+ "format": "gen8runbun@@@Run and Bun Base PP"
+}

@@ -1,0 +1,6713 @@
+{
+ "fights": [
+  {
+   "unit": "fight18",
+   "label": "Camper Gavi (Route 110 (South))",
+   "optional": true,
+   "boxes": 200,
+   "tiers": {
+    "hard": 200
+   },
+   "screened_win": 0.55078,
+   "screened_deathless": 1e-05,
+   "win": 0.925745,
+   "within": {
+    "0": 0.00738,
+    "1": 0.043390000000000005,
+    "2": 0.16418500000000003
+   },
+   "deaths": 3.6494150000000003,
+   "worst_box_deathless": 0.0,
+   "minutes": 43.464000000000006,
+   "killers": {
+    "eelektrik": 242785,
+    "sunflora": 148752,
+    "dustox": 146547,
+    "ponyta": 119876
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight19-20",
+   "label": "Team Aqua Grunt 1 + Team Aqua Grunt 2 (Slateport Museum), gauntlet",
+   "optional": false,
+   "boxes": 200,
+   "tiers": {
+    "hard": 200
+   },
+   "screened_win": 0.9655750000000001,
+   "screened_deathless": 0.002755,
+   "win": 0.995175,
+   "within": {
+    "0": 0.02581,
+    "1": 0.11941,
+    "2": 0.41735500000000003
+   },
+   "deaths": 2.7256799999999997,
+   "worst_box_deathless": 0.0,
+   "minutes": 40.315916666666666,
+   "killers": {
+    "whirlipede": 154132,
+    "frillish": 147616,
+    "tirtouga": 83946,
+    "skrelp": 76324
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": [
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.894
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 3.005
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.423
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 2.66
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.052
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 2.571
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.053
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 2.761
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.286
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.373
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.047
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.98,
+      "mean_deaths_after": 2.328
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.038
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 0.372
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.579
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.998,
+      "mean_deaths_after": 2.86
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.42
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 3.295
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.802
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.996,
+      "mean_deaths_after": 4.066
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.412
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.998,
+      "mean_deaths_after": 2.388
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.762
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.994,
+      "mean_deaths_after": 2.116
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.859
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.994,
+      "mean_deaths_after": 3.766
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.002
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.099
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.048
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.988,
+      "mean_deaths_after": 2.698
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.833
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.336
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.928
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 2.874
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.998,
+      "mean_deaths_after": 1.512
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 0.998,
+      "won": 0.975,
+      "mean_deaths_after": 3.6953907815631264
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 0.717
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 0.999,
+      "won": 0.996,
+      "mean_deaths_after": 2.4474474474474475
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.881
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 2.712
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.905
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 2.612
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.721
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.926
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.191
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.99,
+      "mean_deaths_after": 4.31
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.212
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.995,
+      "mean_deaths_after": 2.749
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.722
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.661
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.006
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.984,
+      "mean_deaths_after": 4.521
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.138
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.98,
+      "mean_deaths_after": 3.257
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.321
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.998,
+      "mean_deaths_after": 2.718
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.116
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 3.026
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.257
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 1.766
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.986
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.996,
+      "mean_deaths_after": 2.369
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.998,
+      "mean_deaths_after": 1.083
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 0.998,
+      "won": 0.976,
+      "mean_deaths_after": 2.409819639278557
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.042
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 3.251
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.153
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.996,
+      "mean_deaths_after": 3.382
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.985
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 2.042
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.963
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 2.623
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.981
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 2.555
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.097
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.996,
+      "mean_deaths_after": 2.942
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.993
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 2.744
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.105
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 2.113
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.08
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 1.947
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.048
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.995,
+      "mean_deaths_after": 3.122
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.997
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.995,
+      "mean_deaths_after": 3.09
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.543
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.748
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.994,
+      "mean_deaths_after": 0.598
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 0.994,
+      "won": 0.973,
+      "mean_deaths_after": 1.778672032193159
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.168
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 2.55
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.909
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.885
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.0
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.994
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.308
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 1.537
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.164
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.415
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.338
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.994,
+      "mean_deaths_after": 3.343
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.734
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.993,
+      "mean_deaths_after": 3.154
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.888
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.859
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.069
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 3.045
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.732
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 3.125
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.03
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.607
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.481
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 2.201
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 0.137
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 0.999,
+      "won": 0.996,
+      "mean_deaths_after": 2.5425425425425425
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.0
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.368
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.39
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 2.638
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.998,
+      "mean_deaths_after": 0.258
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 0.998,
+      "won": 0.993,
+      "mean_deaths_after": 1.6082164328657316
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.111
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.975,
+      "mean_deaths_after": 3.892
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.302
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.995,
+      "mean_deaths_after": 1.817
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.254
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.994,
+      "mean_deaths_after": 3.177
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.998,
+      "mean_deaths_after": 0.534
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 0.998,
+      "won": 0.984,
+      "mean_deaths_after": 2.656312625250501
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.214
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 1.645
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.996
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.993,
+      "mean_deaths_after": 3.147
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.246
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.995,
+      "mean_deaths_after": 2.374
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.201
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.996,
+      "mean_deaths_after": 2.546
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.085
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.533
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.74
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.965,
+      "mean_deaths_after": 3.104
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.31
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.995,
+      "mean_deaths_after": 2.537
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.188
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.994,
+      "mean_deaths_after": 3.546
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.984
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 2.723
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.684
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.087
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.984
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.996,
+      "mean_deaths_after": 3.423
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.005
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.295
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.917
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.992,
+      "mean_deaths_after": 3.929
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.567
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.998,
+      "mean_deaths_after": 2.041
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.602
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.955
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.977
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 3.037
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.755
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 2.22
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.292
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.986,
+      "mean_deaths_after": 3.001
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.436
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 2.48
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.183
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.995,
+      "mean_deaths_after": 3.036
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.4
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.984,
+      "mean_deaths_after": 4.017
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.687
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.996,
+      "mean_deaths_after": 3.469
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.018
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 2.185
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.008
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 2.068
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.041
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 2.756
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.026
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.993,
+      "mean_deaths_after": 2.967
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.439
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.993,
+      "mean_deaths_after": 2.602
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.703
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.998,
+      "mean_deaths_after": 2.239
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.0
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.998,
+      "mean_deaths_after": 2.753
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.998,
+      "mean_deaths_after": 1.896
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 0.998,
+      "won": 0.974,
+      "mean_deaths_after": 4.196392785571143
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.015
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.998,
+      "mean_deaths_after": 2.853
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 1.264
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 0.999,
+      "won": 0.998,
+      "mean_deaths_after": 3.31031031031031
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.0
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.022
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.424
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.981,
+      "mean_deaths_after": 2.335
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.951
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.689
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.613
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 3.009
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.997
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.013
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.185
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.994,
+      "mean_deaths_after": 1.881
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.179
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.995,
+      "mean_deaths_after": 2.187
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.381
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.993,
+      "mean_deaths_after": 3.3
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.031
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.995,
+      "mean_deaths_after": 1.217
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.222
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 3.367
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.543
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.902
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.887
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 2.66
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.686
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 2.39
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.178
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.993,
+      "mean_deaths_after": 2.249
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.576
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.992,
+      "mean_deaths_after": 3.17
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.983
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 3.184
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.922
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 3.043
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.17
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 3.563
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.89
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.998,
+      "mean_deaths_after": 2.423
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.007
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.985,
+      "mean_deaths_after": 3.633
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.998
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.998,
+      "mean_deaths_after": 2.799
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.071
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.994,
+      "mean_deaths_after": 1.302
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.023
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.045
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.214
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 3.264
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.876
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 2.938
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.295
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.185
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.078
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 1.405
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 1.17
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 0.999,
+      "won": 0.986,
+      "mean_deaths_after": 3.8978978978978978
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.045
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 1.474
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.986
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.608
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.686
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.994,
+      "mean_deaths_after": 2.581
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 0.392
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 0.999,
+      "won": 0.991,
+      "mean_deaths_after": 2.5095095095095097
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.004
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.985,
+      "mean_deaths_after": 4.155
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.394
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 2.416
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.943
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 2.841
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.681
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.994,
+      "mean_deaths_after": 3.572
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.75
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.192
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.832
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.992,
+      "mean_deaths_after": 4.156
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.329
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.996,
+      "mean_deaths_after": 2.864
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.998,
+      "mean_deaths_after": 1.028
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 0.998,
+      "won": 0.992,
+      "mean_deaths_after": 2.4919839679358717
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.365
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 3.445
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.011
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.988,
+      "mean_deaths_after": 2.635
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.341
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.99,
+      "mean_deaths_after": 3.675
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.302
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.992,
+      "mean_deaths_after": 2.934
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.704
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 2.927
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.724
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 2.746
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.912
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.998,
+      "mean_deaths_after": 2.249
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 1.017
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 0.999,
+      "won": 0.999,
+      "mean_deaths_after": 3.196196196196196
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.54
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.784
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.992
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.99,
+      "mean_deaths_after": 3.471
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.153
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.992,
+      "mean_deaths_after": 2.477
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.115
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 3.084
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.954
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.592
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.149
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.989,
+      "mean_deaths_after": 3.399
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.899
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 3.407
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.916
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.996,
+      "mean_deaths_after": 3.191
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.837
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.996,
+      "mean_deaths_after": 2.349
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.98
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.985,
+      "mean_deaths_after": 3.373
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.903
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.998,
+      "mean_deaths_after": 3.201
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.761
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.988,
+      "mean_deaths_after": 3.829
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.214
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.993,
+      "mean_deaths_after": 3.322
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.95
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.335
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.955
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 2.385
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.373
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.991,
+      "mean_deaths_after": 3.068
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.648
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.847
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 0.783
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 0.999,
+      "won": 0.998,
+      "mean_deaths_after": 3.2432432432432434
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.509
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.995,
+      "mean_deaths_after": 2.287
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.021
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 1.295
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.933
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 3.045
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.138
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.998,
+      "mean_deaths_after": 1.893
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.173
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 3.007
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.296
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.988,
+      "mean_deaths_after": 3.396
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.004
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 2.915
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 0.967
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 0.999,
+      "won": 0.999,
+      "mean_deaths_after": 2.18018018018018
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.081
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 0.573
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.978
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 3.019
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.915
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 1.962
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.078
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.995,
+      "mean_deaths_after": 3.304
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.906
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 3.054
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.008
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.993,
+      "mean_deaths_after": 3.298
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.081
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.994,
+      "mean_deaths_after": 3.121
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.125
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.839
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.394
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 2.384
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.137
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 3.171
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.771
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 3.083
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.089
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.996,
+      "mean_deaths_after": 3.28
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.348
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.995,
+      "mean_deaths_after": 3.595
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.652
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 1.969
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.34
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.977,
+      "mean_deaths_after": 3.591
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.001
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.994,
+      "mean_deaths_after": 2.747
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.046
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.992
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.11
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.989,
+      "mean_deaths_after": 3.517
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.562
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.992,
+      "mean_deaths_after": 3.261
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.286
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 2.168
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.712
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 2.189
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.002
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 1.779
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.244
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.994,
+      "mean_deaths_after": 2.508
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.315
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.983,
+      "mean_deaths_after": 3.422
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.079
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 1.355
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.032
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 3.113
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 1.235
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 3.502
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 0.807
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 0.999,
+      "won": 0.975,
+      "mean_deaths_after": 3.4624624624624625
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.156
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 1.097
+     }
+    ]
+   ]
+  },
+  {
+   "unit": "fight27",
+   "label": "Leader Brawly (Dewford Gym)",
+   "optional": false,
+   "boxes": 200,
+   "tiers": {
+    "hard": 200
+   },
+   "screened_win": 0.48234,
+   "screened_deathless": 0.00017,
+   "win": 0.842595,
+   "within": {
+    "0": 0.00028000000000000003,
+    "1": 0.00573,
+    "2": 0.059695
+   },
+   "deaths": 4.21796,
+   "worst_box_deathless": 0.0,
+   "minutes": 63.47716666666667,
+   "killers": {
+    "hitmontop": 205581,
+    "lopunny": 197963,
+    "scraggy": 156977,
+    "combusken": 148777
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  }
+ ],
+ "boxes": [
+  {
+   "box": 101,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.578,
+    "fight19-20": 3.005,
+    "fight27": 5.542
+   },
+   "total_mean_deaths": 12.125,
+   "lowest_win": 0.423
+  },
+  {
+   "box": 102,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.016,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.42,
+    "fight19-20": 2.66,
+    "fight27": 4.211
+   },
+   "total_mean_deaths": 10.291,
+   "lowest_win": 0.933
+  },
+  {
+   "box": 103,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.457,
+    "fight19-20": 2.571,
+    "fight27": 3.615
+   },
+   "total_mean_deaths": 9.643,
+   "lowest_win": 0.963
+  },
+  {
+   "box": 104,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.736,
+    "fight19-20": 2.761,
+    "fight27": 3.352
+   },
+   "total_mean_deaths": 9.849,
+   "lowest_win": 0.92
+  },
+  {
+   "box": 105,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.004,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.125,
+    "fight19-20": 2.373,
+    "fight27": 4.464
+   },
+   "total_mean_deaths": 9.962,
+   "lowest_win": 0.88
+  },
+  {
+   "box": 106,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.001,
+    "fight19-20": 0.209,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.902,
+    "fight19-20": 2.328,
+    "fight27": 3.35
+   },
+   "total_mean_deaths": 8.58,
+   "lowest_win": 0.965
+  },
+  {
+   "box": 107,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.766,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.219,
+    "fight19-20": 0.372,
+    "fight27": 5.991
+   },
+   "total_mean_deaths": 10.582,
+   "lowest_win": 0.005
+  },
+  {
+   "box": 108,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.001,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.8,
+    "fight19-20": 2.86,
+    "fight27": 4.899
+   },
+   "total_mean_deaths": 11.559000000000001,
+   "lowest_win": 0.833
+  },
+  {
+   "box": 109,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.308,
+    "fight19-20": 3.295,
+    "fight27": 3.37
+   },
+   "total_mean_deaths": 10.972999999999999,
+   "lowest_win": 0.858
+  },
+  {
+   "box": 110,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.774,
+    "fight19-20": 4.066,
+    "fight27": 4.346
+   },
+   "total_mean_deaths": 12.186,
+   "lowest_win": 0.823
+  },
+  {
+   "box": 111,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.887,
+    "fight19-20": 2.388,
+    "fight27": 5.102
+   },
+   "total_mean_deaths": 11.377,
+   "lowest_win": 0.869
+  },
+  {
+   "box": 112,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.002,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.464,
+    "fight19-20": 2.116,
+    "fight27": 4.264
+   },
+   "total_mean_deaths": 9.844000000000001,
+   "lowest_win": 0.983
+  },
+  {
+   "box": 113,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.371,
+    "fight19-20": 3.766,
+    "fight27": 4.652
+   },
+   "total_mean_deaths": 10.789000000000001,
+   "lowest_win": 0.981
+  },
+  {
+   "box": 114,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.235,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.297,
+    "fight19-20": 1.099,
+    "fight27": 2.969
+   },
+   "total_mean_deaths": 7.365,
+   "lowest_win": 0.953
+  },
+  {
+   "box": 115,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.039,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.301,
+    "fight19-20": 2.698,
+    "fight27": 4.683
+   },
+   "total_mean_deaths": 9.682,
+   "lowest_win": 0.822
+  },
+  {
+   "box": 116,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.001,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.951,
+    "fight19-20": 2.336,
+    "fight27": 5.294
+   },
+   "total_mean_deaths": 11.581,
+   "lowest_win": 0.551
+  },
+  {
+   "box": 117,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.506,
+    "fight19-20": 2.874,
+    "fight27": 4.449
+   },
+   "total_mean_deaths": 10.829,
+   "lowest_win": 0.829
+  },
+  {
+   "box": 118,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.122,
+    "fight19-20": 3.7,
+    "fight27": 4.598
+   },
+   "total_mean_deaths": 12.42,
+   "lowest_win": 0.967
+  },
+  {
+   "box": 119,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.227,
+    "fight19-20": 2.451,
+    "fight27": 4.126
+   },
+   "total_mean_deaths": 10.804000000000002,
+   "lowest_win": 0.931
+  },
+  {
+   "box": 120,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.006,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.513,
+    "fight19-20": 2.712,
+    "fight27": 3.294
+   },
+   "total_mean_deaths": 10.519,
+   "lowest_win": 0.954
+  },
+  {
+   "box": 121,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 5.19,
+    "fight19-20": 2.612,
+    "fight27": 4.361
+   },
+   "total_mean_deaths": 12.163,
+   "lowest_win": 0.74
+  },
+  {
+   "box": 122,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.012,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.746,
+    "fight19-20": 1.926,
+    "fight27": 4.589
+   },
+   "total_mean_deaths": 10.261,
+   "lowest_win": 0.907
+  },
+  {
+   "box": 123,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 5.35,
+    "fight19-20": 4.31,
+    "fight27": 3.002
+   },
+   "total_mean_deaths": 12.661999999999999,
+   "lowest_win": 0.428
+  },
+  {
+   "box": 124,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.413,
+    "fight19-20": 2.749,
+    "fight27": 3.206
+   },
+   "total_mean_deaths": 9.368,
+   "lowest_win": 0.9
+  },
+  {
+   "box": 125,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.688,
+    "fight19-20": 2.661,
+    "fight27": 3.354
+   },
+   "total_mean_deaths": 8.703,
+   "lowest_win": 0.993
+  },
+  {
+   "box": 126,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 5.249,
+    "fight19-20": 4.521,
+    "fight27": 4.26
+   },
+   "total_mean_deaths": 14.03,
+   "lowest_win": 0.578
+  },
+  {
+   "box": 127,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.415,
+    "fight19-20": 3.257,
+    "fight27": 3.39
+   },
+   "total_mean_deaths": 10.062000000000001,
+   "lowest_win": 0.97
+  },
+  {
+   "box": 128,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.013,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.273,
+    "fight19-20": 2.718,
+    "fight27": 4.134
+   },
+   "total_mean_deaths": 11.125,
+   "lowest_win": 0.814
+  },
+  {
+   "box": 129,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.783,
+    "fight19-20": 3.026,
+    "fight27": 4.697
+   },
+   "total_mean_deaths": 10.506,
+   "lowest_win": 0.831
+  },
+  {
+   "box": 130,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.001,
+    "fight19-20": 0.063,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.308,
+    "fight19-20": 1.766,
+    "fight27": 4.014
+   },
+   "total_mean_deaths": 8.088000000000001,
+   "lowest_win": 0.977
+  },
+  {
+   "box": 131,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.152,
+    "fight19-20": 2.369,
+    "fight27": 3.852
+   },
+   "total_mean_deaths": 10.373000000000001,
+   "lowest_win": 0.969
+  },
+  {
+   "box": 132,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.912,
+    "fight19-20": 2.417,
+    "fight27": 4.061
+   },
+   "total_mean_deaths": 10.39,
+   "lowest_win": 0.973
+  },
+  {
+   "box": 133,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.204,
+    "fight19-20": 3.251,
+    "fight27": 4.042
+   },
+   "total_mean_deaths": 10.497,
+   "lowest_win": 0.983
+  },
+  {
+   "box": 134,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.061,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.043,
+    "fight19-20": 3.382,
+    "fight27": 3.197
+   },
+   "total_mean_deaths": 9.622,
+   "lowest_win": 0.913
+  },
+  {
+   "box": 135,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.001,
+    "fight19-20": 0.003,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.458,
+    "fight19-20": 2.042,
+    "fight27": 2.543
+   },
+   "total_mean_deaths": 7.043,
+   "lowest_win": 0.982
+  },
+  {
+   "box": 136,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.998,
+    "fight19-20": 2.623,
+    "fight27": 5.181
+   },
+   "total_mean_deaths": 11.802,
+   "lowest_win": 0.644
+  },
+  {
+   "box": 137,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.001,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.786,
+    "fight19-20": 2.555,
+    "fight27": 3.619
+   },
+   "total_mean_deaths": 8.96,
+   "lowest_win": 0.93
+  },
+  {
+   "box": 138,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.548,
+    "fight19-20": 2.942,
+    "fight27": 3.547
+   },
+   "total_mean_deaths": 9.037,
+   "lowest_win": 0.993
+  },
+  {
+   "box": 139,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.278,
+    "fight19-20": 2.744,
+    "fight27": 4.016
+   },
+   "total_mean_deaths": 9.038,
+   "lowest_win": 0.942
+  },
+  {
+   "box": 140,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.004,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.438,
+    "fight19-20": 2.113,
+    "fight27": 2.951
+   },
+   "total_mean_deaths": 8.502,
+   "lowest_win": 0.998
+  },
+  {
+   "box": 141,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.2,
+    "fight19-20": 0.167,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 1.2,
+    "fight19-20": 1.947,
+    "fight27": 3.594
+   },
+   "total_mean_deaths": 6.741,
+   "lowest_win": 0.996
+  },
+  {
+   "box": 142,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.397,
+    "fight19-20": 3.122,
+    "fight27": 4.677
+   },
+   "total_mean_deaths": 10.196,
+   "lowest_win": 0.818
+  },
+  {
+   "box": 143,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.11,
+    "fight19-20": 3.09,
+    "fight27": 3.226
+   },
+   "total_mean_deaths": 9.425999999999998,
+   "lowest_win": 0.961
+  },
+  {
+   "box": 144,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.001,
+    "fight19-20": 0.014,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.509,
+    "fight19-20": 2.748,
+    "fight27": 3.621
+   },
+   "total_mean_deaths": 10.878,
+   "lowest_win": 0.863
+  },
+  {
+   "box": 145,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.132,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.658,
+    "fight19-20": 1.804,
+    "fight27": 2.609
+   },
+   "total_mean_deaths": 9.071000000000002,
+   "lowest_win": 0.919
+  },
+  {
+   "box": 146,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.993,
+    "fight19-20": 2.55,
+    "fight27": 3.794
+   },
+   "total_mean_deaths": 9.337,
+   "lowest_win": 0.936
+  },
+  {
+   "box": 147,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.001,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.394,
+    "fight19-20": 2.885,
+    "fight27": 3.44
+   },
+   "total_mean_deaths": 10.719,
+   "lowest_win": 0.803
+  },
+  {
+   "box": 148,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.147,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 1.505,
+    "fight19-20": 1.994,
+    "fight27": 5.221
+   },
+   "total_mean_deaths": 8.719999999999999,
+   "lowest_win": 0.686
+  },
+  {
+   "box": 149,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.014,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.88,
+    "fight19-20": 1.537,
+    "fight27": 3.809
+   },
+   "total_mean_deaths": 9.225999999999999,
+   "lowest_win": 0.958
+  },
+  {
+   "box": 150,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 5.788,
+    "fight19-20": 2.415,
+    "fight27": 4.091
+   },
+   "total_mean_deaths": 12.294,
+   "lowest_win": 0.146
+  },
+  {
+   "box": 151,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.476,
+    "fight19-20": 3.343,
+    "fight27": 4.14
+   },
+   "total_mean_deaths": 10.959,
+   "lowest_win": 0.894
+  },
+  {
+   "box": 152,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.03,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.193,
+    "fight19-20": 3.154,
+    "fight27": 2.807
+   },
+   "total_mean_deaths": 10.154,
+   "lowest_win": 0.957
+  },
+  {
+   "box": 153,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.898,
+    "fight19-20": 2.859,
+    "fight27": 4.386
+   },
+   "total_mean_deaths": 12.143,
+   "lowest_win": 0.722
+  },
+  {
+   "box": 154,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.16,
+    "fight19-20": 3.045,
+    "fight27": 4.61
+   },
+   "total_mean_deaths": 10.815000000000001,
+   "lowest_win": 0.81
+  },
+  {
+   "box": 155,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.008,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.16,
+    "fight19-20": 3.125,
+    "fight27": 3.289
+   },
+   "total_mean_deaths": 9.574,
+   "lowest_win": 0.969
+  },
+  {
+   "box": 156,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.149,
+    "fight19-20": 1.607,
+    "fight27": 3.946
+   },
+   "total_mean_deaths": 8.702,
+   "lowest_win": 0.762
+  },
+  {
+   "box": 157,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.016,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.965,
+    "fight19-20": 2.201,
+    "fight27": 3.659
+   },
+   "total_mean_deaths": 9.825,
+   "lowest_win": 0.946
+  },
+  {
+   "box": 158,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.881,
+    "fight19-20": 2.546,
+    "fight27": 4.691
+   },
+   "total_mean_deaths": 11.117999999999999,
+   "lowest_win": 0.726
+  },
+  {
+   "box": 159,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.077,
+    "fight19-20": 2.368,
+    "fight27": 5.306
+   },
+   "total_mean_deaths": 10.751000000000001,
+   "lowest_win": 0.534
+  },
+  {
+   "box": 160,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.62,
+    "fight19-20": 2.638,
+    "fight27": 4.433
+   },
+   "total_mean_deaths": 10.690999999999999,
+   "lowest_win": 0.883
+  },
+  {
+   "box": 161,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.326,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.785,
+    "fight19-20": 1.617,
+    "fight27": 2.782
+   },
+   "total_mean_deaths": 7.184,
+   "lowest_win": 0.993
+  },
+  {
+   "box": 162,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.475,
+    "fight19-20": 3.892,
+    "fight27": 3.778
+   },
+   "total_mean_deaths": 12.145,
+   "lowest_win": 0.942
+  },
+  {
+   "box": 163,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.125,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 5.184,
+    "fight19-20": 1.817,
+    "fight27": 4.44
+   },
+   "total_mean_deaths": 11.441,
+   "lowest_win": 0.625
+  },
+  {
+   "box": 164,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.111,
+    "fight19-20": 3.177,
+    "fight27": 4.43
+   },
+   "total_mean_deaths": 10.718,
+   "lowest_win": 0.879
+  },
+  {
+   "box": 165,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.002,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.158,
+    "fight19-20": 2.663,
+    "fight27": 4.902
+   },
+   "total_mean_deaths": 11.722999999999999,
+   "lowest_win": 0.807
+  },
+  {
+   "box": 166,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.002,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.461,
+    "fight19-20": 1.645,
+    "fight27": 4.691
+   },
+   "total_mean_deaths": 9.797,
+   "lowest_win": 0.882
+  },
+  {
+   "box": 167,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.146,
+    "fight19-20": 3.147,
+    "fight27": 4.067
+   },
+   "total_mean_deaths": 11.36,
+   "lowest_win": 0.786
+  },
+  {
+   "box": 168,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.006,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.626,
+    "fight19-20": 2.374,
+    "fight27": 3.543
+   },
+   "total_mean_deaths": 9.543,
+   "lowest_win": 0.955
+  },
+  {
+   "box": 169,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.129,
+    "fight19-20": 2.546,
+    "fight27": 3.42
+   },
+   "total_mean_deaths": 9.094999999999999,
+   "lowest_win": 0.99
+  },
+  {
+   "box": 170,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.779,
+    "fight19-20": 2.533,
+    "fight27": 4.953
+   },
+   "total_mean_deaths": 11.265,
+   "lowest_win": 0.805
+  },
+  {
+   "box": 171,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.093,
+    "fight19-20": 3.104,
+    "fight27": 4.287
+   },
+   "total_mean_deaths": 10.484,
+   "lowest_win": 0.908
+  },
+  {
+   "box": 172,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.79,
+    "fight19-20": 2.537,
+    "fight27": 4.623
+   },
+   "total_mean_deaths": 11.95,
+   "lowest_win": 0.903
+  },
+  {
+   "box": 173,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.723,
+    "fight19-20": 3.546,
+    "fight27": 3.43
+   },
+   "total_mean_deaths": 11.699,
+   "lowest_win": 0.808
+  },
+  {
+   "box": 174,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.435,
+    "fight19-20": 2.723,
+    "fight27": 5.046
+   },
+   "total_mean_deaths": 11.204,
+   "lowest_win": 0.563
+  },
+  {
+   "box": 175,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.742,
+    "fight19-20": 2.087,
+    "fight27": 4.113
+   },
+   "total_mean_deaths": 8.942,
+   "lowest_win": 0.956
+  },
+  {
+   "box": 176,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.995,
+    "fight19-20": 3.423,
+    "fight27": 3.272
+   },
+   "total_mean_deaths": 10.69,
+   "lowest_win": 0.989
+  },
+  {
+   "box": 177,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.001,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.033,
+    "fight19-20": 2.295,
+    "fight27": 4.141
+   },
+   "total_mean_deaths": 10.469000000000001,
+   "lowest_win": 0.732
+  },
+  {
+   "box": 178,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.226,
+    "fight19-20": 3.929,
+    "fight27": 5.679
+   },
+   "total_mean_deaths": 13.834,
+   "lowest_win": 0.26
+  },
+  {
+   "box": 179,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.014,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.214,
+    "fight19-20": 2.041,
+    "fight27": 5.681
+   },
+   "total_mean_deaths": 10.936,
+   "lowest_win": 0.279
+  },
+  {
+   "box": 180,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.056,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.784,
+    "fight19-20": 1.955,
+    "fight27": 3.193
+   },
+   "total_mean_deaths": 8.932,
+   "lowest_win": 0.976
+  },
+  {
+   "box": 181,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.049,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.218,
+    "fight19-20": 3.037,
+    "fight27": 4.642
+   },
+   "total_mean_deaths": 9.897,
+   "lowest_win": 0.846
+  },
+  {
+   "box": 182,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.326,
+    "fight19-20": 2.22,
+    "fight27": 5.367
+   },
+   "total_mean_deaths": 11.913,
+   "lowest_win": 0.438
+  },
+  {
+   "box": 183,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.388,
+    "fight19-20": 3.001,
+    "fight27": 3.816
+   },
+   "total_mean_deaths": 11.204999999999998,
+   "lowest_win": 0.974
+  },
+  {
+   "box": 184,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.771,
+    "fight19-20": 2.48,
+    "fight27": 2.917
+   },
+   "total_mean_deaths": 9.168,
+   "lowest_win": 0.944
+  },
+  {
+   "box": 185,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.01,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.568,
+    "fight19-20": 3.036,
+    "fight27": 4.168
+   },
+   "total_mean_deaths": 10.772,
+   "lowest_win": 0.901
+  },
+  {
+   "box": 186,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 5.245,
+    "fight19-20": 4.017,
+    "fight27": 4.521
+   },
+   "total_mean_deaths": 13.783000000000001,
+   "lowest_win": 0.602
+  },
+  {
+   "box": 187,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.003,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.045,
+    "fight19-20": 3.469,
+    "fight27": 4.8
+   },
+   "total_mean_deaths": 11.314,
+   "lowest_win": 0.751
+  },
+  {
+   "box": 188,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.243,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 1.35,
+    "fight19-20": 2.185,
+    "fight27": 4.19
+   },
+   "total_mean_deaths": 7.7250000000000005,
+   "lowest_win": 0.808
+  },
+  {
+   "box": 189,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.022,
+    "fight27": 0.005
+   },
+   "deaths": {
+    "fight18": 4.207,
+    "fight19-20": 2.068,
+    "fight27": 3.487
+   },
+   "total_mean_deaths": 9.762,
+   "lowest_win": 0.952
+  },
+  {
+   "box": 190,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.051,
+    "fight19-20": 0.001,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.939,
+    "fight19-20": 2.756,
+    "fight27": 4.888
+   },
+   "total_mean_deaths": 10.583,
+   "lowest_win": 0.777
+  },
+  {
+   "box": 191,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.994,
+    "fight19-20": 2.967,
+    "fight27": 5.439
+   },
+   "total_mean_deaths": 13.4,
+   "lowest_win": 0.322
+  },
+  {
+   "box": 192,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.09,
+    "fight19-20": 2.602,
+    "fight27": 5.739
+   },
+   "total_mean_deaths": 12.431000000000001,
+   "lowest_win": 0.252
+  },
+  {
+   "box": 193,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.001,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.273,
+    "fight19-20": 2.239,
+    "fight27": 5.554
+   },
+   "total_mean_deaths": 12.065999999999999,
+   "lowest_win": 0.426
+  },
+  {
+   "box": 194,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.312,
+    "fight19-20": 2.753,
+    "fight27": 4.768
+   },
+   "total_mean_deaths": 11.833,
+   "lowest_win": 0.835
+  },
+  {
+   "box": 195,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.11,
+    "fight19-20": 4.2,
+    "fight27": 3.199
+   },
+   "total_mean_deaths": 10.509,
+   "lowest_win": 0.974
+  },
+  {
+   "box": 196,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.933,
+    "fight19-20": 2.853,
+    "fight27": 4.737
+   },
+   "total_mean_deaths": 11.523,
+   "lowest_win": 0.858
+  },
+  {
+   "box": 197,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 5.154,
+    "fight19-20": 3.313,
+    "fight27": 2.753
+   },
+   "total_mean_deaths": 11.22,
+   "lowest_win": 0.814
+  },
+  {
+   "box": 198,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.022,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.373,
+    "fight19-20": 2.022,
+    "fight27": 3.786
+   },
+   "total_mean_deaths": 8.181,
+   "lowest_win": 0.973
+  },
+  {
+   "box": 199,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.014,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.179,
+    "fight19-20": 2.335,
+    "fight27": 4.685
+   },
+   "total_mean_deaths": 11.199,
+   "lowest_win": 0.685
+  },
+  {
+   "box": 200,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.008,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.859,
+    "fight19-20": 2.689,
+    "fight27": 4.19
+   },
+   "total_mean_deaths": 10.738,
+   "lowest_win": 0.725
+  },
+  {
+   "box": 201,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.586,
+    "fight19-20": 3.009,
+    "fight27": 3.388
+   },
+   "total_mean_deaths": 9.983,
+   "lowest_win": 0.978
+  },
+  {
+   "box": 202,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.576,
+    "fight19-20": 2.013,
+    "fight27": 5.103
+   },
+   "total_mean_deaths": 10.692,
+   "lowest_win": 0.634
+  },
+  {
+   "box": 203,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.286,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.467,
+    "fight19-20": 1.881,
+    "fight27": 5.138
+   },
+   "total_mean_deaths": 11.486,
+   "lowest_win": 0.694
+  },
+  {
+   "box": 204,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.002
+   },
+   "deaths": {
+    "fight18": 3.37,
+    "fight19-20": 2.187,
+    "fight27": 3.552
+   },
+   "total_mean_deaths": 9.109,
+   "lowest_win": 0.903
+  },
+  {
+   "box": 205,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.53,
+    "fight19-20": 3.3,
+    "fight27": 3.383
+   },
+   "total_mean_deaths": 10.213000000000001,
+   "lowest_win": 0.972
+  },
+  {
+   "box": 206,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.341,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.27,
+    "fight19-20": 1.217,
+    "fight27": 3.989
+   },
+   "total_mean_deaths": 8.475999999999999,
+   "lowest_win": 0.96
+  },
+  {
+   "box": 207,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.085,
+    "fight19-20": 3.367,
+    "fight27": 4.333
+   },
+   "total_mean_deaths": 11.785,
+   "lowest_win": 0.967
+  },
+  {
+   "box": 208,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 5.66,
+    "fight19-20": 2.902,
+    "fight27": 3.871
+   },
+   "total_mean_deaths": 12.433000000000002,
+   "lowest_win": 0.271
+  },
+  {
+   "box": 209,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.047,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 1.811,
+    "fight19-20": 2.66,
+    "fight27": 4.156
+   },
+   "total_mean_deaths": 8.626999999999999,
+   "lowest_win": 0.834
+  },
+  {
+   "box": 210,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.058,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 5.8,
+    "fight19-20": 2.39,
+    "fight27": 4.373
+   },
+   "total_mean_deaths": 12.562999999999999,
+   "lowest_win": 0.194
+  },
+  {
+   "box": 211,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.005,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.199,
+    "fight19-20": 2.249,
+    "fight27": 4.725
+   },
+   "total_mean_deaths": 11.173,
+   "lowest_win": 0.738
+  },
+  {
+   "box": 212,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.001,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.543,
+    "fight19-20": 3.17,
+    "fight27": 4.663
+   },
+   "total_mean_deaths": 12.376000000000001,
+   "lowest_win": 0.929
+  },
+  {
+   "box": 213,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.566,
+    "fight19-20": 3.184,
+    "fight27": 5.212
+   },
+   "total_mean_deaths": 12.962,
+   "lowest_win": 0.523
+  },
+  {
+   "box": 214,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.161,
+    "fight19-20": 3.043,
+    "fight27": 4.82
+   },
+   "total_mean_deaths": 11.024000000000001,
+   "lowest_win": 0.512
+  },
+  {
+   "box": 215,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.875,
+    "fight19-20": 3.563,
+    "fight27": 4.343
+   },
+   "total_mean_deaths": 11.781,
+   "lowest_win": 0.912
+  },
+  {
+   "box": 216,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.253,
+    "fight19-20": 2.423,
+    "fight27": 4.798
+   },
+   "total_mean_deaths": 10.474,
+   "lowest_win": 0.924
+  },
+  {
+   "box": 217,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.381,
+    "fight19-20": 3.633,
+    "fight27": 4.021
+   },
+   "total_mean_deaths": 12.035,
+   "lowest_win": 0.874
+  },
+  {
+   "box": 218,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.003,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.471,
+    "fight19-20": 2.799,
+    "fight27": 3.537
+   },
+   "total_mean_deaths": 9.806999999999999,
+   "lowest_win": 0.947
+  },
+  {
+   "box": 219,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.27,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.833,
+    "fight19-20": 1.302,
+    "fight27": 3.678
+   },
+   "total_mean_deaths": 8.812999999999999,
+   "lowest_win": 0.922
+  },
+  {
+   "box": 220,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.373,
+    "fight19-20": 1.045,
+    "fight27": 5.945
+   },
+   "total_mean_deaths": 9.363,
+   "lowest_win": 0.055
+  },
+  {
+   "box": 221,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 1.739,
+    "fight19-20": 3.264,
+    "fight27": 4.057
+   },
+   "total_mean_deaths": 9.06,
+   "lowest_win": 0.971
+  },
+  {
+   "box": 222,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.045,
+    "fight19-20": 2.938,
+    "fight27": 4.175
+   },
+   "total_mean_deaths": 11.158000000000001,
+   "lowest_win": 0.94
+  },
+  {
+   "box": 223,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.001,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.42,
+    "fight19-20": 2.185,
+    "fight27": 3.615
+   },
+   "total_mean_deaths": 9.22,
+   "lowest_win": 0.984
+  },
+  {
+   "box": 224,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.155,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.104,
+    "fight19-20": 1.405,
+    "fight27": 3.999
+   },
+   "total_mean_deaths": 9.508000000000001,
+   "lowest_win": 0.945
+  },
+  {
+   "box": 225,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.627,
+    "fight19-20": 3.9,
+    "fight27": 4.72
+   },
+   "total_mean_deaths": 13.247,
+   "lowest_win": 0.902
+  },
+  {
+   "box": 226,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.074,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.728,
+    "fight19-20": 1.474,
+    "fight27": 5.591
+   },
+   "total_mean_deaths": 11.793,
+   "lowest_win": 0.359
+  },
+  {
+   "box": 227,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.604,
+    "fight19-20": 2.608,
+    "fight27": 3.843
+   },
+   "total_mean_deaths": 9.055,
+   "lowest_win": 0.893
+  },
+  {
+   "box": 228,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.024,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.619,
+    "fight19-20": 2.581,
+    "fight27": 5.291
+   },
+   "total_mean_deaths": 12.491,
+   "lowest_win": 0.56
+  },
+  {
+   "box": 229,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.003,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.895,
+    "fight19-20": 2.513,
+    "fight27": 3.742
+   },
+   "total_mean_deaths": 10.149999999999999,
+   "lowest_win": 0.974
+  },
+  {
+   "box": 230,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.427,
+    "fight19-20": 4.155,
+    "fight27": 4.111
+   },
+   "total_mean_deaths": 11.693000000000001,
+   "lowest_win": 0.912
+  },
+  {
+   "box": 231,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.016,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.678,
+    "fight19-20": 2.416,
+    "fight27": 3.886
+   },
+   "total_mean_deaths": 9.98,
+   "lowest_win": 0.979
+  },
+  {
+   "box": 232,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.002,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.895,
+    "fight19-20": 2.841,
+    "fight27": 3.24
+   },
+   "total_mean_deaths": 9.976,
+   "lowest_win": 0.992
+  },
+  {
+   "box": 233,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.84,
+    "fight19-20": 3.572,
+    "fight27": 4.548
+   },
+   "total_mean_deaths": 11.96,
+   "lowest_win": 0.829
+  },
+  {
+   "box": 234,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.793,
+    "fight19-20": 2.192,
+    "fight27": 5.162
+   },
+   "total_mean_deaths": 11.147,
+   "lowest_win": 0.562
+  },
+  {
+   "box": 235,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.461,
+    "fight19-20": 4.156,
+    "fight27": 4.046
+   },
+   "total_mean_deaths": 12.663,
+   "lowest_win": 0.968
+  },
+  {
+   "box": 236,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.781,
+    "fight19-20": 2.864,
+    "fight27": 5.371
+   },
+   "total_mean_deaths": 12.016,
+   "lowest_win": 0.547
+  },
+  {
+   "box": 237,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.001,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.226,
+    "fight19-20": 2.499,
+    "fight27": 4.165
+   },
+   "total_mean_deaths": 10.89,
+   "lowest_win": 0.96
+  },
+  {
+   "box": 238,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.499,
+    "fight19-20": 3.445,
+    "fight27": 5.801
+   },
+   "total_mean_deaths": 12.745000000000001,
+   "lowest_win": 0.189
+  },
+  {
+   "box": 239,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 5.881,
+    "fight19-20": 2.635,
+    "fight27": 3.842
+   },
+   "total_mean_deaths": 12.358,
+   "lowest_win": 0.086
+  },
+  {
+   "box": 240,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.138,
+    "fight19-20": 3.675,
+    "fight27": 4.88
+   },
+   "total_mean_deaths": 11.693,
+   "lowest_win": 0.84
+  },
+  {
+   "box": 241,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.091,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.855,
+    "fight19-20": 2.934,
+    "fight27": 2.017
+   },
+   "total_mean_deaths": 8.806,
+   "lowest_win": 0.981
+  },
+  {
+   "box": 242,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.001,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.335,
+    "fight19-20": 2.927,
+    "fight27": 4.448
+   },
+   "total_mean_deaths": 10.71,
+   "lowest_win": 0.857
+  },
+  {
+   "box": 243,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.009,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.57,
+    "fight19-20": 2.746,
+    "fight27": 3.186
+   },
+   "total_mean_deaths": 9.501999999999999,
+   "lowest_win": 0.906
+  },
+  {
+   "box": 244,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.212,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 1.349,
+    "fight19-20": 2.249,
+    "fight27": 4.815
+   },
+   "total_mean_deaths": 8.413,
+   "lowest_win": 0.712
+  },
+  {
+   "box": 245,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.965,
+    "fight19-20": 3.199,
+    "fight27": 4.041
+   },
+   "total_mean_deaths": 10.205,
+   "lowest_win": 0.99
+  },
+  {
+   "box": 246,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.177,
+    "fight19-20": 2.784,
+    "fight27": 5.328
+   },
+   "total_mean_deaths": 11.289000000000001,
+   "lowest_win": 0.641
+  },
+  {
+   "box": 247,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.409,
+    "fight19-20": 3.471,
+    "fight27": 3.23
+   },
+   "total_mean_deaths": 10.11,
+   "lowest_win": 0.949
+  },
+  {
+   "box": 248,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.071,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.747,
+    "fight19-20": 2.477,
+    "fight27": 3.957
+   },
+   "total_mean_deaths": 9.181000000000001,
+   "lowest_win": 0.921
+  },
+  {
+   "box": 249,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.232,
+    "fight19-20": 3.084,
+    "fight27": 5.018
+   },
+   "total_mean_deaths": 12.334,
+   "lowest_win": 0.861
+  },
+  {
+   "box": 250,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.678,
+    "fight19-20": 2.592,
+    "fight27": 5.1
+   },
+   "total_mean_deaths": 12.37,
+   "lowest_win": 0.519
+  },
+  {
+   "box": 251,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.252,
+    "fight19-20": 3.399,
+    "fight27": 3.856
+   },
+   "total_mean_deaths": 10.507,
+   "lowest_win": 0.989
+  },
+  {
+   "box": 252,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 5.286,
+    "fight19-20": 3.407,
+    "fight27": 4.19
+   },
+   "total_mean_deaths": 12.883,
+   "lowest_win": 0.549
+  },
+  {
+   "box": 253,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.921,
+    "fight19-20": 3.191,
+    "fight27": 4.067
+   },
+   "total_mean_deaths": 12.179,
+   "lowest_win": 0.978
+  },
+  {
+   "box": 254,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.368,
+    "fight19-20": 2.349,
+    "fight27": 4.584
+   },
+   "total_mean_deaths": 11.301,
+   "lowest_win": 0.879
+  },
+  {
+   "box": 255,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.738,
+    "fight19-20": 3.373,
+    "fight27": 5.247
+   },
+   "total_mean_deaths": 11.358,
+   "lowest_win": 0.546
+  },
+  {
+   "box": 256,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.966,
+    "fight19-20": 3.201,
+    "fight27": 5.421
+   },
+   "total_mean_deaths": 11.588000000000001,
+   "lowest_win": 0.385
+  },
+  {
+   "box": 257,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.396,
+    "fight19-20": 3.829,
+    "fight27": 4.96
+   },
+   "total_mean_deaths": 13.184999999999999,
+   "lowest_win": 0.796
+  },
+  {
+   "box": 258,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.008,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.905,
+    "fight19-20": 3.322,
+    "fight27": 4.362
+   },
+   "total_mean_deaths": 12.589,
+   "lowest_win": 0.797
+  },
+  {
+   "box": 259,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.001,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.012,
+    "fight19-20": 2.335,
+    "fight27": 4.038
+   },
+   "total_mean_deaths": 9.385,
+   "lowest_win": 0.939
+  },
+  {
+   "box": 260,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.986,
+    "fight19-20": 2.385,
+    "fight27": 3.633
+   },
+   "total_mean_deaths": 10.004000000000001,
+   "lowest_win": 0.954
+  },
+  {
+   "box": 261,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.88,
+    "fight19-20": 3.068,
+    "fight27": 4.088
+   },
+   "total_mean_deaths": 11.036000000000001,
+   "lowest_win": 0.955
+  },
+  {
+   "box": 262,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.384,
+    "fight19-20": 2.847,
+    "fight27": 3.958
+   },
+   "total_mean_deaths": 11.189,
+   "lowest_win": 0.764
+  },
+  {
+   "box": 263,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.136,
+    "fight19-20": 3.246,
+    "fight27": 4.72
+   },
+   "total_mean_deaths": 12.102,
+   "lowest_win": 0.717
+  },
+  {
+   "box": 264,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.966,
+    "fight19-20": 2.287,
+    "fight27": 3.069
+   },
+   "total_mean_deaths": 9.322,
+   "lowest_win": 0.995
+  },
+  {
+   "box": 265,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.336,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.234,
+    "fight19-20": 1.295,
+    "fight27": 4.262
+   },
+   "total_mean_deaths": 8.791,
+   "lowest_win": 0.935
+  },
+  {
+   "box": 266,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.024,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.295,
+    "fight19-20": 3.045,
+    "fight27": 3.878
+   },
+   "total_mean_deaths": 10.218,
+   "lowest_win": 0.948
+  },
+  {
+   "box": 267,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.005,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.432,
+    "fight19-20": 1.893,
+    "fight27": 4.607
+   },
+   "total_mean_deaths": 8.932,
+   "lowest_win": 0.875
+  },
+  {
+   "box": 268,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.494,
+    "fight19-20": 3.007,
+    "fight27": 4.944
+   },
+   "total_mean_deaths": 11.445,
+   "lowest_win": 0.622
+  },
+  {
+   "box": 269,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.754,
+    "fight19-20": 3.396,
+    "fight27": 3.424
+   },
+   "total_mean_deaths": 10.574,
+   "lowest_win": 0.88
+  },
+  {
+   "box": 270,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.619,
+    "fight19-20": 2.915,
+    "fight27": 5.084
+   },
+   "total_mean_deaths": 12.617999999999999,
+   "lowest_win": 0.584
+  },
+  {
+   "box": 271,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.771,
+    "fight19-20": 2.184,
+    "fight27": 4.573
+   },
+   "total_mean_deaths": 10.528,
+   "lowest_win": 0.903
+  },
+  {
+   "box": 272,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.622,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.934,
+    "fight19-20": 0.573,
+    "fight27": 4.716
+   },
+   "total_mean_deaths": 9.222999999999999,
+   "lowest_win": 0.847
+  },
+  {
+   "box": 273,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.37,
+    "fight19-20": 3.019,
+    "fight27": 4.635
+   },
+   "total_mean_deaths": 11.024000000000001,
+   "lowest_win": 0.885
+  },
+  {
+   "box": 274,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.008,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.403,
+    "fight19-20": 1.962,
+    "fight27": 3.922
+   },
+   "total_mean_deaths": 9.287,
+   "lowest_win": 0.899
+  },
+  {
+   "box": 275,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.001,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.434,
+    "fight19-20": 3.304,
+    "fight27": 4.048
+   },
+   "total_mean_deaths": 9.786,
+   "lowest_win": 0.977
+  },
+  {
+   "box": 276,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.774,
+    "fight19-20": 3.054,
+    "fight27": 3.083
+   },
+   "total_mean_deaths": 10.911,
+   "lowest_win": 0.919
+  },
+  {
+   "box": 277,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.805,
+    "fight19-20": 3.298,
+    "fight27": 5.051
+   },
+   "total_mean_deaths": 11.154,
+   "lowest_win": 0.907
+  },
+  {
+   "box": 278,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.189,
+    "fight19-20": 3.121,
+    "fight27": 4.555
+   },
+   "total_mean_deaths": 10.865,
+   "lowest_win": 0.877
+  },
+  {
+   "box": 279,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.637,
+    "fight19-20": 2.839,
+    "fight27": 4.171
+   },
+   "total_mean_deaths": 10.647,
+   "lowest_win": 0.893
+  },
+  {
+   "box": 280,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.041,
+    "fight19-20": 0.007,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 1.949,
+    "fight19-20": 2.384,
+    "fight27": 5.049
+   },
+   "total_mean_deaths": 9.382000000000001,
+   "lowest_win": 0.721
+  },
+  {
+   "box": 281,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.035
+   },
+   "deaths": {
+    "fight18": 3.279,
+    "fight19-20": 3.171,
+    "fight27": 2.339
+   },
+   "total_mean_deaths": 8.789,
+   "lowest_win": 0.951
+  },
+  {
+   "box": 282,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.052,
+    "fight19-20": 3.083,
+    "fight27": 4.224
+   },
+   "total_mean_deaths": 11.359,
+   "lowest_win": 0.911
+  },
+  {
+   "box": 283,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.013,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.059,
+    "fight19-20": 3.28,
+    "fight27": 3.499
+   },
+   "total_mean_deaths": 9.838000000000001,
+   "lowest_win": 0.942
+  },
+  {
+   "box": 284,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 5.014,
+    "fight19-20": 3.595,
+    "fight27": 5.431
+   },
+   "total_mean_deaths": 14.04,
+   "lowest_win": 0.415
+  },
+  {
+   "box": 285,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.011,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.793,
+    "fight19-20": 1.969,
+    "fight27": 4.277
+   },
+   "total_mean_deaths": 9.039000000000001,
+   "lowest_win": 0.966
+  },
+  {
+   "box": 286,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.884,
+    "fight19-20": 3.591,
+    "fight27": 3.808
+   },
+   "total_mean_deaths": 10.283,
+   "lowest_win": 0.977
+  },
+  {
+   "box": 287,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.683,
+    "fight19-20": 2.747,
+    "fight27": 4.533
+   },
+   "total_mean_deaths": 11.963000000000001,
+   "lowest_win": 0.67
+  },
+  {
+   "box": 288,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.001,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.561,
+    "fight19-20": 2.992,
+    "fight27": 3.785
+   },
+   "total_mean_deaths": 9.338000000000001,
+   "lowest_win": 0.91
+  },
+  {
+   "box": 289,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.683,
+    "fight19-20": 3.517,
+    "fight27": 3.598
+   },
+   "total_mean_deaths": 10.797999999999998,
+   "lowest_win": 0.85
+  },
+  {
+   "box": 290,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 5.379,
+    "fight19-20": 3.261,
+    "fight27": 4.186
+   },
+   "total_mean_deaths": 12.826,
+   "lowest_win": 0.585
+  },
+  {
+   "box": 291,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.01,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 4.147,
+    "fight19-20": 2.168,
+    "fight27": 4.754
+   },
+   "total_mean_deaths": 11.068999999999999,
+   "lowest_win": 0.791
+  },
+  {
+   "box": 292,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.117,
+    "fight19-20": 0.009,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 1.627,
+    "fight19-20": 2.189,
+    "fight27": 5.693
+   },
+   "total_mean_deaths": 9.509,
+   "lowest_win": 0.285
+  },
+  {
+   "box": 293,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.082,
+    "fight27": 0.014
+   },
+   "deaths": {
+    "fight18": 3.526,
+    "fight19-20": 1.779,
+    "fight27": 3.767
+   },
+   "total_mean_deaths": 9.072,
+   "lowest_win": 0.995
+  },
+  {
+   "box": 294,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.013,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.281,
+    "fight19-20": 2.508,
+    "fight27": 4.505
+   },
+   "total_mean_deaths": 10.294,
+   "lowest_win": 0.838
+  },
+  {
+   "box": 295,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 2.631,
+    "fight19-20": 3.422,
+    "fight27": 4.876
+   },
+   "total_mean_deaths": 10.929,
+   "lowest_win": 0.981
+  },
+  {
+   "box": 296,
+   "units": 3,
+   "starter": "Piplup",
+   "deathless": {
+    "fight18": 0.003,
+    "fight19-20": 0.143,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 1.561,
+    "fight19-20": 1.355,
+    "fight27": 3.581
+   },
+   "total_mean_deaths": 6.497,
+   "lowest_win": 0.969
+  },
+  {
+   "box": 297,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.949,
+    "fight19-20": 3.113,
+    "fight27": 3.789
+   },
+   "total_mean_deaths": 10.850999999999999,
+   "lowest_win": 0.884
+  },
+  {
+   "box": 298,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.14,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 1.56,
+    "fight19-20": 3.502,
+    "fight27": 4.28
+   },
+   "total_mean_deaths": 9.341999999999999,
+   "lowest_win": 0.958
+  },
+  {
+   "box": 299,
+   "units": 3,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.0,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.998,
+    "fight19-20": 3.465,
+    "fight27": 4.763
+   },
+   "total_mean_deaths": 12.225999999999999,
+   "lowest_win": 0.749
+  },
+  {
+   "box": 300,
+   "units": 3,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight18": 0.0,
+    "fight19-20": 0.247,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight18": 3.973,
+    "fight19-20": 1.097,
+    "fight27": 3.403
+   },
+   "total_mean_deaths": 8.473,
+   "lowest_win": 0.985
+  }
+ ],
+ "updated": "2026-11-07 07:36"
+}

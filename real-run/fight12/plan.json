@@ -1,0 +1,6 @@
+{
+ "lead": "Monferno",
+ "rules": {
+  "fallback": "damage"
+ }
+}

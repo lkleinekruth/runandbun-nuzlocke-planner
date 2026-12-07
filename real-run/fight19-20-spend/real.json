@@ -1,0 +1,54 @@
+{
+ "fight": 19,
+ "unit": "fight19-20",
+ "spend": [
+  "heart-scales",
+  "tms",
+  "rare-candy"
+ ],
+ "smoke": false,
+ "engine": true,
+ "online": {
+  "objective": "nuzlocke",
+  "base": 2.0,
+  "deathFactor": 0.75,
+  "batches": [
+   16,
+   16,
+   32,
+   64,
+   128
+  ],
+  "zDrop": 2.0,
+  "zSelect": 2.0,
+  "confirm": 128,
+  "zConfirm": 2.0,
+  "minGain": 0.0,
+  "maxRollouts": 1500,
+  "horizon": 0,
+  "replacements": true,
+  "redrawHidden": true
+ },
+ "notes": [
+  "Bag before this fight: 2 Heart Scales, TMs Defog, Flash, Rock Blast, Swagger, no Rare Candy (the campaign data; the Rare Candy only once Camper Gavi (fight 18) is beaten).",
+  "Held items assumed owned (no 'Items:' line): Black Glasses, Cheri Berry, Chesto Berry, Never-Melt Ice, Oran Berry, Pecha Berry, Silk Scarf, Soft Sand."
+ ],
+ "preparation": [
+  "Togedemaru: relearn Steel Roller (Heart Scale); teach Secret Power (tutor); forget Fake Out, Metal Claw.  [Spark / Steel Roller / Secret Power / Nuzzle]",
+  "Remoraid: level 10 -> 17; learn Aurora Beam (level-up); teach Secret Power (tutor); forget Water Gun; hold Oran Berry.  [Lock-On / Psybeam / Aurora Beam / Secret Power]",
+  "Pancham: relearn Arm Thrust (Heart Scale); teach Secret Power (tutor); forget Karate Chop, Leer; hold Oran Berry.  [Feint Attack / Arm Thrust / Covet / Secret Power]",
+  "Monferno: teach Hidden Power (tutor); teach Secret Power (tutor); forget Flame Wheel, Ember; hold Oran Berry.  [Hidden Power / Low Sweep / Secret Power / Mach Punch]",
+  "Croagunk: teach Secret Power (tutor); forget Poison Sting.  [Mud Shot / Vacuum Wave / Secret Power / Sludge]",
+  "Houndour: teach Hidden Power (tutor); forget Smog.  [Bite / Fire Fang / Ember / Hidden Power]",
+  "Uses up: 2 Heart Scales."
+ ],
+ "spent": {
+  "heart_scales": 2,
+  "tms": [],
+  "rare_candy": null
+ },
+ "level_cap": 17,
+ "played_after": null,
+ "campaign": "value_estimator/progression_to_brawly.json",
+ "format": "gen8runbun@@@Run and Bun Base PP"
+}

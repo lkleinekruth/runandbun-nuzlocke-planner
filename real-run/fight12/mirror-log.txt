@@ -1,0 +1,105 @@
+Tuber Chandler (Route 109): lead Monferno; online engine off
+
+=== Turn 1: Monferno 53/53  vs  Smoochum 100%
+  Trainer AI predicted (200 draws): Psybeam 70%, Lovely Kiss 30%
+  Plan: Flame Wheel (plan rule: ko-first).
+    options: 1) Low Sweep   2) Mach Punch   3) Flame Wheel   4) Ember   5) switch to Tentacool   6) switch to Chewtle   7) switch to Houndour   8) switch to Pancham   9) switch to Finneon
+  You played [Enter = Flame Wheel]: 3
+    options: 1) Aurora Beam   2) Psybeam   3) Lovely Kiss   4) switch to Elekid   5) switch to Magby   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Psybeam)
+    Critical hit (Monferno's Flame Wheel on Smoochum)? [y/N]: n
+      Monferno used Flame Wheel
+      super effective
+      the foe's Smoochum: fainted
+      the foe's Smoochum fainted
+  -> Monferno 53/53  vs  Smoochum fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 1: Monferno 53/53  vs  Smoochum fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Elekid 100%
+    options: 1) switch to Elekid   2) switch to Magby   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Elekid came in (40/40 HP)
+  -> Monferno 53/53  vs  Elekid 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Monferno 53/53  vs  Elekid 100%
+  Trainer AI predicted (200 draws): Shock Wave 100%
+  Plan: Low Sweep (plan rule: fallback-damage).
+    options: 1) Low Sweep   2) Mach Punch   3) Flame Wheel   4) Ember   5) switch to Tentacool   6) switch to Chewtle   7) switch to Houndour   8) switch to Pancham   9) switch to Finneon
+  You played [Enter = Low Sweep]: 1
+    options: 1) Shock Wave   2) Fire Punch   3) Ice Punch   4) Quick Attack   5) switch to Magby   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Elekid's Shock Wave: no critical hit (from your HP, read by the script)
+    Monferno's HP after Shock Wave: 38/53 (read by the script)
+    Monferno's Low Sweep: no critical hit (from its HP bar, read by the script)
+    Elekid's HP bar after Low Sweep: 18/48 px (read by the script)
+      the foe's Elekid used Shock Wave
+      Monferno: 38/53 HP
+      Monferno used Low Sweep
+      the foe's Elekid: 15/40 HP
+      the foe's Elekid: spe -1
+  -> Monferno 38/53  vs  Elekid 38% (spe -1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Monferno 38/53  vs  Elekid 38% (spe -1)
+  Trainer AI predicted (200 draws): Quick Attack 100%
+  Plan: Mach Punch (plan rule: ko-first).
+    options: 1) Low Sweep   2) Mach Punch   3) Flame Wheel   4) Ember   5) switch to Tentacool   6) switch to Chewtle   7) switch to Houndour   8) switch to Pancham   9) switch to Finneon
+  You played [Enter = Mach Punch]: 2
+    options: 1) Shock Wave   2) Fire Punch   3) Ice Punch   4) Quick Attack   5) switch to Magby   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Quick Attack)
+    Critical hit (Monferno's Mach Punch on Elekid)? [y/N]: n
+      Monferno used Mach Punch
+      the foe's Elekid: fainted
+      the foe's Elekid fainted
+  -> Monferno 38/53  vs  Elekid fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Monferno 38/53  vs  Elekid fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Magby 100%
+    options: 1) switch to Magby   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Magby came in (40/40 HP)
+  -> Monferno 38/53  vs  Magby 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Monferno 38/53  vs  Magby 100%
+  Trainer AI predicted (200 draws): Brick Break 58%, Confuse Ray 42%
+  Plan: Low Sweep (plan rule: fallback-damage).
+    options: 1) Low Sweep   2) Mach Punch   3) Flame Wheel   4) Ember   5) switch to Tentacool   6) switch to Chewtle   7) switch to Houndour   8) switch to Pancham   9) switch to Finneon
+  You played [Enter = Low Sweep]: 1
+    options: 1) Incinerate   2) Brick Break   3) Mach Punch   4) Confuse Ray   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Monferno's Low Sweep: no critical hit (from its HP bar, read by the script)
+    Magby's HP bar after Low Sweep: 15/48 px (read by the script)
+    Magby's Brick Break: no critical hit (from your HP, read by the script)
+    Monferno's HP after Brick Break: 27/53 (read by the script)
+      Monferno used Low Sweep
+      the foe's Magby: 13/40 HP
+      the foe's Magby: spe -1
+      the foe's Magby used Brick Break
+      Monferno: 27/53 HP
+  -> Monferno 27/53  vs  Magby 32% (spe -1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Monferno 27/53  vs  Magby 32% (spe -1)
+  Trainer AI predicted (200 draws): Mach Punch 100%
+  Plan: Mach Punch (plan rule: ko-first).
+    options: 1) Low Sweep   2) Mach Punch   3) Flame Wheel   4) Ember   5) switch to Tentacool   6) switch to Chewtle   7) switch to Houndour   8) switch to Pancham   9) switch to Finneon
+  You played [Enter = Mach Punch]: 2
+    options: 1) Incinerate   2) Brick Break   3) Mach Punch   4) Confuse Ray   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Mach Punch)
+    Critical hit (Monferno's Mach Punch on Magby)? [y/N]: n
+      Monferno used Mach Punch
+      the foe's Magby: fainted
+      the foe's Magby fainted
+      the battle is won
+  -> Monferno 27/53  vs  Magby fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 100.0%, no death 99.4%, deaths per battle 0.01.

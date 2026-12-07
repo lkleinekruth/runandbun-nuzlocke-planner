@@ -1,0 +1,11 @@
+Lead: Tentacool
+Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+  Bibarel -> Togedemaru
+  Ponyta -> Croagunk
+  Sunflora -> Houndour
+  Dustox -> Monferno
+Matchup orders:
+  Croagunk vs Ponyta: use Mud Shot
+  Tentacool vs Ponyta: use Water Pulse
+  Togedemaru vs Bibarel: open with Fake Out
+Everything else: take a sure KO when moving first; switch out of any predicted KO (margin 0.85); otherwise click what the trainer AI would click for us.

@@ -1,0 +1,810 @@
+Leader Brawly (Dewford Gym): lead Lumineon; online engine on
+
+=== Turn 1: Lumineon 68/68  vs  Kubfu 100%
+  Trainer AI predicted (200 draws): Brick Break 100%
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Corvisquire (plan rule: assign). Engine: keep the plan. [240 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                           16   81.2%      68.8%    2.56  -0.203 +/- 0.097 x     -
+    Air Cutter                       64   92.2%      71.9%    1.91  -0.107 +/- 0.050 x     -
+    Gust                             16   87.5%      56.2%    2.69  -0.227 +/- 0.070 x     -
+    Hidden Power                     16   81.2%      43.8%    3.25  -0.304 +/- 0.093 x     -
+    switch to Monferno               16   43.8%      12.5%    5.19  -0.544 +/- 0.067 x     -
+    switch to Diggersby              16   62.5%       0.0%    4.56  -0.480 +/- 0.076 x     -
+    switch to Corvisquire            64   98.4%      81.2%    1.34  (plan's choice)        -
+    switch to Pancham                16   81.2%      18.8%    4.19  -0.424 +/- 0.089 x     -
+    switch to Croagunk               16   56.2%       6.2%    4.88  -0.509 +/- 0.078 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Air Cutter   3) Gust   4) Hidden Power   5) switch to Monferno   6) switch to Diggersby   7) switch to Corvisquire   8) switch to Pancham   9) switch to Croagunk
+  You played [Enter = switch to Corvisquire]: 7
+    options: 1) Brick Break   2) Mega Punch   3) Zen Headbutt   4) Sucker Punch   5) switch to Lopunny   6) switch to Combusken   7) switch to Hitmontop   8) switch to Poliwhirl   9) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Kubfu's Brick Break: no critical hit (from your HP, read by the script)
+    Corvisquire's HP after Brick Break: 47/65 (read by the script)
+      Corvisquire came in (65/65 HP)
+      Corvisquire's Unnerve
+      the foe's Kubfu used Brick Break
+      not very effective
+      Corvisquire: 47/65 HP
+  -> Corvisquire 47/65  vs  Kubfu 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Corvisquire 47/65  vs  Kubfu 100%
+  Trainer AI predicted (200 draws): Zen Headbutt 52%, Mega Punch 45%, Sucker Punch 2%
+  (online engine searching, up to about a minute ...)
+  Plan: Pluck (plan rule: fallback-ai). Engine: keep the plan. [656 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Pluck                           256   96.1%      81.2%    1.49  (plan's choice)        -
+    Peck                            256   94.9%      75.4%    1.70  -0.026 +/- 0.020       -
+    Secret Power                     32   84.4%      59.4%    2.56  -0.179 +/- 0.068 x     -
+    Hidden Power                     16   81.2%      31.2%    3.31  -0.208 +/- 0.099 x     -
+    switch to Monferno               16   37.5%      12.5%    5.06  -0.439 +/- 0.083 x     Monferno 6%
+    switch to Diggersby              16   68.8%      18.8%    4.25  -0.330 +/- 0.089 x     -
+    switch to Lumineon               32   87.5%      46.9%    2.78  -0.234 +/- 0.069 x     -
+    switch to Pancham                16   81.2%      25.0%    3.75  -0.265 +/- 0.082 x     Pancham 6%
+    switch to Croagunk               16   62.5%       0.0%    4.69  -0.388 +/- 0.081 x     Croagunk 56%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Pluck   2) Peck   3) Secret Power   4) Hidden Power   5) switch to Monferno   6) switch to Diggersby   7) switch to Lumineon   8) switch to Pancham   9) switch to Croagunk
+  You played [Enter = Pluck]: 1
+    options: 1) Brick Break   2) Mega Punch   3) Zen Headbutt   4) Sucker Punch   5) switch to Lopunny   6) switch to Combusken   7) switch to Hitmontop   8) switch to Poliwhirl   9) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Kubfu's Zen Headbutt: no critical hit (from your HP, read by the script)
+    Corvisquire's HP after Zen Headbutt: 21/65 (read by the script)
+    Did this happen (secondary effect, Zen Headbutt, 20%): Corvisquire flinched? [y/N]: n
+    Corvisquire's Pluck: no critical hit (from its HP bar, read by the script)
+    Kubfu's HP bar after Pluck: 12/48 px (read by the script)
+      the foe's Kubfu used Zen Headbutt
+      Corvisquire: 21/65 HP
+      Corvisquire used up its Oran Berry
+      Corvisquire: 31/65 HP (Oran Berry)
+      Corvisquire used Pluck
+      super effective
+      the foe's Kubfu: 16/60 HP
+      the foe's Kubfu used up its Iapapa Berry
+      Corvisquire: 63/65 HP (Iapapa Berry)
+      Corvisquire became confused
+  -> Corvisquire 63/65 (confused)  vs  Kubfu 27%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Corvisquire 63/65 (confused)  vs  Kubfu 27%
+  Trainer AI predicted (200 draws): Zen Headbutt 53%, Mega Punch 45%, Sucker Punch 2%
+  (online engine searching, up to about a minute ...)
+  Plan: Pluck (plan rule: fallback-ai). Engine: keep the plan; switch to Lumineon looked better (+0.085) but did not confirm (+0.033 +/- 0.031). [848 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Pluck                           128   94.5%      72.7%    1.65  (plan's choice)        -
+    Peck                             16  100.0%      75.0%    1.44  +0.000 +/- 0.000 x     -
+    Secret Power                    128   92.2%      68.0%    1.88  -0.040 +/- 0.026       -
+    Hidden Power                    128   93.8%      64.8%    2.05  -0.084 +/- 0.023 x     -
+    switch to Monferno               16   81.2%      37.5%    3.38  -0.286 +/- 0.105 x     -
+    switch to Diggersby              16   68.8%      12.5%    4.44  -0.442 +/- 0.064 x     -
+    switch to Lumineon              128   97.7%      85.2%    1.11  +0.085 +/- 0.031       -
+    switch to Pancham                16   81.2%      31.2%    3.56  -0.340 +/- 0.091 x     -
+    switch to Croagunk               16   81.2%       0.0%    4.25  -0.428 +/- 0.075 x     Croagunk 50%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Pluck   2) Peck   3) Secret Power   4) Hidden Power   5) switch to Monferno   6) switch to Diggersby   7) switch to Lumineon   8) switch to Pancham   9) switch to Croagunk
+  You played [Enter = Pluck]: 1
+    options: 1) Brick Break   2) Mega Punch   3) Zen Headbutt   4) Sucker Punch   5) switch to Lopunny   6) switch to Combusken   7) switch to Hitmontop   8) switch to Poliwhirl   9) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Critical hit (Kubfu's Mega Punch on Corvisquire)? [y/N]: n
+    the simulator cannot leave 63 HP here; it takes 38 (logged)
+    Did Corvisquire hurt itself in its confusion (33%)? [y/N]: n
+    Critical hit (Corvisquire's Pluck on Kubfu)? [y/N]: n
+      the foe's Kubfu used Mega Punch
+      Corvisquire: 38/65 HP
+      Corvisquire is confused
+      Corvisquire used Pluck
+      super effective
+      the foe's Kubfu: fainted
+      the foe's Kubfu fainted
+  -> Corvisquire 38/65 (confused)  vs  Kubfu fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Corvisquire 38/65 (confused)  vs  Kubfu fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Poliwhirl 100%
+    options: 1) switch to Lopunny   2) switch to Combusken   3) switch to Hitmontop   4) switch to Poliwhirl   5) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Lopunny came in (59/59 HP)
+  -> Corvisquire 38/65 (confused)  vs  Lopunny 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Corvisquire 38/65 (confused)  vs  Lopunny 100%
+  Trainer AI predicted (200 draws): Retaliate 100%
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Diggersby (plan rule: assign). Engine: keep the plan. [1456 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Pluck                           256   99.2%      78.5%    1.96  -0.048 +/- 0.015 x     Corvisquire 100%
+    Peck                            256   99.2%      78.5%    1.96  -0.048 +/- 0.015 x     Corvisquire 100%
+    Secret Power                    256   99.2%      78.5%    1.96  -0.048 +/- 0.015 x     Corvisquire 100%
+    Hidden Power                    256   99.2%      78.5%    1.96  -0.048 +/- 0.015 x     Corvisquire 100%
+    switch to Monferno              128   74.2%      59.4%    2.77  -0.099 +/- 0.035 x     Monferno 5%
+    switch to Diggersby             256   96.9%      79.7%    1.78  (plan's choice)        -
+    switch to Lumineon               16   87.5%      25.0%    3.50  -0.280 +/- 0.077 x     -
+    switch to Pancham                16   93.8%      68.8%    2.38  -0.142 +/- 0.059 x     -
+    switch to Croagunk               16   75.0%      25.0%    3.88  -0.333 +/- 0.075 x     Croagunk 69%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Pluck   2) Peck   3) Secret Power   4) Hidden Power   5) switch to Monferno   6) switch to Diggersby   7) switch to Lumineon   8) switch to Pancham   9) switch to Croagunk
+  You played [Enter = switch to Diggersby]: 6
+    options: 1) Retaliate   2) Headbutt   3) Drain Punch   4) switch to Combusken   5) switch to Hitmontop   6) switch to Poliwhirl   7) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Lopunny's Retaliate: a critical hit (from your HP, read by the script)
+    Diggersby's HP after Retaliate: 15/69 (read by the script)
+      Diggersby came in (69/69 HP)
+      the foe's Lopunny used Retaliate
+      a critical hit
+      Diggersby: 15/69 HP
+      Diggersby used up its Oran Berry
+      Diggersby: 25/69 HP (Oran Berry)
+      Diggersby: 48/69 HP (Cheek Pouch)
+  -> Diggersby 48/69  vs  Lopunny 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Diggersby 48/69  vs  Lopunny 100%
+  Trainer AI predicted (200 draws): Drain Punch 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Dig (plan rule: fallback-ai). Engine: keep the plan. [1360 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Dig                             256   90.6%      60.2%    2.38  (plan's choice)        -
+    Hidden Power                    256   89.5%      66.8%    2.27  +0.014 +/- 0.023       -
+    Quick Attack                    256   99.6%      80.5%    1.99  +0.021 +/- 0.019       -
+    Secret Power                    256   92.2%      64.8%    2.23  +0.022 +/- 0.019       -
+    switch to Monferno              256   93.8%      70.3%    2.37  -0.026 +/- 0.020       -
+    switch to Corvisquire            32   75.0%      59.4%    3.12  -0.152 +/- 0.055 x     -
+    switch to Lumineon               16   31.2%       0.0%    5.31  -0.418 +/- 0.070 x     -
+    switch to Pancham                16   81.2%      18.8%    4.00  -0.223 +/- 0.072 x     -
+    switch to Croagunk               16   25.0%       6.2%    5.44  -0.421 +/- 0.045 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Dig   2) Hidden Power   3) Quick Attack   4) Secret Power   5) switch to Monferno   6) switch to Corvisquire   7) switch to Lumineon   8) switch to Pancham   9) switch to Croagunk
+  You played [Enter = Dig]: 1
+    options: 1) Retaliate   2) Headbutt   3) Drain Punch   4) switch to Combusken   5) switch to Hitmontop   6) switch to Poliwhirl   7) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Lopunny's Drain Punch: no critical hit (from your HP, read by the script)
+    Diggersby's HP after Drain Punch: 22/69 (read by the script)
+      the foe's Lopunny used Drain Punch
+      super effective
+      Diggersby: 22/69 HP
+      Diggersby used Dig
+      Diggersby is preparing Dig
+  -> Diggersby 22/69  vs  Lopunny 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Diggersby 22/69  vs  Lopunny 100%
+  Trainer AI predicted (200 draws): Drain Punch 100%
+  Plan: Dig (plan rule: fallback-ai).
+    options: 1) Dig
+  You played [Enter = Dig]: 1
+    options: 1) Retaliate   2) Headbutt   3) Drain Punch   4) switch to Combusken   5) switch to Hitmontop   6) switch to Poliwhirl   7) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Diggersby's Dig: no critical hit (from its HP bar, read by the script)
+    Lopunny's HP bar after Dig: 30/48 px (read by the script)
+      the foe's Lopunny used Drain Punch
+      the foe's Lopunny missed
+      Diggersby used Dig
+      the foe's Lopunny: 37/59 HP
+      the foe's Lopunny used up its Eject Button
+  -> Diggersby 22/69  vs  Lopunny 63%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Diggersby 22/69  vs  Lopunny 63%   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Poliwhirl 100%
+    options: 1) switch to Combusken   2) switch to Hitmontop   3) switch to Poliwhirl   4) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+      the foe's Poliwhirl came in (59/59 HP)
+  -> Diggersby 22/69  vs  Poliwhirl 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Diggersby 22/69  vs  Poliwhirl 100%
+  Trainer AI predicted (200 draws): Bubble Beam 36%, Superpower 33%, Ice Beam 31%
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Lumineon (plan rule: assign). Engine: keep the plan. [144 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Dig                              16   68.8%      25.0%    4.44  -0.333 +/- 0.089 x     Diggersby 100%
+    Hidden Power                     16   68.8%      25.0%    4.44  -0.333 +/- 0.089 x     Diggersby 100%
+    Quick Attack                     16   75.0%      18.8%    3.94  -0.281 +/- 0.067 x     Diggersby 100%
+    Secret Power                     16   68.8%      25.0%    4.44  -0.333 +/- 0.089 x     Diggersby 100%
+    switch to Monferno               16   31.2%       6.2%    5.25  -0.456 +/- 0.065 x     -
+    switch to Corvisquire            16   75.0%      50.0%    3.19  -0.177 +/- 0.064 x     Corvisquire 38%
+    switch to Lumineon               16   93.8%      75.0%    2.00  (plan's choice)        -
+    switch to Pancham                16   50.0%       6.2%    4.94  -0.407 +/- 0.060 x     -
+    switch to Croagunk               16   37.5%       0.0%    5.38  -0.454 +/- 0.054 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Dig   2) Hidden Power   3) Quick Attack   4) Secret Power   5) switch to Monferno   6) switch to Corvisquire   7) switch to Lumineon   8) switch to Pancham   9) switch to Croagunk
+  You played [Enter = switch to Lumineon]: 7
+    options: 1) Bubble Beam   2) Ice Beam   3) Hidden Power   4) Superpower   5) switch to Combusken   6) switch to Hitmontop   7) switch to Lopunny   8) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Poliwhirl's Superpower: no critical hit (from your HP, read by the script)
+    Lumineon's HP after Superpower: 52/68 (read by the script)
+      Lumineon came in (68/68 HP)
+      the foe's Poliwhirl used Superpower
+      Lumineon: 52/68 HP
+      the foe's Poliwhirl: atk -1
+      the foe's Poliwhirl: def -1
+  -> Lumineon 52/68  vs  Poliwhirl 100% (atk -1, def -1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 8: Lumineon 52/68  vs  Poliwhirl 100% (atk -1, def -1)
+  Trainer AI predicted (200 draws): Superpower 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Bounce (plan rule: fallback-ai). Engine: keep the plan. [736 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                          256   98.0%      84.4%    1.38  (plan's choice)        -
+    Air Cutter                      256   98.0%      80.9%    1.52  -0.017 +/- 0.018       -
+    Gust                            128   96.1%      71.9%    1.88  -0.087 +/- 0.026 x     -
+    Hidden Power                     16  100.0%      62.5%    1.88  -0.154 +/- 0.069 x     -
+    switch to Monferno               16   81.2%      43.8%    3.00  -0.321 +/- 0.076 x     -
+    switch to Corvisquire            16  100.0%      56.2%    2.44  -0.261 +/- 0.042 x     -
+    switch to Diggersby              16   75.0%      31.2%    3.81  -0.432 +/- 0.058 x     Diggersby 100%
+    switch to Pancham                16   81.2%       6.2%    4.38  -0.496 +/- 0.043 x     -
+    switch to Croagunk               16    0.0%       0.0%    6.00  -0.716 +/- 0.032 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Air Cutter   3) Gust   4) Hidden Power   5) switch to Monferno   6) switch to Corvisquire   7) switch to Diggersby   8) switch to Pancham   9) switch to Croagunk
+  You played [Enter = Bounce]: 1
+    options: 1) Bubble Beam   2) Ice Beam   3) Hidden Power   4) Superpower   5) switch to Combusken   6) switch to Hitmontop   7) switch to Lopunny   8) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+      Lumineon used Bounce
+      Lumineon is preparing Bounce
+      the foe's Poliwhirl used Hidden Power
+      the foe's Poliwhirl missed
+  -> Lumineon 52/68  vs  Poliwhirl 100% (atk -1, def -1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 9: Lumineon 52/68  vs  Poliwhirl 100% (atk -1, def -1)
+  Trainer AI predicted (200 draws): Superpower 100%
+  Plan: Bounce (plan rule: fallback-ai).
+    options: 1) Bounce
+  You played [Enter = Bounce]: 1
+    options: 1) Bubble Beam   2) Ice Beam   3) Hidden Power   4) Superpower   5) switch to Combusken   6) switch to Hitmontop   7) switch to Lopunny   8) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    (no reading from the script: answer from the bar yourself)
+    Did Lumineon's Bounce hit? [Y/n]: y
+    Critical hit (Lumineon's Bounce on Poliwhirl)? [y/N]: n
+    Poliwhirl's HP bar after Bounce? (possible: 20 px, 21 px, 22 px, 23 px, 24 px, 25 px) [Enter = 22 px]: 22px
+    Did this happen (secondary effect, Bounce, 30%): the foe's Poliwhirl was paralysed? [y/N]: y
+    Did this happen (unclassified, 25%): the foe's Poliwhirl is fully paralysed? [y/N]: n
+    Poliwhirl's Hidden Power: no critical hit (from your HP, read by the script)
+    Lumineon's HP after Hidden Power: 35/68 (read by the script)
+      Lumineon used Bounce
+      the foe's Poliwhirl: 28/59 HP
+      the foe's Poliwhirl was paralysed
+      the foe's Poliwhirl used Hidden Power
+      super effective
+      Lumineon: 35/68 HP
+    the bar shows 21/48 px, the mirror has 22 px: correct it with 'foe hp 21px' if the game agrees
+  -> Lumineon 35/68  vs  Poliwhirl 47% (par, atk -1, def -1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 10: Lumineon 35/68  vs  Poliwhirl 47% (par, atk -1, def -1)
+  Trainer AI predicted (200 draws): Superpower 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Bounce (plan rule: ko-first). Engine: keep the plan. [976 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                          256   86.7%      38.3%    3.28  (plan's choice)        -
+    Air Cutter                      256   89.8%      32.8%    3.33  -0.011 +/- 0.023       -
+    Gust                             32   84.4%      18.8%    3.69  -0.130 +/- 0.063 x     -
+    Hidden Power                     32   84.4%      18.8%    3.62  -0.124 +/- 0.061 x     -
+    switch to Monferno               64   81.2%      35.9%    3.55  -0.090 +/- 0.040 x     -
+    switch to Corvisquire            32   93.8%       9.4%    3.53  -0.128 +/- 0.055 x     -
+    switch to Diggersby             256   89.1%      45.3%    3.04  +0.021 +/- 0.022       Diggersby 71%
+    switch to Pancham                32   87.5%      21.9%    3.81  -0.148 +/- 0.056 x     -
+    switch to Croagunk               16   25.0%       0.0%    5.62  -0.383 +/- 0.087 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Air Cutter   3) Gust   4) Hidden Power   5) switch to Monferno   6) switch to Corvisquire   7) switch to Diggersby   8) switch to Pancham   9) switch to Croagunk
+  You played [Enter = Bounce]: 1
+    options: 1) Bubble Beam   2) Ice Beam   3) Hidden Power   4) Superpower   5) switch to Combusken   6) switch to Hitmontop   7) switch to Lopunny   8) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Did this happen (unclassified, 25%): the foe's Poliwhirl is fully paralysed? [y/N]: n
+      Lumineon used Bounce
+      Lumineon is preparing Bounce
+      the foe's Poliwhirl used Hidden Power
+      the foe's Poliwhirl missed
+    the bar shows 0/48 px, the mirror has 22 px: correct it with 'foe hp 0px' if the game agrees
+  -> Lumineon 35/68  vs  Poliwhirl 47% (par, atk -1, def -1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 11: Lumineon 35/68  vs  Poliwhirl 47% (par, atk -1, def -1)
+  Trainer AI predicted (200 draws): Superpower 100%
+  Plan: Bounce (plan rule: ko-first).
+    options: 1) Bounce
+  You played [Enter = Bounce]: 1
+    options: 1) Bubble Beam   2) Ice Beam   3) Hidden Power   4) Superpower   5) switch to Combusken   6) switch to Hitmontop   7) switch to Lopunny   8) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Did Lumineon's Bounce hit? [Y/n]: y
+    Critical hit (Lumineon's Bounce on Poliwhirl)? [y/N]: n
+      Lumineon used Bounce
+      the foe's Poliwhirl: fainted
+      the foe's Poliwhirl fainted
+  -> Lumineon 35/68  vs  Poliwhirl fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 11: Lumineon 35/68  vs  Poliwhirl fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Combusken 100%
+    options: 1) switch to Combusken   2) switch to Hitmontop   3) switch to Lopunny   4) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+      the foe's Lopunny came in (37/59 HP)
+  -> Lumineon 35/68  vs  Lopunny 63%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 12: Lumineon 35/68  vs  Lopunny 63%
+  Trainer AI predicted (200 draws): Retaliate 100%
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Monferno (plan rule: escape). Engine: override: Bounce, gain +0.095 (confirmed +0.113 +/- 0.026 on 128 fresh rollouts). [1072 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                          128   99.2%      88.3%    1.28  +0.095 +/- 0.023       Lumineon 11%
+    Air Cutter                      128   99.2%      90.6%    1.27  +0.090 +/- 0.022       Lumineon 11%
+    Gust                            128   99.2%      90.6%    1.28  +0.088 +/- 0.022       Lumineon 11%
+    Hidden Power                    128   99.2%      90.6%    1.28  +0.088 +/- 0.022       Lumineon 11%
+    switch to Monferno              128   86.7%      81.2%    1.94  (plan's choice)        Monferno 3%
+    switch to Corvisquire            16  100.0%      37.5%    3.00  -0.215 +/- 0.065 x     Corvisquire 100%
+    switch to Diggersby             128   99.2%      91.4%    1.92  -0.027 +/- 0.024       Diggersby 100%
+    switch to Pancham                16   81.2%       0.0%    4.69  -0.401 +/- 0.061 x     -
+    switch to Croagunk               16   56.2%       0.0%    5.44  -0.478 +/- 0.070 x     Croagunk 62%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Air Cutter   3) Gust   4) Hidden Power   5) switch to Monferno   6) switch to Corvisquire   7) switch to Diggersby   8) switch to Pancham   9) switch to Croagunk
+  You played [Enter = Bounce]: 1
+    options: 1) Retaliate   2) Headbutt   3) Drain Punch   4) switch to Combusken   5) switch to Hitmontop   6) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Lopunny's Retaliate: no critical hit (from your HP, read by the script)
+    Lumineon's HP after Retaliate: 4/68 (read by the script)
+      the foe's Lopunny used Retaliate
+      Lumineon: 4/68 HP
+      Lumineon used up its Oran Berry
+      Lumineon: 14/68 HP (Oran Berry)
+      Lumineon used Bounce
+      Lumineon is preparing Bounce
+  -> Lumineon 14/68  vs  Lopunny 63%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 13: Lumineon 14/68  vs  Lopunny 63%
+  Trainer AI predicted (200 draws): Headbutt 52%, Retaliate 44%, Drain Punch 3%
+  Plan: Bounce (plan rule: fallback-ai).
+    options: 1) Bounce
+  You played [Enter = Bounce]: 1
+    options: 1) Retaliate   2) Headbutt   3) Drain Punch   4) switch to Combusken   5) switch to Hitmontop   6) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Lumineon's Bounce: hit (from its HP bar, read by the script)
+    Lumineon's Bounce: no critical hit (from its HP bar, read by the script)
+    Lopunny's HP bar after Bounce: 18/48 px (read by the script)
+      the foe's Lopunny used Retaliate
+      the foe's Lopunny missed
+      Lumineon used Bounce
+      the foe's Lopunny: 23/59 HP
+  -> Lumineon 14/68  vs  Lopunny 39%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 14: Lumineon 14/68  vs  Lopunny 39%
+  Trainer AI predicted (200 draws): Headbutt 52%, Retaliate 46%, Drain Punch 2%
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Monferno (plan rule: escape). Engine: keep the plan. [176 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                           16  100.0%      62.5%    2.44  -0.193 +/- 0.029 x     Lumineon 94%
+    Air Cutter                       16  100.0%      56.2%    2.56  -0.208 +/- 0.033 x     Lumineon 94%
+    Gust                             16  100.0%      56.2%    2.56  -0.208 +/- 0.033 x     Lumineon 94%
+    Hidden Power                     16  100.0%      56.2%    2.56  -0.208 +/- 0.033 x     Lumineon 94%
+    switch to Monferno               32  100.0%      93.8%    1.09  (plan's choice)        -
+    switch to Corvisquire            16   93.8%      62.5%    2.75  -0.229 +/- 0.027 x     Corvisquire 6%
+    switch to Diggersby              32  100.0%      90.6%    1.56  -0.095 +/- 0.027 x     Diggersby 9%
+    switch to Pancham                16   75.0%      12.5%    4.44  -0.425 +/- 0.038 x     -
+    switch to Croagunk               16   37.5%       0.0%    5.44  -0.544 +/- 0.053 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Air Cutter   3) Gust   4) Hidden Power   5) switch to Monferno   6) switch to Corvisquire   7) switch to Diggersby   8) switch to Pancham   9) switch to Croagunk
+  You played [Enter = switch to Monferno]: 5
+    options: 1) Retaliate   2) Headbutt   3) Drain Punch   4) switch to Combusken   5) switch to Hitmontop   6) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Lopunny's Retaliate: no critical hit (from your HP, read by the script)
+    Monferno's HP after Retaliate: 42/63 (read by the script)
+      Monferno came in (63/63 HP)
+      the foe's Lopunny used Retaliate
+      Monferno: 42/63 HP
+  -> Monferno 42/63  vs  Lopunny 39%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 15: Monferno 42/63  vs  Lopunny 39%
+  Trainer AI predicted (200 draws): Retaliate 51%, Headbutt 49%
+  (online engine searching, up to about a minute ...)
+  Plan: Mach Punch (plan rule: fallback-ai). Engine: keep the plan. [976 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Low Sweep                       128   98.4%      94.5%    1.26  -0.039 +/- 0.016 x     -
+    Mach Punch                      256   98.0%      93.0%    1.07  (plan's choice)        -
+    Flame Wheel                     256   97.7%      96.1%    1.24  -0.048 +/- 0.012 x     -
+    Hidden Power                    256   98.8%      97.3%    1.23  -0.048 +/- 0.011 x     -
+    switch to Lumineon               16   93.8%      12.5%    3.25  -0.345 +/- 0.039 x     Lumineon 100%
+    switch to Corvisquire            16   93.8%      12.5%    3.25  -0.346 +/- 0.041 x     Corvisquire 12%
+    switch to Diggersby              16   93.8%      56.2%    2.81  -0.276 +/- 0.049 x     Diggersby 12%
+    switch to Pancham                16   18.8%       6.2%    5.50  -0.631 +/- 0.046 x     -
+    switch to Croagunk               16   18.8%       0.0%    5.75  -0.653 +/- 0.034 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Low Sweep   2) Mach Punch   3) Flame Wheel   4) Hidden Power   5) switch to Lumineon   6) switch to Corvisquire   7) switch to Diggersby   8) switch to Pancham   9) switch to Croagunk
+  You played [Enter = Mach Punch]: 2
+    options: 1) Retaliate   2) Headbutt   3) Drain Punch   4) switch to Combusken   5) switch to Hitmontop   6) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Retaliate)
+    Critical hit (Monferno's Mach Punch on Lopunny)? [y/N]: n
+      Monferno used Mach Punch
+      super effective
+      the foe's Lopunny: fainted
+      the foe's Lopunny fainted
+  -> Monferno 42/63  vs  Lopunny fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 15: Monferno 42/63  vs  Lopunny fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Combusken 100%
+    options: 1) switch to Combusken   2) switch to Hitmontop   3) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Combusken came in (60/60 HP)
+  -> Monferno 42/63  vs  Combusken 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 16: Monferno 42/63  vs  Combusken 100%
+  Trainer AI predicted (200 draws): Double Kick 65%, Work Up 34%, Thunder Punch 0%
+  (online engine searching, up to about a minute ...)
+  Plan: Low Sweep (plan rule: fallback-ai). Engine: keep the plan. [144 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Low Sweep                        16  100.0%     100.0%    0.75  (plan's choice)        -
+    Mach Punch                       16   50.0%       0.0%    5.06  -0.619 +/- 0.055 x     -
+    Flame Wheel                      16   31.2%       6.2%    5.06  -0.634 +/- 0.071 x     -
+    Hidden Power                     16   31.2%       0.0%    5.50  -0.676 +/- 0.056 x     -
+    switch to Lumineon               16   50.0%       6.2%    5.06  -0.622 +/- 0.042 x     Lumineon 56%
+    switch to Corvisquire            16   50.0%       6.2%    5.12  -0.625 +/- 0.062 x     -
+    switch to Diggersby              16   68.8%      18.8%    4.38  -0.541 +/- 0.067 x     Diggersby 56%
+    switch to Pancham                16   50.0%       6.2%    4.81  -0.590 +/- 0.047 x     -
+    switch to Croagunk               16   37.5%       0.0%    5.38  -0.674 +/- 0.047 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Low Sweep   2) Mach Punch   3) Flame Wheel   4) Hidden Power   5) switch to Lumineon   6) switch to Corvisquire   7) switch to Diggersby   8) switch to Pancham   9) switch to Croagunk
+  You played [Enter = Low Sweep]: 1
+    options: 1) Double Kick   2) Incinerate   3) Thunder Punch   4) Work Up   5) switch to Hitmontop   6) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Monferno's Low Sweep: no critical hit (from its HP bar, read by the script)
+    Combusken's HP bar after Low Sweep: 30/48 px (read by the script)
+    Combusken's Double Kick: no critical hit (from your HP, read by the script)
+    Monferno's HP after Double Kick: 29/63 (read by the script)
+    Critical hit (Combusken's Double Kick on Monferno)? [y/N]: n
+    Monferno's HP after Double Kick: 26/63 (read by the script)
+      Monferno used Low Sweep
+      the foe's Combusken: 38/60 HP
+      the foe's Combusken: spe -1
+      the foe's Combusken used Double Kick
+      Monferno: 29/63 HP
+      Monferno used up its Oran Berry
+      Monferno: 39/63 HP (Oran Berry)
+      Monferno: 26/63 HP
+      hit 2 times
+      the foe's Combusken's Speed Boost
+      the foe's Combusken: spe +1
+  -> Monferno 26/63  vs  Combusken 63%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 17: Monferno 26/63  vs  Combusken 63%
+  Trainer AI predicted (200 draws): Double Kick 98%, Thunder Punch 2%
+  (online engine searching, up to about a minute ...)
+  Plan: Low Sweep (plan rule: fallback-ai). Engine: keep the plan. [144 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Low Sweep                        16  100.0%     100.0%    0.94  (plan's choice)        Monferno 56%
+    Mach Punch                       16   43.8%      25.0%    4.38  -0.493 +/- 0.080 x     Monferno 69%
+    Flame Wheel                      16   62.5%       6.2%    4.75  -0.531 +/- 0.049 x     Monferno 56%
+    Hidden Power                     16   50.0%       6.2%    4.94  -0.556 +/- 0.049 x     Monferno 69%
+    switch to Lumineon               16   62.5%       6.2%    4.94  -0.560 +/- 0.049 x     Lumineon 100%
+    switch to Corvisquire            16   37.5%       0.0%    5.56  -0.631 +/- 0.035 x     Corvisquire 6%
+    switch to Diggersby              16   68.8%      25.0%    4.19  -0.470 +/- 0.059 x     Diggersby 94%
+    switch to Pancham                16   37.5%       6.2%    5.12  -0.599 +/- 0.053 x     -
+    switch to Croagunk               16    6.2%       0.0%    5.94  -0.696 +/- 0.028 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Low Sweep   2) Mach Punch   3) Flame Wheel   4) Hidden Power   5) switch to Lumineon   6) switch to Corvisquire   7) switch to Diggersby   8) switch to Pancham   9) switch to Croagunk
+  You played [Enter = Low Sweep]: 1
+    options: 1) Double Kick   2) Incinerate   3) Thunder Punch   4) Work Up   5) switch to Hitmontop   6) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Monferno's Low Sweep: no critical hit (from its HP bar, read by the script)
+    Combusken's HP bar after Low Sweep: 13/48 px (read by the script)
+    Combusken's Double Kick: no critical hit (from your HP, read by the script)
+    Monferno's HP after Double Kick: 13/63 (read by the script)
+    Combusken's Double Kick: no critical hit (from your HP, read by the script)
+    Monferno's HP after Double Kick: 1/63 (read by the script)
+      Monferno used Low Sweep
+      the foe's Combusken: 17/60 HP
+      the foe's Combusken: spe -1
+      the foe's Combusken used Double Kick
+      Monferno: 13/63 HP
+      Monferno: 1/63 HP
+      hit 2 times
+      the foe's Combusken's Speed Boost
+      the foe's Combusken: spe +1
+  -> Monferno 1/63  vs  Combusken 28%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 18: Monferno 1/63  vs  Combusken 28%
+  Trainer AI predicted (200 draws): Double Kick 36%, Thunder Punch 34%, Incinerate 30%
+  (online engine searching, up to about a minute ...)
+  Plan: Low Sweep (plan rule: ko-first). Engine: keep the plan. [288 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Low Sweep                        64  100.0%      90.6%    0.94  (plan's choice)        -
+    Mach Punch                       64  100.0%     100.0%    1.11  -0.062 +/- 0.025 x     Monferno 95%
+    Flame Wheel                      16  100.0%     100.0%    1.12  -0.101 +/- 0.045 x     Monferno 100%
+    Hidden Power                     64  100.0%     100.0%    1.11  -0.063 +/- 0.024 x     Monferno 100%
+    switch to Lumineon               16   75.0%      37.5%    3.44  -0.415 +/- 0.087 x     Lumineon 56%
+    switch to Corvisquire            16   68.8%       6.2%    4.69  -0.584 +/- 0.057 x     Corvisquire 38%
+    switch to Diggersby              16   81.2%       6.2%    4.69  -0.574 +/- 0.055 x     Diggersby 50%
+    switch to Pancham                16   56.2%      50.0%    3.69  -0.454 +/- 0.098 x     -
+    switch to Croagunk               16   37.5%       0.0%    5.50  -0.674 +/- 0.052 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Low Sweep   2) Mach Punch   3) Flame Wheel   4) Hidden Power   5) switch to Lumineon   6) switch to Corvisquire   7) switch to Diggersby   8) switch to Pancham   9) switch to Croagunk
+  You played [Enter = Low Sweep]: 1
+    options: 1) Double Kick   2) Incinerate   3) Thunder Punch   4) Work Up   5) switch to Hitmontop   6) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Double Kick)
+    Critical hit (Monferno's Low Sweep on Combusken)? [y/N]: n
+      Monferno used Low Sweep
+      the foe's Combusken: fainted
+      the foe's Combusken fainted
+  -> Monferno 1/63  vs  Combusken fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 18: Monferno 1/63  vs  Combusken fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Hitmontop 100%
+    options: 1) switch to Hitmontop   2) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Hitmontop came in (56/56 HP)
+  -> Monferno 1/63  vs  Hitmontop 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 19: Monferno 1/63  vs  Hitmontop 100%
+  Trainer AI predicted (200 draws): Fake Out 93%, Pursuit 7%
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Croagunk (plan rule: assign). Engine: keep the plan. [288 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Low Sweep                        32  100.0%     100.0%    1.00  -0.124 +/- 0.034 x     Monferno 100%
+    Mach Punch                       32  100.0%     100.0%    1.00  -0.124 +/- 0.034 x     Monferno 100%
+    Flame Wheel                      32  100.0%     100.0%    1.00  -0.124 +/- 0.034 x     Monferno 100%
+    Hidden Power                     32  100.0%     100.0%    1.00  -0.124 +/- 0.034 x     Monferno 100%
+    switch to Lumineon               32  100.0%     100.0%    1.00  -0.124 +/- 0.034 x     Lumineon 78%, Monferno 6%
+    switch to Corvisquire            32  100.0%     100.0%    1.00  -0.124 +/- 0.034 x     Monferno 6%
+    switch to Diggersby              32  100.0%     100.0%    1.00  -0.124 +/- 0.034 x     Diggersby 6%, Monferno 6%
+    switch to Pancham                32  100.0%      93.8%    1.53  -0.218 +/- 0.041 x     Monferno 6%
+    switch to Croagunk               32  100.0%      93.8%    0.59  (plan's choice)        Monferno 6%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Low Sweep   2) Mach Punch   3) Flame Wheel   4) Hidden Power   5) switch to Lumineon   6) switch to Corvisquire   7) switch to Diggersby   8) switch to Pancham   9) switch to Croagunk
+  You played [Enter = switch to Croagunk]: 9
+    options: 1) Mach Punch   2) Rock Slide   3) Fake Out   4) Pursuit   5) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Hitmontop's Fake Out: no critical hit (from your HP, read by the script)
+    Croagunk's HP after Fake Out: 31/54 (read by the script)
+      Croagunk came in (54/54 HP)
+      the foe's Hitmontop used Fake Out
+      Croagunk: 31/54 HP
+  -> Croagunk 31/54  vs  Hitmontop 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 20: Croagunk 31/54  vs  Hitmontop 100%
+  Trainer AI predicted (200 draws): Pursuit 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Seismic Toss (plan rule: opening). Engine: keep the plan. [176 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Seismic Toss                     32  100.0%      96.9%    0.53  (plan's choice)        -
+    Hidden Power                     16   93.8%      75.0%    2.19  -0.241 +/- 0.064 x     -
+    Sludge                           32  100.0%      87.5%    1.28  -0.161 +/- 0.043 x     -
+    Secret Power                     16  100.0%      75.0%    1.69  -0.165 +/- 0.071 x     -
+    switch to Lumineon               16   87.5%      62.5%    2.88  -0.350 +/- 0.058 x     -
+    switch to Corvisquire            16   81.2%      50.0%    3.12  -0.388 +/- 0.076 x     -
+    switch to Diggersby              16  100.0%       0.0%    3.88  -0.479 +/- 0.040 x     -
+    switch to Pancham                16   87.5%      25.0%    3.12  -0.407 +/- 0.058 x     -
+    switch to Monferno               16  100.0%      81.2%    2.31  -0.294 +/- 0.052 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Seismic Toss   2) Hidden Power   3) Sludge   4) Secret Power   5) switch to Lumineon   6) switch to Corvisquire   7) switch to Diggersby   8) switch to Pancham   9) switch to Monferno
+  You played [Enter = Seismic Toss]: 1
+    options: 1) Mach Punch   2) Rock Slide   3) Fake Out   4) Pursuit   5) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Hitmontop's Mach Punch: no critical hit (from your HP, read by the script)
+    Croagunk's HP after Mach Punch: 13/54 (read by the script)
+      the foe's Hitmontop used Mach Punch
+      not very effective
+      Croagunk: 13/54 HP
+      Croagunk used up its Oran Berry
+      Croagunk: 23/54 HP (Oran Berry)
+      Croagunk used Seismic Toss
+      the foe's Hitmontop: 35/56 HP
+    the bar shows 48/48 px, the mirror has 30 px: correct it with 'foe hp 48px' if the game agrees
+  -> Croagunk 23/54  vs  Hitmontop 62%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 21: Croagunk 23/54  vs  Hitmontop 62%
+  Trainer AI predicted (200 draws): Pursuit 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Seismic Toss (plan rule: fallback-ai). Engine: keep the plan. [288 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Seismic Toss                     64  100.0%      90.6%    1.19  (plan's choice)        -
+    Hidden Power                     16   93.8%      31.2%    3.12  -0.298 +/- 0.056 x     -
+    Sludge                           64   98.4%      78.1%    1.66  -0.077 +/- 0.028 x     -
+    Secret Power                     64   98.4%      78.1%    1.69  -0.080 +/- 0.029 x     -
+    switch to Lumineon               16   93.8%      68.8%    2.50  -0.219 +/- 0.048 x     -
+    switch to Corvisquire            16   93.8%      68.8%    2.50  -0.219 +/- 0.052 x     -
+    switch to Diggersby              16   93.8%       6.2%    3.81  -0.385 +/- 0.044 x     -
+    switch to Pancham                16   93.8%      68.8%    2.00  -0.136 +/- 0.060 x     -
+    switch to Monferno               16  100.0%      93.8%    2.12  -0.181 +/- 0.034 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Seismic Toss   2) Hidden Power   3) Sludge   4) Secret Power   5) switch to Lumineon   6) switch to Corvisquire   7) switch to Diggersby   8) switch to Pancham   9) switch to Monferno
+  You played [Enter = Seismic Toss]: 1
+    options: 1) Mach Punch   2) Rock Slide   3) Fake Out   4) Pursuit   5) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Critical hit (Hitmontop's Mach Punch on Croagunk)? [y/N]: n
+    the simulator cannot leave 23 HP here; it takes 7 (logged)
+      the foe's Hitmontop used Mach Punch
+      not very effective
+      Croagunk: 7/54 HP
+      Croagunk used Seismic Toss
+      the foe's Hitmontop: 14/56 HP
+    the bar shows 30/48 px, the mirror has 12 px: correct it with 'foe hp 30px' if the game agrees
+  -> Croagunk 7/54  vs  Hitmontop 25%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 22: Croagunk 7/54  vs  Hitmontop 25%
+  Trainer AI predicted (200 draws): Pursuit 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Seismic Toss (plan rule: fallback-ai). Engine: keep the plan. [816 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Seismic Toss                    128  100.0%      89.8%    1.28  (plan's choice)        Croagunk 100%
+    Hidden Power                     16  100.0%     100.0%    1.06  +0.000 +/- 0.000 x     Croagunk 100%
+    Sludge                           16  100.0%     100.0%    1.06  +0.000 +/- 0.000 x     Croagunk 100%
+    Secret Power                     16  100.0%     100.0%    1.06  +0.000 +/- 0.000 x     Croagunk 100%
+    switch to Lumineon              128   99.2%      95.3%    1.22  +0.009 +/- 0.014       Croagunk 100%
+    switch to Corvisquire           128   99.2%      95.3%    1.22  +0.009 +/- 0.014       Croagunk 100%
+    switch to Diggersby             128   99.2%      95.3%    1.22  +0.009 +/- 0.014       Croagunk 100%
+    switch to Pancham               128   99.2%      95.3%    1.22  +0.009 +/- 0.014       Croagunk 100%
+    switch to Monferno              128   99.2%      95.3%    1.22  +0.009 +/- 0.014       Croagunk 100%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Seismic Toss   2) Hidden Power   3) Sludge   4) Secret Power   5) switch to Lumineon   6) switch to Corvisquire   7) switch to Diggersby   8) switch to Pancham   9) switch to Monferno
+  You played [Enter = Seismic Toss]: 1
+    options: 1) Mach Punch   2) Rock Slide   3) Fake Out   4) Pursuit   5) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Critical hit (Hitmontop's Pursuit on Croagunk)? [y/N]: n
+      the foe's Hitmontop used Pursuit
+      not very effective
+      Croagunk: fainted
+      Croagunk fainted
+  -> Croagunk fainted  vs  Hitmontop 25%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 22: Croagunk fainted  vs  Hitmontop 25%   (your Pokemon is down: who comes in?)
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Pancham (plan rule: replace-answer). Engine: keep the plan. [80 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    switch to Lumineon               16  100.0%      75.0%    2.44  -0.200 +/- 0.042 x     -
+    switch to Corvisquire            16  100.0%      81.2%    2.00  -0.122 +/- 0.053 x     -
+    switch to Diggersby              16  100.0%      75.0%    2.44  -0.200 +/- 0.042 x     -
+    switch to Pancham                16  100.0%      87.5%    1.25  (plan's choice)        -
+    switch to Monferno               16  100.0%      75.0%    2.56  -0.213 +/- 0.045 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) switch to Lumineon   2) switch to Corvisquire   3) switch to Diggersby   4) switch to Pancham   5) switch to Monferno
+  You played [Enter = switch to Pancham]: 4
+      Pancham came in (59/59 HP)
+  -> Pancham 59/59  vs  Hitmontop 25%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 23: Pancham 59/59  vs  Hitmontop 25%
+  Trainer AI predicted (200 draws): Mach Punch 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Covet (plan rule: fallback-ai). Engine: keep the plan. [160 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Circle Throw                     32  100.0%      84.4%    1.50  -0.057 +/- 0.027 x     -
+    Covet                            32  100.0%      96.9%    1.09  (plan's choice)        -
+    Karate Chop                      16  100.0%      62.5%    2.06  -0.149 +/- 0.050 x     -
+    Secret Power                     16  100.0%      25.0%    3.50  -0.354 +/- 0.030 x     -
+    switch to Lumineon               16  100.0%     100.0%    2.00  -0.176 +/- 0.012 x     Lumineon 100%
+    switch to Corvisquire            16  100.0%      93.8%    1.56  -0.091 +/- 0.028 x     -
+    switch to Diggersby              16  100.0%     100.0%    2.00  -0.176 +/- 0.012 x     Diggersby 100%
+    switch to Monferno               16  100.0%     100.0%    2.00  -0.176 +/- 0.012 x     Monferno 100%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Circle Throw   2) Covet   3) Karate Chop   4) Secret Power   5) switch to Lumineon   6) switch to Corvisquire   7) switch to Diggersby   8) switch to Monferno
+  You played [Enter = Covet]: 2
+    options: 1) Mach Punch   2) Rock Slide   3) Fake Out   4) Pursuit   5) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Hitmontop's Mach Punch: no critical hit (from your HP, read by the script)
+    Pancham's HP after Mach Punch: 34/59 (read by the script)
+    Critical hit (Pancham's Covet on Hitmontop)? [y/N]: n
+      the foe's Hitmontop used Mach Punch
+      Pancham: 34/59 HP
+      Pancham used Covet
+      super effective
+      the foe's Hitmontop: fainted
+      the foe's Hitmontop fainted
+  -> Pancham 34/59  vs  Hitmontop fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 23: Pancham 34/59  vs  Hitmontop fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Scraggy 100%
+    options: 1) switch to Scraggy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Scraggy came in (58/58 HP)
+  -> Pancham 34/59  vs  Scraggy 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 24: Pancham 34/59  vs  Scraggy 100%
+  Trainer AI predicted (200 draws): Power Up Punch 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Covet (plan rule: fallback-ai). Engine: keep the plan. [352 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Circle Throw                    128  100.0%      96.9%    1.12  -0.018 +/- 0.007 x     -
+    Covet                           128  100.0%     100.0%    1.02  (plan's choice)        -
+    Karate Chop                      16  100.0%     100.0%    1.00  +0.000 +/- 0.000 x     -
+    Secret Power                     16  100.0%      87.5%    1.94  -0.165 +/- 0.030 x     -
+    switch to Lumineon               16  100.0%      93.8%    2.12  -0.203 +/- 0.015 x     Lumineon 12%
+    switch to Corvisquire            16  100.0%     100.0%    2.00  -0.188 +/- 0.000 x     -
+    switch to Diggersby              16  100.0%      93.8%    2.12  -0.203 +/- 0.015 x     Diggersby 100%
+    switch to Monferno               16  100.0%      93.8%    2.12  -0.203 +/- 0.015 x     Monferno 100%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Circle Throw   2) Covet   3) Karate Chop   4) Secret Power   5) switch to Lumineon   6) switch to Corvisquire   7) switch to Diggersby   8) switch to Monferno
+  You played [Enter = Covet]: 2
+    options: 1) Feint Attack   2) Power Up Punch   3) Rock Tomb   4) Rest   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Scraggy's Power Up Punch: no critical hit (from your HP, read by the script)
+    Pancham's HP after Power Up Punch: 21/59 (read by the script)
+    Critical hit (Pancham's Covet on Scraggy)? [y/N]: n
+    Scraggy's HP bar after Covet: 18/48 px (read by the script)
+      the foe's Scraggy used Power-Up Punch
+      Pancham: 21/59 HP
+      the foe's Scraggy: atk +1
+      Pancham used up its Oran Berry
+      Pancham: 31/59 HP (Oran Berry)
+      Pancham used Covet
+      super effective
+      the foe's Scraggy: 22/58 HP
+  -> Pancham 31/59  vs  Scraggy 38% (atk +1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 25: Pancham 31/59  vs  Scraggy 38% (atk +1)
+  Trainer AI predicted (200 draws): Rest 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Covet (plan rule: fallback-ai). Engine: keep the plan. [608 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Circle Throw                    256  100.0%      99.2%    1.04  -0.005 +/- 0.003       -
+    Covet                           256  100.0%      99.6%    1.01  (plan's choice)        -
+    Karate Chop                      16  100.0%     100.0%    1.00  +0.000 +/- 0.000 x     -
+    Secret Power                     16  100.0%     100.0%    1.31  -0.059 +/- 0.022 x     -
+    switch to Lumineon               16   93.8%      87.5%    2.31  -0.226 +/- 0.030 x     -
+    switch to Corvisquire            16  100.0%     100.0%    1.56  -0.105 +/- 0.024 x     -
+    switch to Diggersby              16  100.0%      43.8%    2.88  -0.298 +/- 0.028 x     -
+    switch to Monferno               16  100.0%     100.0%    1.56  -0.105 +/- 0.024 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Circle Throw   2) Covet   3) Karate Chop   4) Secret Power   5) switch to Lumineon   6) switch to Corvisquire   7) switch to Diggersby   8) switch to Monferno
+  You played [Enter = Covet]: 2
+    options: 1) Feint Attack   2) Power Up Punch   3) Rock Tomb   4) Rest   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Pancham's Covet: no critical hit (from its HP bar, read by the script)
+    Scraggy's HP bar after Covet: 21/48 px (read by the script)
+    Did this happen (unclassified, 33%): the foe's Scraggy: Shed Skin; the foe's Scraggy woke up? [y/N]: n
+      the foe's Scraggy used Rest
+      the foe's Scraggy fell asleep (Rest)
+      the foe's Scraggy: 58/58 HP
+      Pancham used Covet
+      super effective
+      the foe's Scraggy: 26/58 HP
+  -> Pancham 31/59  vs  Scraggy 45% (slp, atk +1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 26: Pancham 31/59  vs  Scraggy 45% (slp, atk +1)
+  Trainer AI predicted (200 draws): Rest 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Covet (plan rule: fallback-ai). Engine: keep the plan. [128 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Circle Throw                     16  100.0%     100.0%    1.00  +0.000 +/- 0.000 x     -
+    Covet                            16  100.0%     100.0%    1.00  (plan's choice)        -
+    Karate Chop                      16  100.0%     100.0%    1.00  +0.000 +/- 0.000 x     -
+    Secret Power                     16  100.0%     100.0%    1.00  +0.000 +/- 0.000 x     -
+    switch to Lumineon               16  100.0%     100.0%    1.88  -0.164 +/- 0.016 x     -
+    switch to Corvisquire            16  100.0%     100.0%    1.25  -0.047 +/- 0.021 x     -
+    switch to Diggersby              16  100.0%     100.0%    1.81  -0.152 +/- 0.019 x     -
+    switch to Monferno               16  100.0%     100.0%    1.25  -0.047 +/- 0.021 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Circle Throw   2) Covet   3) Karate Chop   4) Secret Power   5) switch to Lumineon   6) switch to Corvisquire   7) switch to Diggersby   8) switch to Monferno
+  You played [Enter = Covet]: 2
+    options: 1) Feint Attack   2) Power Up Punch   3) Rock Tomb   4) Rest   unseen) fainted before moving   flinched) did not move
+  Trainer played: still
+    (did not move; the turn is replayed with Rest)
+    Critical hit (Pancham's Covet on Scraggy)? [y/N]: n
+      the foe's Scraggy is fast asleep
+      Pancham used Covet
+      super effective
+      the foe's Scraggy: fainted
+      the foe's Scraggy fainted
+      the battle is won
+  -> Pancham 31/59  vs  Scraggy fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: Croagunk.
+Predicted by the plan alone: win 95.0%, no death 24.8%, deaths per battle 1.69.

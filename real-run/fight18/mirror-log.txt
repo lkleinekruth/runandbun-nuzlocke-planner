@@ -1,0 +1,327 @@
+Camper Gavi (Route 110 (South)): lead Monferno; online engine off
+
+=== Turn 1: Monferno 63/63  vs  Bibarel 100%
+  Trainer AI predicted (200 draws): Aqua Jet 100%
+  Plan: Mach Punch (plan rule: move).
+    options: 1) Flame Wheel   2) Low Sweep   3) Mach Punch   4) Ember   5) switch to Togedemaru   6) switch to Corvisquire   7) switch to Lumineon   8) switch to Tentacool   9) switch to Croagunk
+  You played [Enter = Mach Punch]: 3
+    options: 1) Headbutt   2) Aqua Jet   3) Pluck   4) Super Fang   5) switch to Ponyta   6) switch to Eelektrik   7) switch to Sunflora   8) switch to Dustox   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Monferno's Mach Punch: no critical hit (from its HP bar, read by the script)
+    Bibarel's HP bar after Mach Punch: 22/48 px (read by the script)
+    (no reading from the script: answer it yourself)
+    Critical hit (Bibarel's Aqua Jet on Monferno)? [y/N]: n
+    Monferno's HP after Aqua Jet? (possible: 37, 39, 43): 39
+      Monferno used Mach Punch
+      super effective
+      the foe's Bibarel: 26/56 HP
+      the foe's Bibarel used Aqua Jet
+      super effective
+      Monferno: 39/63 HP
+  -> Monferno 39/63  vs  Bibarel 46%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Monferno 39/63  vs  Bibarel 46%
+  Trainer AI predicted (200 draws): Aqua Jet 100%
+  Plan: Mach Punch (plan rule: ko-first).
+    options: 1) Flame Wheel   2) Low Sweep   3) Mach Punch   4) Ember   5) switch to Togedemaru   6) switch to Corvisquire   7) switch to Lumineon   8) switch to Tentacool   9) switch to Croagunk
+  You played [Enter = Mach Punch]: 3
+    options: 1) Headbutt   2) Aqua Jet   3) Pluck   4) Super Fang   5) switch to Ponyta   6) switch to Eelektrik   7) switch to Sunflora   8) switch to Dustox   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Aqua Jet)
+    Critical hit (Monferno's Mach Punch on Bibarel)? [y/N]: n
+      Monferno used Mach Punch
+      super effective
+      the foe's Bibarel: fainted
+      the foe's Bibarel fainted
+  -> Monferno 39/63  vs  Bibarel fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Monferno 39/63  vs  Bibarel fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Ponyta 100%
+    options: 1) switch to Ponyta   2) switch to Eelektrik   3) switch to Sunflora   4) switch to Dustox   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+      the foe's Eelektrik came in (54/54 HP)
+  -> Monferno 39/63  vs  Eelektrik 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Monferno 39/63  vs  Eelektrik 100%
+  Trainer AI predicted (200 draws): Super Fang 62%, Toxic 38%
+  Plan: switch to Togedemaru (plan rule: assign).
+    options: 1) Flame Wheel   2) Low Sweep   3) Mach Punch   4) Ember   5) switch to Togedemaru   6) switch to Corvisquire   7) switch to Lumineon   8) switch to Tentacool   9) switch to Croagunk
+  You played [Enter = switch to Togedemaru]: 5
+    options: 1) Shock Wave   2) Mega Drain   3) Super Fang   4) Toxic   5) switch to Ponyta   6) switch to Sunflora   7) switch to Dustox   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Did Eelektrik's Toxic hit? [Y/n]: n
+      Togedemaru came in (63/63 HP)
+      the foe's Eelektrik used Toxic
+      the foe's Eelektrik missed
+  -> Togedemaru 63/63  vs  Eelektrik 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Togedemaru 63/63  vs  Eelektrik 100%
+  Trainer AI predicted (200 draws): Super Fang 100%
+  Plan: Fake Out (plan rule: fallback-ai).
+    options: 1) Spark   2) Pin Missile   3) Fake Out   4) Secret Power   5) switch to Monferno   6) switch to Corvisquire   7) switch to Lumineon   8) switch to Tentacool   9) switch to Croagunk
+  You played [Enter = Fake Out]: 3
+    options: 1) Shock Wave   2) Mega Drain   3) Super Fang   4) Toxic   5) switch to Ponyta   6) switch to Sunflora   7) switch to Dustox   unseen) fainted before moving   flinched) did not move
+  Trainer played: still
+    (did not move; the turn is replayed with Super Fang)
+    Togedemaru's Fake Out: no critical hit (from its HP bar, read by the script)
+    Eelektrik's HP bar after Fake Out: 38/48 px (read by the script)
+      Togedemaru used Fake Out
+      the foe's Eelektrik: 43/54 HP
+      the foe's Eelektrik flinched
+  -> Togedemaru 63/63  vs  Eelektrik 80%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Togedemaru 63/63  vs  Eelektrik 80%
+  Trainer AI predicted (200 draws): Super Fang 100%
+  Plan: Pin Missile (plan rule: fallback-ai).
+    options: 1) Spark   2) Pin Missile   3) Fake Out   4) Secret Power   5) switch to Monferno   6) switch to Corvisquire   7) switch to Lumineon   8) switch to Tentacool   9) switch to Croagunk
+  You played [Enter = Pin Missile]: 2
+    options: 1) Shock Wave   2) Mega Drain   3) Super Fang   4) Toxic   5) switch to Ponyta   6) switch to Sunflora   7) switch to Dustox   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    How many times did Togedemaru's Pin Missile hit?
+      1) hit 2 times; the foe's Eelektrik: 34/54 HP (Iron Barbs)   [2; 35%]
+      2) the foe's Eelektrik: 32/54 HP; hit 3 times; the foe's Eelektrik: 26/54 HP (Iron Barbs)   [3; 35%]
+      3) the foe's Eelektrik: 32/54 HP; the foe's Eelektrik: 24/54 HP; hit 4 times   [4; 15%]
+      4) the foe's Eelektrik: 32/54 HP; the foe's Eelektrik: 24/54 HP; the foe's Eelektrik: 16/54 HP   [5; 15%]
+    number: 2
+    Togedemaru's Pin Missile: no critical hit (from its HP bar, read by the script)
+    Eelektrik's HP bar after Pin Missile: 32/48 px (read by the script)
+    Togedemaru's Pin Missile: no critical hit (from its HP bar, read by the script)
+    Eelektrik's HP bar after Pin Missile: 24/48 px (read by the script)
+    Togedemaru's Pin Missile: no critical hit (from its HP bar, read by the script)
+    Eelektrik's HP bar after Pin Missile: 18/48 px (read by the script)
+      Togedemaru used Pin Missile
+      the foe's Eelektrik: 36/54 HP
+      the foe's Eelektrik: 28/54 HP
+      the foe's Eelektrik: 21/54 HP
+      the foe's Eelektrik used up its Sitrus Berry
+      the foe's Eelektrik: 34/54 HP (Sitrus Berry)
+      hit 3 times
+      the foe's Eelektrik used Super Fang
+      Togedemaru: 32/63 HP
+      the foe's Eelektrik: 28/54 HP (Iron Barbs)
+  -> Togedemaru 32/63  vs  Eelektrik 52%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Togedemaru 32/63  vs  Eelektrik 52%
+  Trainer AI predicted (200 draws): Super Fang 100%
+  Plan: Secret Power (plan rule: fallback-ai).
+    options: 1) Spark   2) Pin Missile   3) Fake Out   4) Secret Power   5) switch to Monferno   6) switch to Corvisquire   7) switch to Lumineon   8) switch to Tentacool   9) switch to Croagunk
+  You played [Enter = Secret Power]: 4
+    options: 1) Shock Wave   2) Mega Drain   3) Super Fang   4) Toxic   5) switch to Ponyta   6) switch to Sunflora   7) switch to Dustox   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Togedemaru's Secret Power: no critical hit (from its HP bar, read by the script)
+    Eelektrik's HP bar after Secret Power: 8/48 px (read by the script)
+      Togedemaru used Secret Power
+      the foe's Eelektrik: 9/54 HP
+      the foe's Eelektrik used Super Fang
+      Togedemaru: 16/63 HP
+      the foe's Eelektrik: 3/54 HP (Iron Barbs)
+      Togedemaru used up its Oran Berry
+      Togedemaru: 26/63 HP (Oran Berry)
+  -> Togedemaru 26/63  vs  Eelektrik 6%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Togedemaru 26/63  vs  Eelektrik 6%
+  Trainer AI predicted (200 draws): Super Fang 100%
+  Plan: Spark (plan rule: ko-first).
+    options: 1) Spark   2) Pin Missile   3) Fake Out   4) Secret Power   5) switch to Monferno   6) switch to Corvisquire   7) switch to Lumineon   8) switch to Tentacool   9) switch to Croagunk
+  You played [Enter = Spark]: 1
+    options: 1) Shock Wave   2) Mega Drain   3) Super Fang   4) Toxic   5) switch to Ponyta   6) switch to Sunflora   7) switch to Dustox   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Super Fang)
+    Critical hit (Togedemaru's Spark on Eelektrik)? [y/N]: n
+      Togedemaru used Spark
+      not very effective
+      the foe's Eelektrik: fainted
+      the foe's Eelektrik fainted
+  -> Togedemaru 26/63  vs  Eelektrik fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Togedemaru 26/63  vs  Eelektrik fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Ponyta 100%
+    options: 1) switch to Ponyta   2) switch to Sunflora   3) switch to Dustox   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Ponyta came in (49/49 HP)
+  -> Togedemaru 26/63  vs  Ponyta 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 8: Togedemaru 26/63  vs  Ponyta 100%
+  Trainer AI predicted (200 draws): Flame Wheel 98%, Double Kick 2%
+  Plan: switch to Lumineon (plan rule: escape).
+    options: 1) Spark   2) Pin Missile   3) Fake Out   4) Secret Power   5) switch to Monferno   6) switch to Corvisquire   7) switch to Lumineon   8) switch to Tentacool   9) switch to Croagunk
+  You played [Enter = switch to Lumineon]: 7
+    options: 1) Flame Wheel   2) Play Rough   3) Double Kick   4) switch to Sunflora   5) switch to Dustox   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Ponyta's Flame Wheel: no critical hit (from your HP, read by the script)
+    Lumineon's HP after Flame Wheel: 60/66 (read by the script)
+      Lumineon came in (66/66 HP)
+      the foe's Ponyta used Flame Wheel
+      not very effective
+      Lumineon: 60/66 HP
+  -> Lumineon 60/66  vs  Ponyta 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 9: Lumineon 60/66  vs  Ponyta 100%
+  Trainer AI predicted (200 draws): Play Rough 100%
+  Plan: Water Pulse (plan rule: fallback-ai).
+    options: 1) Water Pulse   2) Air Cutter   3) Secret Power   4) Water Gun   5) switch to Monferno   6) switch to Corvisquire   7) switch to Togedemaru   8) switch to Tentacool   9) switch to Croagunk
+  You played [Enter = Water Pulse]: 1
+    options: 1) Flame Wheel   2) Play Rough   3) Double Kick   4) switch to Sunflora   5) switch to Dustox   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Lumineon's Water Pulse: no critical hit (from its HP bar, read by the script)
+    Ponyta's HP bar after Water Pulse: 10/48 px (read by the script)
+    Did this happen (secondary effect, Water Pulse, 20%): the foe's Ponyta became confused? [y/N]: n
+    Ponyta's Play Rough: no critical hit (from your HP, read by the script)
+    Lumineon's HP after Play Rough: 46/66 (read by the script)
+    Did this happen (secondary effect, Play Rough, 10%): Lumineon: atk -1? [y/N]: n
+      Lumineon used Water Pulse
+      super effective
+      the foe's Ponyta: 11/49 HP
+      the foe's Ponyta used up its Sitrus Berry
+      the foe's Ponyta: 23/49 HP (Sitrus Berry)
+      the foe's Ponyta used Play Rough
+      Lumineon: 46/66 HP
+  -> Lumineon 46/66  vs  Ponyta 47%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 10: Lumineon 46/66  vs  Ponyta 47%
+  Trainer AI predicted (200 draws): Play Rough 100%
+  Plan: Water Pulse (plan rule: ko-first).
+    options: 1) Water Pulse   2) Air Cutter   3) Secret Power   4) Water Gun   5) switch to Monferno   6) switch to Corvisquire   7) switch to Togedemaru   8) switch to Tentacool   9) switch to Croagunk
+  You played [Enter = Water Pulse]: 1
+    options: 1) Flame Wheel   2) Play Rough   3) Double Kick   4) switch to Sunflora   5) switch to Dustox   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Play Rough)
+    Critical hit (Lumineon's Water Pulse on Ponyta)? [y/N]: n
+      Lumineon used Water Pulse
+      super effective
+      the foe's Ponyta: fainted
+      the foe's Ponyta fainted
+  -> Lumineon 46/66  vs  Ponyta fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 10: Lumineon 46/66  vs  Ponyta fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Sunflora 100%
+    options: 1) switch to Sunflora   2) switch to Dustox   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Sunflora came in (54/54 HP)
+  -> Lumineon 46/66  vs  Sunflora 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 11: Lumineon 46/66  vs  Sunflora 100%
+  Trainer AI predicted (200 draws): Energy Ball 62%, Grass Whistle 26%, Leech Seed 12%
+  Plan: switch to Croagunk (plan rule: assign).
+    options: 1) Water Pulse   2) Air Cutter   3) Secret Power   4) Water Gun   5) switch to Monferno   6) switch to Corvisquire   7) switch to Togedemaru   8) switch to Tentacool   9) switch to Croagunk
+  You played [Enter = switch to Croagunk]: 9
+    options: 1) Energy Ball   2) Sludge Bomb   3) Leech Seed   4) Grass Whistle   5) switch to Dustox   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Did Sunflora's Grass Whistle hit? [Y/n]: n
+      Croagunk came in (54/54 HP)
+      the foe's Sunflora used Grass Whistle
+      the foe's Sunflora missed
+  -> Croagunk 54/54  vs  Sunflora 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 12: Croagunk 54/54  vs  Sunflora 100%
+  Trainer AI predicted (200 draws): Energy Ball 44%, Grass Whistle 38%, Leech Seed 18%
+  Plan: Sludge (plan rule: fallback-ai).
+    options: 1) Sludge   2) Seismic Toss   3) Vacuum Wave   4) Mud Shot   5) switch to Monferno   6) switch to Corvisquire   7) switch to Togedemaru   8) switch to Tentacool   9) switch to Lumineon
+  You played [Enter = Sludge]: 1
+    options: 1) Energy Ball   2) Sludge Bomb   3) Leech Seed   4) Grass Whistle   5) switch to Dustox   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Croagunk's Sludge: no critical hit (from its HP bar, read by the script)
+    Sunflora's HP bar after Sludge: 21/48 px (read by the script)
+    Did this happen (secondary effect, Sludge, 30%): the foe's Sunflora was poisoned? [y/N]: n
+    Did Sunflora's Grass Whistle hit? [Y/n]: n
+      Croagunk used Sludge
+      super effective
+      the foe's Sunflora: 24/54 HP
+      the foe's Sunflora used Grass Whistle
+      the foe's Sunflora missed
+  -> Croagunk 54/54  vs  Sunflora 44%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 13: Croagunk 54/54  vs  Sunflora 44%
+  Trainer AI predicted (200 draws): Energy Ball 40%, Grass Whistle 39%, Leech Seed 22%
+  Plan: Sludge (plan rule: ko-first).
+    options: 1) Sludge   2) Seismic Toss   3) Vacuum Wave   4) Mud Shot   5) switch to Monferno   6) switch to Corvisquire   7) switch to Togedemaru   8) switch to Tentacool   9) switch to Lumineon
+  You played [Enter = Sludge]: 1
+    options: 1) Energy Ball   2) Sludge Bomb   3) Leech Seed   4) Grass Whistle   5) switch to Dustox   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Energy Ball)
+    Critical hit (Croagunk's Sludge on Sunflora)? [y/N]: n
+      Croagunk used Sludge
+      super effective
+      the foe's Sunflora: fainted
+      the foe's Sunflora fainted
+  -> Croagunk 54/54  vs  Sunflora fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 13: Croagunk 54/54  vs  Sunflora fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Dustox 100%
+    options: 1) switch to Dustox   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Dustox came in (52/52 HP)
+  -> Croagunk 54/54  vs  Dustox 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 14: Croagunk 54/54  vs  Dustox 100%
+  Trainer AI predicted (200 draws): Infestation 52%, Venoshock 48%
+  Plan: switch to Corvisquire (plan rule: assign).
+    options: 1) Sludge   2) Seismic Toss   3) Vacuum Wave   4) Mud Shot   5) switch to Monferno   6) switch to Corvisquire   7) switch to Togedemaru   8) switch to Tentacool   9) switch to Lumineon
+  You played [Enter = switch to Corvisquire]: 6
+    options: 1) Venoshock   2) Infestation   3) Roost   4) Toxic   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Dustox's Venoshock: no critical hit (from your HP, read by the script)
+    Corvisquire's HP after Venoshock: 49/65 (read by the script)
+      Corvisquire came in (65/65 HP)
+      Corvisquire's Unnerve
+      the foe's Dustox used Venoshock
+      Corvisquire: 49/65 HP
+  -> Corvisquire 49/65  vs  Dustox 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 15: Corvisquire 49/65  vs  Dustox 100%
+  Trainer AI predicted (200 draws): Venoshock 45%, Infestation 32%, Toxic 24%
+  Plan: Pluck (plan rule: fallback-ai).
+    options: 1) Pluck   2) Secret Power   3) Peck   4) Steel Wing   5) switch to Monferno   6) switch to Croagunk   7) switch to Togedemaru   8) switch to Tentacool   9) switch to Lumineon
+  You played [Enter = Pluck]: 3
+    Reason for not following the advice: missclick
+    options: 1) Venoshock   2) Infestation   3) Roost   4) Toxic   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Corvisquire's Peck: no critical hit (from its HP bar, read by the script)
+    Dustox's HP bar after Peck: 25/48 px (read by the script)
+      Corvisquire used Peck
+      super effective
+      the foe's Dustox: 28/52 HP
+      the foe's Dustox used Toxic
+      Corvisquire was badly poisoned
+      the foe's Dustox: 31/52 HP (Black Sludge)
+      Corvisquire was hurt by poison (45/65 HP)
+  -> Corvisquire 45/65 (tox)  vs  Dustox 60%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 16: Corvisquire 45/65 (tox)  vs  Dustox 60%
+  Trainer AI predicted (200 draws): Venoshock 53%, Infestation 47%
+  Plan: Pluck (plan rule: ko-first).
+    options: 1) Pluck   2) Secret Power   3) Peck   4) Steel Wing   5) switch to Monferno   6) switch to Croagunk   7) switch to Togedemaru   8) switch to Tentacool   9) switch to Lumineon
+  You played [Enter = Pluck]: 1
+    options: 1) Venoshock   2) Infestation   3) Roost   4) Toxic   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Venoshock)
+    Critical hit (Corvisquire's Pluck on Dustox)? [y/N]: n
+      Corvisquire used Pluck
+      super effective
+      the foe's Dustox: fainted
+      the foe's Dustox fainted
+      the battle is won
+  -> Corvisquire 45/65 (tox)  vs  Dustox fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 100.0%, no death 98.9%, deaths per battle 0.01.

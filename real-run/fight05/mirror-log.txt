@@ -1,0 +1,874 @@
+Lass Tiana (Route 102): lead Chimchar; online engine on
+
+=== Turn 1: Chimchar 35/35  vs  Swirlix 100%
+  Trainer AI predicted (200 draws): Fairy Wind 58%, Metronome 42%
+  (online engine searching, up to about a minute ...)
+  Plan: Ember (plan rule: fallback-damage). Engine: keep the plan. [1088 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Ember                           128  100.0%     100.0%    0.16  (plan's choice)        -
+    Mach Punch                      128  100.0%     100.0%    0.20  -0.007 +/- 0.011       -
+    Scratch                         128  100.0%     100.0%    0.16  +0.003 +/- 0.011       -
+    Leer                            128  100.0%     100.0%    0.12  +0.010 +/- 0.010       -
+    switch to Houndour              128  100.0%     100.0%    0.27  -0.026 +/- 0.013 x     -
+    switch to Steenee               128  100.0%     100.0%    0.20  -0.006 +/- 0.012       -
+    switch to Bunnelby               64  100.0%     100.0%    0.36  -0.048 +/- 0.022 x     -
+    switch to Rookidee              128  100.0%     100.0%    0.29  -0.030 +/- 0.014 x     -
+    switch to Finneon               128  100.0%     100.0%    0.23  -0.014 +/- 0.012       -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Ember   2) Mach Punch   3) Scratch   4) Leer   5) switch to Houndour   6) switch to Steenee   7) switch to Bunnelby   8) switch to Rookidee   9) switch to Finneon
+  You played [Enter = Ember]: 1
+    options: 1) Fairy Wind   2) Metronome   3) switch to Spinda   unseen) fainted before moving
+  Trainer played: 1
+    Chimchar's Ember: no critical hit (from its HP bar, read by the script)
+    Swirlix's HP bar after Ember: 26/48 px (read by the script)
+    Did this happen (secondary effect, Ember, 10%): the foe's Swirlix was burned? [y/N]: n
+    Swirlix's Fairy Wind: no critical hit (from your HP, read by the script)
+    Chimchar's HP after Fairy Wind: 33/35 (read by the script)
+      Chimchar used Ember
+      the foe's Swirlix: 15/27 HP
+      the foe's Swirlix used Fairy Wind
+      not very effective
+      Chimchar: 33/35 HP
+  -> Chimchar 33/35  vs  Swirlix 56%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Chimchar 33/35  vs  Swirlix 56%
+  Trainer AI predicted (200 draws): Fairy Wind 66%, Metronome 34%
+  (online engine searching, up to about a minute ...)
+  Plan: Ember (plan rule: fallback-damage). Engine: keep the plan. [1040 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Ember                           128  100.0%     100.0%    0.15  (plan's choice)        -
+    Mach Punch                      128  100.0%     100.0%    0.18  -0.007 +/- 0.012       -
+    Scratch                         128  100.0%     100.0%    0.18  -0.007 +/- 0.012       -
+    Leer                            128  100.0%     100.0%    0.15  +0.000 +/- 0.011       -
+    switch to Houndour               16  100.0%     100.0%    0.38  -0.078 +/- 0.038 x     -
+    switch to Steenee               128  100.0%     100.0%    0.16  -0.003 +/- 0.011       -
+    switch to Bunnelby              128  100.0%     100.0%    0.16  -0.002 +/- 0.011       -
+    switch to Rookidee              128  100.0%     100.0%    0.17  -0.005 +/- 0.012       Rookidee 1%
+    switch to Finneon               128  100.0%     100.0%    0.18  -0.007 +/- 0.012       -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Ember   2) Mach Punch   3) Scratch   4) Leer   5) switch to Houndour   6) switch to Steenee   7) switch to Bunnelby   8) switch to Rookidee   9) switch to Finneon
+  You played [Enter = Ember]: 1
+    options: 1) Fairy Wind   2) Metronome   3) switch to Spinda   unseen) fainted before moving
+  Trainer played: 1
+    Chimchar's Ember: no critical hit (from its HP bar, read by the script)
+    Swirlix's HP bar after Ember: 5/48 px (read by the script)
+    Did this happen (secondary effect, Ember, 10%): the foe's Swirlix was burned? [y/N]: n
+    Swirlix's Fairy Wind: no critical hit (from your HP, read by the script)
+    Chimchar's HP after Fairy Wind: 31/35 (read by the script)
+      Chimchar used Ember
+      the foe's Swirlix: 3/27 HP
+      the foe's Swirlix used up its Berry Juice
+      the foe's Swirlix: 23/27 HP (Berry Juice)
+      the foe's Swirlix used Fairy Wind
+      not very effective
+      Chimchar: 31/35 HP
+  -> Chimchar 31/35  vs  Swirlix 85%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Chimchar 31/35  vs  Swirlix 85%
+  Trainer AI predicted (200 draws): Fairy Wind 60%, Metronome 40%
+  (online engine searching, up to about a minute ...)
+  Plan: Ember (plan rule: fallback-damage). Engine: keep the plan. [1152 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Ember                           128  100.0%     100.0%    0.15  (plan's choice)        -
+    Mach Punch                      128  100.0%     100.0%    0.16  -0.001 +/- 0.011       -
+    Scratch                         128  100.0%     100.0%    0.16  -0.002 +/- 0.010       -
+    Leer                            128  100.0%     100.0%    0.23  -0.021 +/- 0.012       -
+    switch to Houndour              128  100.0%     100.0%    0.26  -0.027 +/- 0.012 x     -
+    switch to Steenee               128  100.0%     100.0%    0.17  -0.004 +/- 0.011       -
+    switch to Bunnelby              128  100.0%     100.0%    0.23  -0.021 +/- 0.012       -
+    switch to Rookidee              128  100.0%     100.0%    0.24  -0.022 +/- 0.011       Rookidee 1%
+    switch to Finneon               128  100.0%     100.0%    0.15  +0.000 +/- 0.011       -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Ember   2) Mach Punch   3) Scratch   4) Leer   5) switch to Houndour   6) switch to Steenee   7) switch to Bunnelby   8) switch to Rookidee   9) switch to Finneon
+  You played [Enter = Ember]: 1
+    options: 1) Fairy Wind   2) Metronome   3) switch to Spinda   unseen) fainted before moving
+  Trainer played: 1
+    Swirlix's Fairy Wind: no critical hit (from your HP, read by the script)
+    Chimchar's HP after Fairy Wind: 29/35 (read by the script)
+    (no reading from the script: answer from the bar yourself)
+    Critical hit (Chimchar's Ember on Swirlix)? [y/N]: n
+    Swirlix's HP bar after Ember: 19/48 px (read by the script)
+    Did this happen (secondary effect, Ember, 10%): the foe's Swirlix was burned? [y/N]: n
+      the foe's Swirlix used Fairy Wind
+      not very effective
+      Chimchar: 29/35 HP
+      Chimchar used Ember
+      the foe's Swirlix: 11/27 HP
+  -> Chimchar 29/35  vs  Swirlix 41%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Chimchar 29/35  vs  Swirlix 41%
+  Trainer AI predicted (200 draws): Fairy Wind 59%, Metronome 41%
+  (online engine searching, up to about a minute ...)
+  Plan: Ember (plan rule: fallback-damage). Engine: keep the plan; Scratch looked better (+0.033) but did not confirm (-0.005 +/- 0.012). [1408 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Ember                           128  100.0%     100.0%    0.21  (plan's choice)        -
+    Mach Punch                      128  100.0%     100.0%    0.12  +0.023 +/- 0.011       -
+    Scratch                         128  100.0%     100.0%    0.08  +0.033 +/- 0.010       -
+    Leer                            128  100.0%     100.0%    0.12  +0.023 +/- 0.009       -
+    switch to Houndour              128  100.0%     100.0%    0.16  +0.012 +/- 0.011       -
+    switch to Steenee               128  100.0%     100.0%    0.13  +0.021 +/- 0.012       -
+    switch to Bunnelby              128  100.0%     100.0%    0.24  -0.006 +/- 0.013       -
+    switch to Rookidee              128  100.0%     100.0%    0.18  +0.009 +/- 0.012       -
+    switch to Finneon               128  100.0%     100.0%    0.13  +0.020 +/- 0.012       -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Ember   2) Mach Punch   3) Scratch   4) Leer   5) switch to Houndour   6) switch to Steenee   7) switch to Bunnelby   8) switch to Rookidee   9) switch to Finneon
+  You played [Enter = Ember]: 1
+    options: 1) Fairy Wind   2) Metronome   3) switch to Spinda   unseen) fainted before moving
+  Trainer played: unseen
+    (not seen; the turn is replayed with Fairy Wind)
+    Swirlix's Fairy Wind: no critical hit (from your HP, read by the script)
+    Chimchar's HP after Fairy Wind: 27/35 (read by the script)
+    Critical hit (Chimchar's Ember on Swirlix)? [y/N]: n
+    (in the simulator the trainer's Pokemon moved this turn: if the game showed otherwise, undo the turn and enter what happened)
+      the foe's Swirlix used Fairy Wind
+      not very effective
+      Chimchar: 27/35 HP
+      Chimchar used Ember
+      the foe's Swirlix: fainted
+      the foe's Swirlix fainted
+  -> Chimchar 27/35  vs  Swirlix fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Chimchar 27/35  vs  Swirlix fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Spinda 100%
+    options: 1) switch to Spinda   unseen) fainted before moving
+  Trainer played: 1
+      the foe's Spinda came in (30/30 HP)
+  -> Chimchar 27/35  vs  Spinda 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Chimchar 27/35  vs  Spinda 100%
+  Trainer AI predicted (200 draws): Fake Out 100%
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Houndour (plan rule: assign). Engine: keep the plan. [1040 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Ember                           128  100.0%     100.0%    0.13  +0.017 +/- 0.012       -
+    Mach Punch                      128  100.0%     100.0%    0.13  +0.017 +/- 0.012       -
+    Scratch                         128  100.0%     100.0%    0.13  +0.017 +/- 0.012       -
+    Leer                            128  100.0%     100.0%    0.13  +0.017 +/- 0.012       -
+    switch to Houndour              128  100.0%     100.0%    0.20  (plan's choice)        -
+    switch to Steenee               128  100.0%     100.0%    0.19  +0.003 +/- 0.012       -
+    switch to Bunnelby              128  100.0%     100.0%    0.19  +0.003 +/- 0.012       -
+    switch to Rookidee               16  100.0%     100.0%    0.44  -0.094 +/- 0.031 x     -
+    switch to Finneon               128  100.0%      99.2%    0.16  +0.010 +/- 0.013       -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Ember   2) Mach Punch   3) Scratch   4) Leer   5) switch to Houndour   6) switch to Steenee   7) switch to Bunnelby   8) switch to Rookidee   9) switch to Finneon
+  You played [Enter = switch to Houndour]: 5
+    options: 1) Fake Out   2) Metronome   unseen) fainted before moving
+  Trainer played: 1
+    Spinda's Fake Out: no critical hit (from your HP, read by the script)
+    Houndour's HP after Fake Out: 24/33 (read by the script)
+      Houndour came in (33/33 HP)
+      the foe's Spinda used Fake Out
+      Houndour: 24/33 HP
+  -> Houndour 24/33  vs  Spinda 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Houndour 24/33  vs  Spinda 100%
+  Trainer AI predicted (200 draws): Metronome 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Bite (plan rule: fallback-damage). Engine: keep the plan. [1200 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Ember                            64  100.0%     100.0%    0.22  -0.016 +/- 0.008 x     Houndour 5%
+    Bite                            256  100.0%     100.0%    0.20  (plan's choice)        Houndour 7%
+    Smog                            256  100.0%     100.0%    0.20  +0.000 +/- 0.005       Houndour 6%
+    Leer                            256  100.0%     100.0%    0.18  +0.004 +/- 0.009       Houndour 4%
+    switch to Chimchar               16  100.0%     100.0%    0.25  -0.062 +/- 0.028 x     -
+    switch to Steenee                16  100.0%     100.0%    0.25  -0.062 +/- 0.028 x     -
+    switch to Bunnelby               16  100.0%     100.0%    0.31  -0.078 +/- 0.030 x     -
+    switch to Rookidee               64  100.0%     100.0%    0.44  -0.069 +/- 0.019 x     Rookidee 2%
+    switch to Finneon               256  100.0%     100.0%    0.18  +0.004 +/- 0.009       -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Ember   2) Bite   3) Smog   4) Leer   5) switch to Chimchar   6) switch to Steenee   7) switch to Bunnelby   8) switch to Rookidee   9) switch to Finneon
+  You played [Enter = Bite]: 2
+    options: 1) Fake Out   2) Metronome   unseen) fainted before moving
+  Trainer played: 2
+    Houndour's Bite: no critical hit (from its HP bar, read by the script)
+    Spinda's HP bar after Bite: 28/48 px (read by the script)
+    Did this happen (secondary effect, Bite, 30%): the foe's Spinda flinched? [y/N]: n
+    Which of these happened (unclassified)?
+      1) the foe's Spinda used Pound; Houndour: 14/33 HP; Houndour used up its Oran Berry   [move: Pound; 0%]
+      2) the foe's Spinda used Mega Punch; Houndour: 6/33 HP; Houndour used up its Oran Berry   [move: Mega Punch; 0%]
+      3) the foe's Spinda used Pay Day; Houndour: 14/33 HP; Houndour used up its Oran Berry   [move: Pay Day; 0%]
+      4) the foe's Spinda used Fire Punch; not very effective; Houndour: 19/33 HP   [move: Fire Punch; 0%]
+      5) the foe's Spinda used Ice Punch; not very effective; Houndour: 19/33 HP   [move: Ice Punch; 0%]
+      6) the foe's Spinda used Thunder Punch; Houndour: 13/33 HP; Houndour used up its Oran Berry   [move: Thunder Punch; 0%]
+      7) the foe's Spinda used Scratch; Houndour: 14/33 HP; Houndour used up its Oran Berry   [move: Scratch; 0%]
+      8) the foe's Spinda used Vise Grip; Houndour: 11/33 HP; Houndour used up its Oran Berry   [move: Vise Grip; 0%]
+      9) the foe's Spinda used Guillotine; Houndour is not affected   [move: Guillotine; 0%]
+      10) the foe's Spinda used Swords Dance; the foe's Spinda: atk +2   [move: Swords Dance; 0%]
+      11) the foe's Spinda used Cut; Houndour: 12/33 HP; Houndour used up its Oran Berry   [move: Cut; 0%]
+      12) the foe's Spinda used Gust; Houndour: 19/33 HP   [move: Gust; 0%]
+      13) the foe's Spinda used Wing Attack; Houndour: 15/33 HP; Houndour used up its Oran Berry   [move: Wing Attack; 0%]
+      14) the foe's Spinda used Whirlwind; Chimchar came in (27/35 HP)   [move: Whirlwind; 0%]
+      15) the foe's Spinda used Fly; -prepare p2a: Spinda Fly   [move: Fly; 0%]
+      16) the foe's Spinda used Bind; Houndour: 20/33 HP; Houndour: Bind   [move: Bind; 0%]
+      17) the foe's Spinda used Slam; Houndour: 6/33 HP; Houndour used up its Oran Berry   [move: Slam; 0%]
+      18) the foe's Spinda used Vine Whip; not very effective; Houndour: 21/33 HP   [move: Vine Whip; 0%]
+      19) the foe's Spinda used Stomp; Houndour: 9/33 HP; Houndour used up its Oran Berry   [move: Stomp; 0%]
+      20) the foe's Spinda used Double Kick; super effective; Houndour: 14/33 HP   [move: Double Kick; 0%]
+      21) the foe's Spinda used Mega Kick; Houndour: fainted; Houndour fainted   [move: Mega Kick; 0%]
+      22) the foe's Spinda used Sand Attack; Houndour: accuracy -1   [move: Sand Attack; 0%]
+      23) the foe's Spinda used Headbutt; Houndour: 8/33 HP; Houndour used up its Oran Berry   [move: Headbutt; 0%]
+      24) the foe's Spinda used Horn Attack; Houndour: 9/33 HP; Houndour used up its Oran Berry   [move: Horn Attack; 0%]
+      25) the foe's Spinda used Fury Attack; Houndour: 20/33 HP; Houndour: 16/33 HP   [move: Fury Attack; 0%]
+      26) the foe's Spinda used Horn Drill; Houndour is not affected   [move: Horn Drill; 0%]
+      27) the foe's Spinda used Tackle; Houndour: 14/33 HP; Houndour used up its Oran Berry   [move: Tackle; 0%]
+      28) the foe's Spinda used Body Slam; Houndour: 5/33 HP; Houndour used up its Oran Berry   [move: Body Slam; 0%]
+      29) the foe's Spinda used Wrap; Houndour: 20/33 HP; Houndour: Wrap   [move: Wrap; 0%]
+      30) the foe's Spinda used Take Down; Houndour: 5/33 HP; Houndour used up its Oran Berry   [move: Take Down; 0%]
+      31) the foe's Spinda used Thrash; Houndour: fainted; Houndour fainted   [move: Thrash; 0%]
+      32) the foe's Spinda used Double-Edge; Houndour: fainted; Houndour fainted   [move: Double-Edge; 0%]
+      33) the foe's Spinda used Tail Whip; Houndour: def -1   [move: Tail Whip; 0%]
+      34) the foe's Spinda used Poison Sting; Houndour: 21/33 HP   [move: Poison Sting; 0%]
+      35) the foe's Spinda used Pin Missile; Houndour: 19/33 HP; Houndour: 14/33 HP   [move: Pin Missile; 0%]
+      36) the foe's Spinda used Leer; Houndour: def -1   [move: Leer; 0%]
+      37) the foe's Spinda used Bite; not very effective; Houndour: 20/33 HP   [move: Bite; 0%]
+      38) the foe's Spinda used Growl; Houndour: atk -1   [move: Growl; 0%]
+      39) the foe's Spinda used Roar; Chimchar came in (27/35 HP)   [move: Roar; 0%]
+      40) the foe's Spinda used Sing; Houndour fell asleep (Sing)   [move: Sing; 0%]
+      41) the foe's Spinda used Supersonic; Houndour became confused   [move: Supersonic; 0%]
+      42) the foe's Spinda used Disable; Houndour had a move disabled   [move: Disable; 0%]
+      43) the foe's Spinda used Acid; Houndour: 19/33 HP   [move: Acid; 0%]
+      44) the foe's Spinda used Ember; not very effective; Houndour: 22/33 HP   [move: Ember; 0%]
+      45) the foe's Spinda used Flamethrower; not very effective; Houndour: 19/33 HP   [move: Flamethrower; 0%]
+      46) the foe's Spinda used Mist; Mist went up on the foe's side   [move: Mist; 0%]
+      47) the foe's Spinda used Water Gun; super effective; Houndour: 14/33 HP   [move: Water Gun; 0%]
+      48) the foe's Spinda used Hydro Pump; super effective; Houndour: 2/33 HP   [move: Hydro Pump; 0%]
+      49) the foe's Spinda used Surf; super effective; Houndour: 4/33 HP   [move: Surf; 0%]
+      50) the foe's Spinda used Ice Beam; not very effective; Houndour: 19/33 HP   [move: Ice Beam; 0%]
+      51) the foe's Spinda used Blizzard; not very effective; Houndour: 19/33 HP   [move: Blizzard; 0%]
+      52) the foe's Spinda used Psybeam; Houndour is not affected   [move: Psybeam; 0%]
+      53) the foe's Spinda used Bubble Beam; super effective; Houndour: 10/33 HP   [move: Bubble Beam; 0%]
+      54) the foe's Spinda used Aurora Beam; not very effective; Houndour: 21/33 HP   [move: Aurora Beam; 0%]
+      55) the foe's Spinda used Hyper Beam; Houndour: 2/33 HP; -mustrecharge p2a: Spinda   [move: Hyper Beam; 0%]
+      56) the foe's Spinda used Peck; Houndour: 18/33 HP   [move: Peck; 0%]
+      57) the foe's Spinda used Drill Peck; Houndour: 12/33 HP; Houndour used up its Oran Berry   [move: Drill Peck; 0%]
+      58) the foe's Spinda used Submission; super effective; Houndour: fainted   [move: Submission; 0%]
+      59) the foe's Spinda used Low Kick; super effective; Houndour: 10/33 HP   [move: Low Kick; 0%]
+      60) the foe's Spinda used Seismic Toss; Houndour: 16/33 HP; Houndour used up its Oran Berry   [move: Seismic Toss; 0%]
+      61) the foe's Spinda used Strength; Houndour: 6/33 HP; Houndour used up its Oran Berry   [move: Strength; 0%]
+      62) the foe's Spinda used Absorb; not very effective; Houndour: 22/33 HP   [move: Absorb; 0%]
+      63) the foe's Spinda used Mega Drain; not very effective; Houndour: 21/33 HP   [move: Mega Drain; 0%]
+      64) the foe's Spinda used Leech Seed; Houndour was seeded; Houndour had its health sapped (20/33 HP)   [move: Leech Seed; 0%]
+      65) the foe's Spinda used Growth; the foe's Spinda: atk +1; the foe's Spinda: spa +1   [move: Growth; 0%]
+      66) the foe's Spinda used Razor Leaf; not very effective; Houndour: 20/33 HP   [move: Razor Leaf; 0%]
+      67) the foe's Spinda used Solar Beam; -prepare p2a: Spinda Solar Beam   [move: Solar Beam; 0%]
+      68) the foe's Spinda used Poison Powder; Houndour was poisoned; Houndour was hurt by poison (20/33 HP)   [move: Poison Powder; 0%]
+      69) the foe's Spinda used Stun Spore; Houndour was paralysed   [move: Stun Spore; 0%]
+      70) the foe's Spinda used Sleep Powder; Houndour fell asleep (Sleep Powder)   [move: Sleep Powder; 0%]
+      71) the foe's Spinda used Petal Dance; not very effective; Houndour: 18/33 HP   [move: Petal Dance; 0%]
+      72) the foe's Spinda used String Shot; Houndour: spe -2   [move: String Shot; 0%]
+      73) the foe's Spinda used Fire Spin; not very effective; Houndour: 22/33 HP   [move: Fire Spin; 0%]
+      74) the foe's Spinda used Thunder Shock; Houndour: 19/33 HP   [move: Thunder Shock; 0%]
+      75) the foe's Spinda used Thunderbolt; Houndour: 14/33 HP; Houndour used up its Oran Berry   [move: Thunderbolt; 0%]
+      76) the foe's Spinda used Thunder Wave; Houndour was paralysed   [move: Thunder Wave; 0%]
+      77) the foe's Spinda used Thunder; Houndour: 13/33 HP; Houndour used up its Oran Berry   [move: Thunder; 0%]
+      78) the foe's Spinda used Rock Throw; super effective; Houndour: 8/33 HP   [move: Rock Throw; 0%]
+      79) the foe's Spinda used Earthquake; super effective; Houndour: fainted   [move: Earthquake; 0%]
+      80) the foe's Spinda used Fissure; Houndour is not affected   [move: Fissure; 0%]
+      81) the foe's Spinda used Dig; -prepare p2a: Spinda Dig   [move: Dig; 0%]
+      82) the foe's Spinda used Toxic; Houndour was badly poisoned; Houndour was hurt by poison (22/33 HP)   [move: Toxic; 0%]
+      83) the foe's Spinda used Confusion; Houndour is not affected   [move: Confusion; 0%]
+      84) the foe's Spinda used Psychic; Houndour is not affected   [move: Psychic; 0%]
+      85) the foe's Spinda used Hypnosis; Houndour fell asleep (Hypnosis)   [move: Hypnosis; 0%]
+      86) the foe's Spinda used Agility; the foe's Spinda: spe +2   [move: Agility; 0%]
+      87) the foe's Spinda used Quick Attack; Houndour: 14/33 HP; Houndour used up its Oran Berry   [move: Quick Attack; 0%]
+      88) the foe's Spinda used Teleport; but it failed   [move: Teleport; 0%]
+      89) the foe's Spinda used Night Shade; Houndour: 16/33 HP; Houndour used up its Oran Berry   [move: Night Shade; 0%]
+      90) the foe's Spinda used Screech; Houndour: def -2   [move: Screech; 0%]
+      91) the foe's Spinda used Double Team; the foe's Spinda: evasion +1   [move: Double Team; 0%]
+      92) the foe's Spinda used Recover; the foe's Spinda: 30/30 HP   [move: Recover; 0%]
+      93) the foe's Spinda used Harden; the foe's Spinda: def +1   [move: Harden; 0%]
+      94) the foe's Spinda used Minimize; the foe's Spinda: evasion +2   [move: Minimize; 0%]
+      95) the foe's Spinda used Smokescreen; Houndour: accuracy -1   [move: Smokescreen; 0%]
+      96) the foe's Spinda used Confuse Ray; Houndour became confused   [move: Confuse Ray; 0%]
+      97) the foe's Spinda used Withdraw; the foe's Spinda: def +1   [move: Withdraw; 0%]
+      98) the foe's Spinda used Defense Curl; the foe's Spinda: def +1   [move: Defense Curl; 0%]
+      99) the foe's Spinda used Light Screen; Light Screen went up on the foe's side   [move: Light Screen; 0%]
+      100) the foe's Spinda used Haze; -clearallboost   [move: Haze; 0%]
+      101) the foe's Spinda used Reflect; Reflect went up on the foe's side   [move: Reflect; 0%]
+      102) the foe's Spinda used Focus Energy; the foe's Spinda is getting pumped   [move: Focus Energy; 0%]
+      103) the foe's Spinda used Self-Destruct; Houndour: fainted; the foe's Spinda fainted   [move: Self-Destruct; 0%]
+      104) the foe's Spinda used Lick; not very effective; Houndour: 21/33 HP   [move: Lick; 0%]
+      105) the foe's Spinda used Smog; Houndour: 20/33 HP; Houndour was poisoned   [move: Smog; 0%]
+      106) the foe's Spinda used Sludge; Houndour: 17/33 HP   [move: Sludge; 0%]
+      107) the foe's Spinda used Fire Blast; not very effective; Houndour: 19/33 HP   [move: Fire Blast; 0%]
+      108) the foe's Spinda used Waterfall; super effective; Houndour: fainted   [move: Waterfall; 0%]
+      109) the foe's Spinda used Swift; Houndour: 14/33 HP; Houndour used up its Oran Berry   [move: Swift; 0%]
+      110) the foe's Spinda used Skull Bash; -prepare p2a: Spinda Skull Bash; the foe's Spinda: def +1   [move: Skull Bash; 0%]
+      111) the foe's Spinda used Amnesia; the foe's Spinda: spd +2   [move: Amnesia; 0%]
+      112) the foe's Spinda used Kinesis; Houndour: accuracy -1   [move: Kinesis; 0%]
+      113) the foe's Spinda used Soft-Boiled; the foe's Spinda: 30/30 HP   [move: Soft-Boiled; 0%]
+      114) the foe's Spinda used High Jump Kick; super effective; Houndour: fainted   [move: High Jump Kick; 0%]
+      115) the foe's Spinda used Glare; Houndour was paralysed   [move: Glare; 0%]
+      116) the foe's Spinda used Dream Eater; Houndour is not affected   [move: Dream Eater; 0%]
+      117) the foe's Spinda used Poison Gas; Houndour was poisoned; Houndour was hurt by poison (20/33 HP)   [move: Poison Gas; 0%]
+      118) the foe's Spinda used Leech Life; Houndour: 12/33 HP; the foe's Spinda: 24/30 HP (drain)   [move: Leech Life; 0%]
+      119) the foe's Spinda used Lovely Kiss; Houndour fell asleep (Lovely Kiss)   [move: Lovely Kiss; 0%]
+      120) the foe's Spinda used Sky Attack; -prepare p2a: Spinda Sky Attack   [move: Sky Attack; 0%]
+      121) the foe's Spinda used Spore; Houndour fell asleep (Spore)   [move: Spore; 0%]
+      122) the foe's Spinda used Splash; but nothing happened   [move: Splash; 0%]
+      123) the foe's Spinda used Acid Armor; the foe's Spinda: def +2   [move: Acid Armor; 0%]
+      124) the foe's Spinda used Crabhammer; super effective; Houndour: fainted   [move: Crabhammer; 0%]
+      125) the foe's Spinda used Explosion; Houndour: fainted; the foe's Spinda fainted   [move: Explosion; 0%]
+      126) the foe's Spinda used Fury Swipes; Houndour: 18/33 HP; Houndour: 12/33 HP   [move: Fury Swipes; 0%]
+      127) the foe's Spinda used Bonemerang; super effective; Houndour: 8/33 HP   [move: Bonemerang; 0%]
+      128) the foe's Spinda used Rest; the foe's Spinda fell asleep (Rest); the foe's Spinda: 30/30 HP   [move: Rest; 0%]
+      129) the foe's Spinda used Rock Slide; super effective; Houndour: 2/33 HP   [move: Rock Slide; 0%]
+      130) the foe's Spinda used Conversion; but it failed   [move: Conversion; 0%]
+      131) the foe's Spinda used Tri Attack; Houndour: 11/33 HP; Houndour used up its Oran Berry   [move: Tri Attack; 0%]
+      132) the foe's Spinda used Super Fang; Houndour: 12/33 HP; Houndour used up its Oran Berry   [move: Super Fang; 0%]
+      133) the foe's Spinda used Slash; Houndour: 8/33 HP; Houndour used up its Oran Berry   [move: Slash; 0%]
+      134) the foe's Spinda used Substitute; the foe's Spinda put up a substitute; the foe's Spinda: 11/30 HP   [move: Substitute; 0%]
+      135) the foe's Spinda used Triple Kick; super effective; Houndour: 18/33 HP   [move: Triple Kick; 0%]
+      136) the foe's Spinda used Mind Reader; the foe's Spinda: Mind Reader   [move: Mind Reader; 0%]
+      137) the foe's Spinda used Flame Wheel; not very effective; Houndour: 20/33 HP   [move: Flame Wheel; 0%]
+      138) the foe's Spinda used Curse; the foe's Spinda: spe -1; the foe's Spinda: atk +1   [move: Curse; 0%]
+      139) the foe's Spinda used Flail; Houndour: 14/33 HP; Houndour used up its Oran Berry   [move: Flail; 0%]
+      140) the foe's Spinda used Conversion 2; the foe's Spinda: typechange started   [move: Conversion 2; 0%]
+      141) the foe's Spinda used Aeroblast; Houndour: 14/33 HP; Houndour used up its Oran Berry   [move: Aeroblast; 0%]
+      142) the foe's Spinda used Cotton Spore; Houndour: spe -2   [move: Cotton Spore; 0%]
+      143) the foe's Spinda used Reversal; super effective; Houndour: 10/33 HP   [move: Reversal; 0%]
+      144) the foe's Spinda used Spite; Houndour: Spite   [move: Spite; 0%]
+      145) the foe's Spinda used Powder Snow; not very effective; Houndour: 22/33 HP   [move: Powder Snow; 0%]
+      146) the foe's Spinda used Mach Punch; super effective; Houndour: 10/33 HP   [move: Mach Punch; 0%]
+      147) the foe's Spinda used Scary Face; Houndour: spe -2   [move: Scary Face; 0%]
+      148) the foe's Spinda used Sweet Kiss; Houndour became confused   [move: Sweet Kiss; 0%]
+      149) the foe's Spinda used Belly Drum; the foe's Spinda: 3/30 HP; -setboost p2a: Spinda atk 6 [from] move: Belly Drum   [move: Belly Drum; 0%]
+      150) the foe's Spinda used Sludge Bomb; Houndour: 14/33 HP; Houndour used up its Oran Berry   [move: Sludge Bomb; 0%]
+      151) the foe's Spinda used Mud-Slap; super effective; Houndour: 18/33 HP   [move: Mud-Slap; 0%]
+      152) the foe's Spinda used Octazooka; super effective; Houndour: 6/33 HP   [move: Octazooka; 0%]
+      153) the foe's Spinda used Spikes; Spikes went up on our side   [move: Spikes; 0%]
+      154) the foe's Spinda used Zap Cannon; the foe's Spinda missed   [move: Zap Cannon; 0%]
+      155) the foe's Spinda used Perish Song; Houndour: perish3 started; the foe's Spinda: perish3 started   [move: Perish Song; 0%]
+      156) the foe's Spinda used Icy Wind; not very effective; Houndour: 21/33 HP   [move: Icy Wind; 0%]
+      157) the foe's Spinda used Bone Rush; super effective; Houndour: 14/33 HP   [move: Bone Rush; 0%]
+      158) the foe's Spinda used Lock-On; the foe's Spinda: Lock-On   [move: Lock-On; 0%]
+      159) the foe's Spinda used Outrage; Houndour: 7/33 HP; Houndour used up its Oran Berry   [move: Outrage; 0%]
+      160) the foe's Spinda used Sandstorm; weather: Sandstorm; weather: Sandstorm   [move: Sandstorm; 0%]
+      161) the foe's Spinda used Giga Drain; not very effective; Houndour: 20/33 HP   [move: Giga Drain; 0%]
+      162) the foe's Spinda used Charm; Houndour: atk -2   [move: Charm; 0%]
+      163) the foe's Spinda used Rollout; super effective; Houndour: 14/33 HP   [move: Rollout; 0%]
+      164) the foe's Spinda used False Swipe; Houndour: 14/33 HP; Houndour used up its Oran Berry   [move: False Swipe; 0%]
+      165) the foe's Spinda used Swagger; Houndour: atk +2; Houndour became confused   [move: Swagger; 0%]
+      166) the foe's Spinda used Milk Drink; the foe's Spinda: 30/30 HP   [move: Milk Drink; 0%]
+      167) the foe's Spinda used Spark; Houndour: 14/33 HP; Houndour used up its Oran Berry   [move: Spark; 0%]
+      168) the foe's Spinda used Fury Cutter; Houndour: 17/33 HP   [move: Fury Cutter; 0%]
+      169) the foe's Spinda used Steel Wing; not very effective; Houndour: 19/33 HP   [move: Steel Wing; 0%]
+      170) the foe's Spinda used Mean Look; Houndour: trapped   [move: Mean Look; 0%]
+      171) the foe's Spinda used Attract; Houndour fell in love   [move: Attract; 0%]
+      172) the foe's Spinda used Heal Bell; the foe's Spinda: Heal Bell; but it failed   [move: Heal Bell; 0%]
+      173) the foe's Spinda used Present; Houndour: 32/33 HP   [move: Present; 0%]
+      174) the foe's Spinda used Safeguard; Safeguard went up on the foe's side   [move: Safeguard; 0%]
+      175) the foe's Spinda used Pain Split; Houndour: 21/33 HP (Pain Split); the foe's Spinda: 21/30 HP (Pain Split)   [move: Pain Split; 0%]
+      176) the foe's Spinda used Sacred Fire; not very effective; Houndour: 17/33 HP   [move: Sacred Fire; 0%]
+      177) the foe's Spinda used Dynamic Punch; the foe's Spinda missed   [move: Dynamic Punch; 0%]
+      178) the foe's Spinda used Megahorn; Houndour: 7/33 HP; Houndour used up its Oran Berry   [move: Megahorn; 0%]
+      179) the foe's Spinda used Dragon Breath; Houndour: 17/33 HP   [move: Dragon Breath; 0%]
+      180) the foe's Spinda used Baton Pass; but it failed   [move: Baton Pass; 0%]
+      181) the foe's Spinda used Encore; Houndour got an encore   [move: Encore; 0%]
+      182) the foe's Spinda used Rapid Spin; Houndour: 12/33 HP; the foe's Spinda: spe +1   [move: Rapid Spin; 0%]
+      183) the foe's Spinda used Sweet Scent; Houndour: evasion -2   [move: Sweet Scent; 0%]
+      184) the foe's Spinda used Iron Tail; not very effective; Houndour: 17/33 HP   [move: Iron Tail; 0%]
+      185) the foe's Spinda used Metal Claw; not very effective; Houndour: 20/33 HP   [move: Metal Claw; 0%]
+      186) the foe's Spinda used Vital Throw; super effective; Houndour: 2/33 HP   [move: Vital Throw; 0%]
+      187) the foe's Spinda used Morning Sun; the foe's Spinda: 30/30 HP   [move: Morning Sun; 0%]
+      188) the foe's Spinda used Synthesis; the foe's Spinda: 30/30 HP   [move: Synthesis; 0%]
+      189) the foe's Spinda used Moonlight; the foe's Spinda: 30/30 HP   [move: Moonlight; 0%]
+      190) the foe's Spinda used Cross Chop; super effective; Houndour: fainted   [move: Cross Chop; 0%]
+      191) the foe's Spinda used Twister; Houndour: 19/33 HP   [move: Twister; 0%]
+      192) the foe's Spinda used Rain Dance; weather: RainDance; weather: RainDance   [move: Rain Dance; 0%]
+      193) the foe's Spinda used Sunny Day; weather: SunnyDay; weather: SunnyDay   [move: Sunny Day; 0%]
+      194) the foe's Spinda used Crunch; not very effective; Houndour: 18/33 HP   [move: Crunch; 0%]
+      195) the foe's Spinda used Psych Up; -copyboost p2a: Spinda p1a: Houndour (real-1) [from] move: Psych Up   [move: Psych Up; 0%]
+      196) the foe's Spinda used Extreme Speed; Houndour: 6/33 HP; Houndour used up its Oran Berry   [move: Extreme Speed; 0%]
+      197) the foe's Spinda used Ancient Power; super effective; Houndour: 10/33 HP   [move: Ancient Power; 0%]
+      198) the foe's Spinda used Shadow Ball; not very effective; Houndour: 20/33 HP   [move: Shadow Ball; 0%]
+      199) the foe's Spinda used Future Sight; the foe's Spinda: Future Sight started   [move: Future Sight; 0%]
+      200) the foe's Spinda used Rock Smash; super effective; Houndour: 10/33 HP   [move: Rock Smash; 0%]
+      201) the foe's Spinda used Whirlpool; super effective; Houndour: 14/33 HP   [move: Whirlpool; 0%]
+      202) the foe's Spinda used Beat Up; not very effective; Houndour: 23/33 HP   [move: Beat Up; 0%]
+      203) the foe's Spinda used Fake Out; -hint Fake Out only works on your first turn out.; but it failed   [move: Fake Out; 0%]
+      204) the foe's Spinda used Uproar; Houndour: 9/33 HP; the foe's Spinda: Uproar started   [move: Uproar; 0%]
+      205) the foe's Spinda used Stockpile; the foe's Spinda: stockpile1 started; the foe's Spinda: def +1   [move: Stockpile; 0%]
+      206) the foe's Spinda used Spit Up; but it failed   [move: Spit Up; 0%]
+      207) the foe's Spinda used Swallow; but it failed   [move: Swallow; 0%]
+      208) the foe's Spinda used Heat Wave; not very effective; Houndour: 19/33 HP   [move: Heat Wave; 0%]
+      209) the foe's Spinda used Hail; weather: Hail; weather: Hail   [move: Hail; 0%]
+      210) the foe's Spinda used Torment; Houndour was tormented   [move: Torment; 0%]
+      211) the foe's Spinda used Flatter; Houndour: spa +1; Houndour became confused   [move: Flatter; 0%]
+      212) the foe's Spinda used Will-O-Wisp; Houndour is not affected   [move: Will-O-Wisp; 0%]
+      213) the foe's Spinda used Memento; Houndour: atk -2; Houndour: spa -2   [move: Memento; 0%]
+      214) the foe's Spinda used Facade; Houndour: 8/33 HP; Houndour used up its Oran Berry   [move: Facade; 0%]
+      215) the foe's Spinda used Charge; the foe's Spinda: spd +1; the foe's Spinda: Charge started   [move: Charge; 0%]
+      216) the foe's Spinda used Taunt; Houndour fell for the taunt   [move: Taunt; 0%]
+      217) the foe's Spinda used Role Play; the foe's Spinda's Early Bird   [move: Role Play; 0%]
+      218) the foe's Spinda used Wish   [move: Wish; 0%]
+      219) the foe's Spinda used Ingrain; the foe's Spinda planted its roots; the foe's Spinda: 19/30 HP (Ingrain)   [move: Ingrain; 0%]
+      220) the foe's Spinda used Superpower; super effective; Houndour: fainted   [move: Superpower; 0%]
+      221) the foe's Spinda used Magic Coat; the foe's Spinda: Magic Coat   [move: Magic Coat; 0%]
+      222) the foe's Spinda used Recycle; but it failed   [move: Recycle; 0%]
+      223) the foe's Spinda used Revenge; super effective; Houndour: fainted   [move: Revenge; 0%]
+      224) the foe's Spinda used Brick Break; super effective; Houndour: 2/33 HP   [move: Brick Break; 0%]
+      225) the foe's Spinda used Yawn; Houndour grew drowsy   [move: Yawn; 0%]
+      226) the foe's Spinda used Knock Off; not very effective; Houndour: 17/33 HP   [move: Knock Off; 0%]
+      227) the foe's Spinda used Endeavor; Houndour: 18/33 HP   [move: Endeavor; 0%]
+      228) the foe's Spinda used Eruption; not very effective; Houndour: 19/33 HP   [move: Eruption; 0%]
+      229) the foe's Spinda used Skill Swap; the foe's Spinda: Skill Swap   [move: Skill Swap; 0%]
+      230) the foe's Spinda used Imprison; the foe's Spinda: Imprison started   [move: Imprison; 0%]
+      231) the foe's Spinda used Grudge; -singlemove p2a: Spinda Grudge   [move: Grudge; 0%]
+      232) the foe's Spinda used Dive; -prepare p2a: Spinda Dive   [move: Dive; 0%]
+      233) the foe's Spinda used Arm Thrust; super effective; Houndour: 18/33 HP   [move: Arm Thrust; 0%]
+      234) the foe's Spinda used Luster Purge; Houndour is not affected   [move: Luster Purge; 0%]
+      235) the foe's Spinda used Mist Ball; Houndour is not affected   [move: Mist Ball; 0%]
+      236) the foe's Spinda used Feather Dance; Houndour: atk -2   [move: Feather Dance; 0%]
+      237) the foe's Spinda used Teeter Dance; Houndour became confused   [move: Teeter Dance; 0%]
+      238) the foe's Spinda used Blaze Kick; not very effective; Houndour: 18/33 HP   [move: Blaze Kick; 0%]
+      239) the foe's Spinda used Slack Off; the foe's Spinda: 30/30 HP   [move: Slack Off; 0%]
+      240) the foe's Spinda used Hyper Voice; Houndour: 9/33 HP; Houndour used up its Oran Berry   [move: Hyper Voice; 0%]
+      241) the foe's Spinda used Poison Fang; Houndour: 16/33 HP; Houndour used up its Oran Berry   [move: Poison Fang; 0%]
+      242) the foe's Spinda used Crush Claw; Houndour: 8/33 HP; Houndour used up its Oran Berry   [move: Crush Claw; 0%]
+      243) the foe's Spinda used Blast Burn; not very effective; Houndour: 17/33 HP   [move: Blast Burn; 0%]
+      244) the foe's Spinda used Hydro Cannon; super effective; Houndour: fainted   [move: Hydro Cannon; 0%]
+      245) the foe's Spinda used Meteor Mash; not very effective; Houndour: 18/33 HP   [move: Meteor Mash; 0%]
+      246) the foe's Spinda used Astonish; not very effective; Houndour: 21/33 HP   [move: Astonish; 0%]
+      247) the foe's Spinda used Weather Ball; Houndour: 15/33 HP; Houndour used up its Oran Berry   [move: Weather Ball; 0%]
+      248) the foe's Spinda used Aromatherapy; the foe's Spinda: Aromatherapy; but it failed   [move: Aromatherapy; 0%]
+      249) the foe's Spinda used Fake Tears; Houndour: spd -2   [move: Fake Tears; 0%]
+      250) the foe's Spinda used Air Cutter; Houndour: 17/33 HP   [move: Air Cutter; 0%]
+      251) the foe's Spinda used Overheat; not very effective; Houndour: 18/33 HP   [move: Overheat; 0%]
+      252) the foe's Spinda used Rock Tomb; super effective; Houndour: 6/33 HP   [move: Rock Tomb; 0%]
+      253) the foe's Spinda used Metal Sound; Houndour: spd -2   [move: Metal Sound; 0%]
+      254) the foe's Spinda used Tickle; Houndour: atk -1; Houndour: def -1   [move: Tickle; 0%]
+      255) the foe's Spinda used Cosmic Power; the foe's Spinda: def +1; the foe's Spinda: spd +1   [move: Cosmic Power; 0%]
+      256) the foe's Spinda used Water Spout; super effective; Houndour: 4/33 HP   [move: Water Spout; 0%]
+      257) the foe's Spinda used Shadow Punch; not very effective; Houndour: 20/33 HP   [move: Shadow Punch; 0%]
+      258) the foe's Spinda used Extrasensory; Houndour is not affected   [move: Extrasensory; 0%]
+      259) the foe's Spinda used Sand Tomb; super effective; Houndour: 12/33 HP   [move: Sand Tomb; 0%]
+      260) the foe's Spinda used Sheer Cold; Houndour is not affected   [move: Sheer Cold; 0%]
+      261) the foe's Spinda used Muddy Water; super effective; Houndour: 4/33 HP   [move: Muddy Water; 0%]
+      262) the foe's Spinda used Bullet Seed; not very effective; Houndour: 22/33 HP   [move: Bullet Seed; 0%]
+      263) the foe's Spinda used Aerial Ace; Houndour: 15/33 HP; Houndour used up its Oran Berry   [move: Aerial Ace; 0%]
+      264) the foe's Spinda used Icicle Spear; not very effective; Houndour: 22/33 HP   [move: Icicle Spear; 0%]
+      265) the foe's Spinda used Iron Defense; the foe's Spinda: def +2   [move: Iron Defense; 0%]
+      266) the foe's Spinda used Block; Houndour: trapped   [move: Block; 0%]
+      267) the foe's Spinda used Howl; the foe's Spinda: atk +1   [move: Howl; 0%]
+      268) the foe's Spinda used Dragon Claw; Houndour: 12/33 HP; Houndour used up its Oran Berry   [move: Dragon Claw; 0%]
+      269) the foe's Spinda used Frenzy Plant; not very effective; Houndour: 17/33 HP   [move: Frenzy Plant; 0%]
+      270) the foe's Spinda used Bulk Up; the foe's Spinda: atk +1; the foe's Spinda: def +1   [move: Bulk Up; 0%]
+      271) the foe's Spinda used Bounce; -prepare p2a: Spinda Bounce   [move: Bounce; 0%]
+      272) the foe's Spinda used Mud Shot; super effective; Houndour: 12/33 HP   [move: Mud Shot; 0%]
+      273) the foe's Spinda used Poison Tail; Houndour: 16/33 HP; Houndour used up its Oran Berry   [move: Poison Tail; 0%]
+      274) the foe's Spinda used Volt Tackle; Houndour: 7/33 HP; Houndour used up its Oran Berry   [move: Volt Tackle; 0%]
+      275) the foe's Spinda used Magical Leaf; not very effective; Houndour: 21/33 HP   [move: Magical Leaf; 0%]
+      276) the foe's Spinda used Calm Mind; the foe's Spinda: spa +1; the foe's Spinda: spd +1   [move: Calm Mind; 0%]
+      277) the foe's Spinda used Leaf Blade; not very effective; Houndour: 18/33 HP   [move: Leaf Blade; 0%]
+      278) the foe's Spinda used Dragon Dance; the foe's Spinda: atk +1; the foe's Spinda: spe +1   [move: Dragon Dance; 0%]
+      279) the foe's Spinda used Rock Blast; super effective; Houndour: 14/33 HP   [move: Rock Blast; 0%]
+      280) the foe's Spinda used Shock Wave; Houndour: 17/33 HP   [move: Shock Wave; 0%]
+      281) the foe's Spinda used Water Pulse; super effective; Houndour: 10/33 HP   [move: Water Pulse; 0%]
+      282) the foe's Spinda used Doom Desire; the foe's Spinda: Doom Desire started   [move: Doom Desire; 0%]
+      283) the foe's Spinda used Roost; the foe's Spinda: 30/30 HP; the foe's Spinda: Roost   [move: Roost; 0%]
+      284) the foe's Spinda used Gravity; -fieldstart move: Gravity   [move: Gravity; 0%]
+      285) the foe's Spinda used Hammer Arm; super effective; Houndour: fainted   [move: Hammer Arm; 0%]
+      286) the foe's Spinda used Gyro Ball; not very effective; Houndour: 21/33 HP   [move: Gyro Ball; 0%]
+      287) the foe's Spinda used Healing Wish; but it failed   [move: Healing Wish; 0%]
+      288) the foe's Spinda used Brine; super effective; Houndour: 10/33 HP   [move: Brine; 0%]
+      289) the foe's Spinda used Pluck; Houndour: 15/33 HP; Houndour used up its Oran Berry   [move: Pluck; 0%]
+      290) the foe's Spinda used Tailwind; Tailwind went up on the foe's side   [move: Tailwind; 0%]
+      291) the foe's Spinda used Acupressure; the foe's Spinda: atk +2   [move: Acupressure; 0%]
+      292) the foe's Spinda used Metal Burst; Houndour: 6/33 HP; Houndour used up its Oran Berry   [move: Metal Burst; 0%]
+      293) the foe's Spinda used U-turn; Houndour: 13/33 HP; Houndour used up its Oran Berry   [move: U-turn; 0%]
+      294) the foe's Spinda used Close Combat; super effective; Houndour: fainted   [move: Close Combat; 0%]
+      295) the foe's Spinda used Payback; not very effective; Houndour: 17/33 HP   [move: Payback; 0%]
+      296) the foe's Spinda used Assurance; not very effective; Houndour: 20/33 HP   [move: Assurance; 0%]
+      297) the foe's Spinda used Fling; not very effective; Houndour: 22/33 HP   [move: Fling; 0%]
+      298) the foe's Spinda used Psycho Shift; but it failed   [move: Psycho Shift; 0%]
+      299) the foe's Spinda used Power Trick; the foe's Spinda: Power Trick started   [move: Power Trick; 0%]
+      300) the foe's Spinda used Gastro Acid; -endability p1a: Houndour (real-1)   [move: Gastro Acid; 0%]
+      301) the foe's Spinda used Power Swap; -swapboost p2a: Spinda p1a: Houndour (real-1) atk, spa [from] move: Power Swap   [move: Power Swap; 0%]
+      302) the foe's Spinda used Guard Swap; -swapboost p2a: Spinda p1a: Houndour (real-1) def, spd [from] move: Guard Swap   [move: Guard Swap; 0%]
+      303) the foe's Spinda used Last Resort; but it failed   [move: Last Resort; 0%]
+      304) the foe's Spinda used Worry Seed; Houndour's Insomnia   [move: Worry Seed; 0%]
+      305) the foe's Spinda used Sucker Punch; but it failed   [move: Sucker Punch; 0%]
+      306) the foe's Spinda used Toxic Spikes; Toxic Spikes went up on our side   [move: Toxic Spikes; 0%]
+      307) the foe's Spinda used Aqua Ring; the foe's Spinda is surrounded by a veil of water; the foe's Spinda: 19/30 HP (Aqua Ring)   [move: Aqua Ring; 0%]
+      308) the foe's Spinda used Magnet Rise; the foe's Spinda: Magnet Rise started   [move: Magnet Rise; 0%]
+      309) the foe's Spinda used Flare Blitz; not very effective; Houndour: 16/33 HP   [move: Flare Blitz; 0%]
+      310) the foe's Spinda used Force Palm; super effective; Houndour: 6/33 HP   [move: Force Palm; 0%]
+      311) the foe's Spinda used Aura Sphere; super effective; Houndour: 6/33 HP   [move: Aura Sphere; 0%]
+      312) the foe's Spinda used Rock Polish; the foe's Spinda: spe +2   [move: Rock Polish; 0%]
+      313) the foe's Spinda used Poison Jab; Houndour: 12/33 HP; Houndour used up its Oran Berry   [move: Poison Jab; 0%]
+      314) the foe's Spinda used Dark Pulse; not very effective; Houndour: 20/33 HP   [move: Dark Pulse; 0%]
+      315) the foe's Spinda used Night Slash; not very effective; Houndour: 19/33 HP   [move: Night Slash; 0%]
+      316) the foe's Spinda used Aqua Tail; super effective; Houndour: fainted   [move: Aqua Tail; 0%]
+      317) the foe's Spinda used Seed Bomb; not very effective; Houndour: 18/33 HP   [move: Seed Bomb; 0%]
+      318) the foe's Spinda used Air Slash; Houndour: 16/33 HP; Houndour used up its Oran Berry   [move: Air Slash; 0%]
+      319) the foe's Spinda used X-Scissor; Houndour: 12/33 HP; Houndour used up its Oran Berry   [move: X-Scissor; 0%]
+      320) the foe's Spinda used Bug Buzz; Houndour: 14/33 HP; Houndour used up its Oran Berry   [move: Bug Buzz; 0%]
+      321) the foe's Spinda used Dragon Pulse; Houndour: 15/33 HP; Houndour used up its Oran Berry   [move: Dragon Pulse; 0%]
+      322) the foe's Spinda used Dragon Rush; Houndour: 9/33 HP; Houndour used up its Oran Berry   [move: Dragon Rush; 0%]
+      323) the foe's Spinda used Power Gem; super effective; Houndour: 6/33 HP   [move: Power Gem; 0%]
+      324) the foe's Spinda used Drain Punch; super effective; Houndour: 2/33 HP   [move: Drain Punch; 0%]
+      325) the foe's Spinda used Vacuum Wave; super effective; Houndour: 14/33 HP   [move: Vacuum Wave; 0%]
+      326) the foe's Spinda used Focus Blast; super effective; Houndour: fainted   [move: Focus Blast; 0%]
+      327) the foe's Spinda used Energy Ball; not very effective; Houndour: 19/33 HP   [move: Energy Ball; 0%]
+      328) the foe's Spinda used Brave Bird; Houndour: 7/33 HP; Houndour used up its Oran Berry   [move: Brave Bird; 0%]
+      329) the foe's Spinda used Earth Power; super effective; Houndour: 4/33 HP   [move: Earth Power; 0%]
+      330) the foe's Spinda used Giga Impact; Houndour: fainted; -mustrecharge p2a: Spinda   [move: Giga Impact; 0%]
+      331) the foe's Spinda used Nasty Plot; the foe's Spinda: spa +2   [move: Nasty Plot; 0%]
+      332) the foe's Spinda used Bullet Punch; not very effective; Houndour: 21/33 HP   [move: Bullet Punch; 0%]
+      333) the foe's Spinda used Avalanche; not very effective; Houndour: 16/33 HP   [move: Avalanche; 0%]
+      334) the foe's Spinda used Ice Shard; not very effective; Houndour: 21/33 HP   [move: Ice Shard; 0%]
+      335) the foe's Spinda used Shadow Claw; not very effective; Houndour: 19/33 HP   [move: Shadow Claw; 0%]
+      336) the foe's Spinda used Thunder Fang; Houndour: 14/33 HP; Houndour used up its Oran Berry   [move: Thunder Fang; 0%]
+      337) the foe's Spinda used Ice Fang; not very effective; Houndour: 19/33 HP   [move: Ice Fang; 0%]
+      338) the foe's Spinda used Fire Fang; not very effective; Houndour: 19/33 HP   [move: Fire Fang; 0%]
+      339) the foe's Spinda used Shadow Sneak; not very effective; Houndour: 21/33 HP   [move: Shadow Sneak; 0%]
+      340) the foe's Spinda used Psycho Cut; Houndour is not affected   [move: Psycho Cut; 0%]
+      341) the foe's Spinda used Zen Headbutt; Houndour is not affected   [move: Zen Headbutt; 0%]
+      342) the foe's Spinda used Flash Cannon; not very effective; Houndour: 20/33 HP   [move: Flash Cannon; 0%]
+      343) the foe's Spinda used Defog; Houndour: evasion -1   [move: Defog; 0%]
+      344) the foe's Spinda used Trick Room; -fieldstart move: Trick Room [of] p2a: Spinda   [move: Trick Room; 0%]
+      345) the foe's Spinda used Draco Meteor; Houndour: 11/33 HP; the foe's Spinda: spa -2   [move: Draco Meteor; 0%]
+      346) the foe's Spinda used Discharge; Houndour: 15/33 HP; Houndour used up its Oran Berry   [move: Discharge; 0%]
+      347) the foe's Spinda used Lava Plume; not very effective; Houndour: 20/33 HP   [move: Lava Plume; 0%]
+      348) the foe's Spinda used Leaf Storm; not very effective; Houndour: 18/33 HP   [move: Leaf Storm; 0%]
+      349) the foe's Spinda used Power Whip; not very effective; Houndour: 16/33 HP   [move: Power Whip; 0%]
+      350) the foe's Spinda used Rock Wrecker; super effective; Houndour: fainted   [move: Rock Wrecker; 0%]
+      351) the foe's Spinda used Cross Poison; Houndour: 13/33 HP; Houndour used up its Oran Berry   [move: Cross Poison; 0%]
+      352) the foe's Spinda used Gunk Shot; Houndour: 7/33 HP; Houndour used up its Oran Berry   [move: Gunk Shot; 0%]
+      353) the foe's Spinda used Iron Head; not very effective; Houndour: 18/33 HP   [move: Iron Head; 0%]
+      354) the foe's Spinda used Stone Edge; super effective; Houndour: fainted   [move: Stone Edge; 0%]
+      355) the foe's Spinda used Stealth Rock; Stealth Rock went up on our side   [move: Stealth Rock; 0%]
+      356) the foe's Spinda used Grass Knot; not very effective; Houndour: 22/33 HP   [move: Grass Knot; 0%]
+      357) the foe's Spinda used Bug Bite; Houndour: 15/33 HP; Houndour used up its Oran Berry   [move: Bug Bite; 0%]
+      358) the foe's Spinda used Charge Beam; Houndour: 19/33 HP; Houndour: spa +1   [move: Charge Beam; 0%]
+      359) the foe's Spinda used Wood Hammer; not very effective; Houndour: 16/33 HP   [move: Wood Hammer; 0%]
+      360) the foe's Spinda used Aqua Jet; super effective; Houndour: 10/33 HP   [move: Aqua Jet; 0%]
+      361) the foe's Spinda used Attack Order; Houndour: 11/33 HP; Houndour used up its Oran Berry   [move: Attack Order; 0%]
+      362) the foe's Spinda used Head Smash; super effective; Houndour: fainted   [move: Head Smash; 0%]
+      363) the foe's Spinda used Double Hit; Houndour: 15/33 HP; Houndour used up its Oran Berry   [move: Double Hit; 0%]
+      364) the foe's Spinda used Roar of Time; Houndour: 9/33 HP; -mustrecharge p2a: Spinda   [move: Roar of Time; 0%]
+      365) the foe's Spinda used Spacial Rend; Houndour: 14/33 HP; Houndour used up its Oran Berry   [move: Spacial Rend; 0%]
+      366) the foe's Spinda used Lunar Dance; but it failed   [move: Lunar Dance; 0%]
+      367) the foe's Spinda used Crush Grip; Houndour: 5/33 HP; Houndour used up its Oran Berry   [move: Crush Grip; 0%]
+      368) the foe's Spinda used Magma Storm; not very effective; Houndour: 19/33 HP   [move: Magma Storm; 0%]
+      369) the foe's Spinda used Shadow Force; -prepare p2a: Spinda Shadow Force   [move: Shadow Force; 0%]
+      370) the foe's Spinda used Hone Claws; the foe's Spinda: atk +1; the foe's Spinda: accuracy +1   [move: Hone Claws; 0%]
+      371) the foe's Spinda used Guard Split; the foe's Spinda: Guard Split   [move: Guard Split; 0%]
+      372) the foe's Spinda used Power Split; the foe's Spinda: Power Split   [move: Power Split; 0%]
+      373) the foe's Spinda used Wonder Room; -fieldstart move: Wonder Room [of] p2a: Spinda   [move: Wonder Room; 0%]
+      374) the foe's Spinda used Psyshock; Houndour is not affected   [move: Psyshock; 0%]
+      375) the foe's Spinda used Venoshock; Houndour: 17/33 HP   [move: Venoshock; 0%]
+      376) the foe's Spinda used Autotomize; the foe's Spinda: spe +2; the foe's Spinda: Autotomize started   [move: Autotomize; 0%]
+      377) the foe's Spinda used Magic Room; -fieldstart move: Magic Room [of] p2a: Spinda   [move: Magic Room; 0%]
+      378) the foe's Spinda used Smack Down; super effective; Houndour: 8/33 HP   [move: Smack Down; 0%]
+      379) the foe's Spinda used Storm Throw; super effective; a critical hit   [move: Storm Throw; 0%]
+      380) the foe's Spinda used Sludge Wave; Houndour: 14/33 HP; Houndour used up its Oran Berry   [move: Sludge Wave; 0%]
+      381) the foe's Spinda used Quiver Dance; the foe's Spinda: spa +1; the foe's Spinda: spd +1   [move: Quiver Dance; 0%]
+      382) the foe's Spinda used Heavy Slam; not very effective; Houndour: 21/33 HP   [move: Heavy Slam; 0%]
+      383) the foe's Spinda used Electro Ball; Houndour: 19/33 HP   [move: Electro Ball; 0%]
+      384) the foe's Spinda used Soak; Houndour: typechange started   [move: Soak; 0%]
+      385) the foe's Spinda used Flame Charge; not very effective; Houndour: 20/33 HP   [move: Flame Charge; 0%]
+      386) the foe's Spinda used Coil; the foe's Spinda: atk +1; the foe's Spinda: def +1   [move: Coil; 0%]
+      387) the foe's Spinda used Low Sweep; super effective; Houndour: 4/33 HP   [move: Low Sweep; 0%]
+      388) the foe's Spinda used Acid Spray; Houndour: 19/33 HP; Houndour: spd -2   [move: Acid Spray; 0%]
+      389) the foe's Spinda used Foul Play; not very effective; Houndour: 16/33 HP   [move: Foul Play; 0%]
+      390) the foe's Spinda used Simple Beam; Houndour's Simple   [move: Simple Beam; 0%]
+      391) the foe's Spinda used Entrainment; Houndour's Own Tempo   [move: Entrainment; 0%]
+      392) the foe's Spinda used Round; Houndour: 14/33 HP; Houndour used up its Oran Berry   [move: Round; 0%]
+      393) the foe's Spinda used Echoed Voice; Houndour: 17/33 HP   [move: Echoed Voice; 0%]
+      394) the foe's Spinda used Clear Smog; Houndour: 18/33 HP; -clearboost p1a: Houndour (real-1)   [move: Clear Smog; 0%]
+      395) the foe's Spinda used Stored Power; Houndour is not affected   [move: Stored Power; 0%]
+      396) the foe's Spinda used Ally Switch; but it failed   [move: Ally Switch; 0%]
+      397) the foe's Spinda used Scald; super effective; Houndour: 6/33 HP   [move: Scald; 0%]
+      398) the foe's Spinda used Shell Smash; the foe's Spinda: def -1; the foe's Spinda: spd -1   [move: Shell Smash; 0%]
+      399) the foe's Spinda used Heal Pulse; Houndour: 33/33 HP   [move: Heal Pulse; 0%]
+      400) the foe's Spinda used Hex; not very effective; Houndour: 21/33 HP   [move: Hex; 0%]
+      401) the foe's Spinda used Shift Gear; the foe's Spinda: spe +2; the foe's Spinda: atk +1   [move: Shift Gear; 0%]
+      402) the foe's Spinda used Circle Throw; super effective; Houndour: 6/33 HP   [move: Circle Throw; 0%]
+      403) the foe's Spinda used Incinerate; not very effective; Houndour: 21/33 HP   [move: Incinerate; 0%]
+      404) the foe's Spinda used Acrobatics; Houndour: 15/33 HP; Houndour used up its Oran Berry   [move: Acrobatics; 0%]
+      405) the foe's Spinda used Reflect Type; the foe's Spinda: typechange started; the foe's Spinda: typechange started   [move: Reflect Type; 0%]
+      406) the foe's Spinda used Retaliate; Houndour: 8/33 HP; Houndour used up its Oran Berry   [move: Retaliate; 0%]
+      407) the foe's Spinda used Final Gambit; Houndour: 6/33 HP; Houndour used up its Oran Berry   [move: Final Gambit; 0%]
+      408) the foe's Spinda used Inferno; the foe's Spinda missed   [move: Inferno; 0%]
+      409) the foe's Spinda used Water Pledge; super effective; Houndour: 6/33 HP   [move: Water Pledge; 0%]
+      410) the foe's Spinda used Fire Pledge; not very effective; Houndour: 20/33 HP   [move: Fire Pledge; 0%]
+      411) the foe's Spinda used Grass Pledge; not very effective; Houndour: 20/33 HP   [move: Grass Pledge; 0%]
+      412) the foe's Spinda used Volt Switch; Houndour: 16/33 HP; Houndour used up its Oran Berry   [move: Volt Switch; 0%]
+      413) the foe's Spinda used Struggle Bug; Houndour: 18/33 HP; Houndour: spa -1   [move: Struggle Bug; 0%]
+      414) the foe's Spinda used Bulldoze; super effective; Houndour: 6/33 HP   [move: Bulldoze; 0%]
+      415) the foe's Spinda used Frost Breath; not very effective; a critical hit   [move: Frost Breath; 0%]
+      416) the foe's Spinda used Dragon Tail; Houndour: 15/33 HP; Houndour used up its Oran Berry   [move: Dragon Tail; 0%]
+      417) the foe's Spinda used Work Up; the foe's Spinda: atk +1; the foe's Spinda: spa +1   [move: Work Up; 0%]
+      418) the foe's Spinda used Electroweb; Houndour: 18/33 HP; Houndour: spe -1   [move: Electroweb; 0%]
+      419) the foe's Spinda used Wild Charge; Houndour: 11/33 HP; Houndour used up its Oran Berry   [move: Wild Charge; 0%]
+      420) the foe's Spinda used Drill Run; super effective; Houndour: fainted   [move: Drill Run; 0%]
+      421) the foe's Spinda used Dual Chop; Houndour: 17/33 HP; Houndour: 10/33 HP   [move: Dual Chop; 0%]
+      422) the foe's Spinda used Horn Leech; not very effective; Houndour: 19/33 HP   [move: Horn Leech; 0%]
+      423) the foe's Spinda used Sacred Sword; super effective; Houndour: fainted   [move: Sacred Sword; 0%]
+      424) the foe's Spinda used Razor Shell; super effective; Houndour: 2/33 HP   [move: Razor Shell; 0%]
+      425) the foe's Spinda used Heat Crash; not very effective; Houndour: 21/33 HP   [move: Heat Crash; 0%]
+      426) the foe's Spinda used Leaf Tornado; not very effective; Houndour: 21/33 HP   [move: Leaf Tornado; 0%]
+      427) the foe's Spinda used Cotton Guard; the foe's Spinda: def +3   [move: Cotton Guard; 0%]
+      428) the foe's Spinda used Night Daze; not very effective; Houndour: 20/33 HP   [move: Night Daze; 0%]
+      429) the foe's Spinda used Psystrike; Houndour is not affected   [move: Psystrike; 0%]
+      430) the foe's Spinda used Tail Slap; Houndour: 17/33 HP; Houndour: 10/33 HP   [move: Tail Slap; 0%]
+      431) the foe's Spinda used Hurricane; Houndour: 13/33 HP; Houndour used up its Oran Berry   [move: Hurricane; 0%]
+      432) the foe's Spinda used Head Charge; Houndour: fainted; Houndour fainted   [move: Head Charge; 0%]
+      433) the foe's Spinda used Gear Grind; not very effective; Houndour: 20/33 HP   [move: Gear Grind; 0%]
+      434) the foe's Spinda used Searing Shot; not very effective; Houndour: 19/33 HP   [move: Searing Shot; 0%]
+      435) the foe's Spinda used Glaciate; not very effective; Houndour: 21/33 HP   [move: Glaciate; 0%]
+      436) the foe's Spinda used Bolt Strike; Houndour: 5/33 HP; Houndour used up its Oran Berry   [move: Bolt Strike; 0%]
+      437) the foe's Spinda used Blue Flare; not very effective; Houndour: 18/33 HP   [move: Blue Flare; 0%]
+      438) the foe's Spinda used Fiery Dance; not very effective; Houndour: 20/33 HP   [move: Fiery Dance; 0%]
+      439) the foe's Spinda used Icicle Crash; not very effective; Houndour: 18/33 HP   [move: Icicle Crash; 0%]
+      440) the foe's Spinda used Fusion Flare; not very effective; Houndour: 19/33 HP   [move: Fusion Flare; 0%]
+      441) the foe's Spinda used Fusion Bolt; Houndour: 9/33 HP; Houndour used up its Oran Berry   [move: Fusion Bolt; 0%]
+      442) the foe's Spinda used Flying Press; super effective; Houndour: fainted   [move: Flying Press; 0%]
+      443) the foe's Spinda used Sticky Web; Sticky Web went up on our side   [move: Sticky Web; 0%]
+      444) the foe's Spinda used Fell Stinger; Houndour: 16/33 HP; Houndour used up its Oran Berry   [move: Fell Stinger; 0%]
+      445) the foe's Spinda used Phantom Force; -prepare p2a: Spinda Phantom Force   [move: Phantom Force; 0%]
+      446) the foe's Spinda used Trick-or-Treat; Houndour: typeadd started   [move: Trick-or-Treat; 0%]
+      447) the foe's Spinda used Noble Roar; Houndour: atk -1; Houndour: spa -1   [move: Noble Roar; 0%]
+      448) the foe's Spinda used Parabolic Charge; Houndour: 17/33 HP; the foe's Spinda: 22/30 HP (drain)   [move: Parabolic Charge; 0%]
+      449) the foe's Spinda used Forest's Curse; Houndour: typeadd started   [move: Forest's Curse; 0%]
+      450) the foe's Spinda used Petal Blizzard; not very effective; Houndour: 18/33 HP   [move: Petal Blizzard; 0%]
+      451) the foe's Spinda used Freeze-Dry; not very effective; Houndour: 20/33 HP   [move: Freeze-Dry; 0%]
+      452) the foe's Spinda used Disarming Voice; Houndour: 19/33 HP   [move: Disarming Voice; 0%]
+      453) the foe's Spinda used Parting Shot; Houndour: atk -1; Houndour: spa -1   [move: Parting Shot; 0%]
+      454) the foe's Spinda used Topsy-Turvy; but it failed   [move: Topsy-Turvy; 0%]
+      455) the foe's Spinda used Draining Kiss; Houndour: 18/33 HP; the foe's Spinda: 23/30 HP (drain)   [move: Draining Kiss; 0%]
+      456) the foe's Spinda used Flower Shield; but it failed   [move: Flower Shield; 0%]
+      457) the foe's Spinda used Grassy Terrain; -fieldstart move: Grassy Terrain; Houndour: 26/33 HP (Grassy Terrain)   [move: Grassy Terrain; 0%]
+      458) the foe's Spinda used Misty Terrain; -fieldstart move: Misty Terrain   [move: Misty Terrain; 0%]
+      459) the foe's Spinda used Electrify; but it failed   [move: Electrify; 0%]
+      460) the foe's Spinda used Play Rough; Houndour: 11/33 HP; Houndour used up its Oran Berry   [move: Play Rough; 0%]
+      461) the foe's Spinda used Fairy Wind; Houndour: 19/33 HP   [move: Fairy Wind; 0%]
+      462) the foe's Spinda used Moonblast; Houndour: 14/33 HP; Houndour used up its Oran Berry   [move: Moonblast; 0%]
+      463) the foe's Spinda used Boomburst; Houndour: 3/33 HP; Houndour used up its Oran Berry   [move: Boomburst; 0%]
+      464) the foe's Spinda used Fairy Lock; -fieldactivate move: Fairy Lock   [move: Fairy Lock; 0%]
+      465) the foe's Spinda used Play Nice; Houndour: atk -1   [move: Play Nice; 0%]
+      466) the foe's Spinda used Confide; Houndour: spa -1   [move: Confide; 0%]
+      467) the foe's Spinda used Water Shuriken; super effective; Houndour: 18/33 HP   [move: Water Shuriken; 0%]
+      468) the foe's Spinda used Mystical Fire; not very effective; Houndour: 20/33 HP   [move: Mystical Fire; 0%]
+      469) the foe's Spinda used Aromatic Mist; but it failed   [move: Aromatic Mist; 0%]
+      470) the foe's Spinda used Eerie Impulse; Houndour: spa -2   [move: Eerie Impulse; 0%]
+      471) the foe's Spinda used Venom Drench; but it failed   [move: Venom Drench; 0%]
+      472) the foe's Spinda used Geomancy; -prepare p2a: Spinda Geomancy   [move: Geomancy; 0%]
+      473) the foe's Spinda used Magnetic Flux; but it failed   [move: Magnetic Flux; 0%]
+      474) the foe's Spinda used Happy Hour   [move: Happy Hour; 0%]
+      475) the foe's Spinda used Electric Terrain; -fieldstart move: Electric Terrain   [move: Electric Terrain; 0%]
+      476) the foe's Spinda used Dazzling Gleam; Houndour: 15/33 HP; Houndour used up its Oran Berry   [move: Dazzling Gleam; 0%]
+      477) the foe's Spinda used Baby-Doll Eyes; Houndour: atk -1   [move: Baby-Doll Eyes; 0%]
+      478) the foe's Spinda used Nuzzle; Houndour: 20/33 HP; Houndour was paralysed   [move: Nuzzle; 0%]
+      479) the foe's Spinda used Hold Back; Houndour: 14/33 HP; Houndour used up its Oran Berry   [move: Hold Back; 0%]
+      480) the foe's Spinda used Infestation; Houndour: 21/33 HP; Houndour: Infestation   [move: Infestation; 0%]
+      481) the foe's Spinda used Power-Up Punch; super effective; Houndour: 10/33 HP   [move: Power-Up Punch; 0%]
+      482) the foe's Spinda used Oblivion Wing; Houndour: 15/33 HP; the foe's Spinda: 25/30 HP (drain)   [move: Oblivion Wing; 0%]
+      483) the foe's Spinda used Land's Wrath; super effective; Houndour: fainted   [move: Land's Wrath; 0%]
+      484) the foe's Spinda used Shore Up; the foe's Spinda: 30/30 HP   [move: Shore Up; 0%]
+      485) the foe's Spinda used First Impression; -hint First Impression only works on your first turn out.; but it failed   [move: First Impression; 0%]
+      486) the foe's Spinda used Spirit Shackle; not very effective; Houndour: 18/33 HP   [move: Spirit Shackle; 0%]
+      487) the foe's Spinda used Darkest Lariat; not very effective; Houndour: 18/33 HP   [move: Darkest Lariat; 0%]
+      488) the foe's Spinda used Sparkling Aria; super effective; Houndour: 4/33 HP   [move: Sparkling Aria; 0%]
+      489) the foe's Spinda used Floral Healing; Houndour: 33/33 HP   [move: Floral Healing; 0%]
+      490) the foe's Spinda used High Horsepower; super effective; Houndour: fainted   [move: High Horsepower; 0%]
+      491) the foe's Spinda used Strength Sap; Houndour: atk -1; the foe's Spinda: 30/30 HP   [move: Strength Sap; 0%]
+      492) the foe's Spinda used Solar Blade; -prepare p2a: Spinda Solar Blade   [move: Solar Blade; 0%]
+      493) the foe's Spinda used Leafage; not very effective; Houndour: 21/33 HP   [move: Leafage; 0%]
+      494) the foe's Spinda used Laser Focus; the foe's Spinda: Laser Focus started   [move: Laser Focus; 0%]
+      495) the foe's Spinda used Gear Up; but it failed   [move: Gear Up; 0%]
+      496) the foe's Spinda used Throat Chop; not very effective; Houndour: 18/33 HP   [move: Throat Chop; 0%]
+      497) the foe's Spinda used Pollen Puff; Houndour: 14/33 HP; Houndour used up its Oran Berry   [move: Pollen Puff; 0%]
+      498) the foe's Spinda used Anchor Shot; not very effective; Houndour: 18/33 HP   [move: Anchor Shot; 0%]
+      499) the foe's Spinda used Psychic Terrain; -fieldstart move: Psychic Terrain   [move: Psychic Terrain; 0%]
+      500) the foe's Spinda used Lunge; Houndour: 12/33 HP; Houndour: atk -1   [move: Lunge; 0%]
+      501) the foe's Spinda used Fire Lash; not very effective; Houndour: 18/33 HP   [move: Fire Lash; 0%]
+      502) the foe's Spinda used Power Trip; not very effective; Houndour: 22/33 HP   [move: Power Trip; 0%]
+      503) the foe's Spinda used Burn Up; but it failed   [move: Burn Up; 0%]
+      504) the foe's Spinda used Speed Swap; the foe's Spinda: Speed Swap   [move: Speed Swap; 0%]
+      505) the foe's Spinda used Smart Strike; not very effective; Houndour: 19/33 HP   [move: Smart Strike; 0%]
+      506) the foe's Spinda used Purify; but it failed   [move: Purify; 0%]
+      507) the foe's Spinda used Core Enforcer; Houndour: 14/33 HP; -endability p1a: Houndour (real-1)   [move: Core Enforcer; 0%]
+      508) the foe's Spinda used Trop Kick; not very effective; Houndour: 19/33 HP   [move: Trop Kick; 0%]
+      509) the foe's Spinda used Clanging Scales; Houndour: 13/33 HP; Houndour used up its Oran Berry   [move: Clanging Scales; 0%]
+      510) the foe's Spinda used Brutal Swing; not very effective; Houndour: 20/33 HP   [move: Brutal Swing; 0%]
+      511) the foe's Spinda used Aurora Veil; but it failed   [move: Aurora Veil; 0%]
+      512) the foe's Spinda used Psychic Fangs; Houndour is not affected   [move: Psychic Fangs; 0%]
+      513) the foe's Spinda used Stomping Tantrum; super effective; Houndour: 2/33 HP   [move: Stomping Tantrum; 0%]
+      514) the foe's Spinda used Shadow Bone; not very effective; Houndour: 18/33 HP   [move: Shadow Bone; 0%]
+      515) the foe's Spinda used Accelerock; super effective; Houndour: 10/33 HP   [move: Accelerock; 0%]
+      516) the foe's Spinda used Liquidation; super effective; Houndour: fainted   [move: Liquidation; 0%]
+      517) the foe's Spinda used Prismatic Laser; Houndour is not affected   [move: Prismatic Laser; 0%]
+      518) the foe's Spinda used Tearful Look; Houndour: atk -1; Houndour: spa -1   [move: Tearful Look; 0%]
+      519) the foe's Spinda used Zing Zap; Houndour: 12/33 HP; Houndour used up its Oran Berry   [move: Zing Zap; 0%]
+      520) the foe's Spinda used Multi-Attack; Houndour: fainted; Houndour fainted   [move: Multi-Attack; 0%]
+      521) the foe's Spinda used Snipe Shot; super effective; Houndour: 6/33 HP   [move: Snipe Shot; 0%]
+      522) the foe's Spinda used Jaw Lock; not very effective; Houndour: 18/33 HP   [move: Jaw Lock; 0%]
+      523) the foe's Spinda used Stuff Cheeks; but it failed   [move: Stuff Cheeks; 0%]
+      524) the foe's Spinda used No Retreat; the foe's Spinda: atk +1; the foe's Spinda: def +1   [move: No Retreat; 0%]
+      525) the foe's Spinda used Tar Shot; Houndour: spe -1; Houndour: Tar Shot started   [move: Tar Shot; 0%]
+      526) the foe's Spinda used Magic Powder; Houndour: typechange started   [move: Magic Powder; 0%]
+      527) the foe's Spinda used Dragon Darts; Houndour: 16/33 HP; Houndour used up its Oran Berry   [move: Dragon Darts; 0%]
+      528) the foe's Spinda used Teatime; -fieldactivate move: Teatime; Houndour used up its Oran Berry   [move: Teatime; 0%]
+      529) the foe's Spinda used Octolock; Houndour: Octolock started; Houndour: def -1   [move: Octolock; 0%]
+      530) the foe's Spinda used Bolt Beak; Houndour: 11/33 HP; Houndour used up its Oran Berry   [move: Bolt Beak; 0%]
+      531) the foe's Spinda used Fishious Rend; super effective; Houndour: fainted   [move: Fishious Rend; 0%]
+      532) the foe's Spinda used Court Change; but it failed   [move: Court Change; 0%]
+      533) the foe's Spinda used Expanding Force; Houndour is not affected   [move: Expanding Force; 0%]
+      534) the foe's Spinda used Steel Roller; but it failed   [move: Steel Roller; 0%]
+      535) the foe's Spinda used Scale Shot; Houndour: 19/33 HP; Houndour: 14/33 HP   [move: Scale Shot; 0%]
+      536) the foe's Spinda used Meteor Beam; -prepare p2a: Spinda Meteor Beam; the foe's Spinda: spa +1   [move: Meteor Beam; 0%]
+      537) the foe's Spinda used Shell Side Arm; Houndour: 11/33 HP; -hint Physical Shell Side Arm   [move: Shell Side Arm; 0%]
+      538) the foe's Spinda used Misty Explosion; Houndour: fainted; the foe's Spinda fainted   [move: Misty Explosion; 0%]
+      539) the foe's Spinda used Grassy Glide; not very effective; Houndour: 19/33 HP   [move: Grassy Glide; 0%]
+      540) the foe's Spinda used Rising Voltage; Houndour: 16/33 HP; Houndour used up its Oran Berry   [move: Rising Voltage; 0%]
+      541) the foe's Spinda used Terrain Pulse; Houndour: 15/33 HP; Houndour used up its Oran Berry   [move: Terrain Pulse; 0%]
+      542) the foe's Spinda used Skitter Smack; Houndour: 13/33 HP; Houndour: spa -1   [move: Skitter Smack; 0%]
+      543) the foe's Spinda used Burning Jealousy; not very effective; Houndour: 20/33 HP   [move: Burning Jealousy; 0%]
+      544) the foe's Spinda used Lash Out; not very effective; Houndour: 19/33 HP   [move: Lash Out; 0%]
+      545) the foe's Spinda used Poltergeist; Houndour: Poltergeist; not very effective   [move: Poltergeist; 0%]
+      546) the foe's Spinda used Corrosive Gas; Houndour used up its Oran Berry   [move: Corrosive Gas; 0%]
+      547) the foe's Spinda used Coaching; but it failed   [move: Coaching; 0%]
+      548) the foe's Spinda used Flip Turn; super effective; Houndour: 6/33 HP   [move: Flip Turn; 0%]
+      549) the foe's Spinda used Triple Axel; not very effective; Houndour: 22/33 HP   [move: Triple Axel; 0%]
+      550) the foe's Spinda used Dual Wingbeat; Houndour: 17/33 HP; Houndour: 10/33 HP   [move: Dual Wingbeat; 0%]
+      551) the foe's Spinda used Scorching Sands; super effective; Houndour: 8/33 HP   [move: Scorching Sands; 0%]
+      552) the foe's Spinda used Eerie Spell; Houndour is not affected   [move: Eerie Spell; 0%]
+    number: 391
+      Houndour used Bite
+      the foe's Spinda: 18/30 HP
+      the foe's Spinda used Metronome
+      the foe's Spinda used Entrainment
+      Houndour's Own Tempo
+  -> Houndour 24/33  vs  Spinda 60%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Houndour 24/33  vs  Spinda 60%
+  Trainer AI predicted (200 draws): Metronome 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Bite (plan rule: fallback-damage). Engine: keep the plan. [928 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Ember                            16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Bite                            128  100.0%     100.0%    0.10  (plan's choice)        Houndour 4%
+    Smog                            128  100.0%     100.0%    0.12  -0.006 +/- 0.006       Houndour 7%
+    Leer                            128  100.0%     100.0%    0.11  -0.002 +/- 0.008       Houndour 8%
+    switch to Chimchar              128  100.0%     100.0%    0.12  -0.004 +/- 0.010       Chimchar 1%
+    switch to Steenee               128  100.0%     100.0%    0.08  +0.006 +/- 0.009       Steenee 1%
+    switch to Bunnelby               16  100.0%     100.0%    0.38  -0.094 +/- 0.031 x     Bunnelby 6%
+    switch to Rookidee              128  100.0%     100.0%    0.24  -0.035 +/- 0.012 x     Rookidee 2%
+    switch to Finneon               128  100.0%     100.0%    0.08  +0.006 +/- 0.009       Finneon 1%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Ember   2) Bite   3) Smog   4) Leer   5) switch to Chimchar   6) switch to Steenee   7) switch to Bunnelby   8) switch to Rookidee   9) switch to Finneon
+  You played [Enter = Bite]: 2
+    options: 1) Fake Out   2) Metronome   unseen) fainted before moving
+  Trainer played: unseen
+    (not seen; the turn is replayed with Metronome)
+    Houndour's Bite: a critical hit (from the opponent fainted before it moved)
+      Houndour used Bite
+      a critical hit
+      the foe's Spinda: fainted
+      the foe's Spinda fainted
+      the battle is won
+    the bar shows 41/48 px, the mirror has 0 px: correct it with 'foe hp 41px' if the game agrees
+  -> Houndour 24/33  vs  Spinda fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: undo
+  (turn taken back)
+
+=== Turn 7: Houndour 24/33  vs  Spinda 60%
+  Trainer AI predicted (200 draws): Metronome 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Bite (plan rule: fallback-damage). Engine: keep the plan. [928 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Ember                            16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Bite                            128  100.0%     100.0%    0.10  (plan's choice)        Houndour 4%
+    Smog                            128  100.0%     100.0%    0.12  -0.006 +/- 0.006       Houndour 7%
+    Leer                            128  100.0%     100.0%    0.11  -0.002 +/- 0.008       Houndour 8%
+    switch to Chimchar              128  100.0%     100.0%    0.12  -0.004 +/- 0.010       Chimchar 1%
+    switch to Steenee               128  100.0%     100.0%    0.08  +0.006 +/- 0.009       Steenee 1%
+    switch to Bunnelby               16  100.0%     100.0%    0.38  -0.094 +/- 0.031 x     Bunnelby 6%
+    switch to Rookidee              128  100.0%     100.0%    0.24  -0.035 +/- 0.012 x     Rookidee 2%
+    switch to Finneon               128  100.0%     100.0%    0.08  +0.006 +/- 0.009       Finneon 1%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Ember   2) Bite   3) Smog   4) Leer   5) switch to Chimchar   6) switch to Steenee   7) switch to Bunnelby   8) switch to Rookidee   9) switch to Finneon
+  You played [Enter = Bite]: 2
+    options: 1) Fake Out   2) Metronome   unseen) fainted before moving
+  Trainer played: flinched
+    that is none of the options
+  Trainer played: 2
+    Houndour's Bite: no critical hit (from its HP bar, read by the script)
+    Spinda's HP bar after Bite: 9/48 px (read by the script)
+    Did this happen (secondary effect, Bite, 30%): the foe's Spinda flinched? [y/N]: y
+      Houndour used Bite
+      the foe's Spinda: 6/30 HP
+      the foe's Spinda used up its Berry Juice
+      the foe's Spinda: 26/30 HP (Berry Juice)
+      the foe's Spinda flinched
+  -> Houndour 24/33  vs  Spinda 87%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 8: Houndour 24/33  vs  Spinda 87%
+  Trainer AI predicted (200 draws): Metronome 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Bite (plan rule: fallback-damage). Engine: keep the plan. [864 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Ember                            16  100.0%     100.0%    0.06  +0.000 +/- 0.000 x     Houndour 6%
+    Bite                            128  100.0%     100.0%    0.05  (plan's choice)        Houndour 4%
+    Smog                             16  100.0%     100.0%    0.06  +0.000 +/- 0.000 x     Houndour 6%
+    Leer                            128  100.0%     100.0%    0.06  -0.002 +/- 0.008       Houndour 2%
+    switch to Chimchar              128  100.0%     100.0%    0.09  -0.008 +/- 0.008       Chimchar 2%
+    switch to Steenee               128  100.0%     100.0%    0.05  +0.002 +/- 0.007       Steenee 1%
+    switch to Bunnelby              128  100.0%     100.0%    0.08  -0.006 +/- 0.008       Bunnelby 2%
+    switch to Rookidee               64  100.0%     100.0%    0.14  -0.027 +/- 0.013 x     Rookidee 3%
+    switch to Finneon               128  100.0%     100.0%    0.02  +0.008 +/- 0.006       Finneon 1%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Ember   2) Bite   3) Smog   4) Leer   5) switch to Chimchar   6) switch to Steenee   7) switch to Bunnelby   8) switch to Rookidee   9) switch to Finneon
+  You played [Enter = Bite]: 2
+    options: 1) Fake Out   2) Metronome   unseen) fainted before moving
+  Trainer played: 2
+    Houndour's Bite: no critical hit (from its HP bar, read by the script)
+    Spinda's HP bar after Bite: 20/48 px (read by the script)
+    Did this happen (secondary effect, Bite, 30%): the foe's Spinda flinched? [y/N]: y
+      Houndour used Bite
+      the foe's Spinda: 13/30 HP
+      the foe's Spinda flinched
+  -> Houndour 24/33  vs  Spinda 43%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 9: Houndour 24/33  vs  Spinda 43%
+  Trainer AI predicted (200 draws): Metronome 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Bite (plan rule: fallback-damage). Engine: keep the plan. [848 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Ember                            16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Bite                            256  100.0%     100.0%    0.02  (plan's choice)        Houndour 2%
+    Smog                            128  100.0%     100.0%    0.08  -0.014 +/- 0.005 x     Houndour 6%
+    Leer                             16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Chimchar               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Steenee                16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Bunnelby              256  100.0%     100.0%    0.06  -0.010 +/- 0.004 x     Bunnelby 0%
+    switch to Rookidee              128  100.0%     100.0%    0.09  -0.016 +/- 0.007 x     Rookidee 2%
+    switch to Finneon                16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Ember   2) Bite   3) Smog   4) Leer   5) switch to Chimchar   6) switch to Steenee   7) switch to Bunnelby   8) switch to Rookidee   9) switch to Finneon
+  You played [Enter = Bite]: 2
+    options: 1) Fake Out   2) Metronome   unseen) fainted before moving
+  Trainer played: unseen
+    (not seen; the turn is replayed with Metronome)
+    Critical hit (Houndour's Bite on Spinda)? [y/N]: n
+      Houndour used Bite
+      the foe's Spinda: fainted
+      the foe's Spinda fainted
+      the battle is won
+  -> Houndour 24/33  vs  Spinda fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 100.0%, no death 84.0%, deaths per battle 0.16.

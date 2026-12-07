@@ -1,0 +1,7 @@
+Corvisquire: hold Oran Berry.  [Pluck / Peck / Secret Power / Steel Wing]
+Togedemaru: relearn Steel Roller (Heart Scale); relearn Metal Claw (Heart Scale); forget Secret Power, Pin Missile; hold Oran Berry.  [Steel Roller / Fake Out / Spark / Metal Claw]
+Chewtle: level 17 -> 22 (Rare Candy); evolve into Drednaw; teach Rock Blast (TM); learn Headbutt (level-up); teach Secret Power (tutor); forget Tackle, Water Pulse, Bite.  [Ice Fang / Rock Blast / Headbutt / Secret Power]
+Diggersby: level 21 -> 22 (Rare Candy).  [Take Down / Quick Attack / Dig / Secret Power]
+Monferno: nothing to change.  [Flame Wheel / Mach Punch / Low Sweep / Ember]
+Seadra: nothing to change.  [Bubble Beam / Bubble / Hidden Power / Secret Power]
+Uses up: 2 Heart Scales, TM Rock Blast (Drednaw), the Rare Candy (Diggersby).

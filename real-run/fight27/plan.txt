@@ -1,0 +1,16 @@
+Lead: Lumineon
+Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+  Kubfu -> Corvisquire, then Diggersby
+  Lopunny -> Diggersby, then Monferno
+  Combusken -> Diggersby
+  Hitmontop -> Croagunk, then Pancham
+  Poliwhirl -> Lumineon
+  Scraggy -> Pancham, then Monferno
+Matchup orders:
+  Corvisquire vs Kubfu: switch to the member that takes it best when its next hit would KO
+  Croagunk vs Hitmontop: open with Seismic Toss
+  Croagunk vs Lopunny: switch to the member that takes it best when its next hit would KO
+  Diggersby vs Combusken: open with Dig
+  Diggersby vs Lopunny: switch to the member that takes it best when its next hit would KO
+  Lumineon vs Lopunny: switch to the member that takes it best when its next hit would KO
+Everything else: take a sure KO when moving first; otherwise click what the trainer AI would click for us.

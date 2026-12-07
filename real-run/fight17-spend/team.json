@@ -1,0 +1,188 @@
+[
+ {
+  "name": "Monferno (real-13)",
+  "species": "Monferno",
+  "ability": "Vital Spirit",
+  "nature": "Calm",
+  "level": 17,
+  "ivs": {
+   "hp": 25,
+   "atk": 31,
+   "def": 31,
+   "spa": 31,
+   "spd": 21,
+   "spe": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Flame Wheel",
+   "Mach Punch",
+   "Low Sweep",
+   "Ember"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Tentacool (real-1)",
+  "species": "Tentacool",
+  "ability": "Liquid Ooze",
+  "nature": "Timid",
+  "level": 17,
+  "ivs": {
+   "hp": 24,
+   "atk": 19,
+   "def": 28,
+   "spa": 23,
+   "spd": 19,
+   "spe": 26
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Water Pulse",
+   "Confuse Ray",
+   "Acid",
+   "Poison Sting"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Pancham (real-11)",
+  "species": "Pancham",
+  "ability": "Iron Fist",
+  "nature": "Quirky",
+  "level": 17,
+  "ivs": {
+   "hp": 0,
+   "atk": 31,
+   "def": 23,
+   "spa": 1,
+   "spd": 2,
+   "spe": 30
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Covet",
+   "Arm Thrust",
+   "Feint Attack",
+   "Karate Chop"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Finneon (real-10)",
+  "species": "Finneon",
+  "ability": "Water Veil",
+  "nature": "Docile",
+  "level": 17,
+  "ivs": {
+   "hp": 29,
+   "atk": 12,
+   "def": 25,
+   "spa": 14,
+   "spd": 17,
+   "spe": 20
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Water Pulse",
+   "Gust",
+   "Water Gun",
+   "Pound"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Croagunk (real-3)",
+  "species": "Croagunk",
+  "ability": "Poison Touch",
+  "nature": "Hardy",
+  "level": 17,
+  "ivs": {
+   "hp": 16,
+   "atk": 29,
+   "def": 21,
+   "spa": 0,
+   "spd": 31,
+   "spe": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Mud Shot",
+   "Sludge",
+   "Vacuum Wave",
+   "Fake Out"
+  ],
+  "item": "Cheri Berry"
+ },
+ {
+  "name": "Chewtle (real-2)",
+  "species": "Chewtle",
+  "ability": "Strong Jaw",
+  "nature": "Bashful",
+  "level": 17,
+  "ivs": {
+   "hp": 16,
+   "atk": 8,
+   "def": 1,
+   "spa": 3,
+   "spd": 31,
+   "spe": 3
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Ice Fang",
+   "Bite",
+   "Water Pulse",
+   "Tackle"
+  ],
+  "item": "Oran Berry"
+ }
+]

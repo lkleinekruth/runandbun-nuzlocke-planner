@@ -1,0 +1,1075 @@
+{
+ "unit": "fight13",
+ "fights": [
+  13
+ ],
+ "label": "Tuber Lola (Route 109)",
+ "optional": false,
+ "box_seed": 0,
+ "starter": "Chimchar",
+ "starting_item": "Oran Berry",
+ "heart_scales": 2,
+ "trainers": [
+  "Tuber Lola"
+ ],
+ "box": [
+  "Pancham",
+  "Monferno",
+  "Finneon",
+  "Houndour",
+  "Tentacool",
+  "Chewtle",
+  "Bunnelby",
+  "Horsea",
+  "Rookidee",
+  "Paras",
+  "Steenee",
+  "Togedemaru",
+  "Croagunk"
+ ],
+ "party": [
+  "Togedemaru",
+  "Tentacool",
+  "Finneon",
+  "Horsea",
+  "Monferno",
+  "Pancham"
+ ],
+ "party_keys": [
+  "real-12",
+  "real-5",
+  "real-3",
+  "real-8",
+  "real-2",
+  "real-1"
+ ],
+ "party_steps": [
+  {
+   "accepted": null,
+   "current_objective": 0.74755859375,
+   "best_objective": 0.74755859375,
+   "candidates": 42
+  }
+ ],
+ "screened_party": [
+  "Togedemaru",
+  "Tentacool",
+  "Finneon",
+  "Horsea",
+  "Monferno",
+  "Pancham"
+ ],
+ "screened_party_keys": [
+  "real-12",
+  "real-5",
+  "real-3",
+  "real-8",
+  "real-2",
+  "real-1"
+ ],
+ "party_restarts": [],
+ "tier": "searched",
+ "checks": [
+  {
+   "label": "after round 1",
+   "battles": 300,
+   "deathless": 1.0,
+   "win": 1.0
+  },
+  {
+   "label": "searched",
+   "battles": 300,
+   "deathless": 1.0,
+   "win": 1.0
+  }
+ ],
+ "restarts": [],
+ "reports": [
+  {
+   "label": "screened-damage",
+   "plan": {
+    "rules": {
+     "fallback": "damage"
+    }
+   },
+   "team": [
+    {
+     "name": "Togedemaru (real-12)",
+     "species": "Togedemaru",
+     "ability": "Iron Barbs",
+     "nature": "Careful",
+     "level": 17,
+     "ivs": {
+      "hp": 27,
+      "atk": 7,
+      "def": 16,
+      "spa": 20,
+      "spd": 13,
+      "spe": 16
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Spark",
+      "Steel Roller",
+      "Fake Out",
+      "Nuzzle"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Tentacool (real-5)",
+     "species": "Tentacool",
+     "ability": "Liquid Ooze",
+     "nature": "Timid",
+     "level": 17,
+     "ivs": {
+      "hp": 24,
+      "atk": 19,
+      "def": 28,
+      "spa": 23,
+      "spd": 19,
+      "spe": 26
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Water Pulse",
+      "Confuse Ray",
+      "Acid",
+      "Poison Sting"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Finneon (real-3)",
+     "species": "Finneon",
+     "ability": "Water Veil",
+     "nature": "Docile",
+     "level": 17,
+     "ivs": {
+      "hp": 29,
+      "atk": 12,
+      "def": 25,
+      "spa": 14,
+      "spd": 17,
+      "spe": 20
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Water Pulse",
+      "Water Gun",
+      "Gust",
+      "Pound"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Horsea (real-8)",
+     "species": "Horsea",
+     "ability": "Sniper",
+     "nature": "Impish",
+     "level": 17,
+     "ivs": {
+      "hp": 10,
+      "atk": 9,
+      "def": 7,
+      "spa": 29,
+      "spd": 20,
+      "spe": 19
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Bubble Beam",
+      "Bubble",
+      "Twister",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Monferno (real-2)",
+     "species": "Monferno",
+     "ability": "Vital Spirit",
+     "nature": "Calm",
+     "level": 17,
+     "ivs": {
+      "hp": 25,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 21,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Low Sweep",
+      "Mach Punch",
+      "Ember",
+      "Flame Wheel"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Pancham (real-1)",
+     "species": "Pancham",
+     "ability": "Iron Fist",
+     "nature": "Quirky",
+     "level": 17,
+     "ivs": {
+      "hp": 0,
+      "atk": 31,
+      "def": 23,
+      "spa": 1,
+      "spd": 2,
+      "spe": 30
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Arm Thrust",
+      "Feint Attack",
+      "Karate Chop",
+      "Covet"
+     ],
+     "item": "Oran Berry"
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 1000,
+    "win_rate": 1.0,
+    "win_rate_95ci": [
+     0.9961731014136095,
+     1.0
+    ],
+    "deathless_wins": 706,
+    "mean_removed": 2.0,
+    "soft_win": 1.0,
+    "removed_fraction": 1.0,
+    "mean_player_fainted": 0.294,
+    "errors": 0,
+    "death_histogram": {
+     "0": 706,
+     "1": 294
+    },
+    "removed_histogram": {
+     "2": 1000
+    },
+    "win_death_histogram": {
+     "0": 706,
+     "1": 294
+    },
+    "win_within_deaths": {
+     "0": 0.706,
+     "1": 1.0,
+     "2": 1.0,
+     "3": 1.0,
+     "4": 1.0,
+     "5": 1.0
+    },
+    "nuzlocke_value": 0.9265
+   },
+   "objective": 0.9265,
+   "ko_share": {
+    "Fletchinder": 1.0,
+    "Herdier": 1.0
+   },
+   "death_pairs": {
+    "togedemaru|herdier": 294
+   }
+  },
+  {
+   "label": "final",
+   "plan": {
+    "lead": "Togedemaru",
+    "rules": {
+     "escape": true,
+     "fallback": "damage"
+    },
+    "answers": {
+     "herdier": [
+      "monferno"
+     ]
+    }
+   },
+   "team": [
+    {
+     "name": "Togedemaru (real-12)",
+     "species": "Togedemaru",
+     "ability": "Iron Barbs",
+     "nature": "Careful",
+     "level": 17,
+     "ivs": {
+      "hp": 27,
+      "atk": 7,
+      "def": 16,
+      "spa": 20,
+      "spd": 13,
+      "spe": 16
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Spark",
+      "Steel Roller",
+      "Fake Out",
+      "Nuzzle"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Tentacool (real-5)",
+     "species": "Tentacool",
+     "ability": "Liquid Ooze",
+     "nature": "Timid",
+     "level": 17,
+     "ivs": {
+      "hp": 24,
+      "atk": 19,
+      "def": 28,
+      "spa": 23,
+      "spd": 19,
+      "spe": 26
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Water Pulse",
+      "Confuse Ray",
+      "Acid",
+      "Poison Sting"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Finneon (real-3)",
+     "species": "Finneon",
+     "ability": "Water Veil",
+     "nature": "Docile",
+     "level": 17,
+     "ivs": {
+      "hp": 29,
+      "atk": 12,
+      "def": 25,
+      "spa": 14,
+      "spd": 17,
+      "spe": 20
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Water Pulse",
+      "Water Gun",
+      "Gust",
+      "Pound"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Horsea (real-8)",
+     "species": "Horsea",
+     "ability": "Sniper",
+     "nature": "Impish",
+     "level": 17,
+     "ivs": {
+      "hp": 10,
+      "atk": 9,
+      "def": 7,
+      "spa": 29,
+      "spd": 20,
+      "spe": 19
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Bubble Beam",
+      "Bubble",
+      "Twister",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Monferno (real-2)",
+     "species": "Monferno",
+     "ability": "Vital Spirit",
+     "nature": "Calm",
+     "level": 17,
+     "ivs": {
+      "hp": 25,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 21,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Low Sweep",
+      "Mach Punch",
+      "Ember",
+      "Flame Wheel"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Pancham (real-1)",
+     "species": "Pancham",
+     "ability": "Iron Fist",
+     "nature": "Quirky",
+     "level": 17,
+     "ivs": {
+      "hp": 0,
+      "atk": 31,
+      "def": 23,
+      "spa": 1,
+      "spd": 2,
+      "spe": 30
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Arm Thrust",
+      "Feint Attack",
+      "Karate Chop",
+      "Covet"
+     ],
+     "item": "Oran Berry"
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 1000,
+    "win_rate": 1.0,
+    "win_rate_95ci": [
+     0.9961731014136095,
+     1.0
+    ],
+    "deathless_wins": 1000,
+    "mean_removed": 2.0,
+    "soft_win": 1.0,
+    "removed_fraction": 1.0,
+    "mean_player_fainted": 0.0,
+    "errors": 0,
+    "death_histogram": {
+     "0": 1000
+    },
+    "removed_histogram": {
+     "2": 1000
+    },
+    "win_death_histogram": {
+     "0": 1000
+    },
+    "win_within_deaths": {
+     "0": 1.0,
+     "1": 1.0,
+     "2": 1.0,
+     "3": 1.0,
+     "4": 1.0,
+     "5": 1.0
+    },
+    "nuzlocke_value": 1.0
+   },
+   "objective": 1.0,
+   "ko_share": {
+    "Fletchinder": 1.0,
+    "Herdier": 1.0
+   },
+   "death_pairs": {}
+  }
+ ],
+ "start_policy": "damage-fallback",
+ "screened_policies": {
+  "ai-fallback": {
+   "battles": 1000,
+   "wins": 1000,
+   "win_rate": 1.0,
+   "win_rate_95ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "deathless_wins": 27,
+   "mean_removed": 2.0,
+   "soft_win": 1.0,
+   "removed_fraction": 1.0,
+   "mean_player_fainted": 0.981,
+   "errors": 0,
+   "death_histogram": {
+    "0": 27,
+    "1": 965,
+    "2": 8
+   },
+   "removed_histogram": {
+    "2": 1000
+   },
+   "win_death_histogram": {
+    "0": 27,
+    "1": 965,
+    "2": 8
+   },
+   "win_within_deaths": {
+    "0": 0.027,
+    "1": 0.992,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0
+   },
+   "nuzlocke_value": 0.75525
+  },
+  "damage-fallback": {
+   "battles": 1000,
+   "wins": 1000,
+   "win_rate": 1.0,
+   "win_rate_95ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "deathless_wins": 706,
+   "mean_removed": 2.0,
+   "soft_win": 1.0,
+   "removed_fraction": 1.0,
+   "mean_player_fainted": 0.294,
+   "errors": 0,
+   "death_histogram": {
+    "0": 706,
+    "1": 294
+   },
+   "removed_histogram": {
+    "2": 1000
+   },
+   "win_death_histogram": {
+    "0": 706,
+    "1": 294
+   },
+   "win_within_deaths": {
+    "0": 0.706,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0
+   },
+   "nuzlocke_value": 0.9265
+  }
+ },
+ "final_deathless": 1.0,
+ "final_stages": null,
+ "death_pairs": {},
+ "ko_share": {
+  "Fletchinder": 1.0,
+  "Herdier": 1.0
+ },
+ "steps": [
+  {
+   "kind": "moves",
+   "member": "Togedemaru",
+   "accepted": null,
+   "current_objective": 0.9240056818181818,
+   "best_objective": 0.9240056818181818,
+   "candidates": 13
+  },
+  {
+   "kind": "moves",
+   "member": "Finneon",
+   "accepted": null,
+   "current_objective": 0.9247159090909091,
+   "best_objective": 0.9247159090909091,
+   "candidates": 8
+  },
+  {
+   "kind": "moves",
+   "member": "Pancham",
+   "accepted": null,
+   "current_objective": 0.9261363636363636,
+   "best_objective": 0.9261363636363636,
+   "candidates": 5
+  },
+  {
+   "kind": "item",
+   "member": "Togedemaru",
+   "accepted": null,
+   "current_objective": 0.9247159090909091,
+   "best_objective": 0.9247159090909091,
+   "candidates": 6
+  },
+  {
+   "kind": "item",
+   "member": "Tentacool",
+   "accepted": null,
+   "current_objective": 0.9211647727272727,
+   "best_objective": 0.9211647727272727,
+   "candidates": 6
+  },
+  {
+   "kind": "item",
+   "member": "Finneon",
+   "accepted": null,
+   "current_objective": 0.9275568181818182,
+   "best_objective": 0.9275568181818182,
+   "candidates": 6
+  },
+  {
+   "kind": "item",
+   "member": "Horsea",
+   "accepted": null,
+   "current_objective": 0.9225852272727273,
+   "best_objective": 0.9225852272727273,
+   "candidates": 6
+  },
+  {
+   "kind": "item",
+   "member": "Monferno",
+   "accepted": null,
+   "current_objective": 0.9261363636363636,
+   "best_objective": 0.9261363636363636,
+   "candidates": 6
+  },
+  {
+   "kind": "item",
+   "member": "Pancham",
+   "accepted": null,
+   "current_objective": 0.9282670454545454,
+   "best_objective": 0.9282670454545454,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": null,
+   "current_objective": 0.919921875,
+   "best_objective": 0.919921875,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": "escape=True",
+   "current_objective": 0.9244791666666666,
+   "best_objective": 0.9973958333333334,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Fletchinder]",
+   "accepted": null,
+   "current_objective": 1.0,
+   "best_objective": 1.0,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Herdier]",
+   "accepted": "answer[Herdier]=Monferno",
+   "current_objective": 0.99560546875,
+   "best_objective": 1.0,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|herdier]",
+   "accepted": null,
+   "current_objective": 1.0,
+   "best_objective": 1.0,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|fletchinder]",
+   "accepted": null,
+   "current_objective": 1.0,
+   "best_objective": 1.0,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|herdier]",
+   "accepted": null,
+   "current_objective": 1.0,
+   "best_objective": 1.0,
+   "candidates": 9
+  }
+ ],
+ "final_setup": {
+  "format_id": "gen8runbun@@@Run and Bun Base PP",
+  "trainer": "Tuber Lola",
+  "player_team": [
+   {
+    "name": "Togedemaru (real-12)",
+    "species": "Togedemaru",
+    "ability": "Iron Barbs",
+    "nature": "Careful",
+    "level": 17,
+    "ivs": {
+     "hp": 27,
+     "atk": 7,
+     "def": 16,
+     "spa": 20,
+     "spd": 13,
+     "spe": 16
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Spark",
+     "Steel Roller",
+     "Fake Out",
+     "Nuzzle"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Tentacool (real-5)",
+    "species": "Tentacool",
+    "ability": "Liquid Ooze",
+    "nature": "Timid",
+    "level": 17,
+    "ivs": {
+     "hp": 24,
+     "atk": 19,
+     "def": 28,
+     "spa": 23,
+     "spd": 19,
+     "spe": 26
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Water Pulse",
+     "Confuse Ray",
+     "Acid",
+     "Poison Sting"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Finneon (real-3)",
+    "species": "Finneon",
+    "ability": "Water Veil",
+    "nature": "Docile",
+    "level": 17,
+    "ivs": {
+     "hp": 29,
+     "atk": 12,
+     "def": 25,
+     "spa": 14,
+     "spd": 17,
+     "spe": 20
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Water Pulse",
+     "Water Gun",
+     "Gust",
+     "Pound"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Horsea (real-8)",
+    "species": "Horsea",
+    "ability": "Sniper",
+    "nature": "Impish",
+    "level": 17,
+    "ivs": {
+     "hp": 10,
+     "atk": 9,
+     "def": 7,
+     "spa": 29,
+     "spd": 20,
+     "spe": 19
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Bubble Beam",
+     "Bubble",
+     "Twister",
+     "Leer"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Monferno (real-2)",
+    "species": "Monferno",
+    "ability": "Vital Spirit",
+    "nature": "Calm",
+    "level": 17,
+    "ivs": {
+     "hp": 25,
+     "atk": 31,
+     "def": 31,
+     "spa": 31,
+     "spd": 21,
+     "spe": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Low Sweep",
+     "Mach Punch",
+     "Ember",
+     "Flame Wheel"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Pancham (real-1)",
+    "species": "Pancham",
+    "ability": "Iron Fist",
+    "nature": "Quirky",
+    "level": 17,
+    "ivs": {
+     "hp": 0,
+     "atk": 31,
+     "def": 23,
+     "spa": 1,
+     "spd": 2,
+     "spe": 30
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Arm Thrust",
+     "Feint Attack",
+     "Karate Chop",
+     "Covet"
+    ],
+    "item": "Oran Berry"
+   }
+  ],
+  "opponent_team": [
+   {
+    "species": "Fletchinder",
+    "level": 14,
+    "moves": [
+     "Aerial Ace",
+     "Flame Charge",
+     "Steel Wing"
+    ],
+    "nature": "Jolly",
+    "ability": "Flame Body",
+    "item": "Lum Berry"
+   },
+   {
+    "species": "Herdier",
+    "level": 14,
+    "moves": [
+     "Headbutt",
+     "Bite",
+     "Ice Fang",
+     "Rock Smash"
+    ],
+    "nature": "Jolly",
+    "ability": "Intimidate",
+    "item": "Lum Berry"
+   }
+  ],
+  "max_turns": 100
+ },
+ "seconds": 44,
+ "timings": {
+  "party": 6.4,
+  "screened_heldout": 3.9,
+  "search": 30.2,
+  "final_heldout": 1.3
+ },
+ "workers": 32,
+ "host": "hpc3-46",
+ "battles_played": 33904,
+ "evaluations_logged": 245,
+ "budget": {
+  "held_out": 1000,
+  "trivial_deathless": 0.995,
+  "stop_deathless": 0.995,
+  "check_battles": 300,
+  "hard_below": 0.8,
+  "party_restarts": 3,
+  "rank_battles": 300,
+  "restarts": 0,
+  "restart_rounds": 6,
+  "restart_battles_small": 25000,
+  "restart_battles": 35000,
+  "restart_start": "scratch",
+  "validation_battles": 2000,
+  "plan": {
+   "screen_battles": 96,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "rounds": 2,
+   "top_pairs": 6,
+   "removed_weight": 0.2,
+   "objective": "nuzlocke",
+   "soft_base": 2.0,
+   "death_factor": 0.75,
+   "death_pairs": 4,
+   "death_mass": 0.0,
+   "death_mass_pairs": 14,
+   "min_improvement": 0.003,
+   "accept_z": 1.0,
+   "seed": 1,
+   "vocabulary": "base",
+   "max_battles": 0,
+   "condition_hp_levels": [
+    0.25,
+    0.5
+   ],
+   "condition_statuses": [
+    "slp"
+   ],
+   "max_condition_rules": 2,
+   "condition_pairs": 8,
+   "answer_gates": [
+    50
+   ],
+   "search_lead": true
+  },
+  "party": {
+   "screen_battles": 32,
+   "confirm_battles": 96,
+   "finalists": 3,
+   "iterations": 6,
+   "neighbours": 12
+  },
+  "moveset": {
+   "rounds": 3,
+   "screen_battles": 64,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "plan_rounds": 1,
+   "search_items": true
+  }
+ }
+}

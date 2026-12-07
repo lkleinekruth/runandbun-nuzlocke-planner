@@ -1,0 +1,130 @@
+Pancham @ Oran Berry
+Ability: Iron Fist
+Level: 17
+Quirky Nature
+IVs: 0 HP / 31 Atk / 23 Def / 1 SpA / 2 SpD / 30 Spe
+- Karate Chop
+- Leer
+- Covet
+- Feint Attack
+
+Monferno @ Oran Berry
+Ability: Vital Spirit
+Level: 17
+Calm Nature
+IVs: 25 HP / 31 Atk / 31 Def / 31 SpA / 21 SpD / 31 Spe
+- Low Sweep
+- Flame Wheel
+- Ember
+- Mach Punch
+
+Finneon @ Oran Berry
+Ability: Water Veil
+Level: 17
+Docile Nature
+IVs: 29 HP / 12 Atk / 25 Def / 14 SpA / 17 SpD / 20 Spe
+- Pound
+- Water Gun
+- Gust
+- Water Pulse
+
+Houndour @ Oran Berry
+Ability: Early Bird
+Level: 17
+Hardy Nature
+IVs: 8 HP / 20 Atk / 11 Def / 8 SpA / 24 SpD / 14 Spe
+- Fire Fang
+- Ember
+- Smog
+- Bite
+
+Tentacool @ Oran Berry
+Ability: Liquid Ooze
+Level: 17
+Timid Nature
+IVs: 24 HP / 19 Atk / 28 Def / 23 SpA / 19 SpD / 26 Spe
+- Poison Sting
+- Confuse Ray
+- Water Pulse
+- Acid
+
+Chewtle @ Oran Berry
+Ability: Strong Jaw
+Level: 17
+Bashful Nature
+IVs: 16 HP / 8 Atk / 1 Def / 3 SpA / 31 SpD / 3 Spe
+- Tackle
+- Water Pulse
+- Bite
+- Ice Fang
+
+Bunnelby @ Oran Berry
+Ability: Cheek Pouch
+Level: 12
+Quirky Nature
+IVs: 15 HP / 20 Atk / 13 Def / 14 SpA / 1 SpD / 26 Spe
+- Tackle
+- Leer
+- Quick Attack
+- Double Slap
+
+Horsea
+Ability: Sniper
+Level: 17
+Impish Nature
+IVs: 10 HP / 9 Atk / 7 Def / 29 SpA / 20 SpD / 19 Spe
+- Bubble
+- Bubble Beam
+- Leer
+- Twister
+
+Rookidee @ Oran Berry
+Ability: Unnerve
+Level: 17
+Lonely Nature
+IVs: 26 HP / 24 Atk / 6 Def / 18 SpA / 1 SpD / 12 Spe
+- Peck
+- Leer
+- Fury Attack
+- Pluck
+
+Paras @ Oran Berry
+Ability: Effect Spore
+Level: 17
+Docile Nature
+IVs: 1 HP / 28 Atk / 26 Def / 18 SpA / 1 SpD / 15 Spe
+- Mega Drain
+- Stun Spore
+- Poison Powder
+- Bug Bite
+
+Steenee @ Cheri Berry
+Ability: Oblivious
+Level: 17
+Quiet Nature
+IVs: 12 HP / 15 Atk / 24 Def / 2 SpA / 18 SpD / 17 Spe
+- Splash
+- Play Nice
+- Rapid Spin
+- Razor Leaf
+
+Togedemaru
+Ability: Iron Barbs
+Level: 8
+Careful Nature
+IVs: 27 HP / 7 Atk / 16 Def / 20 SpA / 13 SpD / 16 Spe
+- Tickle
+- Nuzzle
+- Metal Claw
+- Twineedle
+
+Croagunk @ Oran Berry
+Ability: Poison Touch
+Level: 17
+Hardy Nature
+IVs: 16 HP / 29 Atk / 21 Def / 0 SpA / 31 SpD / 31 Spe
+- Poison Sting
+- Mud Shot
+- Sludge
+- Vacuum Wave
+

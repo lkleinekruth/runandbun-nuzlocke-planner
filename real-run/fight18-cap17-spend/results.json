@@ -1,0 +1,2941 @@
+{
+ "unit": "fight18",
+ "fights": [
+  18
+ ],
+ "label": "Camper Gavi (Route 110 (South))",
+ "optional": true,
+ "box_seed": 0,
+ "starter": "Chimchar",
+ "starting_item": "Oran Berry",
+ "heart_scales": 2,
+ "trainers": [
+  "Camper Gavi"
+ ],
+ "box": [
+  "Tentacool",
+  "Chewtle",
+  "Croagunk",
+  "Monferno",
+  "Pancham",
+  "Finneon",
+  "Bunnelby",
+  "Houndour",
+  "Steenee",
+  "Togedemaru",
+  "Horsea",
+  "Rookidee",
+  "Paras",
+  "Remoraid"
+ ],
+ "party": [
+  "Togedemaru",
+  "Monferno",
+  "Tentacool",
+  "Houndour",
+  "Chewtle",
+  "Rookidee"
+ ],
+ "party_keys": [
+  "real-10",
+  "real-4",
+  "real-1",
+  "real-8",
+  "real-2",
+  "real-12"
+ ],
+ "party_steps": [
+  {
+   "accepted": "Remoraid->Rookidee",
+   "current_objective": 0.2678861618041992,
+   "best_objective": 0.33675670623779297,
+   "candidates": 48
+  },
+  {
+   "accepted": null,
+   "current_objective": 0.33791542053222656,
+   "best_objective": 0.33791542053222656,
+   "candidates": 48
+  }
+ ],
+ "screened_party": [
+  "Togedemaru",
+  "Monferno",
+  "Tentacool",
+  "Houndour",
+  "Croagunk",
+  "Rookidee"
+ ],
+ "screened_party_keys": [
+  "real-10",
+  "real-4",
+  "real-1",
+  "real-8",
+  "real-3",
+  "real-12"
+ ],
+ "party_restarts": [
+  {
+   "party": [
+    "real-10",
+    "real-4",
+    "real-1",
+    "real-8",
+    "real-3",
+    "real-12"
+   ],
+   "names": [
+    "Togedemaru",
+    "Monferno",
+    "Tentacool",
+    "Houndour",
+    "Croagunk",
+    "Rookidee"
+   ],
+   "rank_objective": 0.347288818359375,
+   "tier": "hard",
+   "start_policy": "ai-fallback",
+   "checks": [
+    {
+     "label": "after round 1",
+     "battles": 300,
+     "deathless": 0.2966666666666667,
+     "win": 0.94
+    },
+    {
+     "label": "after round 2",
+     "battles": 300,
+     "deathless": 0.48333333333333334,
+     "win": 0.9966666666666667
+    },
+    {
+     "label": "searched",
+     "battles": 300,
+     "deathless": 0.43333333333333335,
+     "win": 0.9966666666666667
+    }
+   ],
+   "restarts": [],
+   "steps": 87,
+   "plan": {
+    "lead": "Togedemaru",
+    "openings": {
+     "monferno|dustox": "flamewheel",
+     "togedemaru|bibarel": "fakeout",
+     "togedemaru|eelektrik": "fakeout"
+    },
+    "moves": {
+     "croagunk|eelektrik": "sludge",
+     "houndour|eelektrik": "bite",
+     "tentacool|dustox": "waterpulse",
+     "tentacool|ponyta": "waterpulse",
+     "togedemaru|dustox": "spark",
+     "togedemaru|eelektrik": "spark"
+    },
+    "rules": {
+     "escape": true,
+     "escapeMargin": 0.85
+    },
+    "answers": {
+     "dustox": [
+      "monferno",
+      "rookidee"
+     ],
+     "eelektrik": [
+      "croagunk"
+     ],
+     "ponyta": [
+      "tentacool",
+      "croagunk"
+     ],
+     "sunflora": [
+      "houndour"
+     ]
+    }
+   },
+   "final_setup": {
+    "format_id": "gen8runbun@@@Run and Bun Base PP",
+    "trainer": "Camper Gavi",
+    "player_team": [
+     {
+      "name": "Togedemaru (real-10)",
+      "species": "Togedemaru",
+      "ability": "Iron Barbs",
+      "nature": "Careful",
+      "level": 17,
+      "ivs": {
+       "hp": 27,
+       "atk": 7,
+       "def": 16,
+       "spa": 20,
+       "spd": 13,
+       "spe": 16
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Steel Roller",
+       "Spark",
+       "Fake Out",
+       "U-turn"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Monferno (real-4)",
+      "species": "Monferno",
+      "ability": "Vital Spirit",
+      "nature": "Calm",
+      "level": 17,
+      "ivs": {
+       "hp": 25,
+       "atk": 31,
+       "def": 31,
+       "spa": 31,
+       "spd": 21,
+       "spe": 31
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Flame Wheel",
+       "Secret Power",
+       "Mach Punch",
+       "Low Sweep"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Tentacool (real-1)",
+      "species": "Tentacool",
+      "ability": "Liquid Ooze",
+      "nature": "Timid",
+      "level": 17,
+      "ivs": {
+       "hp": 24,
+       "atk": 19,
+       "def": 28,
+       "spa": 23,
+       "spd": 19,
+       "spe": 26
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "F",
+      "moves": [
+       "Water Pulse",
+       "Acid",
+       "Confuse Ray",
+       "Hidden Power"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Houndour (real-8)",
+      "species": "Houndour",
+      "ability": "Early Bird",
+      "nature": "Hardy",
+      "level": 17,
+      "ivs": {
+       "hp": 8,
+       "atk": 20,
+       "def": 11,
+       "spa": 8,
+       "spd": 24,
+       "spe": 14
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Fire Fang",
+       "Bite",
+       "Ember",
+       "Secret Power"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Croagunk (real-3)",
+      "species": "Croagunk",
+      "ability": "Poison Touch",
+      "nature": "Hardy",
+      "level": 17,
+      "ivs": {
+       "hp": 16,
+       "atk": 29,
+       "def": 21,
+       "spa": 0,
+       "spd": 31,
+       "spe": 31
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Sludge",
+       "Vacuum Wave",
+       "Secret Power",
+       "Mud Shot"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Rookidee (real-12)",
+      "species": "Rookidee",
+      "ability": "Unnerve",
+      "nature": "Lonely",
+      "level": 17,
+      "ivs": {
+       "hp": 26,
+       "atk": 24,
+       "def": 6,
+       "spa": 18,
+       "spd": 1,
+       "spe": 12
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "F",
+      "moves": [
+       "Pluck",
+       "Secret Power",
+       "Peck",
+       "Fury Attack"
+      ],
+      "item": "Oran Berry"
+     }
+    ],
+    "opponent_team": [
+     {
+      "species": "Bibarel",
+      "level": 16,
+      "moves": [
+       "Headbutt",
+       "Aqua Jet",
+       "Pluck",
+       "Super Fang"
+      ],
+      "nature": "Jolly",
+      "ability": "Unaware",
+      "item": "Lum Berry"
+     },
+     {
+      "species": "Ponyta",
+      "level": 17,
+      "moves": [
+       "Flame Wheel",
+       "Play Rough",
+       "Double Kick"
+      ],
+      "nature": "Jolly",
+      "ability": "Flame Body",
+      "item": "Sitrus Berry"
+     },
+     {
+      "species": "Eelektrik",
+      "level": 17,
+      "moves": [
+       "Shock Wave",
+       "Mega Drain",
+       "Super Fang",
+       "Toxic"
+      ],
+      "nature": "Timid",
+      "ability": "Levitate",
+      "item": "Sitrus Berry"
+     },
+     {
+      "species": "Sunflora",
+      "level": 16,
+      "moves": [
+       "Energy Ball",
+       "Sludge Bomb",
+       "Leech Seed",
+       "Grass Whistle"
+      ],
+      "nature": "Bold",
+      "ability": "Chlorophyll",
+      "item": "Lum Berry"
+     },
+     {
+      "species": "Dustox",
+      "level": 17,
+      "moves": [
+       "Venoshock",
+       "Infestation",
+       "Roost",
+       "Toxic"
+      ],
+      "nature": "Bold",
+      "ability": "Shield Dust",
+      "item": "Black Sludge"
+     }
+    ],
+    "max_turns": 100
+   },
+   "battles": 176948,
+   "seconds": 1272,
+   "objective": 0.80797998046875,
+   "validation": {
+    "battles": 2000,
+    "wins": 1984,
+    "win_rate": 0.992,
+    "win_rate_95ci": [
+     0.9870438100676844,
+     0.9950697462134108
+    ],
+    "deathless_wins": 930,
+    "mean_removed": 4.992,
+    "soft_win": 0.996,
+    "removed_fraction": 0.9984,
+    "mean_player_fainted": 0.888,
+    "errors": 0,
+    "death_histogram": {
+     "0": 930,
+     "1": 630,
+     "2": 272,
+     "3": 109,
+     "4": 36,
+     "5": 7,
+     "6": 16
+    },
+    "removed_histogram": {
+     "4": 16,
+     "5": 1984
+    },
+    "win_death_histogram": {
+     "0": 930,
+     "1": 630,
+     "2": 272,
+     "3": 109,
+     "4": 36,
+     "5": 7
+    },
+    "win_within_deaths": {
+     "0": 0.465,
+     "1": 0.78,
+     "2": 0.916,
+     "3": 0.9705,
+     "4": 0.9885,
+     "5": 0.992
+    },
+    "nuzlocke_value": 0.80797998046875
+   }
+  },
+  {
+   "party": [
+    "real-10",
+    "real-4",
+    "real-1",
+    "real-8",
+    "real-2",
+    "real-12"
+   ],
+   "names": [
+    "Togedemaru",
+    "Monferno",
+    "Tentacool",
+    "Houndour",
+    "Chewtle",
+    "Rookidee"
+   ],
+   "rank_objective": 0.350914306640625,
+   "tier": "hard",
+   "start_policy": "ai-fallback",
+   "checks": [
+    {
+     "label": "after round 1",
+     "battles": 300,
+     "deathless": 0.0033333333333333335,
+     "win": 0.9733333333333334
+    },
+    {
+     "label": "after round 2",
+     "battles": 300,
+     "deathless": 0.41333333333333333,
+     "win": 0.9866666666666667
+    },
+    {
+     "label": "searched",
+     "battles": 300,
+     "deathless": 0.5566666666666666,
+     "win": 1.0
+    }
+   ],
+   "restarts": [],
+   "steps": 87,
+   "plan": {
+    "lead": "Togedemaru",
+    "openings": {
+     "togedemaru|eelektrik": "fakeout"
+    },
+    "moves": {
+     "houndour|eelektrik": "smog",
+     "monferno|sunflora": "flamewheel",
+     "tentacool|ponyta": "waterpulse",
+     "togedemaru|eelektrik": "twineedle"
+    },
+    "escapes": {
+     "houndour|eelektrik": "auto",
+     "monferno|eelektrik": "auto"
+    },
+    "rules": {
+     "koFirst": false
+    },
+    "answers": {
+     "dustox": [
+      "monferno",
+      "togedemaru"
+     ],
+     "eelektrik": [
+      "houndour",
+      "togedemaru"
+     ],
+     "ponyta": [
+      "tentacool",
+      "chewtle"
+     ]
+    }
+   },
+   "final_setup": {
+    "format_id": "gen8runbun@@@Run and Bun Base PP",
+    "trainer": "Camper Gavi",
+    "player_team": [
+     {
+      "name": "Togedemaru (real-10)",
+      "species": "Togedemaru",
+      "ability": "Iron Barbs",
+      "nature": "Careful",
+      "level": 17,
+      "ivs": {
+       "hp": 27,
+       "atk": 7,
+       "def": 16,
+       "spa": 20,
+       "spd": 13,
+       "spe": 16
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Twineedle",
+       "Spark",
+       "Fake Out",
+       "U-turn"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Monferno (real-4)",
+      "species": "Monferno",
+      "ability": "Vital Spirit",
+      "nature": "Calm",
+      "level": 17,
+      "ivs": {
+       "hp": 25,
+       "atk": 31,
+       "def": 31,
+       "spa": 31,
+       "spd": 21,
+       "spe": 31
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Flame Wheel",
+       "Hidden Power",
+       "Mach Punch",
+       "Ember"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Tentacool (real-1)",
+      "species": "Tentacool",
+      "ability": "Liquid Ooze",
+      "nature": "Timid",
+      "level": 17,
+      "ivs": {
+       "hp": 24,
+       "atk": 19,
+       "def": 28,
+       "spa": 23,
+       "spd": 19,
+       "spe": 26
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "F",
+      "moves": [
+       "Water Pulse",
+       "Acid",
+       "Confuse Ray",
+       "Hidden Power"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Houndour (real-8)",
+      "species": "Houndour",
+      "ability": "Early Bird",
+      "nature": "Hardy",
+      "level": 17,
+      "ivs": {
+       "hp": 8,
+       "atk": 20,
+       "def": 11,
+       "spa": 8,
+       "spd": 24,
+       "spe": 14
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Smog",
+       "Bite",
+       "Ember",
+       "Secret Power"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Chewtle (real-2)",
+      "species": "Chewtle",
+      "ability": "Strong Jaw",
+      "nature": "Bashful",
+      "level": 17,
+      "ivs": {
+       "hp": 16,
+       "atk": 8,
+       "def": 1,
+       "spa": 3,
+       "spd": 31,
+       "spe": 3
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "F",
+      "moves": [
+       "Ice Fang",
+       "Bite",
+       "Water Pulse",
+       "Secret Power"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Rookidee (real-12)",
+      "species": "Rookidee",
+      "ability": "Unnerve",
+      "nature": "Lonely",
+      "level": 17,
+      "ivs": {
+       "hp": 26,
+       "atk": 24,
+       "def": 6,
+       "spa": 18,
+       "spd": 1,
+       "spe": 12
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "F",
+      "moves": [
+       "Pluck",
+       "Secret Power",
+       "Peck",
+       "Fury Attack"
+      ],
+      "item": "Oran Berry"
+     }
+    ],
+    "opponent_team": [
+     {
+      "species": "Bibarel",
+      "level": 16,
+      "moves": [
+       "Headbutt",
+       "Aqua Jet",
+       "Pluck",
+       "Super Fang"
+      ],
+      "nature": "Jolly",
+      "ability": "Unaware",
+      "item": "Lum Berry"
+     },
+     {
+      "species": "Ponyta",
+      "level": 17,
+      "moves": [
+       "Flame Wheel",
+       "Play Rough",
+       "Double Kick"
+      ],
+      "nature": "Jolly",
+      "ability": "Flame Body",
+      "item": "Sitrus Berry"
+     },
+     {
+      "species": "Eelektrik",
+      "level": 17,
+      "moves": [
+       "Shock Wave",
+       "Mega Drain",
+       "Super Fang",
+       "Toxic"
+      ],
+      "nature": "Timid",
+      "ability": "Levitate",
+      "item": "Sitrus Berry"
+     },
+     {
+      "species": "Sunflora",
+      "level": 16,
+      "moves": [
+       "Energy Ball",
+       "Sludge Bomb",
+       "Leech Seed",
+       "Grass Whistle"
+      ],
+      "nature": "Bold",
+      "ability": "Chlorophyll",
+      "item": "Lum Berry"
+     },
+     {
+      "species": "Dustox",
+      "level": 17,
+      "moves": [
+       "Venoshock",
+       "Infestation",
+       "Roost",
+       "Toxic"
+      ],
+      "nature": "Bold",
+      "ability": "Shield Dust",
+      "item": "Black Sludge"
+     }
+    ],
+    "max_turns": 100
+   },
+   "battles": 174836,
+   "seconds": 1215,
+   "objective": 0.8814317626953125,
+   "validation": {
+    "battles": 2000,
+    "wins": 1998,
+    "win_rate": 0.999,
+    "win_rate_95ci": [
+     0.9963609898107715,
+     0.9997257268239166
+    ],
+    "deathless_wins": 1234,
+    "mean_removed": 4.999,
+    "soft_win": 0.9995,
+    "removed_fraction": 0.9997999999999999,
+    "mean_player_fainted": 0.5165,
+    "errors": 0,
+    "death_histogram": {
+     "0": 1234,
+     "1": 569,
+     "2": 156,
+     "3": 22,
+     "4": 11,
+     "5": 6,
+     "6": 2
+    },
+    "removed_histogram": {
+     "4": 2,
+     "5": 1998
+    },
+    "win_death_histogram": {
+     "0": 1234,
+     "1": 569,
+     "2": 156,
+     "3": 22,
+     "4": 11,
+     "5": 6
+    },
+    "win_within_deaths": {
+     "0": 0.617,
+     "1": 0.9015,
+     "2": 0.9795,
+     "3": 0.9905,
+     "4": 0.996,
+     "5": 0.999
+    },
+    "nuzlocke_value": 0.8814317626953125
+   }
+  },
+  {
+   "party": [
+    "real-10",
+    "real-4",
+    "real-1",
+    "real-8",
+    "real-12",
+    "real-11"
+   ],
+   "names": [
+    "Togedemaru",
+    "Monferno",
+    "Tentacool",
+    "Houndour",
+    "Rookidee",
+    "Horsea"
+   ],
+   "rank_objective": 0.33849609375,
+   "tier": "hard",
+   "start_policy": "damage-fallback",
+   "checks": [
+    {
+     "label": "after round 1",
+     "battles": 300,
+     "deathless": 0.25,
+     "win": 0.9966666666666667
+    },
+    {
+     "label": "after round 2",
+     "battles": 300,
+     "deathless": 0.36,
+     "win": 0.97
+    },
+    {
+     "label": "searched",
+     "battles": 300,
+     "deathless": 0.49666666666666665,
+     "win": 1.0
+    }
+   ],
+   "restarts": [],
+   "steps": 87,
+   "plan": {
+    "lead": "Horsea",
+    "openings": {
+     "togedemaru|bibarel": "fakeout",
+     "togedemaru|eelektrik": "fakeout"
+    },
+    "moves": {
+     "houndour|eelektrik": "bite"
+    },
+    "rules": {
+     "assign": false,
+     "escape": true,
+     "fallback": "damage"
+    },
+    "answers": {
+     "dustox": [
+      "togedemaru"
+     ],
+     "eelektrik": [
+      "houndour"
+     ],
+     "ponyta": [
+      "horsea"
+     ],
+     "sunflora": [
+      "monferno"
+     ]
+    }
+   },
+   "final_setup": {
+    "format_id": "gen8runbun@@@Run and Bun Base PP",
+    "trainer": "Camper Gavi",
+    "player_team": [
+     {
+      "name": "Togedemaru (real-10)",
+      "species": "Togedemaru",
+      "ability": "Iron Barbs",
+      "nature": "Careful",
+      "level": 17,
+      "ivs": {
+       "hp": 27,
+       "atk": 7,
+       "def": 16,
+       "spa": 20,
+       "spd": 13,
+       "spe": 16
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Steel Roller",
+       "Spark",
+       "Fake Out",
+       "U-turn"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Monferno (real-4)",
+      "species": "Monferno",
+      "ability": "Vital Spirit",
+      "nature": "Calm",
+      "level": 17,
+      "ivs": {
+       "hp": 25,
+       "atk": 31,
+       "def": 31,
+       "spa": 31,
+       "spd": 21,
+       "spe": 31
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Flame Wheel",
+       "Low Sweep",
+       "Hidden Power",
+       "Ember"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Tentacool (real-1)",
+      "species": "Tentacool",
+      "ability": "Liquid Ooze",
+      "nature": "Timid",
+      "level": 17,
+      "ivs": {
+       "hp": 24,
+       "atk": 19,
+       "def": 28,
+       "spa": 23,
+       "spd": 19,
+       "spe": 26
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "F",
+      "moves": [
+       "Water Pulse",
+       "Acid",
+       "Confuse Ray",
+       "Hidden Power"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Houndour (real-8)",
+      "species": "Houndour",
+      "ability": "Early Bird",
+      "nature": "Hardy",
+      "level": 17,
+      "ivs": {
+       "hp": 8,
+       "atk": 20,
+       "def": 11,
+       "spa": 8,
+       "spd": 24,
+       "spe": 14
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Fire Fang",
+       "Bite",
+       "Ember",
+       "Secret Power"
+      ],
+      "item": "Pecha Berry"
+     },
+     {
+      "name": "Rookidee (real-12)",
+      "species": "Rookidee",
+      "ability": "Unnerve",
+      "nature": "Lonely",
+      "level": 17,
+      "ivs": {
+       "hp": 26,
+       "atk": 24,
+       "def": 6,
+       "spa": 18,
+       "spd": 1,
+       "spe": 12
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "F",
+      "moves": [
+       "Pluck",
+       "Secret Power",
+       "Peck",
+       "Fury Attack"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Horsea (real-11)",
+      "species": "Horsea",
+      "ability": "Sniper",
+      "nature": "Impish",
+      "level": 17,
+      "ivs": {
+       "hp": 10,
+       "atk": 9,
+       "def": 7,
+       "spa": 29,
+       "spd": 20,
+       "spe": 19
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Bubble Beam",
+       "Hidden Power",
+       "Leer",
+       "Secret Power"
+      ],
+      "item": "Black Glasses"
+     }
+    ],
+    "opponent_team": [
+     {
+      "species": "Bibarel",
+      "level": 16,
+      "moves": [
+       "Headbutt",
+       "Aqua Jet",
+       "Pluck",
+       "Super Fang"
+      ],
+      "nature": "Jolly",
+      "ability": "Unaware",
+      "item": "Lum Berry"
+     },
+     {
+      "species": "Ponyta",
+      "level": 17,
+      "moves": [
+       "Flame Wheel",
+       "Play Rough",
+       "Double Kick"
+      ],
+      "nature": "Jolly",
+      "ability": "Flame Body",
+      "item": "Sitrus Berry"
+     },
+     {
+      "species": "Eelektrik",
+      "level": 17,
+      "moves": [
+       "Shock Wave",
+       "Mega Drain",
+       "Super Fang",
+       "Toxic"
+      ],
+      "nature": "Timid",
+      "ability": "Levitate",
+      "item": "Sitrus Berry"
+     },
+     {
+      "species": "Sunflora",
+      "level": 16,
+      "moves": [
+       "Energy Ball",
+       "Sludge Bomb",
+       "Leech Seed",
+       "Grass Whistle"
+      ],
+      "nature": "Bold",
+      "ability": "Chlorophyll",
+      "item": "Lum Berry"
+     },
+     {
+      "species": "Dustox",
+      "level": 17,
+      "moves": [
+       "Venoshock",
+       "Infestation",
+       "Roost",
+       "Toxic"
+      ],
+      "nature": "Bold",
+      "ability": "Shield Dust",
+      "item": "Black Sludge"
+     }
+    ],
+    "max_turns": 100
+   },
+   "battles": 175380,
+   "seconds": 1055,
+   "objective": 0.8358876647949218,
+   "validation": {
+    "battles": 2000,
+    "wins": 1988,
+    "win_rate": 0.994,
+    "win_rate_95ci": [
+     0.9895414478401517,
+     0.9965644399705414
+    ],
+    "deathless_wins": 979,
+    "mean_removed": 4.9935,
+    "soft_win": 0.996875,
+    "removed_fraction": 0.9987,
+    "mean_player_fainted": 0.727,
+    "errors": 0,
+    "death_histogram": {
+     "0": 979,
+     "1": 723,
+     "2": 222,
+     "3": 43,
+     "4": 19,
+     "5": 2,
+     "6": 12
+    },
+    "removed_histogram": {
+     "3": 1,
+     "4": 11,
+     "5": 1988
+    },
+    "win_death_histogram": {
+     "0": 979,
+     "1": 723,
+     "2": 222,
+     "3": 43,
+     "4": 19,
+     "5": 2
+    },
+    "win_within_deaths": {
+     "0": 0.4895,
+     "1": 0.851,
+     "2": 0.962,
+     "3": 0.9835,
+     "4": 0.993,
+     "5": 0.994
+    },
+    "nuzlocke_value": 0.8358876647949218
+   }
+  },
+  {
+   "chosen": 1
+  }
+ ],
+ "tier": "hard",
+ "checks": [
+  {
+   "label": "after round 1",
+   "battles": 300,
+   "deathless": 0.2966666666666667,
+   "win": 0.94
+  },
+  {
+   "label": "after round 2",
+   "battles": 300,
+   "deathless": 0.48333333333333334,
+   "win": 0.9966666666666667
+  },
+  {
+   "label": "searched",
+   "battles": 300,
+   "deathless": 0.43333333333333335,
+   "win": 0.9966666666666667
+  }
+ ],
+ "restarts": [],
+ "reports": [
+  {
+   "label": "screened-ai",
+   "plan": {},
+   "team": [
+    {
+     "name": "Togedemaru (real-10)",
+     "species": "Togedemaru",
+     "ability": "Iron Barbs",
+     "nature": "Careful",
+     "level": 17,
+     "ivs": {
+      "hp": 27,
+      "atk": 7,
+      "def": 16,
+      "spa": 20,
+      "spd": 13,
+      "spe": 16
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Steel Roller",
+      "Spark",
+      "Fake Out",
+      "U-turn"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Monferno (real-4)",
+     "species": "Monferno",
+     "ability": "Vital Spirit",
+     "nature": "Calm",
+     "level": 17,
+     "ivs": {
+      "hp": 25,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 21,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Flame Wheel",
+      "Low Sweep",
+      "Mach Punch",
+      "Ember"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Tentacool (real-1)",
+     "species": "Tentacool",
+     "ability": "Liquid Ooze",
+     "nature": "Timid",
+     "level": 17,
+     "ivs": {
+      "hp": 24,
+      "atk": 19,
+      "def": 28,
+      "spa": 23,
+      "spd": 19,
+      "spe": 26
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Water Pulse",
+      "Acid",
+      "Confuse Ray",
+      "Hidden Power"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Houndour (real-8)",
+     "species": "Houndour",
+     "ability": "Early Bird",
+     "nature": "Hardy",
+     "level": 17,
+     "ivs": {
+      "hp": 8,
+      "atk": 20,
+      "def": 11,
+      "spa": 8,
+      "spd": 24,
+      "spe": 14
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Fire Fang",
+      "Bite",
+      "Ember",
+      "Secret Power"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Croagunk (real-3)",
+     "species": "Croagunk",
+     "ability": "Poison Touch",
+     "nature": "Hardy",
+     "level": 17,
+     "ivs": {
+      "hp": 16,
+      "atk": 29,
+      "def": 21,
+      "spa": 0,
+      "spd": 31,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Sludge",
+      "Vacuum Wave",
+      "Secret Power",
+      "Mud Shot"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Rookidee (real-12)",
+     "species": "Rookidee",
+     "ability": "Unnerve",
+     "nature": "Lonely",
+     "level": 17,
+     "ivs": {
+      "hp": 26,
+      "atk": 24,
+      "def": 6,
+      "spa": 18,
+      "spd": 1,
+      "spe": 12
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Pluck",
+      "Secret Power",
+      "Peck",
+      "Fury Attack"
+     ],
+     "item": "Oran Berry"
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 909,
+    "win_rate": 0.909,
+    "win_rate_95ci": [
+     0.8895740291786208,
+     0.9252955677777118
+    ],
+    "deathless_wins": 0,
+    "mean_removed": 4.896,
+    "soft_win": 0.95125,
+    "removed_fraction": 0.9792,
+    "mean_player_fainted": 3.788,
+    "errors": 0,
+    "death_histogram": {
+     "2": 76,
+     "3": 393,
+     "4": 289,
+     "5": 151,
+     "6": 91
+    },
+    "removed_histogram": {
+     "3": 13,
+     "4": 78,
+     "5": 909
+    },
+    "win_death_histogram": {
+     "2": 76,
+     "3": 393,
+     "4": 289,
+     "5": 151
+    },
+    "win_within_deaths": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.076,
+     "3": 0.469,
+     "4": 0.758,
+     "5": 0.909
+    },
+    "nuzlocke_value": 0.3433408813476562
+   },
+   "objective": 0.3433408813476562,
+   "ko_share": {
+    "Bibarel": 1.0,
+    "Ponyta": 1.0,
+    "Eelektrik": 1.0,
+    "Sunflora": 0.965,
+    "Dustox": 0.931
+   },
+   "death_pairs": {
+    "togedemaru|ponyta": 988,
+    "tentacool|eelektrik": 912,
+    "monferno|eelektrik": 517,
+    "houndour|dustox": 399,
+    "monferno|sunflora": 288,
+    "croagunk|dustox": 183,
+    "houndour|sunflora": 130,
+    "monferno|dustox": 123,
+    "rookidee|sunflora": 77,
+    "rookidee|dustox": 71,
+    "tentacool|sunflora": 44,
+    "tentacool|ponyta": 30
+   }
+  },
+  {
+   "label": "final",
+   "plan": {
+    "lead": "Togedemaru",
+    "openings": {
+     "togedemaru|eelektrik": "fakeout"
+    },
+    "moves": {
+     "houndour|eelektrik": "smog",
+     "monferno|sunflora": "flamewheel",
+     "tentacool|ponyta": "waterpulse",
+     "togedemaru|eelektrik": "twineedle"
+    },
+    "escapes": {
+     "houndour|eelektrik": "auto",
+     "monferno|eelektrik": "auto"
+    },
+    "rules": {
+     "koFirst": false
+    },
+    "answers": {
+     "dustox": [
+      "monferno",
+      "togedemaru"
+     ],
+     "eelektrik": [
+      "houndour",
+      "togedemaru"
+     ],
+     "ponyta": [
+      "tentacool",
+      "chewtle"
+     ]
+    }
+   },
+   "team": [
+    {
+     "name": "Togedemaru (real-10)",
+     "species": "Togedemaru",
+     "ability": "Iron Barbs",
+     "nature": "Careful",
+     "level": 17,
+     "ivs": {
+      "hp": 27,
+      "atk": 7,
+      "def": 16,
+      "spa": 20,
+      "spd": 13,
+      "spe": 16
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Twineedle",
+      "Spark",
+      "Fake Out",
+      "U-turn"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Monferno (real-4)",
+     "species": "Monferno",
+     "ability": "Vital Spirit",
+     "nature": "Calm",
+     "level": 17,
+     "ivs": {
+      "hp": 25,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 21,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Flame Wheel",
+      "Hidden Power",
+      "Mach Punch",
+      "Ember"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Tentacool (real-1)",
+     "species": "Tentacool",
+     "ability": "Liquid Ooze",
+     "nature": "Timid",
+     "level": 17,
+     "ivs": {
+      "hp": 24,
+      "atk": 19,
+      "def": 28,
+      "spa": 23,
+      "spd": 19,
+      "spe": 26
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Water Pulse",
+      "Acid",
+      "Confuse Ray",
+      "Hidden Power"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Houndour (real-8)",
+     "species": "Houndour",
+     "ability": "Early Bird",
+     "nature": "Hardy",
+     "level": 17,
+     "ivs": {
+      "hp": 8,
+      "atk": 20,
+      "def": 11,
+      "spa": 8,
+      "spd": 24,
+      "spe": 14
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Smog",
+      "Bite",
+      "Ember",
+      "Secret Power"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Chewtle (real-2)",
+     "species": "Chewtle",
+     "ability": "Strong Jaw",
+     "nature": "Bashful",
+     "level": 17,
+     "ivs": {
+      "hp": 16,
+      "atk": 8,
+      "def": 1,
+      "spa": 3,
+      "spd": 31,
+      "spe": 3
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Ice Fang",
+      "Bite",
+      "Water Pulse",
+      "Secret Power"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Rookidee (real-12)",
+     "species": "Rookidee",
+     "ability": "Unnerve",
+     "nature": "Lonely",
+     "level": 17,
+     "ivs": {
+      "hp": 26,
+      "atk": 24,
+      "def": 6,
+      "spa": 18,
+      "spd": 1,
+      "spe": 12
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Pluck",
+      "Secret Power",
+      "Peck",
+      "Fury Attack"
+     ],
+     "item": "Oran Berry"
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 1000,
+    "win_rate": 1.0,
+    "win_rate_95ci": [
+     0.9961731014136095,
+     1.0
+    ],
+    "deathless_wins": 616,
+    "mean_removed": 5.0,
+    "soft_win": 1.0,
+    "removed_fraction": 1.0,
+    "mean_player_fainted": 0.53,
+    "errors": 0,
+    "death_histogram": {
+     "0": 616,
+     "1": 280,
+     "2": 74,
+     "3": 20,
+     "4": 8,
+     "5": 2
+    },
+    "removed_histogram": {
+     "5": 1000
+    },
+    "win_death_histogram": {
+     "0": 616,
+     "1": 280,
+     "2": 74,
+     "3": 20,
+     "4": 8,
+     "5": 2
+    },
+    "win_within_deaths": {
+     "0": 0.616,
+     "1": 0.896,
+     "2": 0.97,
+     "3": 0.99,
+     "4": 0.998,
+     "5": 1.0
+    },
+    "nuzlocke_value": 0.879068359375
+   },
+   "objective": 0.879068359375,
+   "ko_share": {
+    "Bibarel": 1.0,
+    "Ponyta": 1.0,
+    "Eelektrik": 1.0,
+    "Sunflora": 1.0,
+    "Dustox": 1.0
+   },
+   "death_pairs": {
+    "tentacool|ponyta": 187,
+    "houndour|eelektrik": 131,
+    "togedemaru|eelektrik": 72,
+    "monferno|dustox": 53,
+    "monferno|sunflora": 43,
+    "houndour|sunflora": 9,
+    "togedemaru|sunflora": 7,
+    "togedemaru|dustox": 6,
+    "chewtle|sunflora": 5,
+    "chewtle|dustox": 4,
+    "tentacool|dustox": 4,
+    "monferno|eelektrik": 3
+   }
+  }
+ ],
+ "start_policy": "ai-fallback",
+ "screened_policies": {
+  "ai-fallback": {
+   "battles": 1000,
+   "wins": 909,
+   "win_rate": 0.909,
+   "win_rate_95ci": [
+    0.8895740291786208,
+    0.9252955677777118
+   ],
+   "deathless_wins": 0,
+   "mean_removed": 4.896,
+   "soft_win": 0.95125,
+   "removed_fraction": 0.9792,
+   "mean_player_fainted": 3.788,
+   "errors": 0,
+   "death_histogram": {
+    "2": 76,
+    "3": 393,
+    "4": 289,
+    "5": 151,
+    "6": 91
+   },
+   "removed_histogram": {
+    "3": 13,
+    "4": 78,
+    "5": 909
+   },
+   "win_death_histogram": {
+    "2": 76,
+    "3": 393,
+    "4": 289,
+    "5": 151
+   },
+   "win_within_deaths": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.076,
+    "3": 0.469,
+    "4": 0.758,
+    "5": 0.909
+   },
+   "nuzlocke_value": 0.3433408813476562
+  },
+  "damage-fallback": {
+   "battles": 1000,
+   "wins": 940,
+   "win_rate": 0.94,
+   "win_rate_95ci": [
+    0.9235285893693421,
+    0.9531037398746343
+   ],
+   "deathless_wins": 0,
+   "mean_removed": 4.935,
+   "soft_win": 0.96875,
+   "removed_fraction": 0.9869999999999999,
+   "mean_player_fainted": 3.802,
+   "errors": 0,
+   "death_histogram": {
+    "2": 46,
+    "3": 401,
+    "4": 318,
+    "5": 175,
+    "6": 60
+   },
+   "removed_histogram": {
+    "3": 5,
+    "4": 55,
+    "5": 940
+   },
+   "win_death_histogram": {
+    "2": 46,
+    "3": 401,
+    "4": 318,
+    "5": 175
+   },
+   "win_within_deaths": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.046,
+    "3": 0.447,
+    "4": 0.765,
+    "5": 0.94
+   },
+   "nuzlocke_value": 0.3423092651367188
+  }
+ },
+ "final_deathless": 0.616,
+ "final_stages": null,
+ "death_pairs": {
+  "tentacool|ponyta": 187,
+  "houndour|eelektrik": 131,
+  "togedemaru|eelektrik": 72,
+  "monferno|dustox": 53,
+  "monferno|sunflora": 43,
+  "houndour|sunflora": 9,
+  "togedemaru|sunflora": 7,
+  "togedemaru|dustox": 6,
+  "chewtle|sunflora": 5,
+  "chewtle|dustox": 4,
+  "tentacool|dustox": 4,
+  "monferno|eelektrik": 3
+ },
+ "ko_share": {
+  "Bibarel": 1.0,
+  "Ponyta": 1.0,
+  "Eelektrik": 1.0,
+  "Sunflora": 1.0,
+  "Dustox": 1.0
+ },
+ "steps": [
+  {
+   "kind": "moves",
+   "member": "Togedemaru",
+   "accepted": null,
+   "current_objective": 0.3519573211669922,
+   "best_objective": 0.3519573211669922,
+   "candidates": 24
+  },
+  {
+   "kind": "moves",
+   "member": "Monferno",
+   "accepted": null,
+   "current_objective": 0.3435864882035689,
+   "best_objective": 0.3435864882035689,
+   "candidates": 12
+  },
+  {
+   "kind": "moves",
+   "member": "Tentacool",
+   "accepted": null,
+   "current_objective": 0.34337893399325287,
+   "best_objective": 0.34337893399325287,
+   "candidates": 12
+  },
+  {
+   "kind": "moves",
+   "member": "Houndour",
+   "accepted": null,
+   "current_objective": 0.35154845497824927,
+   "best_objective": 0.35154845497824927,
+   "candidates": 12
+  },
+  {
+   "kind": "moves",
+   "member": "Chewtle",
+   "accepted": null,
+   "current_objective": 0.3563534129749645,
+   "best_objective": 0.3563534129749645,
+   "candidates": 8
+  },
+  {
+   "kind": "moves",
+   "member": "Rookidee",
+   "accepted": null,
+   "current_objective": 0.35808407176624646,
+   "best_objective": 0.35808407176624646,
+   "candidates": 16
+  },
+  {
+   "kind": "item",
+   "member": "Togedemaru",
+   "accepted": null,
+   "current_objective": 0.3531105735085227,
+   "best_objective": 0.3531105735085227,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Monferno",
+   "accepted": "Oran Berry->Pecha Berry",
+   "current_objective": 0.34784056923606177,
+   "best_objective": 0.3794200203635476,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Tentacool",
+   "accepted": null,
+   "current_objective": 0.38361636075106537,
+   "best_objective": 0.38361636075106537,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Houndour",
+   "accepted": null,
+   "current_objective": 0.36929980191317474,
+   "best_objective": 0.36929980191317474,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Chewtle",
+   "accepted": null,
+   "current_objective": 0.37201985445889557,
+   "best_objective": 0.37201985445889557,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Rookidee",
+   "accepted": null,
+   "current_objective": 0.37015810879794037,
+   "best_objective": 0.37015810879794037,
+   "candidates": 7
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": null,
+   "current_objective": 0.3713221549987793,
+   "best_objective": 0.3713221549987793,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": "koFirst=False",
+   "current_objective": 0.35593271255493164,
+   "best_objective": 0.36170339584350586,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Bibarel]",
+   "accepted": null,
+   "current_objective": 0.36765432357788086,
+   "best_objective": 0.36765432357788086,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Ponyta]",
+   "accepted": "answer[Ponyta]=Tentacool",
+   "current_objective": 0.3657231330871582,
+   "best_objective": 0.3799862861633301,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Eelektrik]",
+   "accepted": "answer[Eelektrik]=Houndour",
+   "current_objective": 0.38236045837402344,
+   "best_objective": 0.48659801483154297,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Sunflora]",
+   "accepted": null,
+   "current_objective": 0.4809761047363281,
+   "best_objective": 0.4809761047363281,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Dustox]",
+   "accepted": null,
+   "current_objective": 0.5085334777832031,
+   "best_objective": 0.5085334777832031,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "pair[houndour|eelektrik]",
+   "accepted": "moves[houndour|eelektrik]=bite",
+   "current_objective": 0.49774980545043945,
+   "best_objective": 0.5209226608276367,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|eelektrik]",
+   "accepted": "moves[togedemaru|eelektrik]=spark",
+   "current_objective": 0.49150705337524414,
+   "best_objective": 0.5030574798583984,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|dustox]",
+   "accepted": null,
+   "current_objective": 0.4989051818847656,
+   "best_objective": 0.4989051818847656,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[tentacool|ponyta]",
+   "accepted": "moves[tentacool|ponyta]=waterpulse",
+   "current_objective": 0.5015230178833008,
+   "best_objective": 0.5293245315551758,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|bibarel]",
+   "accepted": null,
+   "current_objective": 0.5346527099609375,
+   "best_objective": 0.5346527099609375,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|sunflora]",
+   "accepted": null,
+   "current_objective": 0.527531623840332,
+   "best_objective": 0.527531623840332,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|eelektrik]",
+   "accepted": null,
+   "current_objective": 0.5440254211425781,
+   "best_objective": 0.5440254211425781,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|ponyta]",
+   "accepted": null,
+   "current_objective": 0.5439472198486328,
+   "best_objective": 0.5439472198486328,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[tentacool|eelektrik]",
+   "accepted": null,
+   "current_objective": 0.5262527465820312,
+   "best_objective": 0.5262527465820312,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|dustox]",
+   "accepted": null,
+   "current_objective": 0.5273528099060059,
+   "best_objective": 0.5273528099060059,
+   "candidates": 9
+  },
+  {
+   "kind": "moves",
+   "member": "Togedemaru",
+   "accepted": "steelroller->twineedle",
+   "current_objective": 0.5204804160378196,
+   "best_objective": 0.6388664245605469,
+   "candidates": 24
+  },
+  {
+   "kind": "moves",
+   "member": "Monferno",
+   "accepted": "lowsweep->secretpower",
+   "current_objective": 0.6440984552556818,
+   "best_objective": 0.647186279296875,
+   "candidates": 12
+  },
+  {
+   "kind": "moves",
+   "member": "Tentacool",
+   "accepted": null,
+   "current_objective": 0.6323443326083097,
+   "best_objective": 0.6323443326083097,
+   "candidates": 12
+  },
+  {
+   "kind": "moves",
+   "member": "Houndour",
+   "accepted": null,
+   "current_objective": 0.6367274197665128,
+   "best_objective": 0.6367274197665128,
+   "candidates": 12
+  },
+  {
+   "kind": "moves",
+   "member": "Chewtle",
+   "accepted": null,
+   "current_objective": 0.6358899203213778,
+   "best_objective": 0.6358899203213778,
+   "candidates": 8
+  },
+  {
+   "kind": "moves",
+   "member": "Rookidee",
+   "accepted": null,
+   "current_objective": 0.6417635137384589,
+   "best_objective": 0.6417635137384589,
+   "candidates": 16
+  },
+  {
+   "kind": "item",
+   "member": "Togedemaru",
+   "accepted": null,
+   "current_objective": 0.6426200866699219,
+   "best_objective": 0.6426200866699219,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Monferno",
+   "accepted": null,
+   "current_objective": 0.6508983265269886,
+   "best_objective": 0.6508983265269886,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Tentacool",
+   "accepted": null,
+   "current_objective": 0.6457776156338778,
+   "best_objective": 0.6457776156338778,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Houndour",
+   "accepted": null,
+   "current_objective": 0.6415408741344105,
+   "best_objective": 0.6415408741344105,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Chewtle",
+   "accepted": null,
+   "current_objective": 0.6345946572043679,
+   "best_objective": 0.6345946572043679,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Rookidee",
+   "accepted": null,
+   "current_objective": 0.6341785084117543,
+   "best_objective": 0.6341785084117543,
+   "candidates": 7
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": null,
+   "current_objective": 0.6309261322021484,
+   "best_objective": 0.6309261322021484,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": "koFirst=True",
+   "current_objective": 0.6357936859130859,
+   "best_objective": 0.6494245529174805,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Bibarel]",
+   "accepted": null,
+   "current_objective": 0.6466474533081055,
+   "best_objective": 0.6466474533081055,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Ponyta]",
+   "accepted": null,
+   "current_objective": 0.6563568115234375,
+   "best_objective": 0.6563568115234375,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Eelektrik]",
+   "accepted": "answer[Eelektrik]=houndour,Togedemaru",
+   "current_objective": 0.6468744277954102,
+   "best_objective": 0.6613292694091797,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Sunflora]",
+   "accepted": null,
+   "current_objective": 0.6612119674682617,
+   "best_objective": 0.6612119674682617,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Dustox]",
+   "accepted": "answer[Dustox]=Monferno",
+   "current_objective": 0.6677322387695312,
+   "best_objective": 0.6753819783528646,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "pair[houndour|eelektrik]",
+   "accepted": "escapes[houndour|eelektrik]=auto",
+   "current_objective": 0.6654113133748373,
+   "best_objective": 0.6773188908894857,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[tentacool|ponyta]",
+   "accepted": null,
+   "current_objective": 0.6776986122131348,
+   "best_objective": 0.6776986122131348,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|eelektrik]",
+   "accepted": "moves[togedemaru|eelektrik]=twineedle",
+   "current_objective": 0.6872288386027018,
+   "best_objective": 0.7787303924560547,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|dustox]",
+   "accepted": null,
+   "current_objective": 0.7706988652547201,
+   "best_objective": 0.7706988652547201,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|bibarel]",
+   "accepted": null,
+   "current_objective": 0.7535072962443033,
+   "best_objective": 0.7535072962443033,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|sunflora]",
+   "accepted": null,
+   "current_objective": 0.7666473388671875,
+   "best_objective": 0.7666473388671875,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|sunflora]",
+   "accepted": null,
+   "current_objective": 0.7492095629374186,
+   "best_objective": 0.7492095629374186,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|ponyta]",
+   "accepted": null,
+   "current_objective": 0.7725982666015625,
+   "best_objective": 0.7725982666015625,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[tentacool|eelektrik]",
+   "accepted": null,
+   "current_objective": 0.7705440521240234,
+   "best_objective": 0.7705440521240234,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|eelektrik]",
+   "accepted": "escapes[monferno|eelektrik]=auto",
+   "current_objective": 0.7533140182495117,
+   "best_objective": 0.7572736740112305,
+   "candidates": 9
+  },
+  {
+   "kind": "moves",
+   "member": "Togedemaru",
+   "accepted": null,
+   "current_objective": 0.7503518191250887,
+   "best_objective": 0.7503518191250887,
+   "candidates": 24
+  },
+  {
+   "kind": "moves",
+   "member": "Monferno",
+   "accepted": "secretpower->hiddenpower",
+   "current_objective": 0.7655962163751776,
+   "best_objective": 0.7695433876731179,
+   "candidates": 12
+  },
+  {
+   "kind": "moves",
+   "member": "Tentacool",
+   "accepted": null,
+   "current_objective": 0.7598257931795988,
+   "best_objective": 0.7598257931795988,
+   "candidates": 12
+  },
+  {
+   "kind": "moves",
+   "member": "Houndour",
+   "accepted": "firefang->smog",
+   "current_objective": 0.7545576962557706,
+   "best_objective": 0.7587999864058061,
+   "candidates": 12
+  },
+  {
+   "kind": "moves",
+   "member": "Chewtle",
+   "accepted": null,
+   "current_objective": 0.7795278375799005,
+   "best_objective": 0.7795278375799005,
+   "candidates": 8
+  },
+  {
+   "kind": "moves",
+   "member": "Rookidee",
+   "accepted": null,
+   "current_objective": 0.7611458518288352,
+   "best_objective": 0.7611458518288352,
+   "candidates": 16
+  },
+  {
+   "kind": "item",
+   "member": "Togedemaru",
+   "accepted": null,
+   "current_objective": 0.7741397510875355,
+   "best_objective": 0.7741397510875355,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Monferno",
+   "accepted": "Pecha Berry->Oran Berry",
+   "current_objective": 0.7606925964355469,
+   "best_objective": 0.7715587615966797,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Tentacool",
+   "accepted": null,
+   "current_objective": 0.7795250632546165,
+   "best_objective": 0.7795250632546165,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Houndour",
+   "accepted": null,
+   "current_objective": 0.7849703702059659,
+   "best_objective": 0.7849703702059659,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Chewtle",
+   "accepted": null,
+   "current_objective": 0.781431024724787,
+   "best_objective": 0.781431024724787,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Rookidee",
+   "accepted": null,
+   "current_objective": 0.780999790538441,
+   "best_objective": 0.780999790538441,
+   "candidates": 7
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": null,
+   "current_objective": 0.7753880818684896,
+   "best_objective": 0.7753880818684896,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": "koFirst=False",
+   "current_objective": 0.7785495122273763,
+   "best_objective": 0.7868757247924805,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Bibarel]",
+   "accepted": null,
+   "current_objective": 0.7605441411336263,
+   "best_objective": 0.7605441411336263,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Ponyta]",
+   "accepted": "answer[Ponyta]=tentacool,Chewtle",
+   "current_objective": 0.7732041676839193,
+   "best_objective": 0.7817996342976888,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Eelektrik]",
+   "accepted": null,
+   "current_objective": 0.7737070719401041,
+   "best_objective": 0.7737070719401041,
+   "candidates": 10
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Sunflora]",
+   "accepted": null,
+   "current_objective": 0.7635507583618164,
+   "best_objective": 0.7635507583618164,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Dustox]",
+   "accepted": "answer[Dustox]=monferno,Togedemaru",
+   "current_objective": 0.7822144826253256,
+   "best_objective": 0.7862962086995443,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|eelektrik]",
+   "accepted": "openings[togedemaru|eelektrik]=fakeout",
+   "current_objective": 0.7836332321166992,
+   "best_objective": 0.8423716227213541,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[tentacool|ponyta]",
+   "accepted": null,
+   "current_objective": 0.8302942911783854,
+   "best_objective": 0.8302942911783854,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[houndour|eelektrik]",
+   "accepted": "moves[houndour|eelektrik]=smog",
+   "current_objective": 0.8377793629964193,
+   "best_objective": 0.8869425455729166,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|dustox]",
+   "accepted": null,
+   "current_objective": 0.8766050338745117,
+   "best_objective": 0.8766050338745117,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|bibarel]",
+   "accepted": null,
+   "current_objective": 0.8809407552083334,
+   "best_objective": 0.8809407552083334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|sunflora]",
+   "accepted": null,
+   "current_objective": 0.8748099009195963,
+   "best_objective": 0.8748099009195963,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|sunflora]",
+   "accepted": "moves[monferno|sunflora]=flamewheel",
+   "current_objective": 0.8795115152994791,
+   "best_objective": 0.8832982381184896,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|ponyta]",
+   "accepted": null,
+   "current_objective": 0.8866860071818033,
+   "best_objective": 0.8866860071818033,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[tentacool|eelektrik]",
+   "accepted": null,
+   "current_objective": 0.8778966267903646,
+   "best_objective": 0.8778966267903646,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|eelektrik]",
+   "accepted": null,
+   "current_objective": 0.8750635782877604,
+   "best_objective": 0.8750635782877604,
+   "candidates": 9
+  }
+ ],
+ "final_setup": {
+  "format_id": "gen8runbun@@@Run and Bun Base PP",
+  "trainer": "Camper Gavi",
+  "player_team": [
+   {
+    "name": "Togedemaru (real-10)",
+    "species": "Togedemaru",
+    "ability": "Iron Barbs",
+    "nature": "Careful",
+    "level": 17,
+    "ivs": {
+     "hp": 27,
+     "atk": 7,
+     "def": 16,
+     "spa": 20,
+     "spd": 13,
+     "spe": 16
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Twineedle",
+     "Spark",
+     "Fake Out",
+     "U-turn"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Monferno (real-4)",
+    "species": "Monferno",
+    "ability": "Vital Spirit",
+    "nature": "Calm",
+    "level": 17,
+    "ivs": {
+     "hp": 25,
+     "atk": 31,
+     "def": 31,
+     "spa": 31,
+     "spd": 21,
+     "spe": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Flame Wheel",
+     "Hidden Power",
+     "Mach Punch",
+     "Ember"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Tentacool (real-1)",
+    "species": "Tentacool",
+    "ability": "Liquid Ooze",
+    "nature": "Timid",
+    "level": 17,
+    "ivs": {
+     "hp": 24,
+     "atk": 19,
+     "def": 28,
+     "spa": 23,
+     "spd": 19,
+     "spe": 26
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Water Pulse",
+     "Acid",
+     "Confuse Ray",
+     "Hidden Power"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Houndour (real-8)",
+    "species": "Houndour",
+    "ability": "Early Bird",
+    "nature": "Hardy",
+    "level": 17,
+    "ivs": {
+     "hp": 8,
+     "atk": 20,
+     "def": 11,
+     "spa": 8,
+     "spd": 24,
+     "spe": 14
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Smog",
+     "Bite",
+     "Ember",
+     "Secret Power"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Chewtle (real-2)",
+    "species": "Chewtle",
+    "ability": "Strong Jaw",
+    "nature": "Bashful",
+    "level": 17,
+    "ivs": {
+     "hp": 16,
+     "atk": 8,
+     "def": 1,
+     "spa": 3,
+     "spd": 31,
+     "spe": 3
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Ice Fang",
+     "Bite",
+     "Water Pulse",
+     "Secret Power"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Rookidee (real-12)",
+    "species": "Rookidee",
+    "ability": "Unnerve",
+    "nature": "Lonely",
+    "level": 17,
+    "ivs": {
+     "hp": 26,
+     "atk": 24,
+     "def": 6,
+     "spa": 18,
+     "spd": 1,
+     "spe": 12
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Pluck",
+     "Secret Power",
+     "Peck",
+     "Fury Attack"
+    ],
+    "item": "Oran Berry"
+   }
+  ],
+  "opponent_team": [
+   {
+    "species": "Bibarel",
+    "level": 16,
+    "moves": [
+     "Headbutt",
+     "Aqua Jet",
+     "Pluck",
+     "Super Fang"
+    ],
+    "nature": "Jolly",
+    "ability": "Unaware",
+    "item": "Lum Berry"
+   },
+   {
+    "species": "Ponyta",
+    "level": 17,
+    "moves": [
+     "Flame Wheel",
+     "Play Rough",
+     "Double Kick"
+    ],
+    "nature": "Jolly",
+    "ability": "Flame Body",
+    "item": "Sitrus Berry"
+   },
+   {
+    "species": "Eelektrik",
+    "level": 17,
+    "moves": [
+     "Shock Wave",
+     "Mega Drain",
+     "Super Fang",
+     "Toxic"
+    ],
+    "nature": "Timid",
+    "ability": "Levitate",
+    "item": "Sitrus Berry"
+   },
+   {
+    "species": "Sunflora",
+    "level": 16,
+    "moves": [
+     "Energy Ball",
+     "Sludge Bomb",
+     "Leech Seed",
+     "Grass Whistle"
+    ],
+    "nature": "Bold",
+    "ability": "Chlorophyll",
+    "item": "Lum Berry"
+   },
+   {
+    "species": "Dustox",
+    "level": 17,
+    "moves": [
+     "Venoshock",
+     "Infestation",
+     "Roost",
+     "Toxic"
+    ],
+    "nature": "Bold",
+    "ability": "Shield Dust",
+    "item": "Black Sludge"
+   }
+  ],
+  "max_turns": 100
+ },
+ "seconds": 3639,
+ "timings": {
+  "party": 38.4,
+  "screened_heldout": 12.9,
+  "search": 1256.7,
+  "party_restarts": 2321.9,
+  "final_heldout": 6.3
+ },
+ "workers": 32,
+ "host": "hpc3-46",
+ "battles_played": 539868,
+ "evaluations_logged": 3864,
+ "budget": {
+  "held_out": 1000,
+  "trivial_deathless": 0.995,
+  "stop_deathless": 0.995,
+  "check_battles": 300,
+  "hard_below": 0.8,
+  "party_restarts": 3,
+  "rank_battles": 300,
+  "restarts": 0,
+  "restart_rounds": 6,
+  "restart_battles_small": 25000,
+  "restart_battles": 35000,
+  "restart_start": "scratch",
+  "validation_battles": 2000,
+  "plan": {
+   "screen_battles": 96,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "rounds": 2,
+   "top_pairs": 6,
+   "removed_weight": 0.2,
+   "objective": "nuzlocke",
+   "soft_base": 2.0,
+   "death_factor": 0.75,
+   "death_pairs": 4,
+   "death_mass": 0.0,
+   "death_mass_pairs": 14,
+   "min_improvement": 0.003,
+   "accept_z": 1.0,
+   "seed": 1,
+   "vocabulary": "base",
+   "max_battles": 0,
+   "condition_hp_levels": [
+    0.25,
+    0.5
+   ],
+   "condition_statuses": [
+    "slp"
+   ],
+   "max_condition_rules": 2,
+   "condition_pairs": 8,
+   "answer_gates": [
+    50
+   ],
+   "search_lead": true
+  },
+  "party": {
+   "screen_battles": 32,
+   "confirm_battles": 96,
+   "finalists": 3,
+   "iterations": 6,
+   "neighbours": 12
+  },
+  "moveset": {
+   "rounds": 3,
+   "screen_battles": 64,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "plan_rounds": 1,
+   "search_items": true
+  }
+ }
+}

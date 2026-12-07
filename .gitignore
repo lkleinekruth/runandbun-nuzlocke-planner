@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+# Built by hpc/bundle.py
+hpc-bundle/
+# Run folders written by the planner and the cluster scripts
+runs/
+outputs/

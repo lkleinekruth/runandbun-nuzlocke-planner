@@ -1,0 +1,9 @@
+Lead: Togedemaru
+Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+  Skrelp -> Remoraid
+  Tirtouga -> Monferno
+  Mareanie -> Pancham
+  Whirlipede -> Croagunk
+Matchup orders:
+  Togedemaru vs Whirlipede: use Secret Power
+Everything else: switch out of any predicted KO (margin 1.0); otherwise use the highest expected-damage move.

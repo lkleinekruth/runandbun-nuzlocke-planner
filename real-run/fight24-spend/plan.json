@@ -1,0 +1,19 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "lumineon|machoke": "aircutter"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "gurdurr": [
+   "corvisquire",
+   "lumineon"
+  ],
+  "meditite": [
+   "seadra"
+  ]
+ }
+}

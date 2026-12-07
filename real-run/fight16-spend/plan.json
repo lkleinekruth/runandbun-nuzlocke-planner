@@ -1,0 +1,22 @@
+{
+ "lead": "Togedemaru",
+ "openings": {
+  "pancham|aipom": "feintattack"
+ },
+ "moves": {
+  "pancham|aipom": "covet"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage",
+  "koFirst": false
+ },
+ "answers": {
+  "aipom": [
+   "tentacool"
+  ],
+  "nidorino": [
+   "togedemaru"
+  ]
+ }
+}

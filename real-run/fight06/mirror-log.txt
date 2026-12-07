@@ -1,0 +1,237 @@
+Triathlete Mikey (Route 104 (South)): lead Finneon; online engine off
+
+=== Turn 1: Finneon 37/37  vs  Krabby 100%
+  Trainer AI predicted (200 draws): Stomp 60%, Mud Shot 40%
+  Plan: switch to Paras (plan rule: assign).
+    options: 1) Gust   2) Water Gun   3) Pound   4) switch to Rookidee   5) switch to Chimchar   6) switch to Croagunk   7) switch to Bunnelby   8) switch to Paras
+  You played [Enter = switch to Paras]: 8
+    options: 1) Aqua Jet   2) Stomp   3) Mud Shot   4) switch to Clobbopus   5) switch to Yanma   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Krabby's Mud Shot: hit (from your HP, read by the script)
+    Critical hit (Krabby's Mud Shot on Paras)? [y/N]: n
+      Paras came in (30/30 HP)
+      the foe's Krabby used Mud Shot
+      not very effective
+      Paras: 29/30 HP
+      Paras: spe -1
+  -> Paras 29/30 (spe -1)  vs  Krabby 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Paras 29/30 (spe -1)  vs  Krabby 100%
+  Trainer AI predicted (200 draws): Stomp 100%
+  Plan: Absorb (plan rule: fallback-damage).
+    options: 1) Absorb   2) Bug Bite   3) Stun Spore   4) Poison Powder   5) switch to Rookidee   6) switch to Chimchar   7) switch to Croagunk   8) switch to Bunnelby   9) switch to Finneon
+  You played [Enter = Absorb]: 1
+    options: 1) Aqua Jet   2) Stomp   3) Mud Shot   4) switch to Clobbopus   5) switch to Yanma   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Krabby's Stomp: no critical hit (from your HP, read by the script)
+    Paras's HP after Stomp: 20/30 (read by the script)
+    Did this happen (secondary effect, Stomp, 30%): Paras flinched? [y/N]: n
+    Which of these happened (unclassified)?
+      1) the foe's Krabby fell asleep (Effect Spore)   [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10; 11%]
+      2) the foe's Krabby was paralysed (Effect Spore)   [11, 12, 13, 14, 15, 16, 17, 18, 19, 20; 10%]
+      3) the foe's Krabby was poisoned (Effect Spore); the foe's Krabby was hurt by poison (10/27 HP)   [21, 22, 23, 24, 25, 26, 27, 28, 29; 9%]
+      4) nothing else   [30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99; 70%]
+    number: 2
+    (no reading from the script: answer from the bar yourself)
+    Krabby's HP bar after Absorb? (possible: 5 px, 12 px, 16 px) [Enter = 12 px]: 5px
+      the foe's Krabby used Stomp
+      Paras: 20/30 HP
+      the foe's Krabby was paralysed (Effect Spore)
+      Paras used Absorb
+      super effective
+      the foe's Krabby: 3/27 HP
+      Paras: 30/30 HP (drain)
+      the foe's Krabby used up its Oran Berry
+      the foe's Krabby: 13/27 HP (Oran Berry)
+  -> Paras 30/30 (spe -1)  vs  Krabby 48% (par)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Paras 30/30 (spe -1)  vs  Krabby 48% (par)
+  Trainer AI predicted (200 draws): Aqua Jet 100%
+  Plan: Absorb (plan rule: ko-first).
+    options: 1) Absorb   2) Bug Bite   3) Stun Spore   4) Poison Powder   5) switch to Rookidee   6) switch to Chimchar   7) switch to Croagunk   8) switch to Bunnelby   9) switch to Finneon
+  You played [Enter = Absorb]: 1
+    options: 1) Aqua Jet   2) Stomp   3) Mud Shot   4) switch to Clobbopus   5) switch to Yanma   unseen) fainted before moving   flinched) did not move
+  Trainer played: still
+    (did not move; the turn is replayed with Aqua Jet)
+    the foe's Krabby is fully paralysed (from: it did not move)
+      the foe's Krabby is fully paralysed
+      Paras used Absorb
+      super effective
+      the foe's Krabby: fainted
+      the foe's Krabby fainted
+    the bar shows 23/48 px, the mirror has 0 px: correct it with 'foe hp 23px' if the game agrees
+  -> Paras 30/30 (spe -1)  vs  Krabby fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Paras 30/30 (spe -1)  vs  Krabby fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Yanma 100%
+    options: 1) switch to Clobbopus   2) switch to Yanma   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+      the foe's Yanma came in (33/33 HP)
+  -> Paras 30/30 (spe -1)  vs  Yanma 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Paras 30/30 (spe -1)  vs  Yanma 100%
+  Trainer AI predicted (200 draws): Acrobatics 100%
+  Plan: switch to Finneon (plan rule: escape).
+    options: 1) Absorb   2) Bug Bite   3) Stun Spore   4) Poison Powder   5) switch to Rookidee   6) switch to Chimchar   7) switch to Croagunk   8) switch to Bunnelby   9) switch to Finneon
+  You played [Enter = switch to Finneon]: 9
+    options: 1) Acrobatics   2) Sonic Boom   3) switch to Clobbopus   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Yanma's Acrobatics: no critical hit (from your HP, read by the script)
+    Finneon's HP after Acrobatics: 30/37 (read by the script)
+      Finneon came in (37/37 HP)
+      the foe's Yanma used Acrobatics
+      Finneon: 30/37 HP
+      the foe's Yanma's Speed Boost
+      the foe's Yanma: spe +1
+  -> Finneon 30/37  vs  Yanma 100% (spe +1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Finneon 30/37  vs  Yanma 100% (spe +1)
+  Trainer AI predicted (200 draws): Sonic Boom 100%
+  Plan: Gust (plan rule: fallback-damage).
+    options: 1) Gust   2) Water Gun   3) Pound   4) switch to Rookidee   5) switch to Chimchar   6) switch to Croagunk   7) switch to Bunnelby   8) switch to Paras
+  You played [Enter = Gust]: 1
+    options: 1) Acrobatics   2) Sonic Boom   3) switch to Clobbopus   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Finneon's Gust: no critical hit (from its HP bar, read by the script)
+    Yanma's HP bar after Gust: 30/48 px (read by the script)
+      Finneon used Gust
+      super effective
+      the foe's Yanma: 21/33 HP
+      the foe's Yanma used Sonic Boom
+      Finneon: 10/37 HP
+      Finneon used up its Oran Berry
+      Finneon: 20/37 HP (Oran Berry)
+      the foe's Yanma's Speed Boost
+      the foe's Yanma: spe +1
+  -> Finneon 20/37  vs  Yanma 64% (spe +2)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Finneon 20/37  vs  Yanma 64% (spe +2)
+  Trainer AI predicted (200 draws): Sonic Boom 100%
+  Plan: switch to Chimchar (plan rule: escape).
+    options: 1) Gust   2) Water Gun   3) Pound   4) switch to Rookidee   5) switch to Chimchar   6) switch to Croagunk   7) switch to Bunnelby   8) switch to Paras
+  You played [Enter = switch to Chimchar]: 5
+    options: 1) Acrobatics   2) Sonic Boom   3) switch to Clobbopus   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+      Chimchar came in (35/35 HP)
+      the foe's Yanma used Sonic Boom
+      Chimchar: 15/35 HP
+      Chimchar used up its Oran Berry
+      Chimchar: 25/35 HP (Oran Berry)
+      the foe's Yanma's Speed Boost
+      the foe's Yanma: spe +1
+  -> Chimchar 25/35  vs  Yanma 64% (spe +3)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Chimchar 25/35  vs  Yanma 64% (spe +3)
+  Trainer AI predicted (200 draws): Sonic Boom 100%
+  Plan: Ember (plan rule: fallback-damage).
+    options: 1) Ember   2) Mach Punch   3) Scratch   4) Leer   5) switch to Rookidee   6) switch to Finneon   7) switch to Croagunk   8) switch to Bunnelby   9) switch to Paras
+  You played [Enter = Ember]: 1
+    options: 1) Acrobatics   2) Sonic Boom   3) switch to Clobbopus   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Critical hit (Chimchar's Ember on Yanma)? [y/N]: n
+    Yanma's HP bar after Ember: fainted (read by the script)
+      the foe's Yanma used Sonic Boom
+      Chimchar: 5/35 HP
+      Chimchar used Ember
+      super effective
+      the foe's Yanma: fainted
+      the foe's Yanma fainted
+  -> Chimchar 5/35  vs  Yanma fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Chimchar 5/35  vs  Yanma fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Clobbopus 100%
+    options: 1) switch to Clobbopus   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Clobbopus came in (30/30 HP)
+  -> Chimchar 5/35  vs  Clobbopus 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 8: Chimchar 5/35  vs  Clobbopus 100%
+  Trainer AI predicted (200 draws): Rock Smash 100%
+  Plan: switch to Rookidee (plan rule: assign).
+    options: 1) Ember   2) Mach Punch   3) Scratch   4) Leer   5) switch to Rookidee   6) switch to Finneon   7) switch to Croagunk   8) switch to Bunnelby   9) switch to Paras
+  You played [Enter = switch to Rookidee]: 5
+    options: 1) Rock Smash   2) Bind   3) Detect   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Clobbopus's Rock Smash: no critical hit (from your HP, read by the script)
+    Rookidee's HP after Rock Smash: 29/34 (read by the script)
+      Rookidee came in (34/34 HP)
+      Rookidee's Unnerve
+      the foe's Clobbopus used Rock Smash
+      not very effective
+      Rookidee: 29/34 HP
+      Rookidee: def -1
+  -> Rookidee 29/34 (def -1)  vs  Clobbopus 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 9: Rookidee 29/34 (def -1)  vs  Clobbopus 100%
+  Trainer AI predicted (200 draws): Rock Smash 40%, Bind 38%, Detect 22%
+  Plan: Peck (plan rule: fallback-damage).
+    options: 1) Peck   2) Fury Attack   3) Leer   4) Sand Attack   5) switch to Chimchar   6) switch to Finneon   7) switch to Croagunk   8) switch to Bunnelby   9) switch to Paras
+  You played [Enter = Peck]: 1
+    options: 1) Rock Smash   2) Bind   3) Detect   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Rookidee's Peck: no critical hit (from its HP bar, read by the script)
+    Clobbopus's HP bar after Peck: 25/48 px (read by the script)
+    Clobbopus's Rock Smash: no critical hit (from your HP, read by the script)
+    Rookidee's HP after Rock Smash: 22/34 (read by the script)
+      Rookidee used Peck
+      super effective
+      the foe's Clobbopus: 16/30 HP
+      the foe's Clobbopus used Rock Smash
+      not very effective
+      Rookidee: 22/34 HP
+      Rookidee: def -1
+  -> Rookidee 22/34 (def -2)  vs  Clobbopus 53%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 10: Rookidee 22/34 (def -2)  vs  Clobbopus 53%
+  Trainer AI predicted (200 draws): Rock Smash 50%, Bind 34%, Detect 16%
+  Plan: Peck (plan rule: fallback-damage).
+    options: 1) Peck   2) Fury Attack   3) Leer   4) Sand Attack   5) switch to Chimchar   6) switch to Finneon   7) switch to Croagunk   8) switch to Bunnelby   9) switch to Paras
+  You played [Enter = Peck]: 1
+    options: 1) Rock Smash   2) Bind   3) Detect   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Rookidee's Peck: no critical hit (from its HP bar, read by the script)
+    Clobbopus's HP bar after Peck: 3/48 px (read by the script)
+    Clobbopus's Bind: no critical hit (from your HP, read by the script)
+    Rookidee's HP after Bind: 16/34 (read by the script)
+      Rookidee used Peck
+      super effective
+      the foe's Clobbopus: 2/30 HP
+      the foe's Clobbopus used Bind
+      Rookidee: 16/34 HP
+      Rookidee: Bind
+      Rookidee used up its Oran Berry
+      Rookidee: 26/34 HP (Oran Berry)
+      Rookidee: 22/34 HP (Bind)
+  -> Rookidee 22/34 (trapped, def -2)  vs  Clobbopus 7%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 11: Rookidee 22/34 (trapped, def -2)  vs  Clobbopus 7%
+  Trainer AI predicted (200 draws): Rock Smash 39%, Bind 39%, Detect 22%
+  Plan: Peck (plan rule: ko-first).
+    options: 1) Peck   2) Fury Attack   3) Leer   4) Sand Attack
+  You played [Enter = Peck]: 1
+    options: 1) Rock Smash   2) Bind   3) Detect   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Rock Smash)
+    Critical hit (Rookidee's Peck on Clobbopus)? [y/N]: n
+      Rookidee used Peck
+      super effective
+      the foe's Clobbopus: fainted
+      the foe's Clobbopus fainted
+      the battle is won
+  -> Rookidee 22/34 (trapped, def -2)  vs  Clobbopus fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 100.0%, no death 98.0%, deaths per battle 0.03.

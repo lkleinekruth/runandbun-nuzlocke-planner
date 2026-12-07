@@ -1,0 +1,7 @@
+Lead: Horsea
+Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+  Mawile -> Finneon
+  Munchlax -> Pancham
+Matchup orders:
+  Pancham vs Mawile: open with Karate Chop
+Everything else: switch out of any predicted KO (margin 1.0); otherwise use the highest expected-damage move.

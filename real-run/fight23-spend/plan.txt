@@ -1,0 +1,2 @@
+Lead: Lumineon
+Everything else: take a sure KO when moving first; switch out of any predicted KO (margin 1.0); otherwise click what the trainer AI would click for us.

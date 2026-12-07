@@ -1,0 +1,62 @@
+kept the earlier folder as real-run/fight07-old-20261204-161011
+[fight07 real box] Fisherman Darian (Route 104 (South)); box: Finneon, Chimchar, Bunnelby, Croagunk, Houndour, Rookidee, Steenee, Paras
+  note: Bag before this fight: 0 Heart Scales, TMs none, no Rare Candy (the campaign data).
+  note: Held items assumed owned (no 'Items:' line): Oran Berry, Pecha Berry.
+  note: Opponent IVs from run.json: Magikarp 2 (0 hp / 31 atk / 0 def / 31 spa / 0 spd / 31 spe); the others have 31.
+  party 1: 12 swaps, current 0.633 -> accepted Paras->Rookidee (0.765)
+  party 2: 12 swaps, current 0.780 -> accepted Steenee->Chimchar (0.911)
+  party 3: 12 swaps, current 0.914 -> kept
+  party: Croagunk, Finneon, Houndour, Bunnelby, Rookidee, Chimchar
+  screened-ai     win 100.0% [99.6%, 100.0%]  wins with deaths <=0:63.4% <=1:98.8% <=2:100.0% <=3:100.0%  removed 100.0%  deaths 0.38  errors 0
+  screened-damage win 100.0% [99.6%, 100.0%]  wins with deaths <=0:15.6% <=1:98.5% <=2:100.0% <=3:100.0%  removed 100.0%  deaths 0.86  errors 0
+round 1: moves
+round 1: items
+  item[Croagunk]: 1 options, current 0.900 -> kept
+  item[Finneon]: 1 options, current 0.914 -> kept
+  item[Houndour]: 1 options, current 0.917 -> kept
+  item[Bunnelby]: 1 options, current 0.910 -> kept
+  item[Rookidee]: 1 options, current 0.906 -> kept
+  item[Chimchar]: 1 options, current 0.912 -> kept
+round 1: plan
+round 1
+  lead: 5 options, current 0.919 -> accepted lead=Finneon (0.985)
+  rules: 6 options, current 0.982 -> accepted escape=True (0.997)
+  answer[Magikarp]: 6 options, current 0.999 -> kept
+  answer[Magikarp]: 6 options, current 0.999 -> kept
+  pair[finneon|magikarp]: 7 options, current 0.998 -> kept
+  pair[croagunk|magikarp]: 9 options, current 1.000 -> kept
+  check after round 1: deathless 100.0%
+round 1: stopping early
+  check searched: deathless 99.3%
+  final           win 100.0% [99.6%, 100.0%]  wins with deaths <=0:99.3% <=1:100.0% <=2:100.0% <=3:100.0%  removed 100.0%  deaths 0.01  errors 0
+    Croagunk @ Oran Berry (Poison Touch): Vacuum Wave / Fake Out / Mud-Slap / Poison Sting
+    Finneon @ Oran Berry (Water Veil): Gust / Water Gun / Pound
+    Houndour @ Oran Berry (Early Bird): Bite / Smog / Ember / Leer
+    Bunnelby @ Oran Berry (Cheek Pouch): Double Slap / Quick Attack / Tackle / Leer
+    Rookidee @ Oran Berry (Unnerve): Fury Attack / Peck / Leer / Sand Attack
+    Chimchar @ Oran Berry (Vital Spirit): Ember / Mach Punch / Scratch / Leer
+    * = changed by the search
+    Lead: Finneon
+    Everything else: take a sure KO when moving first; switch out of any predicted KO (margin 1.0); otherwise click what the trainer AI would click for us.
+  done in 3.2 min: tier searched, final win 100.0%, deathless 99.3%
+Fisherman Darian (Route 104 (South)): tier searched, level cap 12
+  plan alone, 1000 battles: win 100.0%, without a death 99.3%, deaths per battle 0.01
+
+Before the fight:
+  Croagunk: nothing to change.  [Vacuum Wave / Fake Out / Mud-Slap / Poison Sting]
+  Finneon: nothing to change.  [Gust / Water Gun / Pound]
+  Houndour: nothing to change.  [Bite / Smog / Ember / Leer]
+  Bunnelby: nothing to change.  [Double Slap / Quick Attack / Tackle / Leer]
+  Rookidee: nothing to change.  [Fury Attack / Peck / Leer / Sand Attack]
+  Chimchar: nothing to change.  [Ember / Mach Punch / Scratch / Leer]
+  Uses up: nothing.
+  Lead: Finneon.
+  Then export the box again into the run's box.txt: the fight app checks the team against it.
+
+Notes:
+  Bag before this fight: 0 Heart Scales, TMs none, no Rare Candy (the campaign data).
+  Held items assumed owned (no 'Items:' line): Oran Berry, Pecha Berry.
+  Opponent IVs from run.json: Magikarp 2 (0 hp / 31 atk / 0 def / 31 spa / 0 spd / 31 spe); the others have 31.
+
+Play it with:  python -m team_composition.real_run_app --fight-folder "real-run/fight07"
+(in the terminal: python -m battle_solver.run_battle_mirror --fight-folder "real-run/fight07")

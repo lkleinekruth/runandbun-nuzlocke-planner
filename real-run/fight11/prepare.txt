@@ -1,0 +1,7 @@
+Monferno: hold Oran Berry.  [Ember / Low Sweep / Mach Punch / Flame Wheel]
+Finneon: level 12 -> 17; learn Water Pulse (level-up).  [Water Pulse / Water Gun / Gust / Pound]
+Horsea: level 8 -> 17; learn Bubble Beam (level-up); learn Twister (level-up); learn Leer (level-up); forget Smokescreen; hold Oran Berry.  [Bubble Beam / Bubble / Twister / Leer]
+Chewtle: level 8 -> 17; learn Ice Fang (level-up); hold Oran Berry.  [Water Pulse / Ice Fang / Bite / Tackle]
+Houndour: level 12 -> 17; learn Fire Fang (level-up); forget Leer; hold Oran Berry.  [Ember / Bite / Fire Fang / Smog]
+Croagunk: nothing to change.  [Mud Shot / Vacuum Wave / Sludge / Poison Sting]
+Uses up: nothing.

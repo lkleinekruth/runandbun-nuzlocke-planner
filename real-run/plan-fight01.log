@@ -1,0 +1,25 @@
+[fight01 real box] Pokemon Trainer May (Route 103); box: Chimchar
+  note: Bag before this fight: 0 Heart Scales, TMs none, no Rare Candy (the campaign data).
+  party: Chimchar
+  screened-ai     win 100.0% [99.6%, 100.0%]  wins with deaths <=0:100.0% <=1:100.0% <=2:100.0% <=3:100.0%  removed 100.0%  deaths 0.00  errors 0
+  screened-damage win 100.0% [99.6%, 100.0%]  wins with deaths <=0:100.0% <=1:100.0% <=2:100.0% <=3:100.0%  removed 100.0%  deaths 0.00  errors 0
+  trivial: the screened party wins deathless in 100.0%; no search
+    Chimchar (Vital Spirit): Mach Punch / Scratch / Ember / Leer
+    * = changed by the search
+    Lead: Chimchar
+    Everything else: take a sure KO when moving first; otherwise click what the trainer AI would click for us.
+  done in 0.1 min: tier trivial, final win 100.0%, deathless 100.0%
+Pokemon Trainer May (Route 103): tier trivial, level cap 12
+  plan alone, 1000 battles: win 100.0%, without a death 100.0%, deaths per battle 0.00
+
+Before the fight:
+  Chimchar: level 5 -> 12; learn Mach Punch (level-up).  [Mach Punch / Scratch / Ember / Leer]
+  Uses up: nothing.
+  Lead: Chimchar.
+  Then export the box again into the run's box.txt: the fight app checks the team against it.
+
+Notes:
+  Bag before this fight: 0 Heart Scales, TMs none, no Rare Candy (the campaign data).
+
+Play it with:  python -m team_composition.real_run_app --fight-folder "real-run/fight01"
+(in the terminal: python -m battle_solver.run_battle_mirror --fight-folder "real-run/fight01")

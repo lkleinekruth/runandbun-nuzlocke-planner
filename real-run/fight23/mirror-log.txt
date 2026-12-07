@@ -1,0 +1,118 @@
+Battle Girl Lilith (Dewford Gym): lead Togedemaru; online engine off
+
+=== Turn 1: Togedemaru 63/63  vs  Makuhita 100%
+  Trainer AI predicted (200 draws): Fake Out 94%, Arm Thrust 6%
+  Plan: Fake Out (plan rule: fallback-ai).
+    options: 1) Spark   2) Fake Out   3) Secret Power   4) Pin Missile   5) switch to Diggersby   6) switch to Eelektrik   7) switch to Seadra   8) switch to Lumineon   9) switch to Pancham
+  You played [Enter = Fake Out]: 2
+    options: 1) Arm Thrust   2) Rock Throw   3) Bullet Punch   4) Fake Out   5) switch to Mankey   6) switch to Ledian   unseen) fainted before moving   flinched) did not move
+  Trainer played: still
+    (did not move; the turn is replayed with Fake Out)
+    Togedemaru's Fake Out: no critical hit (from its HP bar, read by the script)
+    Makuhita's HP bar after Fake Out: 34/48 px (read by the script)
+      Togedemaru used Fake Out
+      the foe's Makuhita: 42/59 HP
+      the foe's Makuhita flinched
+      the foe's Makuhita was burned (Flame Orb)
+  -> Togedemaru 63/63  vs  Makuhita 71% (brn)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Togedemaru 63/63  vs  Makuhita 71% (brn)
+  Trainer AI predicted (200 draws): Bullet Punch 100%
+  Plan: Spark (plan rule: fallback-ai).
+    options: 1) Spark   2) Fake Out   3) Secret Power   4) Pin Missile   5) switch to Diggersby   6) switch to Eelektrik   7) switch to Seadra   8) switch to Lumineon   9) switch to Pancham
+  You played [Enter = Spark]: 1
+    options: 1) Arm Thrust   2) Rock Throw   3) Bullet Punch   4) Fake Out   5) switch to Mankey   6) switch to Ledian   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Makuhita's Bullet Punch: no critical hit (from your HP, read by the script)
+    Togedemaru's HP after Bullet Punch: 60/63 (read by the script)
+    (no reading from the script: answer from the bar yourself)
+    Critical hit (Togedemaru's Spark on Makuhita)? [y/N]: n
+      the foe's Makuhita used Bullet Punch
+      not very effective
+      Togedemaru: 60/63 HP
+      the foe's Makuhita: 35/59 HP (Iron Barbs)
+      Togedemaru used Spark
+      the foe's Makuhita: fainted
+      the foe's Makuhita fainted
+  -> Togedemaru 60/63  vs  Makuhita fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Togedemaru 60/63  vs  Makuhita fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Mankey 100%
+    options: 1) switch to Mankey   2) switch to Ledian   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Mankey came in (44/44 HP)
+  -> Togedemaru 60/63  vs  Mankey 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Togedemaru 60/63  vs  Mankey 100%
+  Trainer AI predicted (200 draws): Power Up Punch 72%, Reversal 28%
+  Plan: Fake Out (plan rule: move).
+    options: 1) Spark   2) Fake Out   3) Secret Power   4) Pin Missile   5) switch to Diggersby   6) switch to Eelektrik   7) switch to Seadra   8) switch to Lumineon   9) switch to Pancham
+  You played [Enter = Fake Out]: 2
+    options: 1) Power Up Punch   2) Reversal   3) switch to Ledian   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Mankey's Power Up Punch: no critical hit (from your HP, read by the script)
+    Togedemaru's HP after Power Up Punch: 34/63 (read by the script)
+      Togedemaru used Fake Out
+      -hint Fake Out only works on your first turn out.
+      but it failed
+      the foe's Mankey used Power-Up Punch
+      super effective
+      Togedemaru: 34/63 HP
+      the foe's Mankey: atk +1
+      the foe's Mankey: 39/44 HP (Iron Barbs)
+    the bar shows 48/48 px, the mirror has 42 px: correct it with 'foe hp 48px' if the game agrees
+  -> Togedemaru 34/63  vs  Mankey 89% (atk +1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Togedemaru 34/63  vs  Mankey 89% (atk +1)
+  Trainer AI predicted (200 draws): Reversal 100%
+  Plan: Spark (plan rule: ko-first).
+    options: 1) Spark   2) Fake Out   3) Secret Power   4) Pin Missile   5) switch to Diggersby   6) switch to Eelektrik   7) switch to Seadra   8) switch to Lumineon   9) switch to Pancham
+  You played [Enter = Spark]: 1
+    options: 1) Power Up Punch   2) Reversal   3) switch to Ledian   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Reversal)
+    Critical hit (Togedemaru's Spark on Mankey)? [y/N]: n
+      Togedemaru used Spark
+      the foe's Mankey: fainted
+      the foe's Mankey fainted
+  -> Togedemaru 34/63  vs  Mankey fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Togedemaru 34/63  vs  Mankey fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Ledian 100%
+    options: 1) switch to Ledian   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Ledian came in (55/55 HP)
+  -> Togedemaru 34/63  vs  Ledian 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Togedemaru 34/63  vs  Ledian 100%
+  Trainer AI predicted (200 draws): Mach Punch 100%
+  Plan: Spark (plan rule: ko-first).
+    options: 1) Spark   2) Fake Out   3) Secret Power   4) Pin Missile   5) switch to Diggersby   6) switch to Eelektrik   7) switch to Seadra   8) switch to Lumineon   9) switch to Pancham
+  You played [Enter = Spark]: 1
+    options: 1) Drain Punch   2) Thunder Punch   3) Ice Punch   4) Mach Punch   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Ledian's Mach Punch: no critical hit (from your HP, read by the script)
+    Togedemaru's HP after Mach Punch: 16/63 (read by the script)
+    Critical hit (Togedemaru's Spark on Ledian)? [y/N]: n
+      the foe's Ledian used Mach Punch
+      super effective
+      Togedemaru: 16/63 HP
+      the foe's Ledian: 49/55 HP (Iron Barbs)
+      Togedemaru used up its Oran Berry
+      Togedemaru: 26/63 HP (Oran Berry)
+      Togedemaru used Spark
+      super effective
+      the foe's Ledian: fainted
+      the foe's Ledian fainted
+      the battle is won
+  -> Togedemaru 26/63  vs  Ledian fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 100.0%, no death 100.0%, deaths per battle 0.00.

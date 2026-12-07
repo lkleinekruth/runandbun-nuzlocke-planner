@@ -1,0 +1,24 @@
+{
+ "lead": "Tentacool",
+ "openings": {
+  "chewtle|palpitoad": "icefang",
+  "tentacool|wingull": "acid"
+ },
+ "moves": {
+  "pancham|palpitoad": "karatechop",
+  "paras|buizel": "bugbite",
+  "steenee|buizel": "razorleaf",
+  "tentacool|palpitoad": "waterpulse"
+ },
+ "rules": {
+  "escape": true
+ },
+ "answers": {
+  "buizel": [
+   "paras"
+  ],
+  "palpitoad": [
+   "pancham"
+  ]
+ }
+}

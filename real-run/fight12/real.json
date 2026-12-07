@@ -1,0 +1,51 @@
+{
+ "fight": 12,
+ "unit": "fight12",
+ "spend": [],
+ "smoke": false,
+ "engine": false,
+ "online": {
+  "objective": "nuzlocke",
+  "base": 2.0,
+  "deathFactor": 0.75,
+  "batches": [
+   16,
+   16,
+   32,
+   64,
+   128
+  ],
+  "zDrop": 2.0,
+  "zSelect": 2.0,
+  "confirm": 128,
+  "zConfirm": 2.0,
+  "minGain": 0.0,
+  "maxRollouts": 1500,
+  "horizon": 0,
+  "replacements": true,
+  "redrawHidden": true
+ },
+ "notes": [
+  "Bag before this fight: 2 Heart Scales, TMs Defog, Flash, Rock Blast, no Rare Candy (the campaign data).",
+  "Not used in this plan: Heart Scales, TMs (--spend allows them).",
+  "Held items assumed owned (no 'Items:' line): Cheri Berry, Chesto Berry, Never-Melt Ice, Oran Berry, Pecha Berry, Silk Scarf, Soft Sand."
+ ],
+ "preparation": [
+  "Monferno: hold Oran Berry.  [Low Sweep / Mach Punch / Flame Wheel / Ember]",
+  "Tentacool: level 10 -> 17; learn Water Pulse (level-up); learn Confuse Ray (level-up); forget Supersonic, Constrict; hold Oran Berry.  [Water Pulse / Confuse Ray / Acid / Poison Sting]",
+  "Chewtle: nothing to change.  [Bite / Water Pulse / Ice Fang / Tackle]",
+  "Houndour: nothing to change.  [Bite / Fire Fang / Ember / Smog]",
+  "Pancham: nothing to change.  [Karate Chop / Feint Attack / Covet / Leer]",
+  "Finneon: hold Oran Berry.  [Water Pulse / Water Gun / Pound / Gust]",
+  "Uses up: nothing."
+ ],
+ "spent": {
+  "heart_scales": 0,
+  "tms": [],
+  "rare_candy": null
+ },
+ "level_cap": 17,
+ "played_after": null,
+ "campaign": "value_estimator/progression_to_brawly.json",
+ "format": "gen8runbun@@@Run and Bun Base PP"
+}

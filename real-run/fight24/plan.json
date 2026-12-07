@@ -1,0 +1,15 @@
+{
+ "lead": "Lumineon",
+ "rules": {
+  "escape": true
+ },
+ "answers": {
+  "gurdurr": [
+   "corvisquire",
+   "tentacool"
+  ],
+  "meditite": [
+   "pancham"
+  ]
+ }
+}

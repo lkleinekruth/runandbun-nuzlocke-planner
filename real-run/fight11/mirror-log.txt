@@ -1,0 +1,212 @@
+Ruin Maniac Georgie (Route 106): lead Horsea; online engine off
+
+=== Turn 1: Horsea 38/38  vs  Dwebble 100%
+  Trainer AI predicted (200 draws): Sticky Web 100%
+  Plan: Bubble Beam (plan rule: ko-first).
+    options: 1) Bubble Beam   2) Bubble   3) Twister   4) Leer   5) switch to Monferno   6) switch to Finneon   7) switch to Chewtle   8) switch to Houndour   9) switch to Croagunk
+  You played [Enter = Bubble Beam]: 1
+    options: 1) Bug Bite   2) Rock Blast   3) Knock Off   4) Sticky Web   5) switch to Sandygast   6) switch to Mawile   7) switch to Munchlax   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Sticky Web)
+    Critical hit (Horsea's Bubble Beam on Dwebble)? [y/N]: n
+      Horsea used Bubble Beam
+      super effective
+      the foe's Dwebble: fainted
+      the foe's Dwebble fainted
+  -> Horsea 38/38  vs  Dwebble fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 1: Horsea 38/38  vs  Dwebble fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Munchlax 100%
+    options: 1) switch to Sandygast   2) switch to Mawile   3) switch to Munchlax   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+      the foe's Munchlax came in (62/62 HP)
+  -> Horsea 38/38  vs  Munchlax 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Horsea 38/38  vs  Munchlax 100%
+  Trainer AI predicted (200 draws): Belly Drum 92%, Headbutt 8%
+  Plan: switch to Monferno (plan rule: assign).
+    options: 1) Bubble Beam   2) Bubble   3) Twister   4) Leer   5) switch to Monferno   6) switch to Finneon   7) switch to Chewtle   8) switch to Houndour   9) switch to Croagunk
+  You played [Enter = switch to Monferno]: 5
+    options: 1) Headbutt   2) Belly Drum   3) switch to Sandygast   4) switch to Mawile   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+      Monferno came in (53/53 HP)
+      the foe's Munchlax used Belly Drum
+      the foe's Munchlax: 31/62 HP
+      -setboost p2a: Munchlax atk 6 [from] move: Belly Drum
+      the foe's Munchlax used up its Salac Berry
+      the foe's Munchlax: spe +1
+  -> Monferno 53/53  vs  Munchlax 50% (atk +6, spe +1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Monferno 53/53  vs  Munchlax 50% (atk +6, spe +1)
+  Trainer AI predicted (200 draws): Headbutt 100%
+  Plan: Low Sweep (plan rule: ko-first).
+    options: 1) Ember   2) Low Sweep   3) Mach Punch   4) Flame Wheel   5) switch to Horsea   6) switch to Finneon   7) switch to Chewtle   8) switch to Houndour   9) switch to Croagunk
+  You played [Enter = Low Sweep]: 2
+    options: 1) Headbutt   2) Belly Drum   3) switch to Sandygast   4) switch to Mawile   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Headbutt)
+    Critical hit (Monferno's Low Sweep on Munchlax)? [y/N]: n
+      Monferno used Low Sweep
+      super effective
+      the foe's Munchlax: fainted
+      the foe's Munchlax fainted
+  -> Monferno 53/53  vs  Munchlax fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Monferno 53/53  vs  Munchlax fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Sandygast 100%
+    options: 1) switch to Sandygast   2) switch to Mawile   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Sandygast came in (43/43 HP)
+  -> Monferno 53/53  vs  Sandygast 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Monferno 53/53  vs  Sandygast 100%
+  Trainer AI predicted (200 draws): Bulldoze 73%, Hypnosis 27%
+  Plan: Flame Wheel (plan rule: fallback-damage).
+    options: 1) Ember   2) Low Sweep   3) Mach Punch   4) Flame Wheel   5) switch to Horsea   6) switch to Finneon   7) switch to Chewtle   8) switch to Houndour   9) switch to Croagunk
+  You played [Enter = Flame Wheel]: 4
+    options: 1) Bulldoze   2) Astonish   3) Mega Drain   4) Hypnosis   5) switch to Mawile   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Monferno's Flame Wheel: no critical hit (from its HP bar, read by the script)
+    Sandygast's HP bar after Flame Wheel: 27/48 px (read by the script)
+    Did this happen (secondary effect, Flame Wheel, 10%): the foe's Sandygast was burned? [y/N]: n
+    Sandygast's Bulldoze: no critical hit (from your HP, read by the script)
+    Monferno's HP after Bulldoze: 29/53 (read by the script)
+      Monferno used Flame Wheel
+      the foe's Sandygast: 25/43 HP
+      the foe's Sandygast used Bulldoze
+      super effective
+      Monferno: 29/53 HP
+      Monferno: spe -1
+  -> Monferno 29/53 (spe -1)  vs  Sandygast 58%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Monferno 29/53 (spe -1)  vs  Sandygast 58%
+  Trainer AI predicted (200 draws): Bulldoze 73%, Hypnosis 27%
+  Plan: switch to Finneon (plan rule: escape).
+    options: 1) Ember   2) Low Sweep   3) Mach Punch   4) Flame Wheel   5) switch to Horsea   6) switch to Finneon   7) switch to Chewtle   8) switch to Houndour   9) switch to Croagunk
+  You played [Enter = switch to Finneon]: 6
+    options: 1) Bulldoze   2) Astonish   3) Mega Drain   4) Hypnosis   5) switch to Mawile   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Sandygast's Bulldoze: no critical hit (from your HP, read by the script)
+    Finneon's HP after Bulldoze: 36/48 (read by the script)
+      Finneon came in (48/48 HP)
+      the foe's Sandygast used Bulldoze
+      Finneon: 36/48 HP
+      Finneon: spe -1
+  -> Finneon 36/48 (spe -1)  vs  Sandygast 58%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Finneon 36/48 (spe -1)  vs  Sandygast 58%
+  Trainer AI predicted (200 draws): Mega Drain 62%, Hypnosis 26%, Bulldoze 12%
+  Plan: Water Pulse (plan rule: ko-first).
+    options: 1) Water Pulse   2) Water Gun   3) Gust   4) Pound   5) switch to Horsea   6) switch to Monferno   7) switch to Chewtle   8) switch to Houndour   9) switch to Croagunk
+  You played [Enter = Water Pulse]: 1
+    options: 1) Bulldoze   2) Astonish   3) Mega Drain   4) Hypnosis   5) switch to Mawile   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Mega Drain)
+    Critical hit (Finneon's Water Pulse on Sandygast)? [y/N]: n
+      Finneon used Water Pulse
+      super effective
+      the foe's Sandygast: fainted
+      the foe's Sandygast fainted
+  -> Finneon 36/48 (spe -1)  vs  Sandygast fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Finneon 36/48 (spe -1)  vs  Sandygast fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Mawile 100%
+    options: 1) switch to Mawile   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Mawile came in (40/40 HP)
+      the foe's Mawile's Intimidate
+      Finneon: atk -1
+  -> Finneon 36/48 (atk -1, spe -1)  vs  Mawile 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Finneon 36/48 (atk -1, spe -1)  vs  Mawile 100%
+  Trainer AI predicted (200 draws): Covet 100%
+  Plan: Water Pulse (plan rule: fallback-damage).
+    options: 1) Water Pulse   2) Water Gun   3) Gust   4) Pound   5) switch to Horsea   6) switch to Monferno   7) switch to Chewtle   8) switch to Houndour   9) switch to Croagunk
+  You played [Enter = Water Pulse]: 1
+    options: 1) Covet   2) Metal Claw   3) Fire Fang   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Mawile's Covet: no critical hit (from your HP, read by the script)
+    Finneon's HP after Covet: 21/48 (read by the script)
+    (no reading from the script: answer from the bar yourself)
+    Critical hit (Finneon's Water Pulse on Mawile)? [y/N]: n
+    Mawile's HP bar after Water Pulse: 28/48 px (read by the script)
+    Did this happen (secondary effect, Water Pulse, 20%): the foe's Mawile became confused? [y/N]: n
+      the foe's Mawile used Covet
+      Finneon: 21/48 HP
+      Finneon used up its Oran Berry
+      Finneon: 31/48 HP (Oran Berry)
+      Finneon used Water Pulse
+      the foe's Mawile: 24/40 HP
+      the foe's Mawile: 26/40 HP (Leftovers)
+  -> Finneon 31/48 (atk -1, spe -1)  vs  Mawile 65%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 8: Finneon 31/48 (atk -1, spe -1)  vs  Mawile 65%
+  Trainer AI predicted (200 draws): Covet 100%
+  Plan: Water Pulse (plan rule: fallback-damage).
+    options: 1) Water Pulse   2) Water Gun   3) Gust   4) Pound   5) switch to Horsea   6) switch to Monferno   7) switch to Chewtle   8) switch to Houndour   9) switch to Croagunk
+  You played [Enter = Water Pulse]: 1
+    options: 1) Covet   2) Metal Claw   3) Fire Fang   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Mawile's Covet: a critical hit (from your HP, read by the script)
+    Finneon's HP after Covet: 6/48 (read by the script)
+    Critical hit (Finneon's Water Pulse on Mawile)? [y/N]: n
+    Mawile's HP bar after Water Pulse: 13/48 px (read by the script)
+    Did this happen (secondary effect, Water Pulse, 20%): the foe's Mawile became confused? [y/N]: n
+      the foe's Mawile used Covet
+      a critical hit
+      Finneon: 6/48 HP
+      Finneon used Water Pulse
+      the foe's Mawile: 11/40 HP
+      the foe's Mawile: 13/40 HP (Leftovers)
+    the bar shows 13/48 px, the mirror has 15 px: correct it with 'foe hp 13px' if the game agrees
+  -> Finneon 6/48 (atk -1, spe -1)  vs  Mawile 32%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 9: Finneon 6/48 (atk -1, spe -1)  vs  Mawile 32%
+  Trainer AI predicted (200 draws): Covet 48%, Metal Claw 35%, Fire Fang 18%
+  Plan: switch to Monferno (plan rule: escape).
+    options: 1) Water Pulse   2) Water Gun   3) Gust   4) Pound   5) switch to Horsea   6) switch to Monferno   7) switch to Chewtle   8) switch to Houndour   9) switch to Croagunk
+  You played [Enter = switch to Monferno]: 6
+    options: 1) Covet   2) Metal Claw   3) Fire Fang   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Mawile's Covet: no critical hit (from your HP, read by the script)
+    Monferno's HP after Covet: 13/53 (read by the script)
+      Monferno came in (29/53 HP)
+      the foe's Mawile used Covet
+      Monferno: 13/53 HP
+      Monferno used up its Oran Berry
+      Monferno: 23/53 HP (Oran Berry)
+      the foe's Mawile: 15/40 HP (Leftovers)
+    the bar shows 15/48 px, the mirror has 18 px: correct it with 'foe hp 15px' if the game agrees
+  -> Monferno 23/53  vs  Mawile 38%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 10: Monferno 23/53  vs  Mawile 38%
+  Trainer AI predicted (200 draws): Covet 100%
+  Plan: Ember (plan rule: ko-first).
+    options: 1) Ember   2) Low Sweep   3) Mach Punch   4) Flame Wheel   5) switch to Horsea   6) switch to Finneon   7) switch to Chewtle   8) switch to Houndour   9) switch to Croagunk
+  You played [Enter = Ember]: 1
+    options: 1) Covet   2) Metal Claw   3) Fire Fang   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Covet)
+    Critical hit (Monferno's Ember on Mawile)? [y/N]: n
+      Monferno used Ember
+      super effective
+      the foe's Mawile: fainted
+      the foe's Mawile fainted
+      the battle is won
+  -> Monferno 23/53  vs  Mawile fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 100.0%, no death 97.2%, deaths per battle 0.03.

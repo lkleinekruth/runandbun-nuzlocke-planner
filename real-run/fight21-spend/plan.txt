@@ -1,0 +1,5 @@
+Lead: Lumineon
+Matchup orders:
+  Lumineon vs Riolu: use Water Pulse
+  Lumineon vs Stufful: open with Air Cutter; then Water Pulse
+Everything else: take a sure KO when moving first; switch out of any predicted KO (margin 1.0); otherwise use the highest expected-damage move.

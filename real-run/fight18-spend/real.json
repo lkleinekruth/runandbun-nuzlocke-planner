@@ -1,0 +1,57 @@
+{
+ "fight": 18,
+ "unit": "fight18",
+ "spend": [
+  "heart-scales",
+  "tms",
+  "rare-candy"
+ ],
+ "smoke": false,
+ "engine": true,
+ "online": {
+  "objective": "nuzlocke",
+  "base": 2.0,
+  "deathFactor": 0.75,
+  "batches": [
+   16,
+   16,
+   32,
+   64,
+   128
+  ],
+  "zDrop": 2.0,
+  "zSelect": 2.0,
+  "confirm": 128,
+  "zConfirm": 2.0,
+  "minGain": 0.0,
+  "maxRollouts": 1500,
+  "horizon": 0,
+  "replacements": true,
+  "redrawHidden": true
+ },
+ "notes": [
+  "Played after fight 20 (optional, put off): level cap 21, and everything obtainable by then.",
+  "Bag before this fight: 2 Heart Scales, TMs Defog, Flash, Rock Blast, Swagger, no Rare Candy (the campaign data; the Rare Candy only once Camper Gavi (fight 18) is beaten).",
+  "Held items assumed owned (no 'Items:' line): Black Glasses, Cheri Berry, Chesto Berry, Never-Melt Ice, Oran Berry, Pecha Berry, Silk Scarf, Soft Sand."
+ ],
+ "preparation": [
+  "Monferno: level 17 -> 21; hold Oran Berry.  [Flame Wheel / Low Sweep / Mach Punch / Ember]",
+  "Rookidee: level 17 -> 21; evolve into Corvisquire; teach Secret Power (tutor); learn Steel Wing (level-up); forget Leer, Fury Attack; hold Chesto Berry.  [Pluck / Secret Power / Peck / Steel Wing]",
+  "Finneon: level 17 -> 21; evolve into Lumineon; learn Air Cutter (level-up); teach Secret Power (tutor); forget Pound, Gust; hold Oran Berry.  [Water Pulse / Air Cutter / Secret Power / Water Gun]",
+  "Remoraid: level 10 -> 21; teach Rock Blast (TM); learn Bubble Beam (level-up); teach Secret Power (tutor); forget Lock-On, Psybeam; hold Oran Berry.  [Rock Blast / Bubble Beam / Water Gun / Secret Power]",
+  "Houndour: level 17 -> 21; learn Flame Burst (level-up); forget Hidden Power; hold Pecha Berry.  [Flame Burst / Bite / Fire Fang / Ember]",
+  "Tentacool: level 17 -> 21; teach Secret Power (tutor); forget Confuse Ray; hold Black Glasses.  [Water Pulse / Acid / Secret Power / Hidden Power]",
+  "Uses up: TM Rock Blast (Remoraid)."
+ ],
+ "spent": {
+  "heart_scales": 0,
+  "tms": [
+   "Rock Blast (Remoraid)"
+  ],
+  "rare_candy": null
+ },
+ "level_cap": 21,
+ "played_after": 20,
+ "campaign": "value_estimator/progression_to_brawly.json",
+ "format": "gen8runbun@@@Run and Bun Base PP"
+}

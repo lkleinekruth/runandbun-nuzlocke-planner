@@ -1,0 +1,14 @@
+{
+ "lead": "Croagunk",
+ "openings": {
+  "paras|phanpy": "stunspore"
+ },
+ "moves": {
+  "croagunk|jigglypuff": "mudslap"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage",
+  "koFirst": false
+ }
+}

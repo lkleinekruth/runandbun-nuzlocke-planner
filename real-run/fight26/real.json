@@ -1,0 +1,52 @@
+{
+ "fight": 26,
+ "unit": "fight26",
+ "spend": [],
+ "smoke": false,
+ "engine": true,
+ "online": {
+  "objective": "nuzlocke",
+  "base": 2.0,
+  "deathFactor": 0.75,
+  "batches": [
+   16,
+   16,
+   32,
+   64,
+   128
+  ],
+  "zDrop": 2.0,
+  "zSelect": 2.0,
+  "confirm": 128,
+  "zConfirm": 2.0,
+  "minGain": 0.0,
+  "maxRollouts": 1500,
+  "horizon": 0,
+  "replacements": true,
+  "redrawHidden": true
+ },
+ "notes": [
+  "Bag before this fight: 0 Heart Scales, TMs Defog, Flash, Rock Blast, Swagger, no Rare Candy (the campaign data less what fight24-spend used).",
+  "Not used in this plan: TMs (--spend allows them).",
+  "Dead: Seadra is not in the box file (nothing to leave out).",
+  "Held items assumed owned (no 'Items:' line): Black Glasses, Cheri Berry, Chesto Berry, Never-Melt Ice, Oran Berry, Pecha Berry, Silk Scarf, Soft Sand."
+ ],
+ "preparation": [
+  "Corvisquire: hold Black Glasses.  [Pluck / Peck / Secret Power / Steel Wing]",
+  "Lumineon: hold Oran Berry.  [Bounce / Air Cutter / Gust / Secret Power]",
+  "Monferno: teach Secret Power (tutor); forget Ember; hold Cheri Berry.  [Low Sweep / Flame Wheel / Mach Punch / Secret Power]",
+  "Tentacool: nothing to change.  [Water Pulse / Acid / Confuse Ray / Hidden Power]",
+  "Croagunk: nothing to change.  [Seismic Toss / Vacuum Wave / Sludge / Secret Power]",
+  "Eelektrik: teach Hidden Power (tutor); forget Secret Power.  [Hidden Power / Spark / Thunder Wave / Shock Wave]",
+  "Uses up: nothing."
+ ],
+ "spent": {
+  "heart_scales": 0,
+  "tms": [],
+  "rare_candy": null
+ },
+ "level_cap": 21,
+ "played_after": null,
+ "campaign": "value_estimator/progression_to_brawly.json",
+ "format": "gen8runbun@@@Run and Bun Base PP"
+}

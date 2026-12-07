@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real run</title>
+<style>
+  :root {
+    --bg: #0e1015; --panel: #161920; --panel2: #1c2029; --line: #272c37; --text: #e7e9ee; --muted: #959eae;
+    --accent: #6aa9ff; --good: #46c08a; --warn: #f0c445; --bad: #f05a5e; --over: #e59a3a;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); }
+  body { font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-variant-numeric: tabular-nums; }
+  b { font-weight: 600; }
+  a { color: var(--accent); }
+  .muted { color: var(--muted); }
+  .small { font-size: 12px; }
+  header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; padding: 12px 18px; border-bottom: 1px solid var(--line); background: var(--panel); position: sticky; top: 0; z-index: 2; }
+  header .title { font-size: 16px; font-weight: 600; }
+  header .meta { display: flex; flex-wrap: wrap; gap: 4px 14px; color: var(--muted); font-size: 13px; }
+  header .meta b { color: var(--text); }
+  #offline { display: none; color: var(--bad); font-weight: 600; }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) 440px; gap: 14px; padding: 14px 18px 40px; max-width: 1500px; }
+  @media (max-width: 1100px) { main { grid-template-columns: minmax(0, 1fr); } }
+  .col { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
+  .k { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+  button { font: inherit; color: var(--text); background: var(--panel2); border: 1px solid var(--line); border-radius: 7px; padding: 4px 10px; cursor: pointer; }
+  button:hover:not(:disabled) { border-color: var(--accent); }
+  button:disabled { opacity: .45; cursor: default; }
+  button.primary { background: #23406b; border-color: #2f5a96; }
+  table { width: 100%; border-collapse: collapse; }
+  td, th { text-align: left; padding: 6px 6px; border-top: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 500; color: var(--muted); font-size: 12px; border-top: none; }
+  tr.next td { background: rgba(106, 169, 255, .06); }
+  .num { white-space: nowrap; color: var(--muted); }
+  .chip { display: inline-block; padding: 0 7px; border-radius: 999px; font-size: 12px; border: 1px solid var(--line); color: var(--muted); }
+  .chip.good { color: var(--good); border-color: rgba(70, 192, 138, .4); }
+  .chip.bad { color: var(--bad); border-color: rgba(240, 90, 94, .4); }
+  .chip.warn { color: var(--warn); border-color: rgba(240, 196, 69, .4); }
+  .chip.accent { color: var(--accent); border-color: rgba(106, 169, 255, .4); }
+  .todo { display: flex; gap: 8px; align-items: flex-start; padding: 3px 0; }
+  .todo input { margin-top: 3px; }
+  .todo-group { margin: 8px 0 2px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 6px; }
+  .variant + .variant { margin-top: 6px; padding-top: 6px; border-top: 1px dashed var(--line); }
+  .dead { opacity: .45; text-decoration: line-through; }
+  pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font: 12px/1.4 ui-monospace, Consolas, monospace; color: var(--muted); max-height: 340px; overflow: auto; }
+  #toast { position: fixed; bottom: 16px; right: 16px; background: var(--panel2); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; display: none; max-width: 420px; }
+  .members td { font-size: 13px; }
+  .help li { margin: 2px 0; }
+</style>
+</head>
+<body>
+<header>
+  <div class="title">Real run <span id="run" class="muted small"></span></div>
+  <div class="meta"><span id="script"></span><span id="active"></span><span id="offline">app stopped</span></div>
+</header>
+<main>
+  <section class="col">
+    <div class="card"><div class="k">Fights</div><div id="fights"></div></div>
+  </section>
+  <section class="col">
+    <div class="card" id="setup" hidden></div>
+    <div class="card" id="collect" hidden></div>
+    <div class="card"><div class="k">Box</div><div id="box"></div></div>
+    <div class="card" id="planning" hidden></div>
+    <div class="card"><div class="k">resources.txt</div><div id="resources"></div></div>
+    <div class="card"><div class="k">run.json</div><div id="settings"></div></div>
+  </section>
+</main>
+<div id="toast"></div>
+<script>
+const $ = id => document.getElementById(id);
+const esc = t => String(t ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const pct = x => x == null ? '–' : `${(100 * x).toFixed(x >= 0.995 || x <= 0.005 ? 0 : 1)}%`;
+const cache = {};
+const duration = s => s < 90 ? `${Math.round(s)} s` : s < 5400 ? `${Math.round(s / 60)} min` : `${(s / 3600).toFixed(1)} h`;
+function put(id, html) { if (cache[id] !== html) { cache[id] = html; $(id).innerHTML = html; } }
+let state = null;
+
+function toast(text, bad) {
+  const t = $('toast');
+  t.textContent = text; t.style.display = 'block'; t.style.color = bad ? 'var(--bad)' : 'var(--text)';
+  clearTimeout(toast.timer); toast.timer = setTimeout(() => { t.style.display = 'none'; }, 5000);
+}
+
+async function act(body, confirmText) {
+  if (confirmText && !confirm(confirmText)) return null;
+  try {
+    const r = await fetch('/api/hub', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    const answer = await r.json();
+    if (!answer.ok) toast(answer.message || 'not possible', true);
+    return answer;
+  } catch (e) { toast('the app does not answer', true); return null; }
+}
+
+async function editNotes(folder) {
+  const variant = state && state.fights.flatMap(f => f.variants).find(v => v.folder === folder);
+  const text = prompt(`Notes for the card of ${folder} (e.g. "Route 103 by Super Rod; a Zigzagoon on Route 104 fled"):`, variant ? variant.notes : '');
+  if (text === null) return;
+  const answer = await act({ action: 'notes', folder, text });
+  if (answer && answer.ok) toast('notes saved');
+}
+
+async function play(folder, restart) {
+  // The plan card before the fight: a fight not yet started asks first when OBS has not had its plan
+  // card on air (the card page in the "Between fights" scene reports it).
+  const v = state && state.fights.flatMap(f => f.variants).find(x => x.folder === folder);
+  const unseen = v && !v.result && v.status !== 'resume' && v.card_shown == null;
+  const ask = unseen
+    ? `The plan card of ${folder} has not been on screen yet.\n\nSwitch OBS to "Between fights" for a few seconds, then press Play again.\n\nPlay without it?`
+    : restart ? `Start ${folder} over? The log so far is kept under a dated name.` : null;
+  const answer = await act({ action: 'play', folder, restart: !!restart }, ask);
+  if (answer && answer.ok) location.href = '/fight';
+}
+
+function variantHTML(v, busy, f) {
+  if (!v.planned) return `<div class="variant"><span class="chip">${esc(v.folder)}: not planned (or planning)</span></div>`;
+  // A plan made under another cap than the one in force now (an optional fight put off since): replan it.
+  const capNote = !v.result && v.cap != null && f.cap != null && v.cap !== f.cap ? ` <span class="chip warn">planned under cap ${v.cap}: replan</span>` : '';
+  let status;
+  if (v.result) status = `<span class="chip ${v.result.won ? 'good' : 'bad'}">${v.result.won ? 'won' : 'lost'}</span> deaths: ${v.result.deaths.length ? esc(v.result.deaths.join(', ')) : 'none'}${v.recorded ? ' <span class="muted small">· in resources.txt</span>' : ' <span class="chip warn">not yet in resources.txt</span>'}`;
+  else if (v.status === 'resume') status = `<span class="chip accent">in progress</span>`;
+  else status = `<span class="chip">planned</span>`;
+  // Whether the plan card was on air in OBS for this plan.
+  if (!v.result && v.status !== 'resume') status += v.card_shown != null
+    ? ` <span class="chip good">plan card shown (${Math.round(v.card_shown)} s)</span>`
+    : ' <span class="chip warn">plan card not shown yet</span>';
+  const pe = v.predicted_engine;
+  const prediction = `<span class="muted small">predicted: win ${pct(v.predicted.win)}, no death ${pct(v.predicted.deathless)}${pe ? ` (with the search: ${pct(pe.win)}, ${pct(pe.deathless)})` : ''} · ${esc(v.tier || '')}${v.spend.length ? ` · may spend: ${esc(v.spend.join(', '))}` : ''}${v.seconds ? ` · planned in ${duration(v.seconds)}` : ''}${v.smoke ? ' · SMOKE' : ''}</span>`;
+  const label = v.result ? 'Show' : v.status === 'resume' ? 'Continue' : 'Play';
+  // The spending rule's pick is the primary button; the other plan stays playable.
+  const primary = !v.result && (!f.recommendation || f.recommendation.folder === v.folder);
+  const buttons = [`<button class="${primary ? 'primary' : ''}" ${busy ? 'disabled' : ''} onclick="play('${esc(v.folder)}')">${label}</button>`];
+  if (v.status !== 'new') buttons.push(`<button ${busy ? 'disabled' : ''} onclick="play('${esc(v.folder)}', true)">Restart</button>`);
+  // The between-fights card and the notes it shows (what the data cannot: how a place was met, ...).
+  buttons.push(`<button onclick="window.open('/card?fight=${encodeURIComponent(v.folder)}', '_blank')">Card</button>`);
+  buttons.push(`<button title="${esc(v.notes || 'notes for the card')}" onclick="editNotes('${esc(v.folder)}')">Notes${v.notes ? ' ✓' : ''}</button>`);
+  const prep = v.preparation && v.preparation.length && !v.result
+    ? `<details class="small"><summary class="muted">prepare.txt</summary><pre>${esc(v.preparation.join('\n'))}</pre></details>` : '';
+  return `<div class="variant"><b>${esc(v.folder)}</b> ${status}${capNote}<br>${prediction}${prep}<div class="actions" style="margin-top:4px">${buttons.join('')}</div></div>`;
+}
+
+function fightsHTML(s) {
+  const fightOpen = s.active && s.active.phase !== 'ended';
+  const planning = s.planning && s.planning.running;
+  let nextMarked = false;
+  const rows = s.fights.map(f => {
+    const main = f.variants.find(v => v.folder === f.key);
+    const done = f.variants.some(v => v.result);
+    const isNext = !done && !nextMarked;
+    if (isNext) nextMarked = true;
+    const number = f.fights.length > 1 ? `${f.fights[0]}–${f.fights[f.fights.length - 1]}` : `${f.fights[0]}`;
+    const planned = !!(main && main.planned);
+    const planBusy = planning || fightOpen;
+    // One button: the plan without spending, then the may-spend plan if the rule calls for it.
+    const planButtons = `<button ${planBusy ? 'disabled' : ''} title="${esc(f.bag.note)}" onclick="act({action:'plan', fight:${f.fights[0]}, replan:${planned}}, ${planned ? `'Plan ${f.key} again? The old folders are kept under a dated name.'` : 'null'})">${planned ? 'Replan' : 'Plan'}</button>`;
+    const bagLine = f.bag.spendable && !done ? `<div class="muted small">bag: ${[f.bag.heart_scales ? `${f.bag.heart_scales} Heart Scale${f.bag.heart_scales > 1 ? 's' : ''}` : '', f.bag.tms.length ? `TMs ${f.bag.tms.join(', ')}` : '', f.bag.rare_candy ? 'the Rare Candy' : ''].filter(x => x).map(esc).join(' · ')}</div>` : '';
+    const inPlanning = planning && s.planning.key === f.key ? ` <span class="chip accent">planning${s.planning.spend ? ' (may spend)' : ''}…</span>` : '';
+    const rec = f.recommendation && f.variants.length && !done
+      ? `<div class="small" style="margin-top:2px">play <b>${esc(f.recommendation.folder)}</b> <span class="muted">· ${esc(f.recommendation.reason)}</span></div>` : '';
+    return `<tr class="${isNext ? 'next' : ''}"><td class="num">${number}</td>
+      <td><b>${esc(f.label)}</b>${f.optional ? ' <span class="chip">optional</span>' : ''} <span class="muted small">cap ${f.cap ?? '–'}</span>${f.after ? ` <span class="chip accent">played after fight ${f.after}</span>` : ''}${inPlanning}${f.error ? `<div class="small" style="color:var(--bad)">${esc(f.error)}</div>` : ''}${bagLine}${rec}
+        ${f.variants.map(v => variantHTML(v, fightOpen, f)).join('')}</td>
+      <td><div class="actions">${planButtons}</div></td></tr>`;
+  });
+  return `<table><tr><th>#</th><th>Fight</th><th></th></tr>${rows.join('')}</table>`;
+}
+
+function boxHTML(s) {
+  const b = s.box, e = s.export;
+  const exporting = e.state === 'working';
+  const status = e.state === 'ok' ? `<span class="chip good">exported ${esc(e.time)}</span>`
+    : e.state === 'error' ? `<span class="chip bad">not exported</span> <span class="small">${esc(e.message)}</span>`
+    : exporting ? `<span class="muted">exporting…</span>` : '';
+  let html = `<div class="actions" style="align-items:center"><button class="primary" ${exporting || !s.script ? 'disabled' : ''} onclick="act({action:'export'})">Export from the game</button> ${status}</div>`;
+  html += `<div class="muted small" style="margin:6px 0">Export after catching and before levelling up, then plan. Each fight's page exports again for its team check.</div>`;
+  if (!b.exists) return html + `<div class="muted">no box.txt yet</div>`;
+  html += `<div class="muted small">box.txt from ${esc(b.exported)}</div>`;
+  if (b.error) return html + `<div class="small" style="color:var(--bad)">${esc(b.error)}</div>`;
+  html += `<table class="members"><tr><th>Pokémon</th><th>Lv</th><th>Nature / ability</th><th>Moves</th></tr>`
+    + b.members.map(m => `<tr class="${m.dead ? 'dead' : ''}"><td>${esc(m.nickname ? `${m.nickname} (${m.species})` : m.species)}${m.item ? `<br><span class="muted small">@ ${esc(m.item)}</span>` : ''}</td><td>${m.level}</td><td>${esc(m.nature)}<br><span class="muted small">${esc(m.ability)}</span></td><td class="small">${esc(m.moves.join(', '))}</td></tr>`).join('')
+    + `</table>`;
+  return html;
+}
+
+function planningHTML(p) {
+  const head = p.running ? `<span class="chip accent">running</span>` : (p.exit === 0 || p.exit == null ? `<span class="chip">finished</span>` : `<span class="chip bad">stopped with an error (${p.exit})</span>`);
+  const c = p.chain;
+  const chain = !c ? '' : c.state === 'waiting' ? `<div class="small muted">Then: the may-spend plan, if this one wins without a death in fewer than ${pct(c.threshold)} of its battles and the bag holds something (also after a restart).</div>`
+    : `<div class="small muted">Spending rule: ${esc(c.reason || c.state)}</div>`;
+  return `<div class="k">Planning ${esc(p.key)}${p.spend ? ' (may spend)' : ''}</div><div class="small" style="margin-bottom:6px">${head} started ${esc(p.started)}${p.running ? ' · it keeps running if the app is closed' : ''}</div>${chain}<pre>${esc((p.log || []).join('\n'))}</pre>`;
+}
+
+// The reminders before the fight the run is heading for: what the game has made available by then,
+// as the planner counts it, with where to find it. A place ticks itself once the exporter lists a catch
+// there; tick a place by hand when its first encounter brought no catch.
+function collectHTML(c) {
+  const name = text => esc(String(text ?? '').replace(/\bPokemon\b/g, 'Pokémon'));
+  const head = `<div class="k">Collect before fight ${c.fight.index} · ${name(c.fight.label)}</div>`;
+  if (c.error) return head + `<div class="small" style="color:var(--bad)">${esc(c.error)}</div>`;
+  const box = (id, checked, fixed, title) => `<input type="checkbox" ${checked ? 'checked' : ''} ${fixed ? 'disabled' : ''} title="${esc(title)}" onchange="act({action:'collect', id:'${esc(id)}', done:this.checked})">`;
+  const fresh = x => x.new ? ' <span class="chip accent">new</span>' : '';
+  const open = { encounters: [], items: [] }, done = [];
+  for (const e of c.encounters) {
+    const later = e.later.map(l => `from after fight ${l.after}${l.methods.length ? ` (${l.methods.join(' or ')})` : ''}: ${l.species.join(', ')}`).join('; ');
+    const line = `<label class="todo">${box(e.id, e.caught || e.ticked, !!e.caught, e.caught ? 'caught here' : 'tick when the first encounter here brought no catch')}<span><b>${name(e.place)}</b> <span class="muted">${esc(e.methods.join(' or ') || 'encounter')}</span>${fresh(e)}${
+      e.caught ? ` <span class="muted">· caught ${name(e.caught)}</span>` : ''}${later ? `<br><span class="muted small">more species ${esc(later)}</span>` : ''}</span></label>`;
+    (e.caught || e.ticked ? done : open.encounters).push(line);
+  }
+  for (const i of c.items) {
+    const where = [i.place, i.how].filter(Boolean).map(esc).join(' · ');
+    const line = i.locked
+      ? `<div class="todo"><span style="width:13px"></span><span><b>${esc(i.name)}</b> <span class="muted">${where}</span> <span class="chip">after beating ${name(i.locked)}</span></span></div>`
+      : `<label class="todo">${box(i.id, i.ticked, false, 'tick once you have it')}<span><b>${esc(i.name)}</b> <span class="muted">${where}</span>${fresh(i)}</span></label>`;
+    (i.ticked ? done : open.items).push(line);
+  }
+  let html = head;
+  if (open.encounters.length) html += `<div class="todo-group small muted">Encounters</div>${open.encounters.join('')}`;
+  if (open.items.length) html += `<div class="todo-group small muted">Items, TMs, tutors, berries</div>${open.items.join('')}`;
+  if (!open.encounters.length && !open.items.length) html += '<div class="muted">Everything is collected.</div>';
+  if (done.length) html += `<details class="small" style="margin-top:6px"><summary class="muted">done (${done.length})</summary>${done.join('')}</details>`;
+  return html;
+}
+
+function render(s) {
+  put('run', esc(s.run));
+  put('script', s.script ? 'mGBA script <b>running</b>' : '<span style="color:var(--warn)">mGBA script <b>not running</b></span>');
+  put('active', s.active ? `Fight open: <a href="/fight">${esc(s.active.folder)}</a> (${esc(s.active.phase)})` : '');
+  $('setup').hidden = !!s.script;
+  const exporter = s.settings ? s.settings.exporter.join(', ') : '';
+  if (!s.script) put('setup', `<div class="k">Before you start</div><ol class="help small"><li>In mGBA: Tools › Scripting, then File › Load script: the box exporter whose functions <code>battle-hp.lua</code> calls (${esc(exporter)}${s.settings && s.settings.default_emulator ? '; for Run &amp; Bun: runandbun-exporter.lua' : ''}).</li><li>Then load <code>${esc(s.script_file)}</code>. Its console should say “Files: writing to …”.</li></ol>`);
+  put('fights', fightsHTML(s));
+  $('collect').hidden = !(s.collect && s.collect.fight);
+  if (s.collect && s.collect.fight) put('collect', collectHTML(s.collect));
+  put('box', boxHTML(s));
+  $('planning').hidden = !(s.planning && s.planning.key);
+  if (s.planning && s.planning.key) {
+    const pre = document.querySelector('#planning pre');
+    const atBottom = !pre || pre.scrollHeight - pre.scrollTop - pre.clientHeight < 40;
+    put('planning', planningHTML(s.planning));
+    const pre2 = document.querySelector('#planning pre');
+    if (pre2 && atBottom) pre2.scrollTop = pre2.scrollHeight;
+  }
+  if (s.settings) {
+    const st = s.settings, pairs = o => Object.entries(o).map(([k, v]) => `${k}: ${v}`).join(', ');
+    put('settings', `<div class="small">campaign <code>${esc(st.campaign)}</code><br>format <code>${esc(st.format)}</code>`
+      + (Object.keys(st.level_caps).length ? `<br>level caps: ${esc(pairs(st.level_caps))}` : '')
+      + (Object.keys(st.played_after).length ? `<br>played after: ${esc(pairs(st.played_after))}` : '')
+      + (Object.keys(st.opponent_ivs || {}).length ? `<br>opponents' own IVs: ${esc(Object.entries(st.opponent_ivs).map(([k, v]) => `fight ${k}: ${v.join(', ')}`).join('; '))}` : '')
+      + (Object.keys(st.resource_after || {}).length ? `<br>resource timing: ${esc(Object.entries(st.resource_after).map(([k, v]) => `${k} after fight ${v}`).join(', '))}` : '')
+      + `<br>spend below ${pct(st.spend_threshold)} without a death`
+      + `<br>emulator: ${st.default_emulator ? 'the defaults (Run &amp; Bun)' : 'the run’s own memory layout'}</div>`
+      + `<div class="muted small" style="margin-top:6px">Edit <code>${esc(st.file)}</code>, then restart the app. An optional fight planned after a later fight is won is planned as played then (its cap, its bag).</div>`);
+  }
+  const r = s.box;
+  put('resources', r.resources && r.resources.length ? `<pre>${esc(r.resources.join('\n'))}</pre>${r.resources_error ? `<div class="small" style="color:var(--bad)">${esc(r.resources_error)}</div>` : ''}<div class="muted small" style="margin-top:6px">Edit it in the run folder; the fights write deaths and spending into it.</div>` : '<div class="muted">none (every line is optional)</div>');
+}
+
+async function poll() {
+  try {
+    // In front, the overview tells the overlays that the run is between fights.
+    const r = await fetch(document.hidden ? '/api/hub' : '/api/hub?page=overview', { cache: 'no-store' });
+    state = await r.json();
+    $('offline').style.display = 'none';
+    render(state);
+  } catch (e) {
+    $('offline').style.display = 'inline';
+  }
+  setTimeout(poll, 1000);
+}
+poll();
+</script>
+</body>
+</html>

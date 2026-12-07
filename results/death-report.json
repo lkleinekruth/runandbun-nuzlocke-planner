@@ -1,0 +1,946 @@
+{
+ "run": "runs/final-v1",
+ "units": [
+  {
+   "unit": "fight27",
+   "label": "Leader Brawly (Dewford Gym)",
+   "final": {
+    "boxes": 1000,
+    "battles": 1000000,
+    "errors": 0,
+    "deaths_per_battle": 2.938185,
+    "deaths_se": 0.0359576847400784,
+    "deathless": 0.067122,
+    "deathless_se": 0.004760890167940361
+   },
+   "plan_free": {
+    "boxes": 1000,
+    "battles": 1000000,
+    "errors": 0,
+    "deaths_per_battle": 5.227032,
+    "deaths_se": 0.020534308578688612,
+    "deathless": 0.0001,
+    "deathless_se": 2.3249527748763856e-05
+   },
+   "killers_final": [
+    {
+     "opponent": "hitmontop",
+     "deaths_per_battle": 0.8701639999999999,
+     "se": 0.014383771827861982,
+     "share": 0.29615698126564527,
+     "top_in_boxes": 0.487,
+     "first_death_share": 0.34286798488119563
+    },
+    {
+     "opponent": "lopunny",
+     "deaths_per_battle": 0.671516,
+     "se": 0.014027118941885745,
+     "share": 0.2285478960650878,
+     "top_in_boxes": 0.201,
+     "first_death_share": 0.14263172676384264
+    },
+    {
+     "opponent": "combusken",
+     "deaths_per_battle": 0.583213,
+     "se": 0.012714229243499436,
+     "share": 0.19849430856123765,
+     "top_in_boxes": 0.141,
+     "first_death_share": 0.356274882674905
+    },
+    {
+     "opponent": "scraggy",
+     "deaths_per_battle": 0.544504,
+     "se": 0.012678257222118117,
+     "share": 0.18531984881823302,
+     "top_in_boxes": 0.15,
+     "first_death_share": 0.058720432896906136
+    },
+    {
+     "opponent": "poliwhirl",
+     "deaths_per_battle": 0.202487,
+     "se": 0.006506506778714786,
+     "share": 0.06891567413215982,
+     "top_in_boxes": 0.019,
+     "first_death_share": 0.034821273521296464
+    },
+    {
+     "opponent": "kubfu",
+     "deaths_per_battle": 0.066301,
+     "se": 0.004352329395871844,
+     "share": 0.022565291157636433,
+     "top_in_boxes": 0.002,
+     "first_death_share": 0.06468369926185417
+    }
+   ],
+   "killers_plan_free": [
+    {
+     "opponent": "hitmontop",
+     "deaths_per_battle": 1.311011,
+     "se": 0.010373578939740086,
+     "share": 0.25081365486187956,
+     "top_in_boxes": 0.489,
+     "first_death_share": 0.2977517751775178
+    },
+    {
+     "opponent": "lopunny",
+     "deaths_per_battle": 1.158097,
+     "se": 0.013203717800481603,
+     "share": 0.22155919458690898,
+     "top_in_boxes": 0.335,
+     "first_death_share": 0.13922992299229922
+    },
+    {
+     "opponent": "combusken",
+     "deaths_per_battle": 0.90726,
+     "se": 0.006419391792918624,
+     "share": 0.17357077592025455,
+     "top_in_boxes": 0.026,
+     "first_death_share": 0.2596269626962696
+    },
+    {
+     "opponent": "scraggy",
+     "deaths_per_battle": 0.81439,
+     "se": 0.009648420695736787,
+     "share": 0.1558035229170206,
+     "top_in_boxes": 0.096,
+     "first_death_share": 0.08027002700270026
+    },
+    {
+     "opponent": "poliwhirl",
+     "deaths_per_battle": 0.829452,
+     "se": 0.007266430671981307,
+     "share": 0.1586850817060236,
+     "top_in_boxes": 0.038,
+     "first_death_share": 0.04218521852185218
+    },
+    {
+     "opponent": "kubfu",
+     "deaths_per_battle": 0.206822,
+     "se": 0.011864914433341292,
+     "share": 0.039567770007912714,
+     "top_in_boxes": 0.016,
+     "first_death_share": 0.18093609360936094
+    }
+   ],
+   "stages_final": [],
+   "victims_final": [
+    {
+     "species": "Seadra",
+     "boxes": 521,
+     "deaths_where_fielded": 0.5847389635316699,
+     "se": 0.013578964842962404,
+     "share": 0.10368611915178928,
+     "top_killer": "Hitmontop",
+     "top_killer_share": 0.38720954278530373
+    },
+    {
+     "species": "Prinplup",
+     "boxes": 262,
+     "deaths_where_fielded": 0.5916564885496184,
+     "se": 0.01949241052532105,
+     "share": 0.05275842058958166,
+     "top_killer": "Hitmontop",
+     "top_killer_share": 0.2887932702852646
+    },
+    {
+     "species": "Lumineon",
+     "boxes": 230,
+     "deaths_where_fielded": 0.6479608695652174,
+     "se": 0.021551905125535453,
+     "share": 0.05072212947789197,
+     "top_killer": "Combusken",
+     "top_killer_share": 0.39833323268313303
+    },
+    {
+     "species": "Masquerain",
+     "boxes": 227,
+     "deaths_where_fielded": 0.6428986784140969,
+     "se": 0.02086435352681125,
+     "share": 0.049669438786189436,
+     "top_killer": "Combusken",
+     "top_killer_share": 0.5363304965122175
+    },
+    {
+     "species": "Monferno",
+     "boxes": 325,
+     "deaths_where_fielded": 0.3644892307692308,
+     "se": 0.0113262317335941,
+     "share": 0.040317066488325275,
+     "top_killer": "Scraggy",
+     "top_killer_share": 0.4956060746756262
+    },
+    {
+     "species": "Eelektrik",
+     "boxes": 194,
+     "deaths_where_fielded": 0.5515824742268042,
+     "se": 0.024270393594784917,
+     "share": 0.036419422194313836,
+     "top_killer": "Hitmontop",
+     "top_killer_share": 0.37375124991822967
+    },
+    {
+     "species": "Palpitoad",
+     "boxes": 182,
+     "deaths_where_fielded": 0.5231758241758242,
+     "se": 0.023438082394278754,
+     "share": 0.032407081242331576,
+     "top_killer": "Lopunny",
+     "top_killer_share": 0.35618265454010795
+    },
+    {
+     "species": "Croagunk",
+     "boxes": 255,
+     "deaths_where_fielded": 0.3714705882352941,
+     "se": 0.014928984034266365,
+     "share": 0.03223929058245141,
+     "top_killer": "Scraggy",
+     "top_killer_share": 0.31760358933755606
+    },
+    {
+     "species": "Grotle",
+     "boxes": 139,
+     "deaths_where_fielded": 0.6757985611510791,
+     "se": 0.024700669034699602,
+     "share": 0.03197075745740993,
+     "top_killer": "Hitmontop",
+     "top_killer_share": 0.560062169988077
+    },
+    {
+     "species": "Staravia",
+     "boxes": 172,
+     "deaths_where_fielded": 0.4594825581395349,
+     "se": 0.021745845147215614,
+     "share": 0.026897897851905172,
+     "top_killer": "Hitmontop",
+     "top_killer_share": 0.31817894244030825
+    },
+    {
+     "species": "Fletchinder",
+     "boxes": 155,
+     "deaths_where_fielded": 0.49870322580645166,
+     "se": 0.026823727802159025,
+     "share": 0.02630841829224504,
+     "top_killer": "Combusken",
+     "top_killer_share": 0.3995653242603397
+    },
+    {
+     "species": "Qwilfish",
+     "boxes": 194,
+     "deaths_where_fielded": 0.39444845360824743,
+     "se": 0.018719832654767822,
+     "share": 0.026044309667362674,
+     "top_killer": "Hitmontop",
+     "top_killer_share": 0.36242698273721624
+    }
+   ],
+   "concentration_final": {
+    "boxes": 1000,
+    "top_pair_share_mean": 0.27126529591593623,
+    "top_pair_share_median": 0.25246716211237186,
+    "top_pair_rate_mean": 0.737977,
+    "top_pair_rate_median": 0.826,
+    "top_killer_share_mean": 0.39606183193585054
+   },
+   "traces": {
+    "battles": 10000,
+    "mismatches": 0,
+    "deaths": 29310,
+    "causes": {
+     "Hitmontop: Pursuit": 4367,
+     "Lopunny: Retaliate": 3572,
+     "Combusken: Thunder Punch": 2910,
+     "Scraggy: Feint Attack": 2903,
+     "Hitmontop: Mach Punch": 2848,
+     "Scraggy: Rock Tomb": 2272,
+     "Lopunny: Headbutt": 1793,
+     "Combusken: Double Kick": 1490,
+     "Combusken: Incinerate": 1446,
+     "Hitmontop: Rock Slide": 1354,
+     "Lopunny: Drain Punch": 1152,
+     "Poliwhirl: Superpower": 672,
+     "Poliwhirl: Ice Beam": 508,
+     "Poliwhirl: Bubble Beam": 431,
+     "Poliwhirl: Hidden Power": 386,
+     "Kubfu: Brick Break": 253,
+     "Kubfu: Sucker Punch": 236,
+     "Recoil": 184,
+     "Scraggy: Power-Up Punch": 161,
+     "Hitmontop: Fake Out": 139,
+     "our own Explosion (self-KO, no damage line)": 92,
+     "Kubfu: Zen Headbutt": 78,
+     "Kubfu: Mega Punch": 63
+    },
+    "crits": {
+     "Hitmontop: Mach Punch": 470,
+     "Poliwhirl: Superpower": 170,
+     "Lopunny: Retaliate": 562,
+     "Scraggy: Rock Tomb": 203,
+     "Lopunny: Headbutt": 219,
+     "Hitmontop: Rock Slide": 173,
+     "Combusken: Thunder Punch": 283,
+     "Poliwhirl: Ice Beam": 64,
+     "Lopunny: Drain Punch": 111,
+     "Scraggy: Feint Attack": 207,
+     "Poliwhirl: Hidden Power": 30,
+     "Kubfu: Brick Break": 76,
+     "Combusken: Double Kick": 259,
+     "Hitmontop: Pursuit": 290,
+     "Combusken: Incinerate": 92,
+     "Kubfu: Mega Punch": 8,
+     "Poliwhirl: Bubble Beam": 37,
+     "Scraggy: Power-Up Punch": 53,
+     "Hitmontop: Fake Out": 13,
+     "Kubfu: Sucker Punch": 52,
+     "Kubfu: Zen Headbutt": 16
+    },
+    "super": {
+     "Hitmontop: Rock Slide": 1149,
+     "Scraggy: Rock Tomb": 892,
+     "Poliwhirl: Ice Beam": 338,
+     "Combusken: Thunder Punch": 2544,
+     "Poliwhirl: Bubble Beam": 148,
+     "Scraggy: Feint Attack": 76,
+     "Hitmontop: Pursuit": 310,
+     "Lopunny: Drain Punch": 454,
+     "Combusken: Incinerate": 701,
+     "Poliwhirl: Superpower": 140,
+     "Scraggy: Power-Up Punch": 78,
+     "Poliwhirl: Hidden Power": 279,
+     "Hitmontop: Mach Punch": 272,
+     "Combusken: Double Kick": 376,
+     "Kubfu: Brick Break": 29,
+     "Kubfu: Sucker Punch": 38,
+     "Kubfu: Zen Headbutt": 34
+    },
+    "kinds": {
+     "move": 29034,
+     "residual": 184,
+     "other": 92
+    },
+    "mismatch_examples": [],
+    "notes": [
+     {
+      "cause": "Lopunny: Retaliate",
+      "note": "doubled after a faint the turn before",
+      "deaths": 2562
+     },
+     {
+      "cause": "Hitmontop: Pursuit",
+      "note": "hit as we switched out (double power)",
+      "deaths": 1050
+     }
+    ]
+   }
+  },
+  {
+   "unit": "fight18",
+   "label": "Camper Gavi (Route 110 (South))",
+   "final": {
+    "boxes": 1000,
+    "battles": 1000000,
+    "errors": 0,
+    "deaths_per_battle": 1.9821900000000001,
+    "deaths_se": 0.03560109464384262,
+    "deathless": 0.209008,
+    "deathless_se": 0.007827735009015787
+   },
+   "plan_free": {
+    "boxes": 1000,
+    "battles": 1000000,
+    "errors": 0,
+    "deaths_per_battle": 4.991497000000001,
+    "deaths_se": 0.02509782075395387,
+    "deathless": 5e-06,
+    "deathless_se": 2.2315868748448895e-06
+   },
+   "killers_final": [
+    {
+     "opponent": "eelektrik",
+     "deaths_per_battle": 0.6082139999999999,
+     "se": 0.01563858214338677,
+     "share": 0.3068394049006402,
+     "top_in_boxes": 0.349,
+     "first_death_share": 0.3465357424601007
+    },
+    {
+     "opponent": "sunflora",
+     "deaths_per_battle": 0.49348899999999996,
+     "se": 0.010619272141715732,
+     "share": 0.24896150217688517,
+     "top_in_boxes": 0.238,
+     "first_death_share": 0.15976647045734976
+    },
+    {
+     "opponent": "dustox",
+     "deaths_per_battle": 0.48941500000000004,
+     "se": 0.014305575005963628,
+     "share": 0.24690619970840333,
+     "top_in_boxes": 0.3,
+     "first_death_share": 0.13773464206970487
+    },
+    {
+     "opponent": "ponyta",
+     "deaths_per_battle": 0.223589,
+     "se": 0.009049228730649901,
+     "share": 0.1127989748712283,
+     "top_in_boxes": 0.059,
+     "first_death_share": 0.16440621396929425
+    },
+    {
+     "opponent": "bibarel",
+     "deaths_per_battle": 0.167483,
+     "se": 0.009801037192105795,
+     "share": 0.08449391834284302,
+     "top_in_boxes": 0.054,
+     "first_death_share": 0.19155693104355037
+    }
+   ],
+   "killers_plan_free": [
+    {
+     "opponent": "eelektrik",
+     "deaths_per_battle": 1.618271,
+     "se": 0.0136356771467445,
+     "share": 0.324205543948038,
+     "top_in_boxes": 0.735,
+     "first_death_share": 0.13554167770838854
+    },
+    {
+     "opponent": "sunflora",
+     "deaths_per_battle": 0.864379,
+     "se": 0.009531100210900641,
+     "share": 0.17317029340095766,
+     "top_in_boxes": 0.033,
+     "first_death_share": 0.011714058570292852
+    },
+    {
+     "opponent": "dustox",
+     "deaths_per_battle": 0.951442,
+     "se": 0.01310306143062967,
+     "share": 0.19061255571224425,
+     "top_in_boxes": 0.134,
+     "first_death_share": 0.00020300101500507503
+    },
+    {
+     "opponent": "ponyta",
+     "deaths_per_battle": 1.052428,
+     "se": 0.0066765033147982876,
+     "share": 0.21084416158118496,
+     "top_in_boxes": 0.074,
+     "first_death_share": 0.41509107545537727
+    },
+    {
+     "opponent": "bibarel",
+     "deaths_per_battle": 0.504977,
+     "se": 0.015659217974681193,
+     "share": 0.10116744535757509,
+     "top_in_boxes": 0.024,
+     "first_death_share": 0.43745018725093626
+    }
+   ],
+   "stages_final": [],
+   "victims_final": [
+    {
+     "species": "Monferno",
+     "boxes": 323,
+     "deaths_where_fielded": 0.3044829721362229,
+     "se": 0.013114757056325926,
+     "share": 0.04961582895686085,
+     "top_killer": "Eelektrik",
+     "top_killer_share": 0.3089132468377598
+    },
+    {
+     "species": "Qwilfish",
+     "boxes": 303,
+     "deaths_where_fielded": 0.2918547854785479,
+     "se": 0.016813573567169712,
+     "share": 0.04461328126970674,
+     "top_killer": "Eelektrik",
+     "top_killer_share": 0.3086326216754116
+    },
+    {
+     "species": "Litleo",
+     "boxes": 186,
+     "deaths_where_fielded": 0.41420430107526884,
+     "se": 0.01891661311046536,
+     "share": 0.03886711162905675,
+     "top_killer": "Eelektrik",
+     "top_killer_share": 0.40268944212247865
+    },
+    {
+     "species": "Sizzlipede",
+     "boxes": 176,
+     "deaths_where_fielded": 0.4352329545454545,
+     "se": 0.02060436488309776,
+     "share": 0.0386446304340149,
+     "top_killer": "Eelektrik",
+     "top_killer_share": 0.46109058628477434
+    },
+    {
+     "species": "Buizel",
+     "boxes": 191,
+     "deaths_where_fielded": 0.39573821989528796,
+     "se": 0.02500266114852546,
+     "share": 0.03813257054066462,
+     "top_killer": "Dustox",
+     "top_killer_share": 0.36377106871642895
+    },
+    {
+     "species": "Prinplup",
+     "boxes": 266,
+     "deaths_where_fielded": 0.27228195488721807,
+     "se": 0.015061030546806577,
+     "share": 0.03653887871495669,
+     "top_killer": "Dustox",
+     "top_killer_share": 0.3377331658083311
+    },
+    {
+     "species": "Staravia",
+     "boxes": 178,
+     "deaths_where_fielded": 0.38335393258426964,
+     "se": 0.02138658857694257,
+     "share": 0.034425055115806256,
+     "top_killer": "Eelektrik",
+     "top_killer_share": 0.25157905535120245
+    },
+    {
+     "species": "Salandit",
+     "boxes": 227,
+     "deaths_where_fielded": 0.27287665198237887,
+     "se": 0.012985758645922156,
+     "share": 0.03124977928452873,
+     "top_killer": "Sunflora",
+     "top_killer_share": 0.48396106097541286
+    },
+    {
+     "species": "Tentacool",
+     "boxes": 132,
+     "deaths_where_fielded": 0.4637651515151515,
+     "se": 0.02752662341284639,
+     "share": 0.03088351772534419,
+     "top_killer": "Dustox",
+     "top_killer_share": 0.32303118414819415
+    },
+    {
+     "species": "Houndour",
+     "boxes": 131,
+     "deaths_where_fielded": 0.4233435114503817,
+     "se": 0.022662259637126314,
+     "share": 0.02797814538465031,
+     "top_killer": "Sunflora",
+     "top_killer_share": 0.4540192578167262
+    },
+    {
+     "species": "Croagunk",
+     "boxes": 124,
+     "deaths_where_fielded": 0.4383870967741935,
+     "se": 0.02368440244509893,
+     "share": 0.02742421261332163,
+     "top_killer": "Sunflora",
+     "top_killer_share": 0.420952906548933
+    },
+    {
+     "species": "Staryu",
+     "boxes": 135,
+     "deaths_where_fielded": 0.3928,
+     "se": 0.02669049474389437,
+     "share": 0.02675222859564421,
+     "top_killer": "Eelektrik",
+     "top_killer_share": 0.34304518367654824
+    }
+   ],
+   "concentration_final": {
+    "boxes": 999,
+    "top_pair_share_mean": 0.30752588479469267,
+    "top_pair_share_median": 0.28129829984544047,
+    "top_pair_rate_mean": 0.5661711711711712,
+    "top_pair_rate_median": 0.522,
+    "top_killer_share_mean": 0.46432953153761913
+   },
+   "traces": {
+    "battles": 10000,
+    "mismatches": 0,
+    "deaths": 19533,
+    "causes": {
+     "Eelektrik: Shock Wave": 3733,
+     "Dustox: Venoshock": 3231,
+     "Sunflora: Sludge Bomb": 2411,
+     "Sunflora: Energy Ball": 2045,
+     "poison": 1500,
+     "Ponyta: Play Rough": 1081,
+     "Eelektrik: Mega Drain": 892,
+     "Dustox: Infestation": 724,
+     "Infestation (trap or delayed damage)": 602,
+     "Bibarel: Aqua Jet": 574,
+     "Ponyta: Flame Wheel": 559,
+     "Bibarel: Headbutt": 518,
+     "Ponyta: Double Kick": 471,
+     "our own Explosion (self-KO, no damage line)": 395,
+     "Bibarel: Pluck": 355,
+     "burn": 182,
+     "Leech Seed (Sunflora)": 164,
+     "Eelektrik: Super Fang": 47,
+     "Leech Seed (Dustox)": 41,
+     "Bibarel: Super Fang": 7,
+     "Leech Seed (Eelektrik)": 1
+    },
+    "crits": {
+     "Sunflora: Sludge Bomb": 306,
+     "Ponyta: Play Rough": 309,
+     "Ponyta: Flame Wheel": 138,
+     "Eelektrik: Shock Wave": 619,
+     "Ponyta: Double Kick": 65,
+     "Dustox: Venoshock": 267,
+     "Dustox: Infestation": 52,
+     "Bibarel: Pluck": 85,
+     "Eelektrik: Mega Drain": 66,
+     "Sunflora: Energy Ball": 174,
+     "Bibarel: Headbutt": 82,
+     "Bibarel: Aqua Jet": 140
+    },
+    "super": {
+     "Eelektrik: Shock Wave": 1377,
+     "Sunflora: Energy Ball": 655,
+     "Eelektrik: Mega Drain": 308,
+     "Ponyta: Double Kick": 163,
+     "Bibarel: Pluck": 270,
+     "Sunflora: Sludge Bomb": 124,
+     "Dustox: Infestation": 221,
+     "Bibarel: Aqua Jet": 335,
+     "Ponyta: Flame Wheel": 132,
+     "Dustox: Venoshock": 148,
+     "Ponyta: Play Rough": 48
+    },
+    "kinds": {
+     "move": 16648,
+     "residual": 2490,
+     "other": 395
+    },
+    "mismatch_examples": [],
+    "notes": []
+   }
+  },
+  {
+   "unit": "fight19-20",
+   "label": "Team Aqua Grunt 1 + Team Aqua Grunt 2 (Slateport Museum), gauntlet",
+   "final": {
+    "boxes": 1000,
+    "battles": 1000000,
+    "errors": 0,
+    "deaths_per_battle": 0.581138,
+    "deaths_se": 0.015314471195048949,
+    "deathless": 0.629915,
+    "deathless_se": 0.008060208479669477
+   },
+   "plan_free": {
+    "boxes": 1000,
+    "battles": 1000000,
+    "errors": 0,
+    "deaths_per_battle": 2.9668,
+    "deaths_se": 0.0204488702449376,
+    "deathless": 0.0029950000000000003,
+    "deathless_se": 0.00033558246466493236
+   },
+   "killers_final": [
+    {
+     "opponent": "whirlipede",
+     "deaths_per_battle": 0.32975299999999996,
+     "se": 0.009510288827611103,
+     "share": 0.5674263255887586,
+     "top_in_boxes": 0.751,
+     "first_death_share": 0.5427077563262493
+    },
+    {
+     "opponent": "frillish",
+     "deaths_per_battle": 0.094096,
+     "se": 0.004490627631024478,
+     "share": 0.1619167908483011,
+     "top_in_boxes": 0.11,
+     "first_death_share": 0.116954213221287
+    },
+    {
+     "opponent": "skrelp",
+     "deaths_per_battle": 0.062497,
+     "se": 0.002292771421618778,
+     "share": 0.10754244258678662,
+     "top_in_boxes": 0.083,
+     "first_death_share": 0.15608035991731628
+    },
+    {
+     "opponent": "tirtouga",
+     "deaths_per_battle": 0.04284,
+     "se": 0.0026155667817109145,
+     "share": 0.07371743028334062,
+     "top_in_boxes": 0.025,
+     "first_death_share": 0.07496656173581745
+    },
+    {
+     "opponent": "mareanie",
+     "deaths_per_battle": 0.040707,
+     "se": 0.0020335162500799793,
+     "share": 0.07004704562427513,
+     "top_in_boxes": 0.026,
+     "first_death_share": 0.07994379669535377
+    },
+    {
+     "opponent": "murkrow",
+     "deaths_per_battle": 0.011245,
+     "se": 0.001505710509739219,
+     "share": 0.019349965068537936,
+     "top_in_boxes": 0.005,
+     "first_death_share": 0.029347312103976113
+    }
+   ],
+   "killers_plan_free": [
+    {
+     "opponent": "whirlipede",
+     "deaths_per_battle": 0.742654,
+     "se": 0.008398972140507254,
+     "share": 0.2503215585816368,
+     "top_in_boxes": 0.255,
+     "first_death_share": 0.04513317385569782
+    },
+    {
+     "opponent": "frillish",
+     "deaths_per_battle": 0.8466760000000001,
+     "se": 0.0066253640256571916,
+     "share": 0.28538357826614535,
+     "top_in_boxes": 0.48,
+     "first_death_share": 0.0217491386703176
+    },
+    {
+     "opponent": "skrelp",
+     "deaths_per_battle": 0.35986599999999996,
+     "se": 0.008167763120854963,
+     "share": 0.1212976944856411,
+     "top_in_boxes": 0.033,
+     "first_death_share": 0.28100260279537215
+    },
+    {
+     "opponent": "tirtouga",
+     "deaths_per_battle": 0.656285,
+     "se": 0.010088037979968418,
+     "share": 0.22120972091141972,
+     "top_in_boxes": 0.212,
+     "first_death_share": 0.519546040390971
+    },
+    {
+     "opponent": "mareanie",
+     "deaths_per_battle": 0.277975,
+     "se": 0.0060311948805097226,
+     "share": 0.09369522718080087,
+     "top_in_boxes": 0.004,
+     "first_death_share": 0.05136383468488122
+    },
+    {
+     "opponent": "murkrow",
+     "deaths_per_battle": 0.08334399999999999,
+     "se": 0.005804497554126099,
+     "share": 0.02809222057435621,
+     "top_in_boxes": 0.016,
+     "first_death_share": 0.08120520960276027
+    }
+   ],
+   "stages_final": [
+    {
+     "battle": 1,
+     "deaths_per_battle": 0.11658199999999999,
+     "se": 0.004469571606580025
+    },
+    {
+     "battle": 2,
+     "deaths_per_battle": 0.46455599999999997,
+     "se": 0.012599829545218799
+    }
+   ],
+   "victims_final": [
+    {
+     "species": "Palpitoad",
+     "boxes": 358,
+     "deaths_where_fielded": 0.12099720670391062,
+     "se": 0.0059540417050469,
+     "share": 0.07453823360372235,
+     "top_killer": "Whirlipede",
+     "top_killer_share": 0.5691991596832652
+    },
+    {
+     "species": "Remoraid",
+     "boxes": 400,
+     "deaths_where_fielded": 0.09497749999999999,
+     "se": 0.005441318761019479,
+     "share": 0.0653734569069653,
+     "top_killer": "Whirlipede",
+     "top_killer_share": 0.4367613382116817
+    },
+    {
+     "species": "Luxio",
+     "boxes": 200,
+     "deaths_where_fielded": 0.18061,
+     "se": 0.01451523162909332,
+     "share": 0.06215735333087838,
+     "top_killer": "Whirlipede",
+     "top_killer_share": 0.8070704833619401
+    },
+    {
+     "species": "Flaaffy",
+     "boxes": 205,
+     "deaths_where_fielded": 0.1290439024390244,
+     "se": 0.010714831705680815,
+     "share": 0.04552102942846622,
+     "top_killer": "Whirlipede",
+     "top_killer_share": 0.612799576623573
+    },
+    {
+     "species": "Lombre",
+     "boxes": 343,
+     "deaths_where_fielded": 0.07686297376093294,
+     "se": 0.0072921693074550304,
+     "share": 0.045366160877450795,
+     "top_killer": "Whirlipede",
+     "top_killer_share": 0.8240403580640268
+    },
+    {
+     "species": "Tynamo",
+     "boxes": 164,
+     "deaths_where_fielded": 0.12471951219512195,
+     "se": 0.012179985781073394,
+     "share": 0.035196459360771454,
+     "top_killer": "Whirlipede",
+     "top_killer_share": 0.41854893908282
+    },
+    {
+     "species": "Grotle",
+     "boxes": 267,
+     "deaths_where_fielded": 0.07539700374531835,
+     "se": 0.006782197032037862,
+     "share": 0.03464065333879388,
+     "top_killer": "Whirlipede",
+     "top_killer_share": 0.6987730366102032
+    },
+    {
+     "species": "Carvanha",
+     "boxes": 189,
+     "deaths_where_fielded": 0.10003703703703704,
+     "se": 0.011868532373404307,
+     "share": 0.03253444104498415,
+     "top_killer": "Whirlipede",
+     "top_killer_share": 0.4314804040831438
+    },
+    {
+     "species": "Deerling",
+     "boxes": 129,
+     "deaths_where_fielded": 0.14625581395348838,
+     "se": 0.016216738017911927,
+     "share": 0.032465610577866184,
+     "top_killer": "Whirlipede",
+     "top_killer_share": 0.8067525308740128
+    },
+    {
+     "species": "Prinplup",
+     "boxes": 221,
+     "deaths_where_fielded": 0.07824886877828054,
+     "se": 0.005209875981048898,
+     "share": 0.02975713169677426,
+     "top_killer": "Skrelp",
+     "top_killer_share": 0.30856415890822875
+    },
+    {
+     "species": "Deerling-Autumn",
+     "boxes": 80,
+     "deaths_where_fielded": 0.1731875,
+     "se": 0.023559949749508532,
+     "share": 0.02384115304798516,
+     "top_killer": "Whirlipede",
+     "top_killer_share": 0.8658246120534103
+    },
+    {
+     "species": "Chewtle",
+     "boxes": 155,
+     "deaths_where_fielded": 0.08648387096774193,
+     "se": 0.01196111684932024,
+     "share": 0.023066810292908052,
+     "top_killer": "Frillish",
+     "top_killer_share": 0.37165236851920924
+    }
+   ],
+   "concentration_final": {
+    "boxes": 991,
+    "top_pair_share_mean": 0.3753370315523761,
+    "top_pair_share_median": 0.3402061855670103,
+    "top_pair_rate_mean": 0.21201109989909184,
+    "top_pair_rate_median": 0.147,
+    "top_killer_share_mean": 0.5934123677200347
+   },
+   "traces": {
+    "battles": 10000,
+    "mismatches": 0,
+    "deaths": 6328,
+    "causes": {
+     "Whirlipede: Pin Missile": 1340,
+     "Whirlipede: Rollout": 1083,
+     "Whirlipede: Venoshock": 544,
+     "poison": 502,
+     "Mareanie: Venoshock": 457,
+     "Frillish: Hex": 345,
+     "Frillish: Water Pulse": 324,
+     "Whirlipede: Poison Tail": 321,
+     "Frillish: Shock Wave": 279,
+     "Rocky Helmet (Whirlipede)": 229,
+     "Skrelp: Water Pulse": 206,
+     "Tirtouga: Aqua Jet": 156,
+     "Skrelp: Acid": 143,
+     "Tirtouga: Ancient Power": 98,
+     "Tirtouga: Brine": 77,
+     "Murkrow: Payback": 54,
+     "Murkrow: Wing Attack": 51,
+     "confusion": 50,
+     "Tirtouga: Mud Shot": 47,
+     "Murkrow: Night Shade": 12,
+     "our own Explosion (self-KO, no damage line)": 10
+    },
+    "crits": {
+     "Whirlipede: Pin Missile": 218,
+     "Skrelp: Acid": 48,
+     "Mareanie: Venoshock": 272,
+     "Whirlipede: Rollout": 114,
+     "Tirtouga: Brine": 11,
+     "Whirlipede: Poison Tail": 42,
+     "Tirtouga: Aqua Jet": 19,
+     "Frillish: Hex": 90,
+     "Whirlipede: Venoshock": 45,
+     "Tirtouga: Mud Shot": 18,
+     "Frillish: Water Pulse": 35,
+     "Frillish: Shock Wave": 57,
+     "Tirtouga: Ancient Power": 24,
+     "Skrelp: Water Pulse": 53,
+     "Murkrow: Wing Attack": 27,
+     "Murkrow: Payback": 10
+    },
+    "super": {
+     "Whirlipede: Pin Missile": 680,
+     "Whirlipede: Poison Tail": 140,
+     "Tirtouga: Aqua Jet": 8,
+     "Whirlipede: Venoshock": 192,
+     "Whirlipede: Rollout": 184,
+     "Frillish: Shock Wave": 242,
+     "Murkrow: Wing Attack": 24,
+     "Tirtouga: Mud Shot": 42,
+     "Frillish: Water Pulse": 125,
+     "Skrelp: Acid": 20,
+     "Mareanie: Venoshock": 3,
+     "Frillish: Hex": 5,
+     "Murkrow: Payback": 2,
+     "Tirtouga: Ancient Power": 22,
+     "Tirtouga: Brine": 9,
+     "Skrelp: Water Pulse": 7
+    },
+    "kinds": {
+     "move": 5537,
+     "residual": 781,
+     "other": 10
+    },
+    "mismatch_examples": [],
+    "notes": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+Lead: Corvisquire
+Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+  Kubfu -> Corvisquire
+  Lopunny -> Diggersby, then Monferno
+  Combusken -> Diggersby
+  Hitmontop -> Croagunk
+  Poliwhirl -> Lumineon
+  Scraggy -> Pancham
+Matchup orders:
+  Corvisquire vs Kubfu: open with Peck
+  Croagunk vs Hitmontop: open with Seismic Toss
+  Lumineon vs Lopunny: use Secret Power; switch to the member that takes it best when its next hit would KO
+  Lumineon vs Poliwhirl: use Secret Power
+  Monferno vs Lopunny: use Mach Punch
+Everything else: take a sure KO when moving first; otherwise click what the trainer AI would click for us.

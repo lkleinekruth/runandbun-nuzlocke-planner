@@ -1,0 +1,51 @@
+{
+ "fight": 8,
+ "unit": "fight08",
+ "spend": [],
+ "smoke": false,
+ "engine": true,
+ "online": {
+  "objective": "nuzlocke",
+  "base": 2.0,
+  "deathFactor": 0.75,
+  "batches": [
+   16,
+   16,
+   32,
+   64,
+   128
+  ],
+  "zDrop": 2.0,
+  "zSelect": 2.0,
+  "confirm": 128,
+  "zConfirm": 2.0,
+  "minGain": 0.0,
+  "maxRollouts": 1500,
+  "horizon": 0,
+  "replacements": true,
+  "redrawHidden": true
+ },
+ "notes": [
+  "Bag before this fight: 1 Heart Scale, TMs none, no Rare Candy (the campaign data).",
+  "Not used in this plan: Heart Scales (--spend allows them).",
+  "Held items assumed owned (no 'Items:' line): Cheri Berry, Chesto Berry, Oran Berry, Pecha Berry."
+ ],
+ "preparation": [
+  "Croagunk: hold Cheri Berry.  [Vacuum Wave / Poison Sting / Fake Out / Mud-Slap]",
+  "Houndour: nothing to change.  [Ember / Bite / Smog / Leer]",
+  "Chimchar: nothing to change.  [Ember / Mach Punch / Scratch / Leer]",
+  "Bunnelby: nothing to change.  [Double Slap / Quick Attack / Tackle / Leer]",
+  "Paras: nothing to change.  [Bug Bite / Absorb / Stun Spore / Poison Powder]",
+  "Rookidee: nothing to change.  [Fury Attack / Peck / Leer / Sand Attack]",
+  "Uses up: nothing."
+ ],
+ "spent": {
+  "heart_scales": 0,
+  "tms": [],
+  "rare_candy": null
+ },
+ "level_cap": 12,
+ "played_after": null,
+ "campaign": "value_estimator/progression_to_brawly.json",
+ "format": "gen8runbun@@@Run and Bun Base PP"
+}

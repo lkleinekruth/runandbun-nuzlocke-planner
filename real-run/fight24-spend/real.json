@@ -1,0 +1,54 @@
+{
+ "fight": 24,
+ "unit": "fight24",
+ "spend": [
+  "heart-scales",
+  "tms",
+  "rare-candy"
+ ],
+ "smoke": false,
+ "engine": true,
+ "online": {
+  "objective": "nuzlocke",
+  "base": 2.0,
+  "deathFactor": 0.75,
+  "batches": [
+   16,
+   16,
+   32,
+   64,
+   128
+  ],
+  "zDrop": 2.0,
+  "zSelect": 2.0,
+  "confirm": 128,
+  "zConfirm": 2.0,
+  "minGain": 0.0,
+  "maxRollouts": 1500,
+  "horizon": 0,
+  "replacements": true,
+  "redrawHidden": true
+ },
+ "notes": [
+  "Bag before this fight: 2 Heart Scales, TMs Defog, Flash, Rock Blast, Swagger, the Rare Candy (the campaign data).",
+  "Held items assumed owned (no 'Items:' line): Black Glasses, Cheri Berry, Chesto Berry, Never-Melt Ice, Oran Berry, Pecha Berry, Silk Scarf, Soft Sand."
+ ],
+ "preparation": [
+  "Corvisquire: nothing to change.  [Pluck / Peck / Secret Power / Steel Wing]",
+  "Lumineon: level 21 -> 22 (Rare Candy); learn Bounce (level-up); relearn Gust (Heart Scale); forget Hidden Power, Secret Power.  [Bounce / Air Cutter / Water Pulse / Gust]",
+  "Togedemaru: relearn Steel Roller (Heart Scale); forget Secret Power; hold Oran Berry.  [Steel Roller / Fake Out / Spark / Pin Missile]",
+  "Seadra: nothing to change.  [Bubble Beam / Bubble / Hidden Power / Secret Power]",
+  "Pancham: nothing to change.  [Covet / Secret Power / Circle Throw / Karate Chop]",
+  "Diggersby: nothing to change.  [Take Down / Quick Attack / Dig / Secret Power]",
+  "Uses up: 2 Heart Scales, the Rare Candy (Lumineon)."
+ ],
+ "spent": {
+  "heart_scales": 2,
+  "tms": [],
+  "rare_candy": "Lumineon"
+ },
+ "level_cap": 21,
+ "played_after": null,
+ "campaign": "value_estimator/progression_to_brawly.json",
+ "format": "gen8runbun@@@Run and Bun Base PP"
+}

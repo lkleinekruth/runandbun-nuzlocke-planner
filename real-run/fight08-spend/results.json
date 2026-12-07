@@ -1,0 +1,1539 @@
+{
+ "unit": "fight08",
+ "fights": [
+  8
+ ],
+ "label": "Lady Cindy (Route 104 (South))",
+ "optional": false,
+ "box_seed": 0,
+ "starter": "Chimchar",
+ "starting_item": "Oran Berry",
+ "heart_scales": 1,
+ "trainers": [
+  "Lady Cindy"
+ ],
+ "box": [
+  "Finneon",
+  "Chimchar",
+  "Bunnelby",
+  "Croagunk",
+  "Houndour",
+  "Rookidee",
+  "Steenee",
+  "Paras"
+ ],
+ "party": [
+  "Croagunk",
+  "Houndour",
+  "Chimchar",
+  "Bunnelby",
+  "Paras",
+  "Rookidee"
+ ],
+ "party_keys": [
+  "real-4",
+  "real-5",
+  "real-2",
+  "real-3",
+  "real-8",
+  "real-6"
+ ],
+ "party_steps": [
+  {
+   "accepted": "Finneon->Paras",
+   "current_objective": 0.43282318115234375,
+   "best_objective": 0.4760589599609375,
+   "candidates": 12
+  },
+  {
+   "accepted": "Steenee->Rookidee",
+   "current_objective": 0.44853973388671875,
+   "best_objective": 0.5076141357421875,
+   "candidates": 12
+  },
+  {
+   "accepted": null,
+   "current_objective": 0.5065841674804688,
+   "best_objective": 0.5065841674804688,
+   "candidates": 12
+  }
+ ],
+ "screened_party": [
+  "Croagunk",
+  "Houndour",
+  "Chimchar",
+  "Bunnelby",
+  "Paras",
+  "Rookidee"
+ ],
+ "screened_party_keys": [
+  "real-4",
+  "real-5",
+  "real-2",
+  "real-3",
+  "real-8",
+  "real-6"
+ ],
+ "party_restarts": [],
+ "tier": "searched",
+ "checks": [
+  {
+   "label": "after round 1",
+   "battles": 300,
+   "deathless": 0.8466666666666667,
+   "win": 0.9966666666666667
+  },
+  {
+   "label": "after round 2",
+   "battles": 300,
+   "deathless": 0.91,
+   "win": 0.9966666666666667
+  },
+  {
+   "label": "searched",
+   "battles": 300,
+   "deathless": 0.9133333333333333,
+   "win": 1.0
+  }
+ ],
+ "restarts": [],
+ "reports": [
+  {
+   "label": "screened-damage",
+   "plan": {
+    "rules": {
+     "fallback": "damage"
+    }
+   },
+   "team": [
+    {
+     "name": "Croagunk (real-4)",
+     "species": "Croagunk",
+     "ability": "Poison Touch",
+     "nature": "Hardy",
+     "level": 12,
+     "ivs": {
+      "hp": 16,
+      "atk": 29,
+      "def": 21,
+      "spa": 0,
+      "spd": 31,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Vacuum Wave",
+      "Poison Sting",
+      "Fake Out",
+      "Mud-Slap"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Houndour (real-5)",
+     "species": "Houndour",
+     "ability": "Early Bird",
+     "nature": "Hardy",
+     "level": 12,
+     "ivs": {
+      "hp": 8,
+      "atk": 20,
+      "def": 11,
+      "spa": 8,
+      "spd": 24,
+      "spe": 14
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Ember",
+      "Bite",
+      "Smog",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Chimchar (real-2)",
+     "species": "Chimchar",
+     "ability": "Vital Spirit",
+     "nature": "Calm",
+     "level": 12,
+     "ivs": {
+      "hp": 25,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 21,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Ember",
+      "Mach Punch",
+      "Scratch",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Bunnelby (real-3)",
+     "species": "Bunnelby",
+     "ability": "Cheek Pouch",
+     "nature": "Quirky",
+     "level": 12,
+     "ivs": {
+      "hp": 15,
+      "atk": 20,
+      "def": 13,
+      "spa": 14,
+      "spd": 1,
+      "spe": 26
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Double Slap",
+      "Quick Attack",
+      "Tackle",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Paras (real-8)",
+     "species": "Paras",
+     "ability": "Effect Spore",
+     "nature": "Docile",
+     "level": 12,
+     "ivs": {
+      "hp": 1,
+      "atk": 28,
+      "def": 26,
+      "spa": 18,
+      "spd": 1,
+      "spe": 15
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Bug Bite",
+      "Absorb",
+      "Stun Spore",
+      "Poison Powder"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Rookidee (real-6)",
+     "species": "Rookidee",
+     "ability": "Unnerve",
+     "nature": "Lonely",
+     "level": 12,
+     "ivs": {
+      "hp": 26,
+      "atk": 24,
+      "def": 6,
+      "spa": 18,
+      "spd": 1,
+      "spe": 12
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Fury Attack",
+      "Peck",
+      "Leer",
+      "Sand Attack"
+     ],
+     "item": "Oran Berry"
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 1000,
+    "win_rate": 1.0,
+    "win_rate_95ci": [
+     0.9961731014136095,
+     1.0
+    ],
+    "deathless_wins": 0,
+    "mean_removed": 3.0,
+    "soft_win": 1.0,
+    "removed_fraction": 1.0,
+    "mean_player_fainted": 2.221,
+    "errors": 0,
+    "death_histogram": {
+     "1": 154,
+     "2": 512,
+     "3": 298,
+     "4": 31,
+     "5": 5
+    },
+    "removed_histogram": {
+     "3": 1000
+    },
+    "win_death_histogram": {
+     "1": 154,
+     "2": 512,
+     "3": 298,
+     "4": 31,
+     "5": 5
+    },
+    "win_within_deaths": {
+     "0": 0.0,
+     "1": 0.154,
+     "2": 0.666,
+     "3": 0.964,
+     "4": 0.995,
+     "5": 1.0
+    },
+    "nuzlocke_value": 0.5402138671875
+   },
+   "objective": 0.5402138671875,
+   "ko_share": {
+    "Minccino": 1.0,
+    "Jigglypuff": 1.0,
+    "Phanpy": 1.0
+   },
+   "death_pairs": {
+    "croagunk|jigglypuff": 774,
+    "houndour|phanpy": 536,
+    "chimchar|phanpy": 354,
+    "houndour|jigglypuff": 224,
+    "croagunk|phanpy": 138,
+    "croagunk|minccino": 88,
+    "bunnelby|phanpy": 65,
+    "chimchar|jigglypuff": 16,
+    "paras|phanpy": 12,
+    "bunnelby|jigglypuff": 6,
+    "paras|jigglypuff": 4,
+    "rookidee|jigglypuff": 2
+   }
+  },
+  {
+   "label": "final",
+   "plan": {
+    "lead": "Croagunk",
+    "openings": {
+     "paras|phanpy": "stunspore"
+    },
+    "moves": {
+     "croagunk|jigglypuff": "mudslap"
+    },
+    "rules": {
+     "escape": true,
+     "fallback": "damage",
+     "koFirst": false
+    }
+   },
+   "team": [
+    {
+     "name": "Croagunk (real-4)",
+     "species": "Croagunk",
+     "ability": "Poison Touch",
+     "nature": "Hardy",
+     "level": 12,
+     "ivs": {
+      "hp": 16,
+      "atk": 29,
+      "def": 21,
+      "spa": 0,
+      "spd": 31,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Vacuum Wave",
+      "Poison Sting",
+      "Fake Out",
+      "Mud-Slap"
+     ],
+     "item": "Cheri Berry"
+    },
+    {
+     "name": "Houndour (real-5)",
+     "species": "Houndour",
+     "ability": "Early Bird",
+     "nature": "Hardy",
+     "level": 12,
+     "ivs": {
+      "hp": 8,
+      "atk": 20,
+      "def": 11,
+      "spa": 8,
+      "spd": 24,
+      "spe": 14
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Ember",
+      "Bite",
+      "Smog",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Chimchar (real-2)",
+     "species": "Chimchar",
+     "ability": "Vital Spirit",
+     "nature": "Calm",
+     "level": 12,
+     "ivs": {
+      "hp": 25,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 21,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Ember",
+      "Mach Punch",
+      "Scratch",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Bunnelby (real-3)",
+     "species": "Bunnelby",
+     "ability": "Cheek Pouch",
+     "nature": "Quirky",
+     "level": 12,
+     "ivs": {
+      "hp": 15,
+      "atk": 20,
+      "def": 13,
+      "spa": 14,
+      "spd": 1,
+      "spe": 26
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Double Slap",
+      "Quick Attack",
+      "Tackle",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Paras (real-8)",
+     "species": "Paras",
+     "ability": "Effect Spore",
+     "nature": "Docile",
+     "level": 12,
+     "ivs": {
+      "hp": 1,
+      "atk": 28,
+      "def": 26,
+      "spa": 18,
+      "spd": 1,
+      "spe": 15
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Bug Bite",
+      "Absorb",
+      "Stun Spore",
+      "Poison Powder"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Rookidee (real-6)",
+     "species": "Rookidee",
+     "ability": "Unnerve",
+     "nature": "Lonely",
+     "level": 12,
+     "ivs": {
+      "hp": 26,
+      "atk": 24,
+      "def": 6,
+      "spa": 18,
+      "spd": 1,
+      "spe": 12
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Fury Attack",
+      "Peck",
+      "Leer",
+      "Sand Attack"
+     ],
+     "item": "Oran Berry"
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 996,
+    "win_rate": 0.996,
+    "win_rate_95ci": [
+     0.9897602795701941,
+     0.9984434370321067
+    ],
+    "deathless_wins": 899,
+    "mean_removed": 2.996,
+    "soft_win": 0.998,
+    "removed_fraction": 0.9986666666666667,
+    "mean_player_fainted": 0.144,
+    "errors": 0,
+    "death_histogram": {
+     "0": 899,
+     "1": 85,
+     "2": 7,
+     "3": 2,
+     "5": 3,
+     "6": 4
+    },
+    "removed_histogram": {
+     "2": 4,
+     "3": 996
+    },
+    "win_death_histogram": {
+     "0": 899,
+     "1": 85,
+     "2": 7,
+     "3": 2,
+     "5": 3
+    },
+    "win_within_deaths": {
+     "0": 0.899,
+     "1": 0.984,
+     "2": 0.991,
+     "3": 0.993,
+     "4": 0.993,
+     "5": 0.996
+    },
+    "nuzlocke_value": 0.96859912109375
+   },
+   "objective": 0.96859912109375,
+   "ko_share": {
+    "Minccino": 1.0,
+    "Jigglypuff": 1.0,
+    "Phanpy": 0.996
+   },
+   "death_pairs": {
+    "chimchar|phanpy": 55,
+    "croagunk|jigglypuff": 33,
+    "croagunk|phanpy": 12,
+    "rookidee|phanpy": 11,
+    "houndour|phanpy": 11,
+    "paras|phanpy": 11,
+    "chimchar|jigglypuff": 6,
+    "bunnelby|phanpy": 4,
+    "croagunk|minccino": 1
+   }
+  }
+ ],
+ "start_policy": "damage-fallback",
+ "screened_policies": {
+  "ai-fallback": {
+   "battles": 1000,
+   "wins": 998,
+   "win_rate": 0.998,
+   "win_rate_95ci": [
+    0.9927370411104123,
+    0.9994513678975429
+   ],
+   "deathless_wins": 0,
+   "mean_removed": 2.998,
+   "soft_win": 0.999,
+   "removed_fraction": 0.9993333333333334,
+   "mean_player_fainted": 2.523,
+   "errors": 0,
+   "death_histogram": {
+    "1": 123,
+    "2": 381,
+    "3": 364,
+    "4": 116,
+    "5": 14,
+    "6": 2
+   },
+   "removed_histogram": {
+    "2": 2,
+    "3": 998
+   },
+   "win_death_histogram": {
+    "1": 123,
+    "2": 381,
+    "3": 364,
+    "4": 116,
+    "5": 14
+   },
+   "win_within_deaths": {
+    "0": 0.0,
+    "1": 0.123,
+    "2": 0.504,
+    "3": 0.868,
+    "4": 0.984,
+    "5": 0.998
+   },
+   "nuzlocke_value": 0.500328369140625
+  },
+  "damage-fallback": {
+   "battles": 1000,
+   "wins": 1000,
+   "win_rate": 1.0,
+   "win_rate_95ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "deathless_wins": 0,
+   "mean_removed": 3.0,
+   "soft_win": 1.0,
+   "removed_fraction": 1.0,
+   "mean_player_fainted": 2.221,
+   "errors": 0,
+   "death_histogram": {
+    "1": 154,
+    "2": 512,
+    "3": 298,
+    "4": 31,
+    "5": 5
+   },
+   "removed_histogram": {
+    "3": 1000
+   },
+   "win_death_histogram": {
+    "1": 154,
+    "2": 512,
+    "3": 298,
+    "4": 31,
+    "5": 5
+   },
+   "win_within_deaths": {
+    "0": 0.0,
+    "1": 0.154,
+    "2": 0.666,
+    "3": 0.964,
+    "4": 0.995,
+    "5": 1.0
+   },
+   "nuzlocke_value": 0.5402138671875
+  }
+ },
+ "final_deathless": 0.899,
+ "final_stages": null,
+ "death_pairs": {
+  "chimchar|phanpy": 55,
+  "croagunk|jigglypuff": 33,
+  "croagunk|phanpy": 12,
+  "rookidee|phanpy": 11,
+  "houndour|phanpy": 11,
+  "paras|phanpy": 11,
+  "chimchar|jigglypuff": 6,
+  "bunnelby|phanpy": 4,
+  "croagunk|minccino": 1
+ },
+ "ko_share": {
+  "Minccino": 1.0,
+  "Jigglypuff": 1.0,
+  "Phanpy": 0.996
+ },
+ "steps": [
+  {
+   "kind": "item",
+   "member": "Croagunk",
+   "accepted": "Oran Berry->Cheri Berry",
+   "current_objective": 0.5327037464488636,
+   "best_objective": 0.5695662064985796,
+   "candidates": 3
+  },
+  {
+   "kind": "item",
+   "member": "Houndour",
+   "accepted": null,
+   "current_objective": 0.5863370028409091,
+   "best_objective": 0.5863370028409091,
+   "candidates": 3
+  },
+  {
+   "kind": "item",
+   "member": "Chimchar",
+   "accepted": null,
+   "current_objective": 0.5693081942471591,
+   "best_objective": 0.5693081942471591,
+   "candidates": 3
+  },
+  {
+   "kind": "item",
+   "member": "Bunnelby",
+   "accepted": null,
+   "current_objective": 0.5710726651278409,
+   "best_objective": 0.5710726651278409,
+   "candidates": 3
+  },
+  {
+   "kind": "item",
+   "member": "Paras",
+   "accepted": null,
+   "current_objective": 0.5760165127840909,
+   "best_objective": 0.5760165127840909,
+   "candidates": 3
+  },
+  {
+   "kind": "item",
+   "member": "Rookidee",
+   "accepted": null,
+   "current_objective": 0.5832408558238636,
+   "best_objective": 0.5832408558238636,
+   "candidates": 3
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": null,
+   "current_objective": 0.5732955932617188,
+   "best_objective": 0.5732955932617188,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": "escape=True",
+   "current_objective": 0.580108642578125,
+   "best_objective": 0.943115234375,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Minccino]",
+   "accepted": null,
+   "current_objective": 0.9382607142130533,
+   "best_objective": 0.9382607142130533,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Jigglypuff]",
+   "accepted": null,
+   "current_objective": 0.9409157435099283,
+   "best_objective": 0.9409157435099283,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Phanpy]",
+   "accepted": "answer[Phanpy]=Paras",
+   "current_objective": 0.93682861328125,
+   "best_objective": 0.9426447550455729,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "pair[croagunk|jigglypuff]",
+   "accepted": "moves[croagunk|jigglypuff]=mudslap",
+   "current_objective": 0.9412943522135416,
+   "best_objective": 0.957122802734375,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chimchar|jigglypuff]",
+   "accepted": null,
+   "current_objective": 0.9462218284606934,
+   "best_objective": 0.9462218284606934,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[paras|phanpy]",
+   "accepted": null,
+   "current_objective": 0.9599685668945312,
+   "best_objective": 0.9599685668945312,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[croagunk|minccino]",
+   "accepted": null,
+   "current_objective": 0.9465792973836263,
+   "best_objective": 0.9465792973836263,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chimchar|phanpy]",
+   "accepted": null,
+   "current_objective": 0.9570341110229492,
+   "best_objective": 0.9570341110229492,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[houndour|jigglypuff]",
+   "accepted": null,
+   "current_objective": 0.9487813313802084,
+   "best_objective": 0.9487813313802084,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[bunnelby|phanpy]",
+   "accepted": null,
+   "current_objective": 0.9647725423177084,
+   "best_objective": 0.9647725423177084,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[houndour|phanpy]",
+   "accepted": null,
+   "current_objective": 0.9521077473958334,
+   "best_objective": 0.9521077473958334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[croagunk|phanpy]",
+   "accepted": null,
+   "current_objective": 0.9589436848958334,
+   "best_objective": 0.9589436848958334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[paras|jigglypuff]",
+   "accepted": null,
+   "current_objective": 0.9566650390625,
+   "best_objective": 0.9566650390625,
+   "candidates": 9
+  },
+  {
+   "kind": "item",
+   "member": "Croagunk",
+   "accepted": null,
+   "current_objective": 0.9613678672096946,
+   "best_objective": 0.9613678672096946,
+   "candidates": 3
+  },
+  {
+   "kind": "item",
+   "member": "Houndour",
+   "accepted": null,
+   "current_objective": 0.9489943764426492,
+   "best_objective": 0.9489943764426492,
+   "candidates": 3
+  },
+  {
+   "kind": "item",
+   "member": "Chimchar",
+   "accepted": null,
+   "current_objective": 0.9532890319824219,
+   "best_objective": 0.9532890319824219,
+   "candidates": 3
+  },
+  {
+   "kind": "item",
+   "member": "Bunnelby",
+   "accepted": null,
+   "current_objective": 0.9591286399147727,
+   "best_objective": 0.9591286399147727,
+   "candidates": 3
+  },
+  {
+   "kind": "item",
+   "member": "Paras",
+   "accepted": null,
+   "current_objective": 0.9677266207608309,
+   "best_objective": 0.9677266207608309,
+   "candidates": 3
+  },
+  {
+   "kind": "item",
+   "member": "Rookidee",
+   "accepted": null,
+   "current_objective": 0.9501682628284801,
+   "best_objective": 0.9501682628284801,
+   "candidates": 3
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": null,
+   "current_objective": 0.9442221323649088,
+   "best_objective": 0.9442221323649088,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": "koFirst=False",
+   "current_objective": 0.9612741470336914,
+   "best_objective": 0.9827143351236979,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Minccino]",
+   "accepted": null,
+   "current_objective": 0.9759499231974283,
+   "best_objective": 0.9759499231974283,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Jigglypuff]",
+   "accepted": null,
+   "current_objective": 0.9680967330932617,
+   "best_objective": 0.9680967330932617,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Phanpy]",
+   "accepted": null,
+   "current_objective": 0.962977409362793,
+   "best_objective": 0.962977409362793,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "pair[croagunk|jigglypuff]",
+   "accepted": null,
+   "current_objective": 0.9769694010416666,
+   "best_objective": 0.9769694010416666,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chimchar|phanpy]",
+   "accepted": null,
+   "current_objective": 0.9682493209838867,
+   "best_objective": 0.9682493209838867,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[paras|phanpy]",
+   "accepted": "openings[paras|phanpy]=stunspore",
+   "current_objective": 0.9758046468098959,
+   "best_objective": 0.9789301554361979,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[croagunk|phanpy]",
+   "accepted": null,
+   "current_objective": 0.9719340006510416,
+   "best_objective": 0.9719340006510416,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chimchar|jigglypuff]",
+   "accepted": null,
+   "current_objective": 0.9705174763997396,
+   "best_objective": 0.9705174763997396,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[croagunk|minccino]",
+   "accepted": null,
+   "current_objective": 0.9743754069010416,
+   "best_objective": 0.9743754069010416,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[houndour|jigglypuff]",
+   "accepted": null,
+   "current_objective": 0.9679746627807617,
+   "best_objective": 0.9679746627807617,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[bunnelby|phanpy]",
+   "accepted": null,
+   "current_objective": 0.976313591003418,
+   "best_objective": 0.976313591003418,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[houndour|phanpy]",
+   "accepted": null,
+   "current_objective": 0.9769694010416666,
+   "best_objective": 0.9769694010416666,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chimchar|minccino]",
+   "accepted": null,
+   "current_objective": 0.9681526819864908,
+   "best_objective": 0.9681526819864908,
+   "candidates": 9
+  },
+  {
+   "kind": "item",
+   "member": "Croagunk",
+   "accepted": null,
+   "current_objective": 0.9662173878062855,
+   "best_objective": 0.9662173878062855,
+   "candidates": 3
+  },
+  {
+   "kind": "item",
+   "member": "Houndour",
+   "accepted": null,
+   "current_objective": 0.9735662286931818,
+   "best_objective": 0.9735662286931818,
+   "candidates": 3
+  },
+  {
+   "kind": "item",
+   "member": "Chimchar",
+   "accepted": null,
+   "current_objective": 0.9646329012784091,
+   "best_objective": 0.9646329012784091,
+   "candidates": 3
+  },
+  {
+   "kind": "item",
+   "member": "Bunnelby",
+   "accepted": null,
+   "current_objective": 0.9799998890269886,
+   "best_objective": 0.9799998890269886,
+   "candidates": 3
+  },
+  {
+   "kind": "item",
+   "member": "Paras",
+   "accepted": null,
+   "current_objective": 0.9561207511208274,
+   "best_objective": 0.9561207511208274,
+   "candidates": 3
+  },
+  {
+   "kind": "item",
+   "member": "Rookidee",
+   "accepted": null,
+   "current_objective": 0.9709694602272727,
+   "best_objective": 0.9709694602272727,
+   "candidates": 3
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": null,
+   "current_objective": 0.9673388799031576,
+   "best_objective": 0.9673388799031576,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": null,
+   "current_objective": 0.9716494878133138,
+   "best_objective": 0.9716494878133138,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Minccino]",
+   "accepted": null,
+   "current_objective": 0.9697418212890625,
+   "best_objective": 0.9697418212890625,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Jigglypuff]",
+   "accepted": null,
+   "current_objective": 0.9679416020711263,
+   "best_objective": 0.9679416020711263,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Phanpy]",
+   "accepted": "answer[Phanpy]=none",
+   "current_objective": 0.9660313924153646,
+   "best_objective": 0.97802734375,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chimchar|phanpy]",
+   "accepted": null,
+   "current_objective": 0.9704160690307617,
+   "best_objective": 0.9704160690307617,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[croagunk|jigglypuff]",
+   "accepted": null,
+   "current_objective": 0.9679673512776693,
+   "best_objective": 0.9679673512776693,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[rookidee|phanpy]",
+   "accepted": null,
+   "current_objective": 0.9755859375,
+   "best_objective": 0.9755859375,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[paras|phanpy]",
+   "accepted": null,
+   "current_objective": 0.9686155319213867,
+   "best_objective": 0.9686155319213867,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chimchar|jigglypuff]",
+   "accepted": null,
+   "current_objective": 0.9699583053588867,
+   "best_objective": 0.9699583053588867,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[croagunk|minccino]",
+   "accepted": null,
+   "current_objective": 0.9773356119791666,
+   "best_objective": 0.9773356119791666,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[houndour|phanpy]",
+   "accepted": null,
+   "current_objective": 0.9745686848958334,
+   "best_objective": 0.9745686848958334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[houndour|jigglypuff]",
+   "accepted": null,
+   "current_objective": 0.9765726725260416,
+   "best_objective": 0.9765726725260416,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[bunnelby|phanpy]",
+   "accepted": null,
+   "current_objective": 0.9735492070515951,
+   "best_objective": 0.9735492070515951,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[croagunk|phanpy]",
+   "accepted": null,
+   "current_objective": 0.9695332845052084,
+   "best_objective": 0.9695332845052084,
+   "candidates": 9
+  }
+ ],
+ "final_setup": {
+  "format_id": "gen8runbun@@@Run and Bun Base PP",
+  "trainer": "Lady Cindy",
+  "player_team": [
+   {
+    "name": "Croagunk (real-4)",
+    "species": "Croagunk",
+    "ability": "Poison Touch",
+    "nature": "Hardy",
+    "level": 12,
+    "ivs": {
+     "hp": 16,
+     "atk": 29,
+     "def": 21,
+     "spa": 0,
+     "spd": 31,
+     "spe": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Vacuum Wave",
+     "Poison Sting",
+     "Fake Out",
+     "Mud-Slap"
+    ],
+    "item": "Cheri Berry"
+   },
+   {
+    "name": "Houndour (real-5)",
+    "species": "Houndour",
+    "ability": "Early Bird",
+    "nature": "Hardy",
+    "level": 12,
+    "ivs": {
+     "hp": 8,
+     "atk": 20,
+     "def": 11,
+     "spa": 8,
+     "spd": 24,
+     "spe": 14
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Ember",
+     "Bite",
+     "Smog",
+     "Leer"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Chimchar (real-2)",
+    "species": "Chimchar",
+    "ability": "Vital Spirit",
+    "nature": "Calm",
+    "level": 12,
+    "ivs": {
+     "hp": 25,
+     "atk": 31,
+     "def": 31,
+     "spa": 31,
+     "spd": 21,
+     "spe": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Ember",
+     "Mach Punch",
+     "Scratch",
+     "Leer"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Bunnelby (real-3)",
+    "species": "Bunnelby",
+    "ability": "Cheek Pouch",
+    "nature": "Quirky",
+    "level": 12,
+    "ivs": {
+     "hp": 15,
+     "atk": 20,
+     "def": 13,
+     "spa": 14,
+     "spd": 1,
+     "spe": 26
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Double Slap",
+     "Quick Attack",
+     "Tackle",
+     "Leer"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Paras (real-8)",
+    "species": "Paras",
+    "ability": "Effect Spore",
+    "nature": "Docile",
+    "level": 12,
+    "ivs": {
+     "hp": 1,
+     "atk": 28,
+     "def": 26,
+     "spa": 18,
+     "spd": 1,
+     "spe": 15
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Bug Bite",
+     "Absorb",
+     "Stun Spore",
+     "Poison Powder"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Rookidee (real-6)",
+    "species": "Rookidee",
+    "ability": "Unnerve",
+    "nature": "Lonely",
+    "level": 12,
+    "ivs": {
+     "hp": 26,
+     "atk": 24,
+     "def": 6,
+     "spa": 18,
+     "spd": 1,
+     "spe": 12
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Fury Attack",
+     "Peck",
+     "Leer",
+     "Sand Attack"
+    ],
+    "item": "Oran Berry"
+   }
+  ],
+  "opponent_team": [
+   {
+    "species": "Minccino",
+    "level": 10,
+    "moves": [
+     "Swift",
+     "Attract",
+     "Thunder Wave"
+    ],
+    "nature": "Modest",
+    "ability": "Cute Charm",
+    "item": "Oran Berry"
+   },
+   {
+    "species": "Jigglypuff",
+    "level": 10,
+    "moves": [
+     "Round",
+     "Draining Kiss",
+     "Attract",
+     "Thunder Wave"
+    ],
+    "nature": "Bold",
+    "ability": "Cute Charm",
+    "item": "Oran Berry"
+   },
+   {
+    "species": "Phanpy",
+    "level": 10,
+    "moves": [
+     "Stomp",
+     "Attract"
+    ],
+    "nature": "Jolly",
+    "ability": "Cute Charm",
+    "item": "Oran Berry"
+   }
+  ],
+  "max_turns": 100
+ },
+ "seconds": 1752,
+ "timings": {
+  "party": 58.8,
+  "screened_heldout": 32.6,
+  "search": 1640.5,
+  "final_heldout": 19.2
+ },
+ "workers": 10,
+ "host": "pc",
+ "battles_played": 123324,
+ "evaluations_logged": 796,
+ "budget": {
+  "held_out": 1000,
+  "trivial_deathless": 0.995,
+  "stop_deathless": 0.995,
+  "check_battles": 300,
+  "hard_below": 0.8,
+  "party_restarts": 3,
+  "rank_battles": 300,
+  "restarts": 0,
+  "restart_rounds": 6,
+  "restart_battles_small": 25000,
+  "restart_battles": 35000,
+  "restart_start": "scratch",
+  "validation_battles": 2000,
+  "plan": {
+   "screen_battles": 96,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "rounds": 2,
+   "top_pairs": 6,
+   "removed_weight": 0.2,
+   "objective": "nuzlocke",
+   "soft_base": 2.0,
+   "death_factor": 0.75,
+   "death_pairs": 4,
+   "death_mass": 0.0,
+   "death_mass_pairs": 14,
+   "min_improvement": 0.003,
+   "accept_z": 1.0,
+   "seed": 1,
+   "vocabulary": "base",
+   "max_battles": 0,
+   "condition_hp_levels": [
+    0.25,
+    0.5
+   ],
+   "condition_statuses": [
+    "slp"
+   ],
+   "max_condition_rules": 2,
+   "condition_pairs": 8,
+   "answer_gates": [
+    50
+   ],
+   "search_lead": true
+  },
+  "party": {
+   "screen_battles": 32,
+   "confirm_battles": 96,
+   "finalists": 3,
+   "iterations": 6,
+   "neighbours": 12
+  },
+  "moveset": {
+   "rounds": 3,
+   "screen_battles": 64,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "plan_rounds": 1,
+   "search_items": true
+  }
+ }
+}

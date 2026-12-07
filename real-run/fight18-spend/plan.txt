@@ -1,0 +1,9 @@
+Lead: Monferno
+Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+  Ponyta -> Tentacool
+  Eelektrik -> Lumineon
+  Sunflora -> Houndour
+  Dustox -> Corvisquire
+Matchup orders:
+  Tentacool vs Dustox: open with Hidden Power
+Everything else: take a sure KO when moving first; switch out of any predicted KO (margin 1.0); otherwise use the highest expected-damage move.

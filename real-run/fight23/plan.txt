@@ -1,0 +1,4 @@
+Lead: Togedemaru
+Matchup orders:
+  Togedemaru vs Mankey: use Fake Out
+Everything else: take a sure KO when moving first; otherwise click what the trainer AI would click for us.

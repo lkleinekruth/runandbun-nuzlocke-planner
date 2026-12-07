@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Between fights</title>
+<style>
+  /* The between-fights card: 1920 x 1080, for an OBS browser source in its own scene, or a
+     screenshot for the edit. /card shows the open fight (else the next one to play); /card?fight=fight02
+     any fight. Everything comes from the run folder, so nothing is made per fight. */
+  :root { --bg: #0e1015; --panel: #151821; --line: rgba(255,255,255,0.08); --text: #eef0f4; --muted: #a3abb9;
+          --accent: #6aa9ff; --good: #46c08a; --warn: #f0c445; --bad: #f05a5e; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); }
+  body { width: 1920px; height: 1080px; overflow: hidden; padding: 48px 72px; display: flex; flex-direction: column; gap: 28px;
+         font: 26px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-variant-numeric: tabular-nums; }
+  .k { font-size: 18px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
+  .muted { color: var(--muted); }
+  header { display: flex; align-items: flex-end; gap: 40px; }
+  header .who b { display: block; font-size: 64px; line-height: 1.05; }
+  header .who span { font-size: 28px; color: var(--muted); }
+  header .end { margin-left: auto; display: flex; align-items: center; gap: 28px; }
+  header .prog-block { text-align: right; }
+  header .prog-block .big { font-size: 40px; font-weight: 700; }
+  .prog { width: 360px; height: 8px; border-radius: 4px; background: rgba(255,255,255,.10); margin: 10px 0 0 auto; overflow: hidden; }
+  .prog i { display: block; height: 100%; background: var(--accent); }
+  .egg { display: flex; align-items: center; }
+  .egg canvas { display: block; }
+  /* Three columns: since the last fight, the preparation, and the plan as chapter 6's plan card shows it. */
+  main { flex: 1; display: grid; grid-template-columns: 0.8fr 1fr 1.1fr; gap: 28px; min-height: 0; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 28px 30px; overflow: hidden; }
+  .result { font-size: 34px; font-weight: 700; margin-bottom: 28px; }
+  .won { color: var(--good); }
+  .lost { color: var(--bad); }
+  .list { list-style: none; margin: 0 0 28px; padding: 0; }
+  .list li { display: flex; align-items: baseline; gap: 14px; padding: 8px 0; border-top: 1px solid var(--line); }
+  .list li:first-child { border-top: none; }
+  .list .nm { font-weight: 650; }
+  .list .end { margin-left: auto; color: var(--muted); font-size: 22px; text-align: right; }
+  .list .nm, .list li > .muted { white-space: nowrap; }
+  .note { font-style: italic; color: var(--muted); border-left: 3px solid var(--line); padding-left: 16px; white-space: pre-wrap; font-size: 24px; }
+  .mon { padding: 12px 0; border-top: 1px solid var(--line); }
+  .mon:first-child { border-top: none; padding-top: 0; }
+  .mon .top { display: flex; align-items: baseline; gap: 14px; }
+  .mon .nm { font-weight: 650; font-size: 28px; }
+  .mon .lv { color: var(--muted); }
+  .mon .what { font-size: 21px; margin-top: 2px; }
+  .mon .moves { font-size: 19px; color: var(--muted); }
+  .plan { font-size: 22px; }
+  .plan .lab { font-size: 16px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #b9d4ff; margin: 16px 0 4px; }
+  /* A column whose content is taller than its box is scaled down to fit (a full party with much to prepare, a
+     long plan), never cut off: see fit(). */
+  .fit { transform-origin: top left; }
+  .plan .k + .lab { margin-top: 0; }
+  .plan .hint { font-size: 18px; color: var(--muted); margin-bottom: 4px; }
+  .plan table { border-collapse: collapse; }
+  .plan td { padding: 3px 0; vertical-align: top; }
+  .plan td + td { padding-left: 16px; }
+  .plan .lead { font-size: 28px; font-weight: 650; }
+  .tag { font-size: 16px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 2px 10px; border-radius: 6px;
+         background: rgba(106,169,255,.22); color: #b9d4ff; }
+  footer { display: flex; gap: 48px; align-items: baseline; font-size: 26px; }
+  footer b { font-size: 34px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header>
+  <div class="who"><div class="k" id="kicker">between fights</div><b id="name"></b><span id="place"></span></div>
+  <div class="end" id="end"><div class="prog-block" id="progress"></div></div>
+</header>
+<main>
+  <section class="card" id="since"></section>
+  <section class="card" id="prepared"></section>
+  <section class="card plan" id="plan"></section>
+</main>
+<footer id="foot"></footer>
+<script src="/overlay/egg.js"></script>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const pct = x => x == null ? '–' : `${(100 * x).toFixed(x > 0.99 && x < 1 ? 1 : 0)}%`;
+const duration = s => s == null ? '' : s < 90 ? `${Math.round(s)} s` : s < 5400 ? `${Math.round(s / 60)} min` : `${(s / 3600).toFixed(1)} h`;
+const cache = {};
+function put(id, html) { if (cache[id] !== html) { cache[id] = html; $(id).innerHTML = html; } }
+const wanted = new URLSearchParams(location.search).get('fight');
+// The game data write "Pokemon"; the viewer reads "Pokémon".
+const shown = text => String(text ?? '').replace(/\bPokemon\b/g, 'Pokémon');
+
+function sinceHTML(c) {
+  const parts = [];
+  if (c.previous) {
+    const p = c.previous;
+    parts.push(`<div class="k">since fight ${p.index} · ${esc(shown(p.label))}</div>
+      <div class="result ${p.won ? 'won' : 'lost'}">${p.won ? 'Won' : 'Lost'}${p.deaths.length ? ` · lost ${esc(p.deaths.join(', '))}` : ' · nobody fell'}</div>`);
+  } else {
+    parts.push(`<div class="k">the start of the run</div>`);
+  }
+  parts.push(`<div class="k">${c.previous ? 'caught since' : 'the box'}</div>`);
+  parts.push(c.caught.length ? `<ul class="list">${c.caught.map(m => `<li><span class="nm">${esc(m.nickname || m.species)}</span>${m.nickname ? `<span class="muted">${esc(m.species)}</span>` : ''}<span class="muted">Lv ${m.level}</span><span class="end">${esc(m.place || '')}${m.method ? ` · ${esc(m.method)}` : ''}</span></li>`).join('')}</ul>`
+    : `<div class="muted" style="margin-bottom:28px">nothing new</div>`);
+  if (c.dead.length) parts.push(`<div class="k">fallen so far</div><div style="margin-bottom:28px">${esc(c.dead.join(', '))}</div>`);
+  if (c.notes) parts.push(`<div class="note">${esc(c.notes)}</div>`);
+  return parts.join('');
+}
+
+// One member's preparation in words: "Lv 2 → 12 · learns Bubble Beam, Quick Attack · forgets Bubble · holds Oran Berry".
+function stepsText(steps) {
+  const out = [];
+  for (const step of steps) {
+    if (step.startsWith('level ')) out.push('Lv ' + step.slice(6).replace('->', '→'));
+    else if (/^(learn|relearn|teach) /.test(step)) out.push(step.replace(/ \(level-up\)$/, ''));
+    else out.push(step);
+  }
+  const learned = out.filter(s => /^(learn|relearn|teach) /.test(s));
+  const rest = out.filter(s => !/^(learn|relearn|teach) /.test(s));
+  const merged = learned.length ? ['learns ' + learned.map(s => s.replace(/^(learn|relearn|teach) /, '')).join(', ')] : [];
+  return [...rest.filter(s => s.startsWith('Lv ')), ...merged, ...rest.filter(s => !s.startsWith('Lv '))
+    .map(s => s.replace(/^forget /, 'forgets ').replace(/^evolve into /, 'evolves into ').replace(/^hold /, 'holds '))];
+}
+function preparedHTML(c) {
+  if (!c.planned) return `<div class="k">prepared for this fight</div><div class="muted">not planned yet</div>`;
+  const prep = {};
+  for (const e of c.preparation) prep[e.name] = e;
+  const lead = c.team.length ? (c.team[0].nickname || c.team[0].species) : null;
+  const team = c.team.map(m => {
+    const name = m.nickname || m.species;
+    const e = prep[name] || { steps: [], moves: m.moves };
+    const what = stepsText(e.steps);
+    return `<div class="mon"><div class="top"><span class="nm">${esc(name)}</span>${name === lead ? '<span class="tag">lead</span>' : ''}<span class="lv">Lv ${esc(m.level)}</span></div>
+      <div class="what">${what.length ? what.map(esc).join(' · ') : '<span class="muted">nothing to change</span>'}</div>
+      <div class="moves">${(e.moves.length ? e.moves : m.moves).map(esc).join(' · ')}${m.item ? ` · holds ${esc(m.item)}` : ''}</div></div>`;
+  }).join('');
+  return `<div class="k">prepared for this fight</div>${team}<div class="muted" style="margin-top:16px">uses up: ${esc(c.uses || 'nothing')}</div>`;
+}
+
+// The plan, as chapter 6's plan card shows it: the planner's own words (plan.txt), only laid out.
+function planHTML(c) {
+  const head = '<div class="k">the plan</div>';
+  if (!c.planned || !c.plan) return head + '<div class="muted">not planned yet</div>';
+  const p = c.plan, parts = [head];
+  parts.push(`<div class="lab">Lead</div><div class="lead">${esc(p.lead || '')}</div>`);
+  if (p.answers.length) parts.push(`<div class="lab">Answers</div><div class="hint">${esc(p.answers_note)}</div><table>${
+    p.answers.map(([opponent, members]) => `<tr><td>${esc(opponent)}</td><td>→ ${esc(members)}</td></tr>`).join('')}</table>`);
+  if (p.orders.length) parts.push(`<div class="lab">Matchup orders</div><table>${
+    p.orders.map(([pair, orders]) => `<tr><td style="white-space:nowrap">${esc(pair)}</td><td>${esc(orders)}</td></tr>`).join('')}</table>`);
+  for (const line of p.other) parts.push(`<div style="margin-top:12px">${esc(line)}</div>`);
+  parts.push(`<div class="lab">Everything else</div><div>${esc(p.rest)}</div>`);
+  if (c.override) parts.push('<div class="lab">Override search</div><div>on: it departs from the plan wherever another action proves better</div>');
+  if (c.tier === 'trivial') parts.push('<div class="hint" style="margin-top:18px">A trivial fight: no search ran, so the plan is empty and the party’s first Pokémon leads.</div>');
+  return parts.join('');
+}
+
+function render(c) {
+  if (!c.fight) { put('name', 'The run is complete'); put('place', ''); return; }
+  const f = c.fight;
+  const who = shown(f.label.replace(/\s*\([^)]*\)\s*$/, ''));
+  const place = (/\(([^)]*)\)/.exec(f.label) || [])[1] || '';
+  put('kicker', `between fights · next`);
+  put('name', esc(who));
+  put('place', `${esc(place)}${f.cap ? ` · level cap ${f.cap}` : ''}`);
+  put('progress', `<span class="big">Fight ${f.index} of ${f.units}</span><div class="prog"><i style="width:${(100 * f.index / f.units).toFixed(1)}%"></i></div>`);
+  put('since', `<div class="fit">${sinceHTML(c)}</div>`);
+  put('prepared', `<div class="fit">${preparedHTML(c)}</div>`);
+  put('plan', `<div class="fit">${planHTML(c)}</div>`);
+  fit();
+  const p = c.predicted, pe = c.predicted_engine, b = c.basis || {};
+  put('foot', p ? `<span class="muted">planned</span><span>win <b>${pct(p.win)}</b></span><span>no death <b>${pct(p.deathless)}</b></span>${
+    pe ? `<span class="muted">with the search: no death ${pct(pe.deathless)}</span>` : ''}${
+    b.battles ? `<span class="muted">${b.battles.toLocaleString('en')} simulated battles${b.seconds ? ` · planned in ${duration(b.seconds)}` : ''}</span>` : ''}` : '');
+}
+
+// On air in OBS: OBS tells a browser source when it enters or leaves the program output. While on air
+// the poll says so, and the app records this fight's plan card as shown, which Play on the overview checks.
+// sessionStorage keeps the state over this page's own reloads; in an ordinary browser nothing is reported.
+let onAir = sessionStorage.getItem('cardOnAir') === '1';
+function setOnAir(active) { onAir = !!active; sessionStorage.setItem('cardOnAir', onAir ? '1' : '0'); }
+window.addEventListener('obsSourceActiveChanged', e => setOnAir(e.detail && typeof e.detail === 'object' ? e.detail.active : e.detail));
+// Scale each column's content down until it fits its box (transforms leave the layout height as it is, so
+// the content is measured at full size, laid out wider by as much as it is scaled down).
+function fit() {
+  for (const box of document.querySelectorAll('main .card')) {
+    const inner = box.firstElementChild;
+    if (!inner) continue;
+    const style = getComputedStyle(box);
+    const room = box.clientHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom);
+    let scale = 1;
+    inner.style.transform = inner.style.width = '';
+    while (inner.offsetHeight * scale > room && scale > 0.5) {
+      scale -= 0.02;
+      inner.style.width = `${100 / scale}%`;
+      inner.style.transform = `scale(${scale})`;
+    }
+  }
+}
+
+async function poll() {
+  try {
+    const query = new URLSearchParams();
+    if (wanted) query.set('fight', wanted);
+    if (onAir) query.set('onair', '1');
+    const r = await fetch('/api/card' + (query.toString() ? `?${query}` : ''), { cache: 'no-store' });
+    if (r.ok) render(await r.json());
+  } catch (e) { /* the app is not running: keep the last picture */ }
+  setTimeout(poll, onAir ? 1000 : 2000);
+}
+poll();
+// The easter egg, as on the strip: left of the run progress.
+RunEgg.load(pair => $('end').insertBefore(pair, $('progress')));
+
+// Reload when this page's file changes (an OBS browser source keeps a page until refreshed by hand).
+let ownText = null;
+async function checkForUpdate() {
+  try {
+    const r = await fetch(location.pathname, { cache: 'no-store' });
+    if (r.ok) { const text = await r.text(); if (ownText === null) ownText = text; else if (text !== ownText) { location.reload(); return; } }
+  } catch (e) { /* the app is not running */ }
+  setTimeout(checkForUpdate, 10000);
+}
+checkForUpdate();
+</script>
+</body>
+</html>

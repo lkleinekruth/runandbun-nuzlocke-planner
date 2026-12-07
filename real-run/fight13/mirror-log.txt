@@ -1,0 +1,65 @@
+Tuber Lola (Route 109): lead Togedemaru; online engine off
+
+=== Turn 1: Togedemaru 53/53  vs  Fletchinder 100%
+  Trainer AI predicted (200 draws): Flame Charge 100%
+  Plan: Spark (plan rule: ko-first).
+    options: 1) Spark   2) Fake Out   3) Nuzzle   4) Metal Claw   5) switch to Tentacool   6) switch to Finneon   7) switch to Horsea   8) switch to Monferno   9) switch to Pancham
+  You played [Enter = Spark]: 1
+    options: 1) Aerial Ace   2) Flame Charge   3) Steel Wing   4) switch to Herdier   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Flame Charge)
+    Critical hit (Togedemaru's Spark on Fletchinder)? [y/N]: n
+    Did this happen (unclassified, 30%): Togedemaru was burned (Flame Body); Togedemaru was hurt by its burn (50/53 HP)? [y/N]: n
+      Togedemaru used Spark
+      super effective
+      the foe's Fletchinder: fainted
+      the foe's Fletchinder fainted
+  -> Togedemaru 53/53  vs  Fletchinder fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 1: Togedemaru 53/53  vs  Fletchinder fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Herdier 100%
+    options: 1) switch to Herdier   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Herdier came in (46/46 HP)
+      the foe's Herdier's Intimidate
+      Togedemaru: atk -1
+  -> Togedemaru 53/53 (atk -1)  vs  Herdier 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Togedemaru 53/53 (atk -1)  vs  Herdier 100%
+  Trainer AI predicted (200 draws): Rock Smash 100%
+  Plan: switch to Monferno (plan rule: assign).
+    options: 1) Spark   2) Fake Out   3) Nuzzle   4) Metal Claw   5) switch to Tentacool   6) switch to Finneon   7) switch to Horsea   8) switch to Monferno   9) switch to Pancham
+  You played [Enter = switch to Monferno]: 8
+    options: 1) Headbutt   2) Bite   3) Ice Fang   4) Rock Smash   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Herdier's Rock Smash: no critical hit (from your HP, read by the script)
+    Monferno's HP after Rock Smash: 46/53 (read by the script)
+      Monferno came in (53/53 HP)
+      the foe's Herdier used Rock Smash
+      Monferno: 46/53 HP
+      Monferno: def -1
+  -> Monferno 46/53 (def -1)  vs  Herdier 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Monferno 46/53 (def -1)  vs  Herdier 100%
+  Trainer AI predicted (200 draws): Headbutt 100%
+  Plan: Low Sweep (plan rule: fallback-damage).
+    options: 1) Low Sweep   2) Mach Punch   3) Ember   4) Flame Wheel   5) switch to Tentacool   6) switch to Finneon   7) switch to Horsea   8) switch to Togedemaru   9) switch to Pancham
+  You played [Enter = Low Sweep]: 1
+    options: 1) Headbutt   2) Bite   3) Ice Fang   4) Rock Smash   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Headbutt)
+    Monferno's Low Sweep: a critical hit (from the opponent fainted before it moved)
+      Monferno used Low Sweep
+      super effective
+      a critical hit
+      the foe's Herdier: fainted
+      the foe's Herdier fainted
+      the battle is won
+  -> Monferno 46/53 (def -1)  vs  Herdier fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 100.0%, no death 100.0%, deaths per battle 0.00.

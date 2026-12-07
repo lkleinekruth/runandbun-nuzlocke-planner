@@ -1,0 +1,414 @@
+Sailor Edmond (Route 109): lead Tentacool; online engine on
+
+=== Turn 1: Tentacool 44/44  vs  Wingull 100%
+  Trainer AI predicted (200 draws): Shock Wave 78%, Rain Dance 22%
+  (online engine searching, up to about a minute ...)
+  Plan: Acid (plan rule: opening). Engine: keep the plan. [1104 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Acid                            256  100.0%      96.9%    0.17  (plan's choice)        -
+    Water Pulse                     256  100.0%      98.0%    0.16  +0.002 +/- 0.007       -
+    Confuse Ray                     256  100.0%      97.7%    0.16  +0.002 +/- 0.009       -
+    Poison Sting                    256  100.0%      98.4%    0.15  +0.001 +/- 0.009       -
+    switch to Monferno               16  100.0%     100.0%    0.38  -0.074 +/- 0.029 x     -
+    switch to Chewtle                16  100.0%      93.8%    1.38  -0.290 +/- 0.042 x     -
+    switch to Steenee                16  100.0%      81.2%    1.44  -0.278 +/- 0.068 x     -
+    switch to Paras                  16  100.0%      93.8%    1.94  -0.407 +/- 0.024 x     -
+    switch to Pancham                16  100.0%      68.8%    1.19  -0.224 +/- 0.066 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Acid   2) Water Pulse   3) Confuse Ray   4) Poison Sting   5) switch to Monferno   6) switch to Chewtle   7) switch to Steenee   8) switch to Paras   9) switch to Pancham
+  You played [Enter = Acid]: 1
+    options: 1) Water Pulse   2) Air Cutter   3) Shock Wave   4) Rain Dance   5) switch to Buizel   6) switch to Palpitoad   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Tentacool's Acid: no critical hit (from its HP bar, read by the script)
+    Wingull's HP bar after Acid: 27/48 px (read by the script)
+    Did this happen (secondary effect, Acid, 10%): the foe's Wingull: spd -1? [y/N]: n
+      Tentacool used Acid
+      the foe's Wingull: 21/37 HP
+      the foe's Wingull used Rain Dance
+      weather: RainDance
+      weather: RainDance
+  -> Tentacool 44/44  vs  Wingull 57%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Tentacool 44/44  vs  Wingull 57%
+  Trainer AI predicted (200 draws): Shock Wave 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Water Pulse (plan rule: fallback-ai). Engine: keep the plan. [1104 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Acid                             16  100.0%     100.0%    0.12  +0.000 +/- 0.000 x     -
+    Water Pulse                     256  100.0%      99.2%    0.09  (plan's choice)        -
+    Confuse Ray                     256  100.0%      98.8%    0.11  -0.005 +/- 0.008       -
+    Poison Sting                    256  100.0%      98.4%    0.12  -0.006 +/- 0.008       -
+    switch to Monferno              256  100.0%      98.0%    0.20  -0.021 +/- 0.010 x     -
+    switch to Chewtle                16  100.0%      62.5%    2.44  -0.445 +/- 0.057 x     -
+    switch to Steenee                16   93.8%      81.2%    1.19  -0.179 +/- 0.088 x     -
+    switch to Paras                  16  100.0%      62.5%    2.31  -0.434 +/- 0.056 x     -
+    switch to Pancham                16  100.0%      62.5%    1.25  -0.217 +/- 0.083 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Acid   2) Water Pulse   3) Confuse Ray   4) Poison Sting   5) switch to Monferno   6) switch to Chewtle   7) switch to Steenee   8) switch to Paras   9) switch to Pancham
+  You played [Enter = Water Pulse]: 2
+    options: 1) Water Pulse   2) Air Cutter   3) Shock Wave   4) Rain Dance   5) switch to Buizel   6) switch to Palpitoad   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Tentacool's Water Pulse: no critical hit (from its HP bar, read by the script)
+    Wingull's HP bar after Water Pulse: 7/48 px (read by the script)
+    Did this happen (secondary effect, Water Pulse, 20%): the foe's Wingull became confused? [y/N]: n
+    Wingull's Shock Wave: no critical hit (from your HP, read by the script)
+    Tentacool's HP after Shock Wave: 34/44 (read by the script)
+      Tentacool used Water Pulse
+      not very effective
+      the foe's Wingull: 6/37 HP
+      the foe's Wingull used up its Oran Berry
+      the foe's Wingull: 16/37 HP (Oran Berry)
+      the foe's Wingull used Shock Wave
+      super effective
+      Tentacool: 34/44 HP
+      weather: RainDance
+  -> Tentacool 34/44  vs  Wingull 43%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Tentacool 34/44  vs  Wingull 43%
+  Trainer AI predicted (200 draws): Shock Wave 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Acid (plan rule: fallback-ai). Engine: keep the plan. [656 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Acid                            256  100.0%      96.9%    0.15  (plan's choice)        -
+    Water Pulse                      16  100.0%     100.0%    0.06  +0.000 +/- 0.000 x     -
+    Confuse Ray                      32  100.0%      96.9%    0.31  -0.061 +/- 0.029 x     -
+    Poison Sting                    256  100.0%      97.3%    0.15  -0.001 +/- 0.006       -
+    switch to Monferno               16  100.0%     100.0%    0.38  -0.078 +/- 0.038 x     -
+    switch to Chewtle                16  100.0%      75.0%    1.81  -0.344 +/- 0.063 x     -
+    switch to Steenee                16  100.0%      93.8%    0.62  -0.113 +/- 0.051 x     -
+    switch to Paras                  16  100.0%      56.2%    2.31  -0.443 +/- 0.050 x     -
+    switch to Pancham                32  100.0%      78.1%    0.78  -0.148 +/- 0.045 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Acid   2) Water Pulse   3) Confuse Ray   4) Poison Sting   5) switch to Monferno   6) switch to Chewtle   7) switch to Steenee   8) switch to Paras   9) switch to Pancham
+  You played [Enter = Acid]: 1
+    options: 1) Water Pulse   2) Air Cutter   3) Shock Wave   4) Rain Dance   5) switch to Buizel   6) switch to Palpitoad   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Shock Wave)
+    Critical hit (Tentacool's Acid on Wingull)? [y/N]: n
+      Tentacool used Acid
+      the foe's Wingull: fainted
+      the foe's Wingull fainted
+      weather: RainDance
+  -> Tentacool 34/44  vs  Wingull fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Tentacool 34/44  vs  Wingull fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Buizel 100%
+    options: 1) switch to Buizel   2) switch to Palpitoad   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Buizel came in (46/46 HP)
+  -> Tentacool 34/44  vs  Buizel 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Tentacool 34/44  vs  Buizel 100%
+  Trainer AI predicted (200 draws): Sonic Boom 100%
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Paras (plan rule: assign). Engine: keep the plan. [176 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Acid                             16  100.0%     100.0%    0.81  -0.147 +/- 0.046 x     -
+    Water Pulse                      16  100.0%     100.0%    0.81  -0.147 +/- 0.046 x     -
+    Confuse Ray                      32  100.0%     100.0%    0.53  -0.097 +/- 0.028 x     -
+    Poison Sting                     16  100.0%     100.0%    0.75  -0.132 +/- 0.052 x     -
+    switch to Monferno               16  100.0%     100.0%    1.06  -0.210 +/- 0.041 x     -
+    switch to Chewtle                16  100.0%     100.0%    1.12  -0.222 +/- 0.044 x     -
+    switch to Steenee                16  100.0%     100.0%    1.06  -0.210 +/- 0.041 x     -
+    switch to Paras                  32  100.0%      96.9%    0.16  (plan's choice)        -
+    switch to Pancham                16  100.0%     100.0%    1.00  -0.194 +/- 0.049 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Acid   2) Water Pulse   3) Confuse Ray   4) Poison Sting   5) switch to Monferno   6) switch to Chewtle   7) switch to Steenee   8) switch to Paras   9) switch to Pancham
+  You played [Enter = switch to Paras]: 8
+    options: 1) Water Pulse   2) Aqua Jet   3) Pursuit   4) Sonic Boom   5) switch to Palpitoad   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+      Paras came in (39/39 HP)
+      the foe's Buizel used Sonic Boom
+      Paras: 19/39 HP
+      Paras used up its Oran Berry
+      Paras: 29/39 HP (Oran Berry)
+      weather: RainDance
+  -> Paras 29/39  vs  Buizel 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Paras 29/39  vs  Buizel 100%
+  Trainer AI predicted (200 draws): Sonic Boom 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Bug Bite (plan rule: move). Engine: keep the plan. [288 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Mega Drain                       64  100.0%      98.4%    0.42  -0.055 +/- 0.022 x     -
+    Bug Bite                         64  100.0%      96.9%    0.17  (plan's choice)        -
+    Stun Spore                       64  100.0%     100.0%    0.36  -0.049 +/- 0.023 x     -
+    Poison Powder                    16  100.0%      87.5%    1.62  -0.318 +/- 0.058 x     -
+    switch to Monferno               16  100.0%     100.0%    0.62  -0.121 +/- 0.044 x     -
+    switch to Chewtle                16  100.0%      81.2%    1.44  -0.292 +/- 0.044 x     -
+    switch to Steenee                16  100.0%     100.0%    1.25  -0.266 +/- 0.026 x     -
+    switch to Tentacool              16  100.0%     100.0%    0.94  -0.203 +/- 0.025 x     -
+    switch to Pancham                16  100.0%      93.8%    1.19  -0.234 +/- 0.050 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Mega Drain   2) Bug Bite   3) Stun Spore   4) Poison Powder   5) switch to Monferno   6) switch to Chewtle   7) switch to Steenee   8) switch to Tentacool   9) switch to Pancham
+  You played [Enter = Bug Bite]: 2
+    options: 1) Water Pulse   2) Aqua Jet   3) Pursuit   4) Sonic Boom   5) switch to Palpitoad   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Paras's Bug Bite: no critical hit (from its HP bar, read by the script)
+    Buizel's HP bar after Bug Bite: 25/48 px (read by the script)
+      the foe's Buizel used Sonic Boom
+      Paras: 9/39 HP
+      Paras used Bug Bite
+      the foe's Buizel: 24/46 HP
+      the foe's Buizel used up its Rindo Berry
+      the weather cleared
+  -> Paras 9/39  vs  Buizel 52%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Paras 9/39  vs  Buizel 52%
+  Trainer AI predicted (200 draws): Water Pulse 52%, Sonic Boom 48%
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Steenee (plan rule: escape). Engine: keep the plan. [416 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Mega Drain                       16  100.0%     100.0%    1.00  -0.250 +/- 0.000 x     Paras 100%
+    Bug Bite                         16  100.0%     100.0%    1.00  -0.250 +/- 0.000 x     Paras 100%
+    Stun Spore                       16  100.0%     100.0%    1.00  -0.250 +/- 0.000 x     Paras 100%
+    Poison Powder                    16  100.0%     100.0%    1.00  -0.250 +/- 0.000 x     Paras 100%
+    switch to Monferno               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Chewtle                64  100.0%     100.0%    0.19  -0.036 +/- 0.015 x     -
+    switch to Steenee               128  100.0%     100.0%    0.05  (plan's choice)        -
+    switch to Tentacool              16  100.0%     100.0%    0.75  -0.164 +/- 0.055 x     -
+    switch to Pancham               128  100.0%      97.7%    0.20  -0.031 +/- 0.013 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Mega Drain   2) Bug Bite   3) Stun Spore   4) Poison Powder   5) switch to Monferno   6) switch to Chewtle   7) switch to Steenee   8) switch to Tentacool   9) switch to Pancham
+  You played [Enter = switch to Steenee]: 7
+    options: 1) Water Pulse   2) Aqua Jet   3) Pursuit   4) Sonic Boom   5) switch to Palpitoad   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Buizel's Water Pulse: no critical hit (from your HP, read by the script)
+    Steenee's HP after Water Pulse: 38/46 (read by the script)
+    Did this happen (secondary effect, Water Pulse, 20%): Steenee became confused? [y/N]: n
+      Steenee came in (46/46 HP)
+      the foe's Buizel used Water Pulse
+      not very effective
+      Steenee: 38/46 HP
+  -> Steenee 38/46  vs  Buizel 52%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Steenee 38/46  vs  Buizel 52%
+  Trainer AI predicted (200 draws): Sonic Boom 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Razor Leaf (plan rule: move). Engine: keep the plan. [288 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Razor Leaf                       64  100.0%      98.4%    0.11  (plan's choice)        -
+    Rapid Spin                       16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Play Nice                        64   98.4%      90.6%    0.64  -0.091 +/- 0.030 x     -
+    Splash                           64   98.4%      90.6%    0.66  -0.093 +/- 0.030 x     -
+    switch to Monferno               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Chewtle                16  100.0%      93.8%    1.81  -0.392 +/- 0.039 x     -
+    switch to Paras                  16  100.0%     100.0%    1.00  -0.250 +/- 0.000 x     Paras 100%
+    switch to Tentacool              16  100.0%     100.0%    1.31  -0.289 +/- 0.052 x     -
+    switch to Pancham                16  100.0%     100.0%    0.88  -0.191 +/- 0.056 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Razor Leaf   2) Rapid Spin   3) Play Nice   4) Splash   5) switch to Monferno   6) switch to Chewtle   7) switch to Paras   8) switch to Tentacool   9) switch to Pancham
+  You played [Enter = Razor Leaf]: 1
+    options: 1) Water Pulse   2) Aqua Jet   3) Pursuit   4) Sonic Boom   5) switch to Palpitoad   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Critical hit (Steenee's Razor Leaf on Buizel)? [y/N]: n
+      the foe's Buizel used Sonic Boom
+      Steenee: 18/46 HP
+      Steenee used Razor Leaf
+      super effective
+      the foe's Buizel: fainted
+      the foe's Buizel fainted
+  -> Steenee 18/46  vs  Buizel fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Steenee 18/46  vs  Buizel fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Palpitoad 100%
+    options: 1) switch to Palpitoad   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Palpitoad came in (49/49 HP)
+  -> Steenee 18/46  vs  Palpitoad 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 8: Steenee 18/46  vs  Palpitoad 100%
+  Trainer AI predicted (200 draws): Sludge 100%
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Pancham (plan rule: assign). Engine: keep the plan; switch to Monferno looked better (+0.023) but did not confirm (+0.022 +/- 0.011). [1360 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Razor Leaf                       16  100.0%     100.0%    1.00  -0.234 +/- 0.016 x     Steenee 100%
+    Rapid Spin                       16  100.0%     100.0%    1.00  -0.234 +/- 0.016 x     Steenee 100%
+    Play Nice                        16  100.0%     100.0%    1.00  -0.234 +/- 0.016 x     Steenee 100%
+    Splash                           16  100.0%     100.0%    1.00  -0.234 +/- 0.016 x     Steenee 100%
+    switch to Monferno              256  100.0%     100.0%    0.01  +0.023 +/- 0.007       -
+    switch to Chewtle               256  100.0%     100.0%    0.10  +0.001 +/- 0.008       -
+    switch to Paras                  16  100.0%     100.0%    1.00  -0.234 +/- 0.016 x     Paras 100%
+    switch to Tentacool             256  100.0%     100.0%    0.04  +0.016 +/- 0.007       -
+    switch to Pancham               256  100.0%      97.7%    0.12  (plan's choice)        -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Razor Leaf   2) Rapid Spin   3) Play Nice   4) Splash   5) switch to Monferno   6) switch to Chewtle   7) switch to Paras   8) switch to Tentacool   9) switch to Pancham
+  You played [Enter = switch to Pancham]: 9
+    options: 1) Bubble Beam   2) Mud Shot   3) Sludge   4) Rain Dance   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Palpitoad's Sludge: no critical hit (from your HP, read by the script)
+    Pancham's HP after Sludge: 36/49 (read by the script)
+    Did this happen (secondary effect, Sludge, 30%): Pancham was poisoned? [y/N]: y
+      Pancham came in (49/49 HP)
+      the foe's Palpitoad used Sludge
+      Pancham: 36/49 HP
+      Pancham was poisoned
+      Pancham was hurt by poison (30/49 HP)
+  -> Pancham 30/49 (psn)  vs  Palpitoad 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 9: Pancham 30/49 (psn)  vs  Palpitoad 100%
+  Trainer AI predicted (200 draws): Bubble Beam 60%, Rain Dance 37%, Mud Shot 4%
+  (online engine searching, up to about a minute ...)
+  Plan: Karate Chop (plan rule: move). Engine: override: switch to Tentacool, gain +0.062 (confirmed +0.045 +/- 0.009 on 128 fresh rollouts). [1072 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Feint Attack                    128  100.0%     100.0%    0.27  -0.001 +/- 0.010       -
+    Karate Chop                     128  100.0%     100.0%    0.26  (plan's choice)        -
+    Covet                            16  100.0%     100.0%    0.25  +0.000 +/- 0.000 x     -
+    Leer                            128  100.0%     100.0%    0.31  -0.013 +/- 0.010       -
+    switch to Monferno              128  100.0%     100.0%    0.20  +0.014 +/- 0.015       -
+    switch to Chewtle               128  100.0%     100.0%    0.02  +0.059 +/- 0.011       -
+    switch to Paras                  16  100.0%     100.0%    1.25  -0.234 +/- 0.035 x     Paras 25%
+    switch to Tentacool             128  100.0%     100.0%    0.01  +0.062 +/- 0.010       -
+    switch to Steenee                16  100.0%     100.0%    1.25  -0.234 +/- 0.035 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Feint Attack   2) Karate Chop   3) Covet   4) Leer   5) switch to Monferno   6) switch to Chewtle   7) switch to Paras   8) switch to Tentacool   9) switch to Steenee
+  You played [Enter = switch to Tentacool]: 8
+    options: 1) Bubble Beam   2) Mud Shot   3) Sludge   4) Rain Dance   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Palpitoad's Bubble Beam: no critical hit (from your HP, read by the script)
+    Tentacool's HP after Bubble Beam: 29/44 (read by the script)
+    Did this happen (secondary effect, Bubble Beam, 10%): Tentacool: spe -1? [y/N]: n
+      Tentacool came in (34/44 HP)
+      the foe's Palpitoad used Bubble Beam
+      not very effective
+      Tentacool: 29/44 HP
+  -> Tentacool 29/44  vs  Palpitoad 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 10: Tentacool 29/44  vs  Palpitoad 100%
+  Trainer AI predicted (200 draws): Mud Shot 84%, Rain Dance 16%
+  (online engine searching, up to about a minute ...)
+  Plan: Water Pulse (plan rule: move). Engine: keep the plan. [976 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Acid                            256  100.0%     100.0%    0.10  -0.007 +/- 0.003 x     -
+    Water Pulse                     256  100.0%     100.0%    0.07  (plan's choice)        -
+    Confuse Ray                     128  100.0%     100.0%    0.15  -0.022 +/- 0.010 x     -
+    Poison Sting                    256  100.0%     100.0%    0.10  -0.008 +/- 0.003 x     -
+    switch to Monferno               16  100.0%     100.0%    0.25  -0.062 +/- 0.028 x     -
+    switch to Chewtle                16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Paras                  16  100.0%     100.0%    1.25  -0.297 +/- 0.021 x     -
+    switch to Pancham                16  100.0%      56.2%    1.62  -0.331 +/- 0.061 x     -
+    switch to Steenee                16  100.0%     100.0%    1.25  -0.297 +/- 0.021 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Acid   2) Water Pulse   3) Confuse Ray   4) Poison Sting   5) switch to Monferno   6) switch to Chewtle   7) switch to Paras   8) switch to Pancham   9) switch to Steenee
+  You played [Enter = Water Pulse]: 2
+    options: 1) Bubble Beam   2) Mud Shot   3) Sludge   4) Rain Dance   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Tentacool's Water Pulse: no critical hit (from its HP bar, read by the script)
+    Palpitoad's HP bar after Water Pulse: 33/48 px (read by the script)
+    Did this happen (secondary effect, Water Pulse, 20%): the foe's Palpitoad became confused? [y/N]: n
+    Palpitoad's Mud Shot: hit (from your HP, read by the script)
+    Palpitoad's Mud Shot: no critical hit (from your HP, read by the script)
+    Tentacool's HP after Mud Shot: 11/44 (read by the script)
+      Tentacool used Water Pulse
+      the foe's Palpitoad: 34/49 HP
+      the foe's Palpitoad used Mud Shot
+      super effective
+      Tentacool: 11/44 HP
+      Tentacool: spe -1
+      Tentacool used up its Oran Berry
+      Tentacool: 21/44 HP (Oran Berry)
+  -> Tentacool 21/44 (spe -1)  vs  Palpitoad 69%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 11: Tentacool 21/44 (spe -1)  vs  Palpitoad 69%
+  Trainer AI predicted (200 draws): Mud Shot 84%, Rain Dance 16%
+  (online engine searching, up to about a minute ...)
+  Plan: Water Pulse (plan rule: move). Engine: keep the plan. [864 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Acid                            256  100.0%     100.0%    0.09  -0.006 +/- 0.003 x     Tentacool 6%
+    Water Pulse                     256  100.0%     100.0%    0.07  (plan's choice)        Tentacool 6%
+    Confuse Ray                      16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Poison Sting                    256  100.0%     100.0%    0.09  -0.004 +/- 0.002       Tentacool 6%
+    switch to Monferno               16  100.0%     100.0%    0.44  -0.109 +/- 0.032 x     -
+    switch to Chewtle                16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Paras                  16  100.0%     100.0%    1.06  -0.262 +/- 0.012 x     -
+    switch to Pancham                16  100.0%      62.5%    1.62  -0.342 +/- 0.051 x     -
+    switch to Steenee                16  100.0%     100.0%    1.06  -0.262 +/- 0.012 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Acid   2) Water Pulse   3) Confuse Ray   4) Poison Sting   5) switch to Monferno   6) switch to Chewtle   7) switch to Paras   8) switch to Pancham   9) switch to Steenee
+  You played [Enter = Water Pulse]: 2
+    options: 1) Bubble Beam   2) Mud Shot   3) Sludge   4) Rain Dance   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Tentacool's Water Pulse: no critical hit (from its HP bar, read by the script)
+    Palpitoad's HP bar after Water Pulse: 11/48 px (read by the script)
+    Did this happen (secondary effect, Water Pulse, 20%): the foe's Palpitoad became confused? [y/N]: n
+      the foe's Palpitoad used Rain Dance
+      weather: RainDance
+      Tentacool used Water Pulse
+      the foe's Palpitoad: 12/49 HP
+      weather: RainDance
+  -> Tentacool 21/44 (spe -1)  vs  Palpitoad 24%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 12: Tentacool 21/44 (spe -1)  vs  Palpitoad 24%
+  Trainer AI predicted (200 draws): Mud Shot 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Water Pulse (plan rule: move). Engine: override: switch to Monferno, gain +0.025 (confirmed +0.011 +/- 0.005 on 128 fresh rollouts). [1120 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Acid                             16  100.0%     100.0%    0.12  +0.000 +/- 0.000 x     Tentacool 12%
+    Water Pulse                     256  100.0%     100.0%    0.11  (plan's choice)        Tentacool 8%
+    Confuse Ray                      16  100.0%     100.0%    0.12  +0.000 +/- 0.000 x     Tentacool 12%
+    Poison Sting                     16  100.0%     100.0%    0.12  +0.000 +/- 0.000 x     Tentacool 12%
+    switch to Monferno              256  100.0%     100.0%    0.00  +0.025 +/- 0.006       -
+    switch to Chewtle               256  100.0%     100.0%    0.00  +0.025 +/- 0.006       -
+    switch to Paras                  16  100.0%     100.0%    1.06  -0.230 +/- 0.025 x     -
+    switch to Pancham                16  100.0%     100.0%    0.88  -0.188 +/- 0.028 x     -
+    switch to Steenee                16  100.0%     100.0%    1.06  -0.230 +/- 0.025 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Acid   2) Water Pulse   3) Confuse Ray   4) Poison Sting   5) switch to Monferno   6) switch to Chewtle   7) switch to Paras   8) switch to Pancham   9) switch to Steenee
+  You played [Enter = switch to Monferno]: 5
+    options: 1) Bubble Beam   2) Mud Shot   3) Sludge   4) Rain Dance   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Palpitoad's Mud Shot: hit (from your HP, read by the script)
+    Palpitoad's Mud Shot: no critical hit (from your HP, read by the script)
+    Monferno's HP after Mud Shot: 29/53 (read by the script)
+      Monferno came in (53/53 HP)
+      the foe's Palpitoad used Mud Shot
+      super effective
+      Monferno: 29/53 HP
+      Monferno: spe -1
+      weather: RainDance
+  -> Monferno 29/53 (spe -1)  vs  Palpitoad 24%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 13: Monferno 29/53 (spe -1)  vs  Palpitoad 24%
+  Trainer AI predicted (200 draws): Bubble Beam 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Mach Punch (plan rule: ko-first). Engine: keep the plan. [144 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Low Sweep                        16  100.0%     100.0%    1.31  -0.309 +/- 0.022 x     Monferno 100%
+    Mach Punch                       16  100.0%     100.0%    0.00  (plan's choice)        -
+    Flame Wheel                      16  100.0%     100.0%    1.31  -0.309 +/- 0.022 x     Monferno 100%
+    Ember                            16  100.0%     100.0%    1.31  -0.309 +/- 0.022 x     Monferno 100%
+    switch to Tentacool              16  100.0%     100.0%    1.50  -0.344 +/- 0.024 x     -
+    switch to Chewtle                16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Paras                  16  100.0%     100.0%    1.31  -0.309 +/- 0.022 x     Paras 100%
+    switch to Pancham                16  100.0%     100.0%    1.06  -0.262 +/- 0.012 x     Pancham 44%
+    switch to Steenee                16  100.0%     100.0%    1.50  -0.344 +/- 0.024 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Low Sweep   2) Mach Punch   3) Flame Wheel   4) Ember   5) switch to Tentacool   6) switch to Chewtle   7) switch to Paras   8) switch to Pancham   9) switch to Steenee
+  You played [Enter = Mach Punch]: 2
+    options: 1) Bubble Beam   2) Mud Shot   3) Sludge   4) Rain Dance   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Bubble Beam)
+    Critical hit (Monferno's Mach Punch on Palpitoad)? [y/N]: n
+      Monferno used Mach Punch
+      the foe's Palpitoad: fainted
+      the foe's Palpitoad fainted
+      the battle is won
+  -> Monferno 29/53 (spe -1)  vs  Palpitoad fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 99.9%, no death 92.4%, deaths per battle 0.14.

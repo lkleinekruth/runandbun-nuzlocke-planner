@@ -1,0 +1,160 @@
+Fisherman Bill (Route 109): lead Monferno; online engine off
+
+=== Turn 1: Monferno 53/53  vs  Caterpie 100%
+  Trainer AI predicted (200 draws): Bug Bite 100%
+  Plan: Flame Wheel (plan rule: fallback-ai).
+    options: 1) Flame Wheel   2) Mach Punch   3) Ember   4) Low Sweep   5) switch to Rookidee   6) switch to Togedemaru   7) switch to Houndour   8) switch to Croagunk   9) switch to Tentacool
+  You played [Enter = Flame Wheel]: 1
+    options: 1) Bug Bite   2) switch to Weedle   3) switch to Wurmple   4) switch to Scatterbug   5) switch to Blipbug   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Bug Bite)
+    Critical hit (Monferno's Flame Wheel on Caterpie)? [y/N]: n
+      Monferno used Flame Wheel
+      super effective
+      the foe's Caterpie: fainted
+      the foe's Caterpie fainted
+  -> Monferno 53/53  vs  Caterpie fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 1: Monferno 53/53  vs  Caterpie fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Weedle 100%
+    options: 1) switch to Weedle   2) switch to Wurmple   3) switch to Scatterbug   4) switch to Blipbug   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Weedle came in (43/43 HP)
+  -> Monferno 53/53  vs  Weedle 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Monferno 53/53  vs  Weedle 100%
+  Trainer AI predicted (200 draws): Bug Bite 100%
+  Plan: Flame Wheel (plan rule: ko-first).
+    options: 1) Flame Wheel   2) Mach Punch   3) Ember   4) Low Sweep   5) switch to Rookidee   6) switch to Togedemaru   7) switch to Houndour   8) switch to Croagunk   9) switch to Tentacool
+  You played [Enter = Flame Wheel]: 1
+    options: 1) Bug Bite   2) switch to Wurmple   3) switch to Scatterbug   4) switch to Blipbug   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Bug Bite)
+    Critical hit (Monferno's Flame Wheel on Weedle)? [y/N]: n
+      Monferno used Flame Wheel
+      super effective
+      the foe's Weedle: fainted
+      the foe's Weedle fainted
+  -> Monferno 53/53  vs  Weedle fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Monferno 53/53  vs  Weedle fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Wurmple 100%
+    options: 1) switch to Wurmple   2) switch to Scatterbug   3) switch to Blipbug   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Wurmple came in (43/43 HP)
+  -> Monferno 53/53  vs  Wurmple 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Monferno 53/53  vs  Wurmple 100%
+  Trainer AI predicted (200 draws): Bug Bite 100%
+  Plan: Flame Wheel (plan rule: fallback-ai).
+    options: 1) Flame Wheel   2) Mach Punch   3) Ember   4) Low Sweep   5) switch to Rookidee   6) switch to Togedemaru   7) switch to Houndour   8) switch to Croagunk   9) switch to Tentacool
+  You played [Enter = Flame Wheel]: 1
+    options: 1) Bug Bite   2) switch to Scatterbug   3) switch to Blipbug   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Monferno's Flame Wheel: no critical hit (from its HP bar, read by the script)
+    Wurmple's HP bar after Flame Wheel: 1/48 px (read by the script)
+    Wurmple's Bug Bite: no critical hit (from your HP, read by the script)
+    Monferno's HP after Bug Bite: 48/53 (read by the script)
+      Monferno used Flame Wheel
+      super effective
+      the foe's Wurmple: 1/43 HP
+      the foe's Wurmple used Bug Bite
+      not very effective
+      Monferno: 48/53 HP
+      Monferno used up its Oran Berry
+      the foe's Wurmple: 11/43 HP (Oran Berry)
+    the bar shows 1/48 px, the mirror has 12 px: correct it with 'foe hp 1px' if the game agrees
+  -> Monferno 48/53  vs  Wurmple 26%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Monferno 48/53  vs  Wurmple 26%
+  Trainer AI predicted (200 draws): Bug Bite 100%
+  Plan: Flame Wheel (plan rule: ko-first).
+    options: 1) Flame Wheel   2) Mach Punch   3) Ember   4) Low Sweep   5) switch to Rookidee   6) switch to Togedemaru   7) switch to Houndour   8) switch to Croagunk   9) switch to Tentacool
+  You played [Enter = Flame Wheel]: 1
+    options: 1) Bug Bite   2) switch to Scatterbug   3) switch to Blipbug   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Bug Bite)
+    Critical hit (Monferno's Flame Wheel on Wurmple)? [y/N]: n
+      Monferno used Flame Wheel
+      super effective
+      the foe's Wurmple: fainted
+      the foe's Wurmple fainted
+  -> Monferno 48/53  vs  Wurmple fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Monferno 48/53  vs  Wurmple fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Scatterbug 100%
+    options: 1) switch to Scatterbug   2) switch to Blipbug   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Scatterbug came in (43/43 HP)
+  -> Monferno 48/53  vs  Scatterbug 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Monferno 48/53  vs  Scatterbug 100%
+  Trainer AI predicted (200 draws): Bug Bite 100%
+  Plan: Ember (plan rule: fallback-ai).
+    options: 1) Flame Wheel   2) Mach Punch   3) Ember   4) Low Sweep   5) switch to Rookidee   6) switch to Togedemaru   7) switch to Houndour   8) switch to Croagunk   9) switch to Tentacool
+  You played [Enter = Ember]: 3
+    options: 1) Bug Bite   2) switch to Blipbug   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Monferno's Ember: no critical hit (from its HP bar, read by the script)
+    Scatterbug's HP bar after Ember: 1/48 px (read by the script)
+    Scatterbug's Bug Bite: no critical hit (from your HP, read by the script)
+    Monferno's HP after Bug Bite: 43/53 (read by the script)
+      Monferno used Ember
+      super effective
+      the foe's Scatterbug: 1/43 HP
+      the foe's Scatterbug used Bug Bite
+      not very effective
+      Monferno: 43/53 HP
+  -> Monferno 43/53  vs  Scatterbug 2%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Monferno 43/53  vs  Scatterbug 2%
+  Trainer AI predicted (200 draws): Bug Bite 100%
+  Plan: Mach Punch (plan rule: ko-first).
+    options: 1) Flame Wheel   2) Mach Punch   3) Ember   4) Low Sweep   5) switch to Rookidee   6) switch to Togedemaru   7) switch to Houndour   8) switch to Croagunk   9) switch to Tentacool
+  You played [Enter = Mach Punch]: 2
+    options: 1) Bug Bite   2) switch to Blipbug   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Bug Bite)
+    Critical hit (Monferno's Mach Punch on Scatterbug)? [y/N]: n
+      Monferno used Mach Punch
+      not very effective
+      the foe's Scatterbug: fainted
+      the foe's Scatterbug fainted
+  -> Monferno 43/53  vs  Scatterbug fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Monferno 43/53  vs  Scatterbug fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Blipbug 100%
+    options: 1) switch to Blipbug   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Blipbug came in (38/38 HP)
+  -> Monferno 43/53  vs  Blipbug 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Monferno 43/53  vs  Blipbug 100%
+  Trainer AI predicted (200 draws): Struggle Bug 100%
+  Plan: Flame Wheel (plan rule: ko-first).
+    options: 1) Flame Wheel   2) Mach Punch   3) Ember   4) Low Sweep   5) switch to Rookidee   6) switch to Togedemaru   7) switch to Houndour   8) switch to Croagunk   9) switch to Tentacool
+  You played [Enter = Flame Wheel]: 1
+    options: 1) Struggle Bug   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Struggle Bug)
+    Critical hit (Monferno's Flame Wheel on Blipbug)? [y/N]: n
+      Monferno used Flame Wheel
+      super effective
+      the foe's Blipbug: fainted
+      the foe's Blipbug fainted
+      the battle is won
+  -> Monferno 43/53  vs  Blipbug fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 100.0%, no death 100.0%, deaths per battle 0.00.

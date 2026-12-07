@@ -1,0 +1,12 @@
+{
+ "lead": "Togedemaru",
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "herdier": [
+   "monferno"
+  ]
+ }
+}

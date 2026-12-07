@@ -1,0 +1,369 @@
+{
+ "fights": [
+  {
+   "unit": "fight01",
+   "label": "Pokemon Trainer May (Route 103)",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.9783930000000001,
+    "screened-default-damage": 0.999758,
+    "naive-calc-ai": 0.982502,
+    "naive-calc-damage": 0.999756,
+    "naive-default-ai": 0.9783930000000001,
+    "naive-default-damage": 0.999758
+   },
+   "references": 0
+  },
+  {
+   "unit": "fight02",
+   "label": "Youngster Calvin (Route 102)",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.920003,
+    "screened-default-damage": 0.9588329999999999,
+    "naive-calc-ai": 0.912289,
+    "naive-calc-damage": 0.9632479999999999,
+    "naive-default-ai": 0.836769,
+    "naive-default-damage": 0.9417369999999999
+   },
+   "references": 0
+  },
+  {
+   "unit": "fight03",
+   "label": "Bug Catcher Rick (Route 102)",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.714201,
+    "screened-default-damage": 0.6942229999999999,
+    "naive-calc-ai": 0.271835,
+    "naive-calc-damage": 0.148801,
+    "naive-default-ai": 0.412226,
+    "naive-default-damage": 0.38777999999999996
+   },
+   "references": 0
+  },
+  {
+   "unit": "fight04",
+   "label": "Youngster Allen (Route 102)",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.762812,
+    "screened-default-damage": 0.923158,
+    "naive-calc-ai": 0.659088,
+    "naive-calc-damage": 0.798519,
+    "naive-default-ai": 0.601966,
+    "naive-default-damage": 0.79128
+   },
+   "references": 0
+  },
+  {
+   "unit": "fight05",
+   "label": "Lass Tiana (Route 102)",
+   "boxes": 997,
+   "deathless": {
+    "screened-default-ai": 0.5371434302908726,
+    "screened-default-damage": 0.6971063189568706,
+    "naive-calc-ai": 0.5545566700100302,
+    "naive-calc-damage": 0.7059037111334002,
+    "naive-default-ai": 0.5416880641925778,
+    "naive-default-damage": 0.7016088264794383
+   },
+   "references": 0
+  },
+  {
+   "unit": "fight06",
+   "label": "Triathlete Mikey (Route 104 (South))",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.217297,
+    "screened-default-damage": 0.26660199999999995,
+    "naive-calc-ai": 0.180846,
+    "naive-calc-damage": 0.188528,
+    "naive-default-ai": 0.16292099999999998,
+    "naive-default-damage": 0.187737
+   },
+   "references": 18
+  },
+  {
+   "unit": "fight07",
+   "label": "Fisherman Darian (Route 104 (South))",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.487498,
+    "screened-default-damage": 0.5637179999999999,
+    "naive-calc-ai": 0.200356,
+    "naive-calc-damage": 0.235383,
+    "naive-default-ai": 0.157795,
+    "naive-default-damage": 0.23555099999999998
+   },
+   "references": 0
+  },
+  {
+   "unit": "fight08",
+   "label": "Lady Cindy (Route 104 (South))",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.010255,
+    "screened-default-damage": 0.036703,
+    "naive-calc-ai": 0.025296,
+    "naive-calc-damage": 0.029263,
+    "naive-default-ai": 0.006023,
+    "naive-default-damage": 0.026749
+   },
+   "references": 15
+  },
+  {
+   "unit": "fight09",
+   "label": "Team Aqua Grunt (Route 104 (South))",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.181752,
+    "screened-default-damage": 0.192742,
+    "naive-calc-ai": 0.188309,
+    "naive-calc-damage": 0.155659,
+    "naive-default-ai": 0.164128,
+    "naive-default-damage": 0.17671
+   },
+   "references": 175
+  },
+  {
+   "unit": "fight10",
+   "label": "Fisherman Elliot (Route 106)",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.648323,
+    "screened-default-damage": 0.7325,
+    "naive-calc-ai": 0.278785,
+    "naive-calc-damage": 0.351365,
+    "naive-default-ai": 0.26587099999999997,
+    "naive-default-damage": 0.344499
+   },
+   "references": 1
+  },
+  {
+   "unit": "fight11",
+   "label": "Ruin Maniac Georgie (Route 106)",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.435565,
+    "screened-default-damage": 0.5507110000000001,
+    "naive-calc-ai": 0.30467500000000003,
+    "naive-calc-damage": 0.323104,
+    "naive-default-ai": 0.30276400000000003,
+    "naive-default-damage": 0.320303
+   },
+   "references": 58
+  },
+  {
+   "unit": "fight12",
+   "label": "Tuber Chandler (Route 109)",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.38068599999999997,
+    "screened-default-damage": 0.431365,
+    "naive-calc-ai": 0.35542199999999996,
+    "naive-calc-damage": 0.38268,
+    "naive-default-ai": 0.277734,
+    "naive-default-damage": 0.284918
+   },
+   "references": 4
+  },
+  {
+   "unit": "fight13",
+   "label": "Tuber Lola (Route 109)",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.229201,
+    "screened-default-damage": 0.34943799999999997,
+    "naive-calc-ai": 0.168457,
+    "naive-calc-damage": 0.228332,
+    "naive-default-ai": 0.20646799999999998,
+    "naive-default-damage": 0.21558599999999997
+   },
+   "references": 0
+  },
+  {
+   "unit": "fight14",
+   "label": "Sailor Edmond (Route 109)",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.43380799999999997,
+    "screened-default-damage": 0.42484500000000003,
+    "naive-calc-ai": 0.134251,
+    "naive-calc-damage": 0.13450299999999998,
+    "naive-default-ai": 0.111388,
+    "naive-default-damage": 0.124028
+   },
+   "references": 42
+  },
+  {
+   "unit": "fight15",
+   "label": "Fisherman Bill (Route 109)",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.944634,
+    "screened-default-damage": 0.951587,
+    "naive-calc-ai": 0.495833,
+    "naive-calc-damage": 0.556299,
+    "naive-default-ai": 0.556226,
+    "naive-default-damage": 0.556508
+   },
+   "references": 1
+  },
+  {
+   "unit": "fight16",
+   "label": "Tuber Ricky (Route 109)",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.079065,
+    "screened-default-damage": 0.10123,
+    "naive-calc-ai": 0.030786,
+    "naive-calc-damage": 0.036660000000000005,
+    "naive-default-ai": 0.039369999999999995,
+    "naive-default-damage": 0.039804
+   },
+   "references": 36
+  },
+  {
+   "unit": "fight17",
+   "label": "Tuber Hailey (Route 109)",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.250519,
+    "screened-default-damage": 0.316261,
+    "naive-calc-ai": 0.039335,
+    "naive-calc-damage": 0.043146000000000004,
+    "naive-default-ai": 0.052182,
+    "naive-default-damage": 0.048378
+   },
+   "references": 33
+  },
+  {
+   "unit": "fight18",
+   "label": "Camper Gavi (Route 110 (South))",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 1.3000000000000001e-05,
+    "screened-default-damage": 5e-06,
+    "naive-calc-ai": 1e-06,
+    "naive-calc-damage": 6e-06,
+    "naive-default-ai": 1.6e-05,
+    "naive-default-damage": 8e-06
+   },
+   "references": 624
+  },
+  {
+   "unit": "fight19-20",
+   "label": "Team Aqua Grunt 1 + Team Aqua Grunt 2 (Slateport Museum), gauntlet",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.002817,
+    "screened-default-damage": 0.003334,
+    "naive-calc-ai": 0.001158,
+    "naive-calc-damage": 0.002476,
+    "naive-default-ai": 0.003098,
+    "naive-default-damage": 0.00297
+   },
+   "references": 496
+  },
+  {
+   "unit": "fight21",
+   "label": "Battle Girl Laura (Dewford Gym)",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.502015,
+    "screened-default-damage": 0.5664669999999999,
+    "naive-calc-ai": 0.481993,
+    "naive-calc-damage": 0.5165120000000001,
+    "naive-default-ai": 0.265249,
+    "naive-default-damage": 0.314842
+   },
+   "references": 0
+  },
+  {
+   "unit": "fight22",
+   "label": "Sailor Brenden (Dewford Gym)",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.6361129999999999,
+    "screened-default-damage": 0.652215,
+    "naive-calc-ai": 0.339726,
+    "naive-calc-damage": 0.352673,
+    "naive-default-ai": 0.203405,
+    "naive-default-damage": 0.192765
+   },
+   "references": 20
+  },
+  {
+   "unit": "fight23",
+   "label": "Battle Girl Lilith (Dewford Gym)",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.657849,
+    "screened-default-damage": 0.786311,
+    "naive-calc-ai": 0.441329,
+    "naive-calc-damage": 0.48773500000000003,
+    "naive-default-ai": 0.435621,
+    "naive-default-damage": 0.520098
+   },
+   "references": 0
+  },
+  {
+   "unit": "fight24",
+   "label": "Black Belt Cristian (Dewford Gym)",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.24340799999999999,
+    "screened-default-damage": 0.288362,
+    "naive-calc-ai": 0.181388,
+    "naive-calc-damage": 0.188252,
+    "naive-default-ai": 0.128795,
+    "naive-default-damage": 0.137911
+   },
+   "references": 97
+  },
+  {
+   "unit": "fight25",
+   "label": "Black Belt Takao (Dewford Gym)",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.28928699999999996,
+    "screened-default-damage": 0.304602,
+    "naive-calc-ai": 0.197358,
+    "naive-calc-damage": 0.20625100000000002,
+    "naive-default-ai": 0.098455,
+    "naive-default-damage": 0.104029
+   },
+   "references": 12
+  },
+  {
+   "unit": "fight26",
+   "label": "Battle Girl Jocelyn (Dewford Gym)",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.052884,
+    "screened-default-damage": 0.086916,
+    "naive-calc-ai": 0.232904,
+    "naive-calc-damage": 0.228178,
+    "naive-default-ai": 0.049805999999999996,
+    "naive-default-damage": 0.075749
+   },
+   "references": 50
+  },
+  {
+   "unit": "fight27",
+   "label": "Leader Brawly (Dewford Gym)",
+   "boxes": 1000,
+   "deathless": {
+    "screened-default-ai": 0.00010300000000000001,
+    "screened-default-damage": 2e-06,
+    "naive-calc-ai": 0.000121,
+    "naive-calc-damage": 5.1000000000000006e-05,
+    "naive-default-ai": 0.000126,
+    "naive-default-damage": 2e-06
+   },
+   "references": 624
+  }
+ ],
+ "updated": "2026-11-03 22:56"
+}

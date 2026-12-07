@@ -1,0 +1,14 @@
+{
+ "lead": "Lumineon",
+ "moves": {
+  "lumineon|buneary": "secretpower"
+ },
+ "rules": {
+  "escape": true
+ },
+ "answers": {
+  "mienfoo": [
+   "corvisquire"
+  ]
+ }
+}

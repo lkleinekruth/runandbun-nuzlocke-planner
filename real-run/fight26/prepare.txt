@@ -1,0 +1,7 @@
+Corvisquire: hold Black Glasses.  [Pluck / Peck / Secret Power / Steel Wing]
+Lumineon: hold Oran Berry.  [Bounce / Air Cutter / Gust / Secret Power]
+Monferno: teach Secret Power (tutor); forget Ember; hold Cheri Berry.  [Low Sweep / Flame Wheel / Mach Punch / Secret Power]
+Tentacool: nothing to change.  [Water Pulse / Acid / Confuse Ray / Hidden Power]
+Croagunk: nothing to change.  [Seismic Toss / Vacuum Wave / Sludge / Secret Power]
+Eelektrik: teach Hidden Power (tutor); forget Secret Power.  [Hidden Power / Spark / Thunder Wave / Shock Wave]
+Uses up: nothing.

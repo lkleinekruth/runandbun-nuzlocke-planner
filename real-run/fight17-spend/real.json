@@ -1,0 +1,54 @@
+{
+ "fight": 17,
+ "unit": "fight17",
+ "spend": [
+  "heart-scales",
+  "tms",
+  "rare-candy"
+ ],
+ "smoke": false,
+ "engine": true,
+ "online": {
+  "objective": "nuzlocke",
+  "base": 2.0,
+  "deathFactor": 0.75,
+  "batches": [
+   16,
+   16,
+   32,
+   64,
+   128
+  ],
+  "zDrop": 2.0,
+  "zSelect": 2.0,
+  "confirm": 128,
+  "zConfirm": 2.0,
+  "minGain": 0.0,
+  "maxRollouts": 1500,
+  "horizon": 0,
+  "replacements": true,
+  "redrawHidden": true
+ },
+ "notes": [
+  "Bag before this fight: 2 Heart Scales, TMs Defog, Flash, Rock Blast, no Rare Candy (the campaign data).",
+  "Held items assumed owned (no 'Items:' line): Cheri Berry, Chesto Berry, Never-Melt Ice, Oran Berry, Pecha Berry, Silk Scarf, Soft Sand."
+ ],
+ "preparation": [
+  "Monferno: hold Oran Berry.  [Flame Wheel / Mach Punch / Low Sweep / Ember]",
+  "Tentacool: hold Oran Berry.  [Water Pulse / Confuse Ray / Acid / Poison Sting]",
+  "Pancham: relearn Arm Thrust (Heart Scale); forget Leer.  [Covet / Arm Thrust / Feint Attack / Karate Chop]",
+  "Finneon: nothing to change.  [Water Pulse / Gust / Water Gun / Pound]",
+  "Croagunk: relearn Fake Out (Heart Scale); forget Poison Sting; hold Cheri Berry.  [Mud Shot / Sludge / Vacuum Wave / Fake Out]",
+  "Chewtle: nothing to change.  [Ice Fang / Bite / Water Pulse / Tackle]",
+  "Uses up: 2 Heart Scales."
+ ],
+ "spent": {
+  "heart_scales": 2,
+  "tms": [],
+  "rare_candy": null
+ },
+ "level_cap": 17,
+ "played_after": null,
+ "campaign": "value_estimator/progression_to_brawly.json",
+ "format": "gen8runbun@@@Run and Bun Base PP"
+}

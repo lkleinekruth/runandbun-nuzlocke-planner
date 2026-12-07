@@ -1,0 +1,7 @@
+Lead: Togedemaru
+Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+  Aipom -> Tentacool
+  Nidorino -> Togedemaru
+Matchup orders:
+  Pancham vs Aipom: open with Feint Attack; then Covet
+Everything else: switch out of any predicted KO (margin 1.0); otherwise use the highest expected-damage move.

@@ -1,0 +1,57 @@
+{
+ "file": "real-run/box.txt",
+ "time": 1796490771.2,
+ "rows": [
+  {
+   "token": "real-5",
+   "species": "Corvisquire",
+   "member": "Corvisquire",
+   "found": true,
+   "matched_by": "nature and IVs",
+   "problems": []
+  },
+  {
+   "token": "real-1",
+   "species": "Lumineon",
+   "member": "Lumineon",
+   "found": true,
+   "matched_by": "nature and IVs",
+   "problems": []
+  },
+  {
+   "token": "real-4",
+   "species": "Monferno",
+   "member": "Monferno",
+   "found": true,
+   "matched_by": "nature and IVs",
+   "problems": []
+  },
+  {
+   "token": "real-9",
+   "species": "Tentacool",
+   "member": "Tentacool",
+   "found": true,
+   "matched_by": "nature and IVs",
+   "problems": []
+  },
+  {
+   "token": "real-6",
+   "species": "Croagunk",
+   "member": "Croagunk",
+   "found": true,
+   "matched_by": "nature and IVs",
+   "problems": []
+  },
+  {
+   "token": "real-11",
+   "species": "Eelektrik",
+   "member": "Eelektrik",
+   "found": true,
+   "matched_by": "nature and IVs",
+   "problems": []
+  }
+ ],
+ "notes": [],
+ "exported": "05 Dec 18:12",
+ "ok": true
+}

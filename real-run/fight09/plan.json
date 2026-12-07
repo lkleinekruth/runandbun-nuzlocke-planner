@@ -1,0 +1,22 @@
+{
+ "lead": "Houndour",
+ "moves": {
+  "croagunk|carvanha": "fakeout"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "carvanha": [
+   "croagunk"
+  ],
+  "croagunk": [
+   "rookidee",
+   "croagunk"
+  ],
+  "exeggcute": [
+   "steenee"
+  ]
+ }
+}

@@ -1,0 +1,2 @@
+Lead: Chimchar
+Everything else: take a sure KO when moving first; otherwise click what the trainer AI would click for us.

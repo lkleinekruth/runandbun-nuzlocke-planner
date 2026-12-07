@@ -1,0 +1,188 @@
+[
+ {
+  "name": "Togedemaru (real-6)",
+  "species": "Togedemaru",
+  "ability": "Iron Barbs",
+  "nature": "Careful",
+  "level": 21,
+  "ivs": {
+   "hp": 27,
+   "atk": 7,
+   "def": 16,
+   "spa": 20,
+   "spd": 13,
+   "spe": 16
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Spark",
+   "Fake Out",
+   "Secret Power",
+   "Pin Missile"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Diggersby (real-3)",
+  "species": "Diggersby",
+  "ability": "Cheek Pouch",
+  "nature": "Quirky",
+  "level": 21,
+  "ivs": {
+   "hp": 15,
+   "atk": 20,
+   "def": 13,
+   "spa": 14,
+   "spd": 1,
+   "spe": 26
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Take Down",
+   "Quick Attack",
+   "Dig",
+   "Secret Power"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Eelektrik (real-14)",
+  "species": "Eelektrik",
+  "ability": "Levitate",
+  "nature": "Relaxed",
+  "level": 21,
+  "ivs": {
+   "hp": 14,
+   "atk": 29,
+   "def": 1,
+   "spa": 28,
+   "spd": 12,
+   "spe": 5
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Spark",
+   "Thunder Wave",
+   "Secret Power",
+   "Shock Wave"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Seadra (real-5)",
+  "species": "Seadra",
+  "ability": "Sniper",
+  "nature": "Impish",
+  "level": 21,
+  "ivs": {
+   "hp": 10,
+   "atk": 9,
+   "def": 7,
+   "spa": 29,
+   "spd": 20,
+   "spe": 19
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Bubble Beam",
+   "Secret Power",
+   "Bubble",
+   "Hidden Power"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Lumineon (real-4)",
+  "species": "Lumineon",
+  "ability": "Water Veil",
+  "nature": "Docile",
+  "level": 21,
+  "ivs": {
+   "hp": 29,
+   "atk": 12,
+   "def": 25,
+   "spa": 14,
+   "spd": 17,
+   "spe": 20
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Air Cutter",
+   "Water Pulse",
+   "Secret Power",
+   "Hidden Power"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Pancham (real-15)",
+  "species": "Pancham",
+  "ability": "Iron Fist",
+  "nature": "Quirky",
+  "level": 21,
+  "ivs": {
+   "hp": 0,
+   "atk": 31,
+   "def": 23,
+   "spa": 1,
+   "spd": 2,
+   "spe": 30
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Covet",
+   "Secret Power",
+   "Circle Throw",
+   "Karate Chop"
+  ],
+  "item": "Oran Berry"
+ }
+]

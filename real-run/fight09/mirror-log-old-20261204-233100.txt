@@ -1,0 +1,123 @@
+Team Aqua Grunt (Route 104 (South)): lead Houndour; online engine off
+
+=== Turn 1: Houndour 33/33  vs  Carvanha 100%
+  Trainer AI predicted (200 draws): Aqua Jet 98%, Water Pulse 2%
+  Plan: switch to Croagunk (plan rule: assign).
+    options: 1) Ember   2) Bite   3) Smog   4) Leer   5) switch to Paras   6) switch to Steenee   7) switch to Rookidee   8) switch to Croagunk   9) switch to Finneon
+  You played [Enter = switch to Croagunk]: 8
+    options: 1) Bite   2) Water Pulse   3) Aqua Jet   4) Poison Fang   5) switch to Croagunk   6) switch to Exeggcute   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Carvanha's Aqua Jet: no critical hit (from your HP, read by the script)
+    Croagunk's HP after Aqua Jet: 22/35 (read by the script)
+      Croagunk came in (35/35 HP)
+      the foe's Carvanha used Aqua Jet
+      Croagunk: 22/35 HP
+  -> Croagunk 22/35  vs  Carvanha 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Croagunk 22/35  vs  Carvanha 100%
+  Trainer AI predicted (200 draws): Water Pulse 84%, Aqua Jet 16%
+  Plan: Fake Out (plan rule: move).
+    options: 1) Vacuum Wave   2) Fake Out   3) Poison Sting   4) Mud-Slap   5) switch to Paras   6) switch to Steenee   7) switch to Rookidee   8) switch to Houndour   9) switch to Finneon
+  You played [Enter = Fake Out]: 2
+    options: 1) Bite   2) Water Pulse   3) Aqua Jet   4) Poison Fang   5) switch to Croagunk   6) switch to Exeggcute   unseen) fainted before moving   flinched) did not move
+  Trainer played: still
+    (did not move; the turn is replayed with Water Pulse)
+    Croagunk's Fake Out: no critical hit (from its HP bar, read by the script)
+    Carvanha's HP bar after Fake Out: 33/48 px (read by the script)
+    Did this happen (unclassified, 30%): the foe's Carvanha was poisoned (Poison Touch); the foe's Carvanha was hurt by poison (20/34 HP)? [y/N]: n
+      Croagunk used Fake Out
+      the foe's Carvanha: 24/34 HP
+      Croagunk: 18/35 HP (Rough Skin)
+      the foe's Carvanha flinched
+  -> Croagunk 18/35  vs  Carvanha 71%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Croagunk 18/35  vs  Carvanha 71%
+  Trainer AI predicted (200 draws): Water Pulse 86%, Aqua Jet 14%
+  Plan: Vacuum Wave (plan rule: ko-first).
+    options: 1) Vacuum Wave   2) Fake Out   3) Poison Sting   4) Mud-Slap   5) switch to Paras   6) switch to Steenee   7) switch to Rookidee   8) switch to Houndour   9) switch to Finneon
+  You played [Enter = Vacuum Wave]: 1
+    options: 1) Bite   2) Water Pulse   3) Aqua Jet   4) Poison Fang   5) switch to Croagunk   6) switch to Exeggcute   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Water Pulse)
+    Critical hit (Croagunk's Vacuum Wave on Carvanha)? [y/N]: n
+      Croagunk used Vacuum Wave
+      super effective
+      the foe's Carvanha: fainted
+      the foe's Carvanha fainted
+  -> Croagunk 18/35  vs  Carvanha fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Croagunk 18/35  vs  Carvanha fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Exeggcute 100%
+    options: 1) switch to Croagunk   2) switch to Exeggcute   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+      the foe's Exeggcute came in (37/37 HP)
+  -> Croagunk 18/35  vs  Exeggcute 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Croagunk 18/35  vs  Exeggcute 100%
+  Trainer AI predicted (200 draws): Confusion 100%
+  Plan: switch to Steenee (plan rule: assign).
+    options: 1) Vacuum Wave   2) Fake Out   3) Poison Sting   4) Mud-Slap   5) switch to Paras   6) switch to Steenee   7) switch to Rookidee   8) switch to Houndour   9) switch to Finneon
+  You played [Enter = switch to Steenee]: 6
+    options: 1) Confusion   2) Bullet Seed   3) Leech Seed   4) Stun Spore   5) switch to Croagunk   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Critical hit (Exeggcute's Confusion on Steenee)? [y/N]: y
+    the simulator cannot leave 18 HP here; it takes 17 (logged)
+    Did this happen (secondary effect, Confusion, 10%): Steenee became confused? [y/N]: n
+      Steenee came in (35/35 HP)
+      the foe's Exeggcute used Confusion
+      a critical hit
+      Steenee: 17/35 HP
+      Steenee used up its Oran Berry
+      Steenee: 27/35 HP (Oran Berry)
+  -> Steenee 27/35  vs  Exeggcute 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Steenee 27/35  vs  Exeggcute 100%
+  Trainer AI predicted (200 draws): Stun Spore 90%, Confusion 10%
+  Plan: Rapid Spin (plan rule: fallback-damage).
+    options: 1) Razor Leaf   2) Rapid Spin   3) Play Nice   4) Splash   5) switch to Paras   6) switch to Croagunk   7) switch to Rookidee   8) switch to Houndour   9) switch to Finneon
+  You played [Enter = Rapid Spin]: 2
+    options: 1) Confusion   2) Bullet Seed   3) Leech Seed   4) Stun Spore   5) switch to Croagunk   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Steenee's Rapid Spin: no critical hit (from its HP bar, read by the script)
+    Exeggcute's HP bar after Rapid Spin: 42/48 px (read by the script)
+    Critical hit (Exeggcute's Confusion on Steenee)? [y/N]: n
+    the simulator cannot leave 7 HP here; it takes 14 (logged)
+    Did this happen (secondary effect, Confusion, 10%): Steenee became confused? [y/N]: n
+      Steenee used Rapid Spin
+      the foe's Exeggcute: 33/37 HP
+      Steenee: spe +1
+      the foe's Exeggcute used Confusion
+      Steenee: 14/35 HP
+  -> Steenee 14/35 (spe +1)  vs  Exeggcute 89%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Steenee 14/35 (spe +1)  vs  Exeggcute 89%
+  Trainer AI predicted (200 draws): Stun Spore 87%, Confusion 13%
+  Plan: Rapid Spin (plan rule: fallback-damage).
+    options: 1) Razor Leaf   2) Rapid Spin   3) Play Nice   4) Splash   5) switch to Paras   6) switch to Croagunk   7) switch to Rookidee   8) switch to Houndour   9) switch to Finneon
+  You played [Enter = Rapid Spin]: undo
+  (turn taken back)
+
+=== Turn 6: Steenee 14/35 (spe +1)  vs  Exeggcute 89%
+  Trainer AI predicted (200 draws): Stun Spore 87%, Confusion 13%
+  Plan: Rapid Spin (plan rule: fallback-damage).
+    options: 1) Razor Leaf   2) Rapid Spin   3) Play Nice   4) Splash   5) switch to Paras   6) switch to Croagunk   7) switch to Rookidee   8) switch to Houndour   9) switch to Finneon
+  You played [Enter = Rapid Spin]: undo
+  (turn taken back)
+
+=== Turn 6: Steenee 14/35 (spe +1)  vs  Exeggcute 89%
+  Trainer AI predicted (200 draws): Stun Spore 87%, Confusion 13%
+  Plan: Rapid Spin (plan rule: fallback-damage).
+    options: 1) Razor Leaf   2) Rapid Spin   3) Play Nice   4) Splash   5) switch to Paras   6) switch to Croagunk   7) switch to Rookidee   8) switch to Houndour   9) switch to Finneon
+  You played [Enter = Rapid Spin]: undo
+  (turn taken back)
+
+=== Turn 6: Steenee 14/35 (spe +1)  vs  Exeggcute 89%
+  Trainer AI predicted (200 draws): Stun Spore 87%, Confusion 13%
+  Plan: Rapid Spin (plan rule: fallback-damage).
+    options: 1) Razor Leaf   2) Rapid Spin   3) Play Nice   4) Splash   5) switch to Paras   6) switch to Croagunk   7) switch to Rookidee   8) switch to Houndour   9) switch to Finneon

@@ -1,0 +1,349 @@
+{
+  "schema_version": 2,
+  "status": "verified",
+  "scope": {
+    "name": "verified progression through Leader Brawly",
+    "first_checkpoint": "fight-001-route-103-may",
+    "last_checkpoint": "fight-027-dewford-brawly",
+    "chronology_authority": "runbun_checkpoint_audit_to_brawly_normalized.xlsx",
+    "availability_rule": "An entry is legal for fight K exactly when available_after_fight < K."
+  },
+  "estimator_rules": {
+    "value_condition": "conditional_on_legal_ownership",
+    "use_encounter_probabilities": false,
+    "legal_context_sampling": "uniform_by_distinct_legal_outcome_within_each_acquisition_token",
+    "team_size_limit": 6,
+    "party_policy": "best_legal_party",
+    "set_policy": "best_legal_set",
+    "prototype_party_sampling": "uniform_without_replacement_from_sampled_roster",
+    "prototype_moveset_sampling": "sequential_epsilon_softmax_with_stab_and_type_diversity",
+    "prototype_move_exploration_rate": 0.2,
+    "prototype_move_softmax_temperature": 18,
+    "prototype_stab_bonus": "add_50_percent_of_safe_immediate_damage",
+    "prototype_berry_inventory": "unlimited_once_the_berry_bush_is_unlocked",
+    "prototype_move_priority_adjustments": {
+      "hiddenpower": -50,
+      "naturepower": -50,
+      "secretpower": -60,
+      "swagger": -50
+    },
+    "training_policy": "train_to_current_ordinary_level_cap",
+    "rare_candy_overleveling": false,
+    "evolution_policy": "earliest_legal",
+    "evolution_item_policy": "use_immediately_when_evolution_becomes_legal",
+    "evolution_move_policy": "learn_immediately_when_evolution_becomes_legal",
+    "catch_level_policy": "uniform_over_the_documented_encounter_levels_of_the_species_in_its_acquisition_source_(sample_run_box)",
+    "move_relearner_policy": "one_heart_scale_per_relearned_current_form_level_up_move;_each_fight_may_spend_the_heart_scales_found_by_then",
+    "battle_preparation_default": "fully_healed_and_reconfigured",
+    "persistent_resource_model": "deferred",
+    "ability_sampling": "uniform_by_available_normal_ability_slot_1_or_2_hidden_disallowed",
+    "nature_policy": "uniform_over_all_25_natures",
+    "iv_policy": "six_independent_uniform_integers_0_through_31",
+    "ev_policy": "all_0_game_system_disabled",
+    "held_item_policy": "finite_stochastic_joint_party_allocation_conditioned_on_moves_and_opponent_status_threats",
+    "prototype_item_exploration_rate": 0.15,
+    "prototype_item_softmax_temperature": 6
+  },
+  "acquisition_sources": [
+    {
+      "id": "littleroot-starter",
+      "kind": "starter_choice",
+      "location": "Littleroot Town",
+      "selection_rule": "exactly_one_legal_outcome",
+      "outcomes": [
+        {"species": "Turtwig", "available_after_fight": 0, "catch_levels": [5]},
+        {"species": "Chimchar", "available_after_fight": 0, "catch_levels": [5]},
+        {"species": "Piplup", "available_after_fight": 0, "catch_levels": [5]}
+      ]
+    },
+    {
+      "id": "littleroot-town-fishing-encounter",
+      "kind": "wild_encounter",
+      "location": "Littleroot Town",
+      "selection_rule": "one_legal_outcome_without_rate_weighting",
+      "outcomes": [
+        {"species": "Surskit", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Lotad", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Finneon", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Tympole", "available_after_fight": 1, "catch_levels": [2, 3]}
+      ]
+    },
+    {
+      "id": "route-101-encounter",
+      "kind": "wild_encounter",
+      "location": "Route 101",
+      "selection_rule": "one_legal_outcome_without_rate_weighting",
+      "outcomes": [
+        {"species": "Lillipup", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Bunnelby", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Buneary", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Skitty", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Zigzagoon-Galar", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Poochyena", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Starly", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Pidgey", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Litleo", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Deerling", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Deerling-Autumn", "available_after_fight": 1, "catch_levels": [2, 3]}
+      ]
+    },
+    {
+      "id": "oldale-town-encounter",
+      "kind": "wild_encounter",
+      "location": "Oldale Town",
+      "selection_rule": "one_legal_outcome_without_rate_weighting",
+      "outcomes": [
+        {"species": "Ponyta", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Growlithe", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Houndour", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Fletchling", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Sizzlipede", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Salandit", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Litleo", "available_after_fight": 1, "catch_levels": [2, 3]}
+      ]
+    },
+    {
+      "id": "route-103-encounter",
+      "kind": "wild_encounter",
+      "location": "Route 103",
+      "selection_rule": "one_legal_outcome_without_rate_weighting",
+      "outcomes": [
+        {"species": "Gossifleur", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Bounsweet", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Exeggcute", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Budew", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Seedot", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Lotad", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Deerling", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Deerling-Summer", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Tentacool", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Skrelp", "available_after_fight": 1, "catch_levels": [2, 3]},
+        {"species": "Chinchou", "available_after_fight": 1, "catch_levels": [2, 3]}
+      ]
+    },
+    {
+      "id": "route-102-encounter",
+      "kind": "wild_encounter",
+      "location": "Route 102",
+      "selection_rule": "one_legal_outcome_without_rate_weighting",
+      "outcomes": [
+        {"species": "Starly", "available_after_fight": 1, "catch_levels": [5]},
+        {"species": "Pidgey", "available_after_fight": 1, "catch_levels": [5]},
+        {"species": "Rookidee", "available_after_fight": 1, "catch_levels": [5]},
+        {"species": "Fletchling", "available_after_fight": 1, "catch_levels": [5]},
+        {"species": "Natu", "available_after_fight": 1, "catch_levels": [5]},
+        {"species": "Abra", "available_after_fight": 1, "catch_levels": [5]},
+        {"species": "Ralts", "available_after_fight": 1, "catch_levels": [5]},
+        {"species": "Surskit", "available_after_fight": 1, "catch_levels": [5]},
+        {"species": "Psyduck", "available_after_fight": 1, "catch_levels": [5]},
+        {"species": "Remoraid", "available_after_fight": 1, "catch_levels": [5]},
+        {"species": "Carvanha", "available_after_fight": 1, "catch_levels": [5]}
+      ]
+    },
+    {
+      "id": "petalburg-city-encounter",
+      "kind": "wild_encounter",
+      "location": "Petalburg City",
+      "selection_rule": "one_legal_outcome_without_rate_weighting",
+      "outcomes": [
+        {"species": "Croagunk", "available_after_fight": 5, "catch_levels": [5]},
+        {"species": "Shellos", "available_after_fight": 5, "catch_levels": [5]},
+        {"species": "Surskit", "available_after_fight": 5, "catch_levels": [5]},
+        {"species": "Tympole", "available_after_fight": 5, "catch_levels": [5]},
+        {"species": "Lotad", "available_after_fight": 5, "catch_levels": [5]},
+        {"species": "Shellos-East", "available_after_fight": 5, "catch_levels": [5]}
+      ]
+    },
+    {
+      "id": "route-104-south-encounter",
+      "kind": "wild_encounter",
+      "location": "Route 104 (South)",
+      "selection_rule": "one_legal_outcome_without_rate_weighting",
+      "audit_note": "The active Brawly split models south-side land and fishing as one token. Future north-side access remains unresolved.",
+      "outcomes": [
+        {"species": "Paras", "available_after_fight": 5, "catch_levels": [5]},
+        {"species": "Weedle", "available_after_fight": 5, "catch_levels": [5]},
+        {"species": "Scatterbug", "available_after_fight": 5, "catch_levels": [5]},
+        {"species": "Blipbug", "available_after_fight": 5, "catch_levels": [5]},
+        {"species": "Sizzlipede", "available_after_fight": 5, "catch_levels": [5]},
+        {"species": "Ekans", "available_after_fight": 5, "catch_levels": [5]},
+        {"species": "Salandit", "available_after_fight": 5, "catch_levels": [5]},
+        {"species": "Venipede", "available_after_fight": 5, "catch_levels": [5]},
+        {"species": "Combee", "available_after_fight": 5, "catch_levels": [5]},
+        {"species": "Yanma", "available_after_fight": 5, "catch_levels": [5]},
+        {"species": "Ledyba", "available_after_fight": 5, "catch_levels": [5]},
+        {"species": "Horsea", "available_after_fight": 6, "catch_levels": [5]},
+        {"species": "Remoraid", "available_after_fight": 6, "catch_levels": [5]},
+        {"species": "Buizel", "available_after_fight": 6, "catch_levels": [5]},
+        {"species": "Krabby", "available_after_fight": 6, "catch_levels": [5]},
+        {"species": "Clauncher", "available_after_fight": 6, "catch_levels": [5]}
+      ]
+    },
+    {
+      "id": "dewford-town-encounter",
+      "kind": "wild_encounter",
+      "location": "Dewford Town",
+      "selection_rule": "one_legal_outcome_without_rate_weighting",
+      "outcomes": [
+        {"species": "Tyrogue", "available_after_fight": 9, "catch_levels": [8]},
+        {"species": "Timburr", "available_after_fight": 9, "catch_levels": [8]},
+        {"species": "Makuhita", "available_after_fight": 9, "catch_levels": [8]},
+        {"species": "Farfetch'd-Galar", "available_after_fight": 9, "catch_levels": [8]},
+        {"species": "Mienfoo", "available_after_fight": 9, "catch_levels": [8]},
+        {"species": "Pancham", "available_after_fight": 9, "catch_levels": [8]},
+        {"species": "Meditite", "available_after_fight": 9, "catch_levels": [8]},
+        {"species": "Stufful", "available_after_fight": 9, "catch_levels": [8]},
+        {"species": "Croagunk", "available_after_fight": 9, "catch_levels": [8]},
+        {"species": "Remoraid", "available_after_fight": 9, "catch_levels": [8]},
+        {"species": "Horsea", "available_after_fight": 9, "catch_levels": [8]},
+        {"species": "Carvanha", "available_after_fight": 9, "catch_levels": [8]},
+        {"species": "Spheal", "available_after_fight": 9, "catch_levels": [8]},
+        {"species": "Chewtle", "available_after_fight": 9, "catch_levels": [8]},
+        {"species": "Shellder", "available_after_fight": 9, "catch_levels": [8]},
+        {"species": "Staryu", "available_after_fight": 9, "catch_levels": [8]}
+      ]
+    },
+    {
+      "id": "route-107-encounter",
+      "kind": "wild_encounter",
+      "location": "Route 107",
+      "selection_rule": "one_legal_outcome_without_rate_weighting",
+      "outcomes": [
+        {"species": "Remoraid", "available_after_fight": 9, "catch_levels": [8]},
+        {"species": "Horsea", "available_after_fight": 9, "catch_levels": [8]},
+        {"species": "Carvanha", "available_after_fight": 9, "catch_levels": [8]}
+      ]
+    },
+    {
+      "id": "route-106-encounter",
+      "kind": "wild_encounter",
+      "location": "Route 106",
+      "selection_rule": "one_legal_outcome_without_rate_weighting",
+      "outcomes": [
+        {"species": "Spheal", "available_after_fight": 9, "catch_levels": [8]},
+        {"species": "Chewtle", "available_after_fight": 9, "catch_levels": [8]},
+        {"species": "Shellder", "available_after_fight": 9, "catch_levels": [8]},
+        {"species": "Staryu", "available_after_fight": 9, "catch_levels": [8]}
+      ]
+    },
+    {
+      "id": "granite-cave-encounter",
+      "kind": "wild_encounter",
+      "location": "Granite Cave",
+      "selection_rule": "one_legal_outcome_without_rate_weighting",
+      "audit_note": "All three documented floors are treated as one Granite Cave acquisition token.",
+      "outcomes": [
+        {"species": "Phanpy", "available_after_fight": 11, "catch_levels": [8]},
+        {"species": "Cufant", "available_after_fight": 11, "catch_levels": [8]},
+        {"species": "Rhyhorn", "available_after_fight": 11, "catch_levels": [8]},
+        {"species": "Onix", "available_after_fight": 11, "catch_levels": [8]},
+        {"species": "Aron", "available_after_fight": 11, "catch_levels": [8]},
+        {"species": "Togedemaru", "available_after_fight": 11, "catch_levels": [8]},
+        {"species": "Sandile", "available_after_fight": 11, "catch_levels": [8]},
+        {"species": "Geodude-Alola", "available_after_fight": 11, "catch_levels": [8]},
+        {"species": "Dwebble", "available_after_fight": 11, "catch_levels": [8]},
+        {"species": "Nosepass", "available_after_fight": 11, "catch_levels": [8]},
+        {"species": "Amaura", "available_after_fight": 11, "catch_levels": [8]},
+        {"species": "Sandshrew-Alola", "available_after_fight": 11, "catch_levels": [8]},
+        {"species": "Sneasel", "available_after_fight": 11, "catch_levels": [8]},
+        {"species": "Snover", "available_after_fight": 11, "catch_levels": [8]},
+        {"species": "Spheal", "available_after_fight": 11, "catch_levels": [8]},
+        {"species": "Snorunt", "available_after_fight": 11, "catch_levels": [8]},
+        {"species": "Swinub", "available_after_fight": 11, "catch_levels": [8]},
+        {"species": "Bergmite", "available_after_fight": 11, "catch_levels": [8]}
+      ]
+    },
+    {
+      "id": "route-109-encounter",
+      "kind": "wild_encounter",
+      "location": "Route 109",
+      "selection_rule": "one_legal_outcome_without_rate_weighting",
+      "outcomes": [
+        {"species": "Chewtle", "available_after_fight": 11, "catch_levels": [10]},
+        {"species": "Tirtouga", "available_after_fight": 11, "catch_levels": [10]},
+        {"species": "Krabby", "available_after_fight": 11, "catch_levels": [10]},
+        {"species": "Corphish", "available_after_fight": 11, "catch_levels": [10]},
+        {"species": "Clauncher", "available_after_fight": 11, "catch_levels": [10]},
+        {"species": "Tentacool", "available_after_fight": 11, "catch_levels": [10]},
+        {"species": "Tynamo", "available_after_fight": 11, "catch_levels": [10]}
+      ]
+    },
+    {
+      "id": "slateport-city-encounter",
+      "kind": "wild_encounter",
+      "location": "Slateport City",
+      "selection_rule": "one_legal_outcome_without_rate_weighting",
+      "outcomes": [
+        {"species": "Horsea", "available_after_fight": 17, "catch_levels": [10]},
+        {"species": "Remoraid", "available_after_fight": 17, "catch_levels": [10]},
+        {"species": "Buizel", "available_after_fight": 17, "catch_levels": [10]},
+        {"species": "Qwilfish", "available_after_fight": 17, "catch_levels": [10]}
+      ]
+    },
+    {
+      "id": "route-110-south-encounter",
+      "kind": "wild_encounter",
+      "location": "Route 110 (South)",
+      "selection_rule": "one_legal_outcome_without_rate_weighting",
+      "outcomes": [
+        {"species": "Shinx", "available_after_fight": 18, "catch_levels": [12]},
+        {"species": "Mareep", "available_after_fight": 18, "catch_levels": [12]},
+        {"species": "Tynamo", "available_after_fight": 18, "catch_levels": [12]},
+        {"species": "Yamper", "available_after_fight": 18, "catch_levels": [12]},
+        {"species": "Electrike", "available_after_fight": 18, "catch_levels": [12]}
+      ]
+    }
+  ],
+  "resources": [
+    {"id": "R016", "category": "access_method", "name": "Super Rod", "available_after_fight": 0},
+    {"id": "R022", "category": "held_item", "name": "Silk Scarf", "available_after_fight": 9},
+    {"id": "R023", "category": "move_support", "name": "Heart Scale", "available_after_fight": 9},
+    {"id": "R023b", "category": "move_support", "name": "Heart Scale", "available_after_fight": 7},
+    {"id": "R024", "category": "move_access", "method": "hm", "identifier": "HM05", "name": "Flash", "available_after_fight": 11},
+    {"id": "R025", "category": "move_access", "method": "tm", "identifier": "TM45", "name": "Rock Blast", "available_after_fight": 11},
+    {"id": "R026", "category": "move_access", "method": "tm", "identifier": "TM20", "name": "Defog", "available_after_fight": 11},
+    {"id": "R027", "category": "held_item", "name": "Never-Melt Ice", "available_after_fight": 11},
+    {"id": "R028", "category": "evolution_item", "name": "Everstone", "available_after_fight": 11},
+    {"id": "R030", "category": "held_item", "name": "Soft Sand", "available_after_fight": 11},
+    {"id": "R032", "category": "move_access", "method": "tutor", "name": "Hidden Power", "available_after_fight": 17},
+    {"id": "R033", "category": "move_access", "method": "tutor", "name": "Secret Power", "available_after_fight": 17},
+    {"id": "R034", "category": "held_item", "name": "Black Glasses", "available_after_fight": 17},
+    {"id": "R035", "category": "excluded", "name": "Rare Candy", "available_after_fight": 18},
+    {"id": "R037", "category": "move_access", "method": "tm", "identifier": "TM37", "name": "Swagger", "available_after_fight": 17},
+    {"id": "R038", "category": "move_access", "method": "tm", "identifier": "TM16", "name": "Seismic Toss", "available_after_fight": 27},
+    {"id": "R041a", "category": "consumable", "name": "Oran Berry", "available_after_fight": 3},
+    {"id": "R041b", "category": "consumable", "name": "Oran Berry", "available_after_fight": 7},
+    {"id": "R042a", "category": "consumable", "name": "Pecha Berry", "available_after_fight": 3},
+    {"id": "R043", "category": "consumable", "name": "Cheri Berry", "available_after_fight": 7},
+    {"id": "R044", "category": "consumable", "name": "Chesto Berry", "available_after_fight": 7}
+  ],
+  "checkpoints": [
+    {"order": 1, "id": "fight-001-route-103-may", "location": "Route 103", "trainer": "Pokemon Trainer May", "trainer_variants": [{"when_player_starter": "Piplup", "lead_species": "Treecko"}, {"when_player_starter": "Turtwig", "lead_species": "Torchic"}, {"when_player_starter": "Chimchar", "lead_species": "Mudkip"}], "boss": true, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 12, "ordinary_level_cap_after_victory": null},
+    {"order": 2, "id": "fight-002-route-102-calvin", "location": "Route 102", "trainer": "Youngster Calvin", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 12, "ordinary_level_cap_after_victory": null},
+    {"order": 3, "id": "fight-003-route-102-rick", "location": "Route 102", "trainer": "Bug Catcher Rick", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 12, "ordinary_level_cap_after_victory": null},
+    {"order": 4, "id": "fight-004-route-102-allen", "location": "Route 102", "trainer": "Youngster Allen", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 12, "ordinary_level_cap_after_victory": null},
+    {"order": 5, "id": "fight-005-route-102-tiana", "location": "Route 102", "trainer": "Lass Tiana", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 12, "ordinary_level_cap_after_victory": null},
+    {"order": 6, "id": "fight-006-route-104-mikey", "location": "Route 104 (South)", "trainer": "Triathlete Mikey", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 12, "ordinary_level_cap_after_victory": null},
+    {"order": 7, "id": "fight-007-route-104-darian", "location": "Route 104 (South)", "trainer": "Fisherman Darian", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 12, "ordinary_level_cap_after_victory": null},
+    {"order": 8, "id": "fight-008-route-104-cindy", "location": "Route 104 (South)", "trainer": "Lady Cindy", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 12, "ordinary_level_cap_after_victory": null},
+    {"order": 9, "id": "fight-009-route-104-aqua", "location": "Route 104 (South)", "trainer": "Team Aqua Grunt", "boss": true, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 12, "ordinary_level_cap_after_victory": 17},
+    {"order": 10, "id": "fight-010-route-106-elliot", "location": "Route 106", "trainer": "Fisherman Elliot", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 17, "ordinary_level_cap_after_victory": null},
+    {"order": 11, "id": "fight-011-route-106-georgie", "location": "Route 106", "trainer": "Ruin Maniac Georgie", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 17, "ordinary_level_cap_after_victory": null},
+    {"order": 12, "id": "fight-012-route-109-chandler", "location": "Route 109", "trainer": "Tuber Chandler", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 17, "ordinary_level_cap_after_victory": null},
+    {"order": 13, "id": "fight-013-route-109-lola", "location": "Route 109", "trainer": "Tuber Lola", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 17, "ordinary_level_cap_after_victory": null},
+    {"order": 14, "id": "fight-014-route-109-edmond", "location": "Route 109", "trainer": "Sailor Edmond", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 17, "ordinary_level_cap_after_victory": null},
+    {"order": 15, "id": "fight-015-route-109-bill", "location": "Route 109", "trainer": "Fisherman Bill", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 17, "ordinary_level_cap_after_victory": null},
+    {"order": 16, "id": "fight-016-route-109-ricky", "location": "Route 109", "trainer": "Tuber Ricky", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 17, "ordinary_level_cap_after_victory": null},
+    {"order": 17, "id": "fight-017-route-109-hailey", "location": "Route 109", "trainer": "Tuber Hailey", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 17, "ordinary_level_cap_after_victory": null},
+    {"order": 18, "id": "fight-018-route-110-gavi", "location": "Route 110 (South)", "trainer": "Camper Gavi", "boss": false, "optional": true, "gauntlet_id": null, "ordinary_level_cap": 17, "ordinary_level_cap_after_victory": null},
+    {"order": 19, "id": "fight-019-museum-aqua-1", "location": "Slateport Museum", "trainer": "Team Aqua Grunt", "display_trainer": "Team Aqua Grunt 1", "lead_species": "Murkrow", "boss": true, "optional": false, "gauntlet_id": "museum-aqua-1-2", "ordinary_level_cap": 17, "ordinary_level_cap_after_victory": null},
+    {"order": 20, "id": "fight-020-museum-aqua-2", "location": "Slateport Museum", "trainer": "Team Aqua Grunt", "display_trainer": "Team Aqua Grunt 2", "lead_species": "Mareanie", "boss": true, "optional": false, "gauntlet_id": "museum-aqua-1-2", "ordinary_level_cap": 17, "ordinary_level_cap_after_victory": 21},
+    {"order": 21, "id": "fight-021-dewford-laura", "location": "Dewford Gym", "trainer": "Battle Girl Laura", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 21, "ordinary_level_cap_after_victory": null},
+    {"order": 22, "id": "fight-022-dewford-brenden", "location": "Dewford Gym", "trainer": "Sailor Brenden", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 21, "ordinary_level_cap_after_victory": null},
+    {"order": 23, "id": "fight-023-dewford-lilith", "location": "Dewford Gym", "trainer": "Battle Girl Lilith", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 21, "ordinary_level_cap_after_victory": null},
+    {"order": 24, "id": "fight-024-dewford-cristian", "location": "Dewford Gym", "trainer": "Black Belt Cristian", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 21, "ordinary_level_cap_after_victory": null},
+    {"order": 25, "id": "fight-025-dewford-takao", "location": "Dewford Gym", "trainer": "Black Belt Takao", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 21, "ordinary_level_cap_after_victory": null},
+    {"order": 26, "id": "fight-026-dewford-jocelyn", "location": "Dewford Gym", "trainer": "Battle Girl Jocelyn", "boss": false, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 21, "ordinary_level_cap_after_victory": null},
+    {"order": 27, "id": "fight-027-dewford-brawly", "location": "Dewford Gym", "trainer": "Leader Brawly", "boss": true, "optional": false, "gauntlet_id": null, "ordinary_level_cap": 21, "ordinary_level_cap_after_victory": 25}
+  ]
+}

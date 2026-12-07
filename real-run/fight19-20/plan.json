@@ -1,0 +1,16 @@
+{
+ "lead": "Togedemaru",
+ "moves": {
+  "tentacool|frillish": "hiddenpower"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage",
+  "koFirst": false
+ },
+ "answers": {
+  "skrelp": [
+   "tentacool"
+  ]
+ }
+}

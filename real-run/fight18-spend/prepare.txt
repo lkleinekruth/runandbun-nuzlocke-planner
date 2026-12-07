@@ -1,0 +1,7 @@
+Monferno: level 17 -> 21; hold Oran Berry.  [Flame Wheel / Low Sweep / Mach Punch / Ember]
+Rookidee: level 17 -> 21; evolve into Corvisquire; teach Secret Power (tutor); learn Steel Wing (level-up); forget Leer, Fury Attack; hold Chesto Berry.  [Pluck / Secret Power / Peck / Steel Wing]
+Finneon: level 17 -> 21; evolve into Lumineon; learn Air Cutter (level-up); teach Secret Power (tutor); forget Pound, Gust; hold Oran Berry.  [Water Pulse / Air Cutter / Secret Power / Water Gun]
+Remoraid: level 10 -> 21; teach Rock Blast (TM); learn Bubble Beam (level-up); teach Secret Power (tutor); forget Lock-On, Psybeam; hold Oran Berry.  [Rock Blast / Bubble Beam / Water Gun / Secret Power]
+Houndour: level 17 -> 21; learn Flame Burst (level-up); forget Hidden Power; hold Pecha Berry.  [Flame Burst / Bite / Fire Fang / Ember]
+Tentacool: level 17 -> 21; teach Secret Power (tutor); forget Confuse Ray; hold Black Glasses.  [Water Pulse / Acid / Secret Power / Hidden Power]
+Uses up: TM Rock Blast (Remoraid).

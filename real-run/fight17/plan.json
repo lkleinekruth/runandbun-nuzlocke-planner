@@ -1,0 +1,22 @@
+{
+ "lead": "Tentacool",
+ "openings": {
+  "tentacool|mienfoo": "acid"
+ },
+ "moves": {
+  "croagunk|flaaffy": "sludge"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 1.25,
+  "fallback": "damage"
+ },
+ "answers": {
+  "flaaffy": [
+   "pancham"
+  ],
+  "nidorina": [
+   "finneon"
+  ]
+ }
+}

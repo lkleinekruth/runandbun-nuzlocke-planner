@@ -1,0 +1,52 @@
+{
+ "fight": 23,
+ "unit": "fight23",
+ "spend": [],
+ "smoke": false,
+ "engine": false,
+ "online": {
+  "objective": "nuzlocke",
+  "base": 2.0,
+  "deathFactor": 0.75,
+  "batches": [
+   16,
+   16,
+   32,
+   64,
+   128
+  ],
+  "zDrop": 2.0,
+  "zSelect": 2.0,
+  "confirm": 128,
+  "zConfirm": 2.0,
+  "minGain": 0.0,
+  "maxRollouts": 1500,
+  "horizon": 0,
+  "replacements": true,
+  "redrawHidden": true
+ },
+ "notes": [
+  "Bag before this fight: 2 Heart Scales, TMs Defog, Flash, Rock Blast, Swagger, the Rare Candy (the campaign data).",
+  "Not used in this plan: Heart Scales, TMs, the Rare Candy (--spend allows them).",
+  "Held items assumed owned (no 'Items:' line): Black Glasses, Cheri Berry, Chesto Berry, Never-Melt Ice, Oran Berry, Pecha Berry, Silk Scarf, Soft Sand.",
+  "Opponent IVs from run.json: Mankey (0 hp / 31 atk / 0 def / 0 spa / 0 spd / 31 spe); the others have 31."
+ ],
+ "preparation": [
+  "Togedemaru: nothing to change.  [Spark / Fake Out / Secret Power / Pin Missile]",
+  "Diggersby: nothing to change.  [Take Down / Quick Attack / Dig / Secret Power]",
+  "Tynamo: level 12 -> 21; evolve into Eelektrik; teach Secret Power (tutor); hold Oran Berry.  [Spark / Thunder Wave / Secret Power / Shock Wave]",
+  "Seadra: nothing to change.  [Bubble Beam / Secret Power / Bubble / Hidden Power]",
+  "Lumineon: nothing to change.  [Air Cutter / Water Pulse / Secret Power / Hidden Power]",
+  "Pancham: nothing to change.  [Covet / Secret Power / Circle Throw / Karate Chop]",
+  "Uses up: nothing."
+ ],
+ "spent": {
+  "heart_scales": 0,
+  "tms": [],
+  "rare_candy": null
+ },
+ "level_cap": 21,
+ "played_after": null,
+ "campaign": "value_estimator/progression_to_brawly.json",
+ "format": "gen8runbun@@@Run and Bun Base PP"
+}

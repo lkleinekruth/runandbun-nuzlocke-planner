@@ -1,0 +1,5 @@
+Lead: Lumineon
+Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+  Meditite -> Pancham
+  Gurdurr -> Corvisquire, then Tentacool
+Everything else: take a sure KO when moving first; switch out of any predicted KO (margin 1.0); otherwise click what the trainer AI would click for us.

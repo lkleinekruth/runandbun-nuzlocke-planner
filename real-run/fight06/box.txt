@@ -1,0 +1,74 @@
+Chimchar @ Oran Berry
+Ability: Vital Spirit
+Level: 12
+Calm Nature
+IVs: 25 HP / 31 Atk / 31 Def / 31 SpA / 21 SpD / 31 Spe
+- Scratch
+- Leer
+- Ember
+- Mach Punch
+
+Finneon @ Oran Berry
+Ability: Water Veil
+Level: 12
+Docile Nature
+IVs: 29 HP / 12 Atk / 25 Def / 14 SpA / 17 SpD / 20 Spe
+- Pound
+- Water Gun
+- Gust
+
+Bunnelby @ Oran Berry
+Ability: Cheek Pouch
+Level: 12
+Quirky Nature
+IVs: 15 HP / 20 Atk / 13 Def / 14 SpA / 1 SpD / 26 Spe
+- Tackle
+- Leer
+- Quick Attack
+- Double Slap
+
+Steenee @ Oran Berry
+Ability: Oblivious
+Level: 12
+Quiet Nature
+IVs: 12 HP / 15 Atk / 24 Def / 2 SpA / 18 SpD / 17 Spe
+- Splash
+- Play Nice
+- Rapid Spin
+- Razor Leaf
+
+Houndour @ Oran Berry
+Ability: Early Bird
+Level: 12
+Hardy Nature
+IVs: 8 HP / 20 Atk / 11 Def / 8 SpA / 24 SpD / 14 Spe
+- Leer
+- Ember
+- Smog
+- Bite
+
+Rookidee @ Oran Berry
+Ability: Unnerve
+Level: 12
+Lonely Nature
+IVs: 26 HP / 24 Atk / 6 Def / 18 SpA / 1 SpD / 12 Spe
+- Peck
+- Leer
+- Fury Attack
+- Sand Attack
+
+Croagunk
+Ability: Poison Touch
+Level: 5
+Hardy Nature
+IVs: 16 HP / 29 Atk / 21 Def / 0 SpA / 31 SpD / 31 Spe
+- Poison Sting
+- Mud-Slap
+
+Paras
+Ability: Effect Spore
+Level: 5
+Docile Nature
+IVs: 1 HP / 28 Atk / 26 Def / 18 SpA / 1 SpD / 15 Spe
+- Absorb
+

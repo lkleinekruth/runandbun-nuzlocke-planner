@@ -1,0 +1,9 @@
+Chimchar
+Ability: Vital Spirit
+Level: 5
+Calm Nature
+IVs: 25 HP / 31 Atk / 31 Def / 31 SpA / 21 SpD / 31 Spe
+- Scratch
+- Leer
+- Ember
+

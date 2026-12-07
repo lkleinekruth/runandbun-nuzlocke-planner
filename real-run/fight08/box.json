@@ -1,0 +1,386 @@
+[
+ {
+  "key": "real-7",
+  "species": "Steenee",
+  "caught": "Steenee",
+  "catch_level": 12,
+  "level": 12,
+  "candy": false,
+  "scales": 0,
+  "gender": "F",
+  "solo_score": 2.681,
+  "starting_moves": [
+   "Razor Leaf",
+   "Rapid Spin",
+   "Play Nice",
+   "Splash"
+  ],
+  "legal": [
+   "Play Nice",
+   "Rapid Spin",
+   "Razor Leaf",
+   "Splash"
+  ],
+  "relearn": [
+   "Double Slap"
+  ],
+  "set": {
+   "name": "Steenee (real-7)",
+   "species": "Steenee",
+   "ability": "Oblivious",
+   "nature": "Quiet",
+   "level": 12,
+   "ivs": {
+    "hp": 12,
+    "atk": 15,
+    "def": 24,
+    "spa": 2,
+    "spd": 18,
+    "spe": 17
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "F"
+  }
+ },
+ {
+  "key": "real-1",
+  "species": "Finneon",
+  "caught": "Finneon",
+  "catch_level": 12,
+  "level": 12,
+  "candy": false,
+  "scales": 0,
+  "gender": "F",
+  "solo_score": 2.651,
+  "starting_moves": [
+   "Water Gun",
+   "Gust",
+   "Pound"
+  ],
+  "legal": [
+   "Gust",
+   "Pound",
+   "Water Gun"
+  ],
+  "relearn": [],
+  "set": {
+   "name": "Finneon (real-1)",
+   "species": "Finneon",
+   "ability": "Water Veil",
+   "nature": "Docile",
+   "level": 12,
+   "ivs": {
+    "hp": 29,
+    "atk": 12,
+    "def": 25,
+    "spa": 14,
+    "spd": 17,
+    "spe": 20
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "F"
+  }
+ },
+ {
+  "key": "real-4",
+  "species": "Croagunk",
+  "caught": "Croagunk",
+  "catch_level": 12,
+  "level": 12,
+  "candy": false,
+  "scales": 0,
+  "gender": "F",
+  "solo_score": 2.636,
+  "starting_moves": [
+   "Vacuum Wave",
+   "Poison Sting",
+   "Fake Out",
+   "Mud-Slap"
+  ],
+  "legal": [
+   "Fake Out",
+   "Mud-Slap",
+   "Poison Sting",
+   "Vacuum Wave"
+  ],
+  "relearn": [],
+  "set": {
+   "name": "Croagunk (real-4)",
+   "species": "Croagunk",
+   "ability": "Poison Touch",
+   "nature": "Hardy",
+   "level": 12,
+   "ivs": {
+    "hp": 16,
+    "atk": 29,
+    "def": 21,
+    "spa": 0,
+    "spd": 31,
+    "spe": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "F"
+  }
+ },
+ {
+  "key": "real-5",
+  "species": "Houndour",
+  "caught": "Houndour",
+  "catch_level": 12,
+  "level": 12,
+  "candy": false,
+  "scales": 0,
+  "gender": "M",
+  "solo_score": 2.56,
+  "starting_moves": [
+   "Ember",
+   "Bite",
+   "Smog",
+   "Leer"
+  ],
+  "legal": [
+   "Bite",
+   "Ember",
+   "Leer",
+   "Smog"
+  ],
+  "relearn": [],
+  "set": {
+   "name": "Houndour (real-5)",
+   "species": "Houndour",
+   "ability": "Early Bird",
+   "nature": "Hardy",
+   "level": 12,
+   "ivs": {
+    "hp": 8,
+    "atk": 20,
+    "def": 11,
+    "spa": 8,
+    "spd": 24,
+    "spe": 14
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "M"
+  }
+ },
+ {
+  "key": "real-2",
+  "species": "Chimchar",
+  "caught": "Chimchar",
+  "catch_level": 12,
+  "level": 12,
+  "candy": false,
+  "scales": 0,
+  "gender": "M",
+  "solo_score": 2.545,
+  "starting_moves": [
+   "Ember",
+   "Mach Punch",
+   "Scratch",
+   "Leer"
+  ],
+  "legal": [
+   "Ember",
+   "Leer",
+   "Mach Punch",
+   "Scratch"
+  ],
+  "relearn": [],
+  "set": {
+   "name": "Chimchar (real-2)",
+   "species": "Chimchar",
+   "ability": "Vital Spirit",
+   "nature": "Calm",
+   "level": 12,
+   "ivs": {
+    "hp": 25,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 21,
+    "spe": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "M"
+  }
+ },
+ {
+  "key": "real-3",
+  "species": "Bunnelby",
+  "caught": "Bunnelby",
+  "catch_level": 12,
+  "level": 12,
+  "candy": false,
+  "scales": 0,
+  "gender": "M",
+  "solo_score": 2.349,
+  "starting_moves": [
+   "Double Slap",
+   "Quick Attack",
+   "Tackle",
+   "Leer"
+  ],
+  "legal": [
+   "Double Slap",
+   "Leer",
+   "Quick Attack",
+   "Tackle"
+  ],
+  "relearn": [],
+  "set": {
+   "name": "Bunnelby (real-3)",
+   "species": "Bunnelby",
+   "ability": "Cheek Pouch",
+   "nature": "Quirky",
+   "level": 12,
+   "ivs": {
+    "hp": 15,
+    "atk": 20,
+    "def": 13,
+    "spa": 14,
+    "spd": 1,
+    "spe": 26
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "M"
+  }
+ },
+ {
+  "key": "real-8",
+  "species": "Paras",
+  "caught": "Paras",
+  "catch_level": 12,
+  "level": 12,
+  "candy": false,
+  "scales": 0,
+  "gender": "M",
+  "solo_score": 2.257,
+  "starting_moves": [
+   "Bug Bite",
+   "Absorb",
+   "Stun Spore",
+   "Poison Powder"
+  ],
+  "legal": [
+   "Absorb",
+   "Bug Bite",
+   "Poison Powder",
+   "Stun Spore"
+  ],
+  "relearn": [],
+  "set": {
+   "name": "Paras (real-8)",
+   "species": "Paras",
+   "ability": "Effect Spore",
+   "nature": "Docile",
+   "level": 12,
+   "ivs": {
+    "hp": 1,
+    "atk": 28,
+    "def": 26,
+    "spa": 18,
+    "spd": 1,
+    "spe": 15
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "M"
+  }
+ },
+ {
+  "key": "real-6",
+  "species": "Rookidee",
+  "caught": "Rookidee",
+  "catch_level": 12,
+  "level": 12,
+  "candy": false,
+  "scales": 0,
+  "gender": "F",
+  "solo_score": 2.142,
+  "starting_moves": [
+   "Fury Attack",
+   "Peck",
+   "Leer",
+   "Sand Attack"
+  ],
+  "legal": [
+   "Fury Attack",
+   "Leer",
+   "Peck",
+   "Sand Attack"
+  ],
+  "relearn": [],
+  "set": {
+   "name": "Rookidee (real-6)",
+   "species": "Rookidee",
+   "ability": "Unnerve",
+   "nature": "Lonely",
+   "level": 12,
+   "ivs": {
+    "hp": 26,
+    "atk": 24,
+    "def": 6,
+    "spa": 18,
+    "spd": 1,
+    "spe": 12
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "F"
+  }
+ }
+]

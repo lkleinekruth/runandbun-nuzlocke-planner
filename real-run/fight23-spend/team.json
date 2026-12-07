@@ -1,0 +1,188 @@
+[
+ {
+  "name": "Lumineon (real-4)",
+  "species": "Lumineon",
+  "ability": "Water Veil",
+  "nature": "Docile",
+  "level": 22,
+  "ivs": {
+   "hp": 29,
+   "atk": 12,
+   "def": 25,
+   "spa": 14,
+   "spd": 17,
+   "spe": 20
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Bounce",
+   "Air Cutter",
+   "Water Pulse",
+   "Secret Power"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Monferno (real-2)",
+  "species": "Monferno",
+  "ability": "Vital Spirit",
+  "nature": "Calm",
+  "level": 21,
+  "ivs": {
+   "hp": 25,
+   "atk": 31,
+   "def": 31,
+   "spa": 31,
+   "spd": 21,
+   "spe": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Flame Wheel",
+   "Mach Punch",
+   "Low Sweep",
+   "Secret Power"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Togedemaru (real-6)",
+  "species": "Togedemaru",
+  "ability": "Iron Barbs",
+  "nature": "Careful",
+  "level": 21,
+  "ivs": {
+   "hp": 27,
+   "atk": 7,
+   "def": 16,
+   "spa": 20,
+   "spd": 13,
+   "spe": 16
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Steel Roller",
+   "Fake Out",
+   "Spark",
+   "Metal Claw"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Corvisquire (real-1)",
+  "species": "Corvisquire",
+  "ability": "Unnerve",
+  "nature": "Lonely",
+  "level": 21,
+  "ivs": {
+   "hp": 26,
+   "atk": 24,
+   "def": 6,
+   "spa": 18,
+   "spd": 1,
+   "spe": 12
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Pluck",
+   "Peck",
+   "Secret Power",
+   "Steel Wing"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Diggersby (real-3)",
+  "species": "Diggersby",
+  "ability": "Cheek Pouch",
+  "nature": "Quirky",
+  "level": 21,
+  "ivs": {
+   "hp": 15,
+   "atk": 20,
+   "def": 13,
+   "spa": 14,
+   "spd": 1,
+   "spe": 26
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Take Down",
+   "Quick Attack",
+   "Dig",
+   "Secret Power"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Eelektrik (real-14)",
+  "species": "Eelektrik",
+  "ability": "Levitate",
+  "nature": "Relaxed",
+  "level": 21,
+  "ivs": {
+   "hp": 14,
+   "atk": 29,
+   "def": 1,
+   "spa": 28,
+   "spd": 12,
+   "spe": 5
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Spark",
+   "Thunder Wave",
+   "Secret Power",
+   "Shock Wave"
+  ],
+  "item": "Oran Berry"
+ }
+]

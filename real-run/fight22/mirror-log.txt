@@ -1,0 +1,88 @@
+Sailor Brenden (Dewford Gym): lead Corvisquire; online engine off
+
+=== Turn 1: Corvisquire 65/65  vs  Farfetch’d-Galar 100%
+  Trainer AI predicted (200 draws): Quick Attack 100%
+  Plan: Pluck (plan rule: fallback-ai).
+    options: 1) Pluck   2) Peck   3) Secret Power   4) Steel Wing   5) switch to Lumineon   6) switch to Diggersby   7) switch to Togedemaru   8) switch to Monferno   9) switch to Seadra
+  You played [Enter = Pluck]: 1
+    options: 1) Rock Smash   2) Knock Off   3) Dual Wingbeat   4) Quick Attack   5) switch to Heracross   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Farfetch’d's Quick Attack: no critical hit (from your HP, read by the script)
+    Corvisquire's HP after Quick Attack: 52/65 (read by the script)
+    (Farfetch’d is not one slot of the opponent's party in the script's reading: answer from the bar yourself)
+    Critical hit (Corvisquire's Pluck on Farfetch’d)? [y/N]: n
+    Farfetch’d's HP bar after Pluck? (possible: fainted, 1 px, 3 px, 7 px) [Enter = 3 px]: 3px
+      the foe's Farfetch’d used Quick Attack
+      Corvisquire: 52/65 HP
+      Corvisquire used Pluck
+      super effective
+      the foe's Farfetch’d: 4/52 HP
+      the foe's Farfetch’d used up its Sitrus Berry
+      Corvisquire: 65/65 HP (Sitrus Berry)
+  -> Corvisquire 65/65  vs  Farfetch’d-Galar 8%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Corvisquire 65/65  vs  Farfetch’d-Galar 8%
+  Trainer AI predicted (200 draws): Quick Attack 100%
+  Plan: Pluck (plan rule: ko-first).
+    options: 1) Pluck   2) Peck   3) Secret Power   4) Steel Wing   5) switch to Lumineon   6) switch to Diggersby   7) switch to Togedemaru   8) switch to Monferno   9) switch to Seadra
+  You played [Enter = Pluck]: 1
+    options: 1) Rock Smash   2) Knock Off   3) Dual Wingbeat   4) Quick Attack   5) switch to Heracross   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Farfetch’d's Quick Attack: no critical hit (from your HP, read by the script)
+    Corvisquire's HP after Quick Attack: 52/65 (read by the script)
+    Critical hit (Corvisquire's Pluck on Farfetch’d)? [y/N]: n
+      the foe's Farfetch’d used Quick Attack
+      Corvisquire: 52/65 HP
+      Corvisquire used Pluck
+      super effective
+      the foe's Farfetch’d: fainted
+      the foe's Farfetch’d fainted
+  -> Corvisquire 52/65  vs  Farfetch’d-Galar fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Corvisquire 52/65  vs  Farfetch’d-Galar fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Heracross 100%
+    options: 1) switch to Heracross   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Heracross came in (65/65 HP)
+  -> Corvisquire 52/65  vs  Heracross 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Corvisquire 52/65  vs  Heracross 100%
+  Trainer AI predicted (200 draws): Pin Missile 100%
+  Plan: Pluck (plan rule: fallback-ai).
+    options: 1) Pluck   2) Peck   3) Secret Power   4) Steel Wing   5) switch to Lumineon   6) switch to Diggersby   7) switch to Togedemaru   8) switch to Monferno   9) switch to Seadra
+  You played [Enter = Pluck]: 1
+    options: 1) Pin Missile   2) Rock Smash   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    How many times did Heracross's Pin Missile hit?
+      1) hit 2 times   [2; 35%]
+      2) Corvisquire: 25/65 HP; Corvisquire used up its Oran Berry; Corvisquire: 35/65 HP (Oran Berry)   [3; 35%]
+      3) Corvisquire: 25/65 HP; Corvisquire used up its Oran Berry; Corvisquire: 35/65 HP (Oran Berry)   [4; 15%]
+      4) Corvisquire: 25/65 HP; Corvisquire used up its Oran Berry; Corvisquire: 35/65 HP (Oran Berry)   [5; 15%]
+    number: 1
+    Heracross's Pin Missile: no critical hit (from your HP, read by the script)
+    Corvisquire's HP after Pin Missile: 44/65 (read by the script)
+    Heracross's Pin Missile: a critical hit (from your HP, read by the script)
+    Corvisquire's HP after Pin Missile: 33/65 (read by the script)
+    Critical hit (Corvisquire's Pluck on Heracross)? [y/N]: n
+    Heracross's HP bar after Pluck: fainted (read by the script)
+      the foe's Heracross used Pin Missile
+      not very effective
+      Corvisquire: 44/65 HP
+      not very effective
+      a critical hit
+      Corvisquire: 33/65 HP
+      hit 2 times
+      Corvisquire used Pluck
+      super effective
+      the foe's Heracross: fainted
+      the foe's Heracross used up its Lum Berry
+      the foe's Heracross fainted
+      the battle is won
+  -> Corvisquire 33/65  vs  Heracross fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 100.0%, no death 99.2%, deaths per battle 0.01.

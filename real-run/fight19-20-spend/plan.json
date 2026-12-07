@@ -1,0 +1,25 @@
+{
+ "lead": "Togedemaru",
+ "moves": {
+  "togedemaru|whirlipede": "secretpower"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage",
+  "koFirst": false
+ },
+ "answers": {
+  "mareanie": [
+   "pancham"
+  ],
+  "skrelp": [
+   "remoraid"
+  ],
+  "tirtouga": [
+   "monferno"
+  ],
+  "whirlipede": [
+   "croagunk"
+  ]
+ }
+}

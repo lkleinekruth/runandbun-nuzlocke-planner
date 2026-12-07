@@ -1,0 +1,188 @@
+[
+ {
+  "name": "Monferno (real-2)",
+  "species": "Monferno",
+  "ability": "Vital Spirit",
+  "nature": "Calm",
+  "level": 17,
+  "ivs": {
+   "hp": 25,
+   "atk": 31,
+   "def": 31,
+   "spa": 31,
+   "spd": 21,
+   "spe": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Low Sweep",
+   "Mach Punch",
+   "Flame Wheel",
+   "Ember"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Tentacool (real-13)",
+  "species": "Tentacool",
+  "ability": "Liquid Ooze",
+  "nature": "Timid",
+  "level": 17,
+  "ivs": {
+   "hp": 24,
+   "atk": 19,
+   "def": 28,
+   "spa": 23,
+   "spd": 19,
+   "spe": 26
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Water Pulse",
+   "Confuse Ray",
+   "Acid",
+   "Poison Sting"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Chewtle (real-6)",
+  "species": "Chewtle",
+  "ability": "Strong Jaw",
+  "nature": "Bashful",
+  "level": 17,
+  "ivs": {
+   "hp": 16,
+   "atk": 8,
+   "def": 1,
+   "spa": 3,
+   "spd": 31,
+   "spe": 3
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Bite",
+   "Water Pulse",
+   "Ice Fang",
+   "Tackle"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Houndour (real-4)",
+  "species": "Houndour",
+  "ability": "Early Bird",
+  "nature": "Hardy",
+  "level": 17,
+  "ivs": {
+   "hp": 8,
+   "atk": 20,
+   "def": 11,
+   "spa": 8,
+   "spd": 24,
+   "spe": 14
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Bite",
+   "Fire Fang",
+   "Ember",
+   "Smog"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Pancham (real-8)",
+  "species": "Pancham",
+  "ability": "Iron Fist",
+  "nature": "Quirky",
+  "level": 17,
+  "ivs": {
+   "hp": 0,
+   "atk": 31,
+   "def": 23,
+   "spa": 1,
+   "spd": 2,
+   "spe": 30
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Karate Chop",
+   "Feint Attack",
+   "Covet",
+   "Leer"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Finneon (real-3)",
+  "species": "Finneon",
+  "ability": "Water Veil",
+  "nature": "Docile",
+  "level": 17,
+  "ivs": {
+   "hp": 29,
+   "atk": 12,
+   "def": 25,
+   "spa": 14,
+   "spd": 17,
+   "spe": 20
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Water Pulse",
+   "Water Gun",
+   "Pound",
+   "Gust"
+  ],
+  "item": "Oran Berry"
+ }
+]

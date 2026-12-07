@@ -1,0 +1,54 @@
+{
+ "fight": 18,
+ "unit": "fight18",
+ "spend": [
+  "heart-scales",
+  "tms",
+  "rare-candy"
+ ],
+ "smoke": false,
+ "engine": true,
+ "online": {
+  "objective": "nuzlocke",
+  "base": 2.0,
+  "deathFactor": 0.75,
+  "batches": [
+   16,
+   16,
+   32,
+   64,
+   128
+  ],
+  "zDrop": 2.0,
+  "zSelect": 2.0,
+  "confirm": 128,
+  "zConfirm": 2.0,
+  "minGain": 0.0,
+  "maxRollouts": 1500,
+  "horizon": 0,
+  "replacements": true,
+  "redrawHidden": true
+ },
+ "notes": [
+  "Bag before this fight: 2 Heart Scales, TMs Defog, Flash, Rock Blast, Swagger, no Rare Candy (the campaign data).",
+  "Held items assumed owned (no 'Items:' line): Black Glasses, Cheri Berry, Chesto Berry, Never-Melt Ice, Oran Berry, Pecha Berry, Silk Scarf, Soft Sand."
+ ],
+ "preparation": [
+  "Togedemaru: relearn Twineedle (Heart Scale); relearn U-turn (Heart Scale); forget Nuzzle, Metal Claw.  [Twineedle / Spark / Fake Out / U-turn]",
+  "Monferno: teach Hidden Power (tutor); forget Low Sweep; hold Oran Berry.  [Flame Wheel / Hidden Power / Mach Punch / Ember]",
+  "Tentacool: teach Hidden Power (tutor); forget Poison Sting; hold Oran Berry.  [Water Pulse / Acid / Confuse Ray / Hidden Power]",
+  "Houndour: teach Secret Power (tutor); forget Fire Fang.  [Smog / Bite / Ember / Secret Power]",
+  "Chewtle: teach Secret Power (tutor); forget Tackle.  [Ice Fang / Bite / Water Pulse / Secret Power]",
+  "Rookidee: teach Secret Power (tutor); forget Leer.  [Pluck / Secret Power / Peck / Fury Attack]",
+  "Uses up: 2 Heart Scales."
+ ],
+ "spent": {
+  "heart_scales": 2,
+  "tms": [],
+  "rare_candy": null
+ },
+ "level_cap": 17,
+ "played_after": null,
+ "campaign": "value_estimator/progression_to_brawly.json",
+ "format": "gen8runbun@@@Run and Bun Base PP"
+}

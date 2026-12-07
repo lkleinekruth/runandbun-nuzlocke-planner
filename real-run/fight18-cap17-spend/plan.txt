@@ -1,0 +1,12 @@
+Lead: Togedemaru
+Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+  Ponyta -> Tentacool, then Chewtle
+  Eelektrik -> Houndour, then Togedemaru
+  Dustox -> Monferno, then Togedemaru
+Matchup orders:
+  Houndour vs Eelektrik: use Smog; switch to the member that takes it best when its next hit would KO
+  Monferno vs Eelektrik: switch to the member that takes it best when its next hit would KO
+  Monferno vs Sunflora: use Flame Wheel
+  Tentacool vs Ponyta: use Water Pulse
+  Togedemaru vs Eelektrik: open with Fake Out; then Twineedle
+Everything else: click what the trainer AI would click for us.

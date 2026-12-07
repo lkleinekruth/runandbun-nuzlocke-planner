@@ -1,0 +1,7 @@
+Lead: Monferno
+Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+  Pignite -> Lumineon
+Matchup orders:
+  Monferno vs Hakamo-O: use Secret Power
+  Tentacool vs Hakamo-O: open with Confuse Ray
+Everything else: take a sure KO when moving first; switch out of any predicted KO (margin 1.0); otherwise use the highest expected-damage move.

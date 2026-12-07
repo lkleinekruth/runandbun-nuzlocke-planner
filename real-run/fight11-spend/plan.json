@@ -1,0 +1,19 @@
+{
+ "lead": "Horsea",
+ "openings": {
+  "pancham|mawile": "karatechop"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage",
+  "koFirst": false
+ },
+ "answers": {
+  "mawile": [
+   "finneon"
+  ],
+  "munchlax": [
+   "pancham"
+  ]
+ }
+}

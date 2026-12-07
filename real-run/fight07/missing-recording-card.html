@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fight 7 · Fisherman Darian — Recording Missing</title>
+<style>
+  :root { --bg: #0e1015; --panel: #151821; --line: rgba(255,255,255,0.08); --text: #eef0f4; --muted: #a3abb9;
+          --accent: #6aa9ff; --good: #46c08a; --warn: #f0c445; --bad: #f05a5e; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); }
+  body { width: 1920px; height: 1080px; overflow: hidden; padding: 48px 72px; display: flex; flex-direction: column; gap: 28px;
+         font: 26px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-variant-numeric: tabular-nums; }
+  .k { font-size: 18px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; }
+  .k.warn { color: var(--warn); display: flex; align-items: center; gap: 10px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--warn); display: inline-block; }
+  .muted { color: var(--muted); }
+  header { display: flex; align-items: flex-end; gap: 40px; }
+  header .who b { display: block; font-size: 64px; line-height: 1.05; }
+  header .who span { font-size: 28px; color: var(--muted); }
+  header .end { margin-left: auto; display: flex; align-items: center; gap: 28px; }
+  header .prog-block { text-align: right; }
+  header .prog-block .big { font-size: 40px; font-weight: 700; }
+  .prog { width: 360px; height: 8px; border-radius: 4px; background: rgba(255,255,255,.10); margin: 10px 0 0 auto; overflow: hidden; }
+  .prog i { display: block; height: 100%; background: var(--accent); }
+  main { flex: 1; display: grid; grid-template-columns: 0.88fr 1.32fr; gap: 28px; min-height: 0; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 30px 34px; overflow: hidden;
+          display: flex; flex-direction: column; }
+  .result { font-size: 38px; font-weight: 700; margin-bottom: 22px; }
+  .won { color: var(--good); }
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 26px; }
+  .stat { background: rgba(255,255,255,0.03); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; }
+  .stat b { display: block; font-size: 30px; line-height: 1.15; }
+  .stat span { font-size: 19px; color: var(--muted); }
+  .callout { border-left: 4px solid var(--warn); background: rgba(240,196,69,0.06); border-radius: 0 12px 12px 0;
+             padding: 16px 20px; font-size: 21px; line-height: 1.46; color: #e2e6ee; margin-bottom: 18px; }
+  .callout code { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 19px; color: #b9d4ff; }
+  .subnote { border-left: 3px solid var(--line); padding-left: 16px; font-size: 19px; line-height: 1.42; color: var(--muted); margin-top: auto; }
+  .subnote b { color: var(--text); font-weight: 600; }
+  table.turns { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 22px; }
+  table.turns th { text-align: left; font-size: 16px; letter-spacing: .1em; text-transform: uppercase; color: #b9d4ff;
+                   padding: 0 12px 12px 0; border-bottom: 1px solid rgba(255,255,255,0.14); font-weight: 700; }
+  table.turns td { padding: 15px 12px 15px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.turns tr:last-child td { border-bottom: none; }
+  .tnum { font-weight: 700; color: var(--accent); white-space: nowrap; width: 78px; }
+  .move { font-weight: 650; }
+  .sub { display: block; font-size: 18px; color: var(--muted); margin-top: 2px; }
+  .hp { white-space: nowrap; font-weight: 600; }
+  .ko { display: inline-block; font-size: 15px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+        padding: 2px 9px; border-radius: 6px; background: rgba(70,192,138,.18); color: var(--good); vertical-align: 2px; }
+  .tag { display: inline-block; font-size: 15px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+         padding: 2px 9px; border-radius: 6px; background: rgba(106,169,255,.20); color: #b9d4ff; vertical-align: 2px; }
+  .summary-strip { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line); display: flex; justify-content: space-between;
+                   gap: 24px; font-size: 18px; color: var(--muted); white-space: nowrap; }
+  footer { display: flex; gap: 48px; align-items: baseline; font-size: 26px; }
+  footer b { font-size: 34px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="who">
+    <div class="k warn"><span class="dot"></span>recording missing · log summary</div>
+    <b>Fisherman Darian</b>
+    <span>Route 104 (South) · level cap 12</span>
+  </div>
+  <div class="end">
+    <div class="prog-block">
+      <span class="big">Fight 7 of 26</span>
+      <div class="prog"><i style="width:26.9%"></i></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="card">
+    <div class="k">outcome from the live log</div>
+    <div class="result won">Won · nobody fell</div>
+
+    <div class="stats">
+      <div class="stat"><b>6 turns</b><span>7 logged decisions</span></div>
+      <div class="stat"><b>0 overrides</b><span>followed plan throughout</span></div>
+      <div class="stat"><b>6 / 6 moves</b><span>matched top AI prediction</span></div>
+      <div class="stat"><b>21 / 37 HP</b><span>Finneon solo · ate Oran Berry</span></div>
+    </div>
+
+    <div class="k">why there is no video</div>
+    <div class="callout">
+      OBS was not recording during this fight, and the game was saved afterward, so there is no
+      video of it. Every move, AI prediction, and HP reading on this slide comes directly from
+      the battle mirror’s live log (<code>fight07/mirror-log.jsonl</code>).
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="k">turn-by-turn log · Finneon (Lv 12, Oran Berry) vs. Magikarp ×2</div>
+    <table class="turns">
+      <thead>
+        <tr>
+          <th>Turn</th>
+          <th>Player</th>
+          <th>Opponent (AI prediction)</th>
+          <th>End of turn</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="tnum">Turn 1</td>
+          <td><span class="move">Gust</span><span class="sub">plan · Finneon lead</span></td>
+          <td><span class="move">Magikarp #1 · Bounce</span><span class="sub">flew up · AI predicted 100%</span></td>
+          <td><span class="hp">Finneon 37/37</span><span class="sub">Magikarp #1: 16/30 (25/48 px)</span></td>
+        </tr>
+        <tr>
+          <td class="tnum">Turn 2</td>
+          <td><span class="move">Gust</span><span class="sub">plan</span></td>
+          <td><span class="move">Magikarp #1 · Bounce</span><span class="sub">hit, no para · AI predicted 100%</span></td>
+          <td><span class="hp">Finneon 28/37</span><span class="sub">Magikarp #1: 9/30 (14/48 px)</span></td>
+        </tr>
+        <tr>
+          <td class="tnum">Turn 3</td>
+          <td><span class="move">Gust</span><span class="sub">plan</span></td>
+          <td><span class="move">Magikarp #1 · Bounce</span><span class="sub">flew up, hit mid-air · AI 100%</span></td>
+          <td><span class="hp">Finneon 28/37</span><span class="sub"><span class="ko">Magikarp #1 KO</span> · #2 sent in (26/26)</span></td>
+        </tr>
+        <tr>
+          <td class="tnum">Turn 4</td>
+          <td><span class="move">Gust</span><span class="sub">plan</span></td>
+          <td><span class="move">Magikarp #2 · Hydro Pump</span><span class="sub">hit · AI predicted 100%</span></td>
+          <td><span class="hp">Finneon 22/37</span><span class="sub">Magikarp #2: 17/26 (31/48 px)</span></td>
+        </tr>
+        <tr>
+          <td class="tnum">Turn 5</td>
+          <td><span class="move">Gust</span><span class="sub">plan · <span class="tag">Oran Berry</span></span></td>
+          <td><span class="move">Magikarp #2 · Hydro Pump</span><span class="sub">hit · AI predicted 100%</span></td>
+          <td><span class="hp">Finneon 27/37</span><span class="sub">Magikarp #2: 8/26 (14/48 px)</span></td>
+        </tr>
+        <tr>
+          <td class="tnum">Turn 6</td>
+          <td><span class="move">Gust</span><span class="sub">plan</span></td>
+          <td><span class="move">Magikarp #2 · Flail</span><span class="sub">AI: Flail 61% · Hydro Pump 39%</span></td>
+          <td><span class="hp">Finneon 21/37</span><span class="sub"><span class="ko">Magikarp #2 KO</span> · battle won</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="summary-strip">
+      <span>Party: Finneon (lead), Croagunk, Houndour, Bunnelby, Rookidee, Chimchar</span>
+      <span>Uses up: nothing · Override search: off</span>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span class="muted">planned</span>
+  <span>win <b>100%</b></span>
+  <span>no death <b>99.3%</b></span>
+  <span class="won">actual: <b>won, 0 deaths</b></span>
+  <span class="muted" style="margin-left:auto">1,000 simulated battles · planned in 3 min</span>
+</footer>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+ "lead": "Corvisquire",
+ "openings": {
+  "corvisquire|kubfu": "peck",
+  "croagunk|hitmontop": "seismictoss"
+ },
+ "moves": {
+  "lumineon|lopunny": "secretpower",
+  "lumineon|poliwhirl": "secretpower",
+  "monferno|lopunny": "machpunch"
+ },
+ "escapes": {
+  "lumineon|lopunny": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "diggersby"
+  ],
+  "hitmontop": [
+   "croagunk"
+  ],
+  "kubfu": [
+   "corvisquire"
+  ],
+  "lopunny": [
+   "diggersby",
+   "monferno"
+  ],
+  "poliwhirl": [
+   "lumineon"
+  ],
+  "scraggy": [
+   "pancham"
+  ]
+ }
+}

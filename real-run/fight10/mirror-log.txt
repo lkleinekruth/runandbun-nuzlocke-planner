@@ -1,0 +1,146 @@
+Fisherman Elliot (Route 106): lead Paras; online engine off
+
+=== Turn 1: Paras 39/39  vs  Staryu 100%
+  Trainer AI predicted (200 draws): Aurora Beam 100%
+  Plan: switch to Monferno (plan rule: assign).
+    options: 1) Bug Bite   2) Mega Drain   3) Stun Spore   4) Poison Powder   5) switch to Monferno   6) switch to Steenee   7) switch to Croagunk   8) switch to Rookidee   9) switch to Pancham
+  You played [Enter = switch to Monferno]: 5
+    options: 1) Water Pulse   2) Aurora Beam   3) Psybeam   4) Shock Wave   5) switch to Lombre   6) switch to Arrokuda   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Staryu's Aurora Beam: no critical hit (from your HP, read by the script)
+    Monferno's HP after Aurora Beam: 49/53 (read by the script)
+    Did this happen (secondary effect, Aurora Beam, 10%): Monferno: atk -1? [y/N]: n
+      Monferno came in (53/53 HP)
+      the foe's Staryu used Aurora Beam
+      not very effective
+      Monferno: 49/53 HP
+  -> Monferno 49/53  vs  Staryu 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Monferno 49/53  vs  Staryu 100%
+  Trainer AI predicted (200 draws): Water Pulse 100%
+  Plan: Low Sweep (plan rule: fallback-damage).
+    options: 1) Low Sweep   2) Mach Punch   3) Flame Wheel   4) Ember   5) switch to Paras   6) switch to Steenee   7) switch to Croagunk   8) switch to Rookidee   9) switch to Pancham
+  You played [Enter = Low Sweep]: 1
+    options: 1) Water Pulse   2) Aurora Beam   3) Psybeam   4) Shock Wave   5) switch to Lombre   6) switch to Arrokuda   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Monferno's Low Sweep: no critical hit (from its HP bar, read by the script)
+    Staryu's HP bar after Low Sweep: 21/48 px (read by the script)
+    Staryu's Water Pulse: no critical hit (from your HP, read by the script)
+    Monferno's HP after Water Pulse: 23/53 (read by the script)
+    Did this happen (secondary effect, Water Pulse, 20%): Monferno became confused? [y/N]: n
+      Monferno used Low Sweep
+      the foe's Staryu: 15/34 HP
+      the foe's Staryu: spe -1
+      the foe's Staryu used Water Pulse
+      super effective
+      Monferno: 23/53 HP
+      Monferno used up its Oran Berry
+      Monferno: 33/53 HP (Oran Berry)
+  -> Monferno 33/53  vs  Staryu 44% (spe -1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Monferno 33/53  vs  Staryu 44% (spe -1)
+  Trainer AI predicted (200 draws): Water Pulse 100%
+  Plan: Low Sweep (plan rule: fallback-damage).
+    options: 1) Low Sweep   2) Mach Punch   3) Flame Wheel   4) Ember   5) switch to Paras   6) switch to Steenee   7) switch to Croagunk   8) switch to Rookidee   9) switch to Pancham
+  You played [Enter = Low Sweep]: 1
+    options: 1) Water Pulse   2) Aurora Beam   3) Psybeam   4) Shock Wave   5) switch to Lombre   6) switch to Arrokuda   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Water Pulse)
+    Critical hit (Monferno's Low Sweep on Staryu)? [y/N]: n
+      Monferno used Low Sweep
+      the foe's Staryu: fainted
+      the foe's Staryu fainted
+  -> Monferno 33/53  vs  Staryu fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Monferno 33/53  vs  Staryu fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Lombre 100%
+    options: 1) switch to Lombre   2) switch to Arrokuda   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Lombre came in (42/42 HP)
+  -> Monferno 33/53  vs  Lombre 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Monferno 33/53  vs  Lombre 100%
+  Trainer AI predicted (200 draws): Bubble Beam 84%, Teeter Dance 16%
+  Plan: switch to Paras (plan rule: assign).
+    options: 1) Low Sweep   2) Mach Punch   3) Flame Wheel   4) Ember   5) switch to Paras   6) switch to Steenee   7) switch to Croagunk   8) switch to Rookidee   9) switch to Pancham
+  You played [Enter = switch to Paras]: 5
+    options: 1) Giga Drain   2) Bubble Beam   3) Seismic Toss   4) Teeter Dance   5) switch to Arrokuda   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+      Paras came in (39/39 HP)
+      the foe's Lombre used Teeter Dance
+      Paras became confused
+  -> Paras 39/39 (confused)  vs  Lombre 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Paras 39/39 (confused)  vs  Lombre 100%
+  Trainer AI predicted (200 draws): Seismic Toss 100%
+  Plan: Bug Bite (plan rule: opening).
+    options: 1) Bug Bite   2) Mega Drain   3) Stun Spore   4) Poison Powder   5) switch to Monferno   6) switch to Steenee   7) switch to Croagunk   8) switch to Rookidee   9) switch to Pancham
+  You played [Enter = Bug Bite]: 1
+    options: 1) Giga Drain   2) Bubble Beam   3) Seismic Toss   4) Teeter Dance   5) switch to Arrokuda   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Did Paras hurt itself in its confusion (33%)? [y/N]: n
+    Critical hit (Paras's Bug Bite on Lombre)? [y/N]: n
+    Lombre's HP bar after Bug Bite: fainted (read by the script)
+      the foe's Lombre used Seismic Toss
+      Paras: 26/39 HP
+      Paras is confused
+      Paras used Bug Bite
+      super effective
+      the foe's Lombre: fainted
+      the foe's Lombre used up its Lum Berry
+      Paras snapped out of its confusion
+      the foe's Lombre fainted
+  -> Paras 26/39  vs  Lombre fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Paras 26/39  vs  Lombre fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Arrokuda 100%
+    options: 1) switch to Arrokuda   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Arrokuda came in (37/37 HP)
+  -> Paras 26/39  vs  Arrokuda 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Paras 26/39  vs  Arrokuda 100%
+  Trainer AI predicted (200 draws): Peck 100%
+  Plan: switch to Pancham (plan rule: assign).
+    options: 1) Bug Bite   2) Mega Drain   3) Stun Spore   4) Poison Powder   5) switch to Monferno   6) switch to Steenee   7) switch to Croagunk   8) switch to Rookidee   9) switch to Pancham
+  You played [Enter = switch to Pancham]: 9
+    options: 1) Aqua Jet   2) Bite   3) Peck   4) Laser Focus   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Arrokuda's Peck: no critical hit (from your HP, read by the script)
+    Pancham's HP after Peck: 35/49 (read by the script)
+      Pancham came in (49/49 HP)
+      the foe's Arrokuda used Peck
+      the foe's Arrokuda used up its Flying Gem
+      super effective
+      Pancham: 35/49 HP
+  -> Pancham 35/49  vs  Arrokuda 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Pancham 35/49  vs  Arrokuda 100%
+  Trainer AI predicted (200 draws): Laser Focus 54%, Peck 46%, Aqua Jet 0%
+  Plan: Karate Chop (plan rule: fallback-damage).
+    options: 1) Leer   2) Karate Chop   3) Covet   4) Feint Attack   5) switch to Monferno   6) switch to Steenee   7) switch to Croagunk   8) switch to Rookidee   9) switch to Paras
+  You played [Enter = Karate Chop]: 2
+    options: 1) Aqua Jet   2) Bite   3) Peck   4) Laser Focus   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Pancham's Karate Chop: a critical hit (from its HP bar, read by the script)
+    Arrokuda's HP bar after Karate Chop: fainted (read by the script)
+      the foe's Arrokuda used Laser Focus
+      the foe's Arrokuda: Laser Focus started
+      Pancham used Karate Chop
+      a critical hit
+      the foe's Arrokuda: fainted
+      the foe's Arrokuda fainted
+      the battle is won
+  -> Pancham 35/49  vs  Arrokuda fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 100.0%, no death 96.5%, deaths per battle 0.04.

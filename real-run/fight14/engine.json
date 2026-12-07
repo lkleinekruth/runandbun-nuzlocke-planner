@@ -1,0 +1,380 @@
+{
+ "unit": "fight14",
+ "box_seed": 0,
+ "seeds": 30,
+ "plan": {
+  "battles": 30,
+  "wins": 30,
+  "win_rate": 1.0,
+  "win_rate_95ci": [
+   0.8864829086095221,
+   1.0
+  ],
+  "deathless_wins": 28,
+  "mean_removed": 3.0,
+  "soft_win": 1.0,
+  "removed_fraction": 1.0,
+  "mean_player_fainted": 0.1,
+  "errors": 0,
+  "death_histogram": {
+   "0": 28,
+   "1": 1,
+   "2": 1
+  },
+  "removed_histogram": {
+   "3": 30
+  },
+  "win_death_histogram": {
+   "0": 28,
+   "1": 1,
+   "2": 1
+  },
+  "win_within_deaths": {
+   "0": 0.9333333333333333,
+   "1": 0.9666666666666667,
+   "2": 1.0,
+   "3": 1.0,
+   "4": 1.0,
+   "5": 1.0
+  },
+  "nuzlocke_value": 0.9770833333333333
+ },
+ "engine": {
+  "battles": 30,
+  "wins": 30,
+  "win_rate": 1.0,
+  "win_rate_95ci": [
+   0.8864829086095221,
+   1.0
+  ],
+  "deathless_wins": 30,
+  "mean_removed": 3.0,
+  "soft_win": 1.0,
+  "removed_fraction": 1.0,
+  "mean_player_fainted": 0.0,
+  "errors": 0,
+  "death_histogram": {
+   "0": 30
+  },
+  "removed_histogram": {
+   "3": 30
+  },
+  "win_death_histogram": {
+   "0": 30
+  },
+  "win_within_deaths": {
+   "0": 1.0,
+   "1": 1.0,
+   "2": 1.0,
+   "3": 1.0,
+   "4": 1.0,
+   "5": 1.0
+  },
+  "nuzlocke_value": 1.0
+ },
+ "paired": {
+  "seeds": 30,
+  "nuzlocke_value_difference": 0.022916666666666665,
+  "nuzlocke_value_difference_se": 0.016544994091927504,
+  "wins_gained": 0,
+  "wins_lost": 0,
+  "wins_sign_test_p": 1.0,
+  "wins_within_2_gained": 0,
+  "wins_within_2_lost": 0,
+  "wins_within_2_sign_test_p": 1.0,
+  "mean_deaths_difference": -0.1,
+  "identical_outcomes": 28
+ },
+ "usage": {
+  "battles": 30,
+  "searched_decisions": 372,
+  "deviations": 19,
+  "candidates": 35,
+  "candidates_not_confirmed": 16,
+  "rollouts": 255616,
+  "searched_per_battle": 12.4,
+  "deviations_per_battle": 0.6333333333333333,
+  "rollouts_per_decision": 687.1397849462365,
+  "deviation_kinds": {
+   "pancham|palpitoad: karatechop -> switch:chewtle": 12,
+   "steenee|buizel: razorleaf -> switch:monferno": 3,
+   "steenee|palpitoad: switch:pancham -> switch:tentacool": 1,
+   "paras|buizel: switch:steenee -> switch:tentacool": 1,
+   "tentacool|wingull: waterpulse -> poisonsting": 1,
+   "tentacool|wingull: acid -> confuseray": 1
+  }
+ },
+ "overrides": [
+  {
+   "seed": 1500000003,
+   "turn": 9,
+   "pair": "steenee|palpitoad",
+   "replacement": false,
+   "plan": "switch:pancham",
+   "planRule": "assign",
+   "chosen": "switch:tentacool",
+   "gain": 0.01959228515625,
+   "se": 0.004676035343288343,
+   "confirmGain": 0.0252685546875,
+   "confirmSe": 0.008928706459895212
+  },
+  {
+   "seed": 1500000004,
+   "turn": 10,
+   "pair": "pancham|palpitoad",
+   "replacement": false,
+   "plan": "karatechop",
+   "planRule": "move",
+   "chosen": "switch:chewtle",
+   "gain": 0.0484619140625,
+   "se": 0.007832426949327124,
+   "confirmGain": 0.0576171875,
+   "confirmSe": 0.010618443270410588
+  },
+  {
+   "seed": 1500000005,
+   "turn": 9,
+   "pair": "pancham|palpitoad",
+   "replacement": false,
+   "plan": "karatechop",
+   "planRule": "move",
+   "chosen": "switch:chewtle",
+   "gain": 0.01129150390625,
+   "se": 0.005553746795804214,
+   "confirmGain": 0.02587890625,
+   "confirmSe": 0.00960972617723608
+  },
+  {
+   "seed": 1500000007,
+   "turn": 5,
+   "pair": "paras|buizel",
+   "replacement": false,
+   "plan": "switch:steenee",
+   "planRule": "escape",
+   "chosen": "switch:tentacool",
+   "gain": 0.0181884765625,
+   "se": 0.006548727669977185,
+   "confirmGain": 0.026123046875,
+   "confirmSe": 0.009477018226344091
+  },
+  {
+   "seed": 1500000009,
+   "turn": 10,
+   "pair": "pancham|palpitoad",
+   "replacement": false,
+   "plan": "karatechop",
+   "planRule": "move",
+   "chosen": "switch:chewtle",
+   "gain": 0.060546875,
+   "se": 0.011347623559785608,
+   "confirmGain": 0.053955078125,
+   "confirmSe": 0.010825899351146204
+  },
+  {
+   "seed": 1500000010,
+   "turn": 7,
+   "pair": "steenee|buizel",
+   "replacement": false,
+   "plan": "razorleaf",
+   "planRule": "move",
+   "chosen": "switch:monferno",
+   "gain": 0.125,
+   "se": 0.012983824550046293,
+   "confirmGain": 0.138916015625,
+   "confirmSe": 0.01881230483002648
+  },
+  {
+   "seed": 1500000010,
+   "turn": 12,
+   "pair": "pancham|palpitoad",
+   "replacement": false,
+   "plan": "karatechop",
+   "planRule": "move",
+   "chosen": "switch:chewtle",
+   "gain": 0.01171875,
+   "se": 0.003586816628053951,
+   "confirmGain": 0.0201416015625,
+   "confirmSe": 0.006937133995349345
+  },
+  {
+   "seed": 1500000012,
+   "turn": 11,
+   "pair": "pancham|palpitoad",
+   "replacement": false,
+   "plan": "karatechop",
+   "planRule": "move",
+   "chosen": "switch:chewtle",
+   "gain": 0.01129150390625,
+   "se": 0.005378594150940655,
+   "confirmGain": 0.0406494140625,
+   "confirmSe": 0.01311609807341058
+  },
+  {
+   "seed": 1500000014,
+   "turn": 9,
+   "pair": "pancham|palpitoad",
+   "replacement": false,
+   "plan": "karatechop",
+   "planRule": "move",
+   "chosen": "switch:chewtle",
+   "gain": 0.01580810546875,
+   "se": 0.006520642869668955,
+   "confirmGain": 0.013671875,
+   "confirmSe": 0.005755935713407929
+  },
+  {
+   "seed": 1500000015,
+   "turn": 7,
+   "pair": "steenee|buizel",
+   "replacement": false,
+   "plan": "razorleaf",
+   "planRule": "move",
+   "chosen": "switch:monferno",
+   "gain": 0.09355831146240234,
+   "se": 0.020034091452303688,
+   "confirmGain": 0.08344268798828125,
+   "confirmSe": 0.017933785345516456
+  },
+  {
+   "seed": 1500000016,
+   "turn": 9,
+   "pair": "pancham|palpitoad",
+   "replacement": false,
+   "plan": "karatechop",
+   "planRule": "move",
+   "chosen": "switch:chewtle",
+   "gain": 0.00909423828125,
+   "se": 0.004376848335272366,
+   "confirmGain": 0.0078125,
+   "confirmSe": 0.0038598374611345946
+  },
+  {
+   "seed": 1500000018,
+   "turn": 8,
+   "pair": "pancham|palpitoad",
+   "replacement": false,
+   "plan": "karatechop",
+   "planRule": "move",
+   "chosen": "switch:chewtle",
+   "gain": 0.0478515625,
+   "se": 0.00817165232035955,
+   "confirmGain": 0.047607421875,
+   "confirmSe": 0.01082728653668551
+  },
+  {
+   "seed": 1500000020,
+   "turn": 10,
+   "pair": "pancham|palpitoad",
+   "replacement": false,
+   "plan": "karatechop",
+   "planRule": "move",
+   "chosen": "switch:chewtle",
+   "gain": 0.0166015625,
+   "se": 0.004136428315118266,
+   "confirmGain": 0.013671875,
+   "confirmSe": 0.005755935713407929
+  },
+  {
+   "seed": 1500000021,
+   "turn": 9,
+   "pair": "pancham|palpitoad",
+   "replacement": false,
+   "plan": "karatechop",
+   "planRule": "move",
+   "chosen": "switch:chewtle",
+   "gain": 0.01708984375,
+   "se": 0.00638525230323808,
+   "confirmGain": 0.0335693359375,
+   "confirmSe": 0.011785318132653612
+  },
+  {
+   "seed": 1500000023,
+   "turn": 3,
+   "pair": "tentacool|wingull",
+   "replacement": false,
+   "plan": "waterpulse",
+   "planRule": "fallback-ai",
+   "chosen": "poisonsting",
+   "gain": 0.016357421875,
+   "se": 0.00800856847127346,
+   "confirmGain": 0.0213623046875,
+   "confirmSe": 0.009425790876569128
+  },
+  {
+   "seed": 1500000024,
+   "turn": 2,
+   "pair": "tentacool|wingull",
+   "replacement": false,
+   "plan": "acid",
+   "planRule": "ko-first",
+   "chosen": "confuseray",
+   "gain": 0.0186920166015625,
+   "se": 0.008702403956140777,
+   "confirmGain": 0.028564453125,
+   "confirmSe": 0.013438215922976048
+  },
+  {
+   "seed": 1500000025,
+   "turn": 11,
+   "pair": "pancham|palpitoad",
+   "replacement": false,
+   "plan": "karatechop",
+   "planRule": "move",
+   "chosen": "switch:chewtle",
+   "gain": 0.026123046875,
+   "se": 0.007727894144549755,
+   "confirmGain": 0.02001953125,
+   "confirmSe": 0.00910660430581937
+  },
+  {
+   "seed": 1500000026,
+   "turn": 11,
+   "pair": "pancham|palpitoad",
+   "replacement": false,
+   "plan": "karatechop",
+   "planRule": "move",
+   "chosen": "switch:chewtle",
+   "gain": 0.0146484375,
+   "se": 0.00416526022716873,
+   "confirmGain": 0.017578125,
+   "confirmSe": 0.006313404856163568
+  },
+  {
+   "seed": 1500000027,
+   "turn": 7,
+   "pair": "steenee|buizel",
+   "replacement": false,
+   "plan": "razorleaf",
+   "planRule": "move",
+   "chosen": "switch:monferno",
+   "gain": 0.07971525192260742,
+   "se": 0.013132995779239978,
+   "confirmGain": 0.08257198333740234,
+   "confirmSe": 0.01828058392886509
+  }
+ ],
+ "config": {
+  "objective": "nuzlocke",
+  "base": 2.0,
+  "deathFactor": 0.75,
+  "batches": [
+   16,
+   16,
+   32,
+   64,
+   128
+  ],
+  "zDrop": 2.0,
+  "zSelect": 2.0,
+  "confirm": 128,
+  "zConfirm": 2.0,
+  "minGain": 0.0,
+  "maxRollouts": 1500,
+  "horizon": 0,
+  "replacements": true,
+  "redrawHidden": true
+ },
+ "seconds_this_session": 744,
+ "workers": 30,
+ "host": "hpc3-47"
+}

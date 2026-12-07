@@ -1,0 +1,231 @@
+Youngster Allen (Route 102): lead Houndour; online engine off
+
+=== Turn 1: Houndour 33/33  vs  Skiddo 100%
+  Trainer AI predicted (200 draws): Tackle 98%, Vine Whip 2%
+  Plan: switch to Finneon (plan rule: assign).
+    options: 1) Bite   2) Ember   3) Smog   4) Leer   5) switch to Bunnelby   6) switch to Chimchar   7) switch to Rookidee   8) switch to Finneon   9) switch to Steenee
+Youngster Allen (Route 102): lead Houndour; online engine off
+
+=== Turn 1: Houndour 33/33  vs  Skiddo 100%
+  Trainer AI predicted (200 draws): Tackle 98%, Vine Whip 2%
+  Plan: switch to Finneon (plan rule: assign).
+    options: 1) Bite   2) Ember   3) Smog   4) Leer   5) switch to Bunnelby   6) switch to Chimchar   7) switch to Rookidee   8) switch to Finneon   9) switch to Steenee
+  You played [Enter = switch to Finneon]: 8
+    options: 1) Vine Whip   2) Tackle   3) Synthesis   4) switch to Litleo   5) switch to Psyduck   unseen) fainted before moving
+  Trainer played: 2
+    Skiddo's Tackle: no critical hit (from your HP, read by the script)
+    Finneon's HP after Tackle: 33/37 (read by the script)
+      Finneon came in (37/37 HP)
+      the foe's Skiddo used Tackle
+      Finneon: 33/37 HP
+  -> Finneon 33/37  vs  Skiddo 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Finneon 33/37  vs  Skiddo 100%
+  Trainer AI predicted (200 draws): Vine Whip 100%
+  Plan: Gust (plan rule: fallback-damage).
+    options: 1) Water Gun   2) Gust   3) Pound   4) switch to Bunnelby   5) switch to Chimchar   6) switch to Rookidee   7) switch to Houndour   8) switch to Steenee
+  You played [Enter = Gust]: 2
+    options: 1) Vine Whip   2) Tackle   3) Synthesis   4) switch to Litleo   5) switch to Psyduck   unseen) fainted before moving
+  Trainer played: 1
+    Finneon's Gust: no critical hit (from its HP bar, read by the script)
+    Skiddo's HP bar after Gust: 24/48 px (read by the script)
+    Skiddo's Vine Whip: no critical hit (from your HP, read by the script)
+    Finneon's HP after Vine Whip: 25/37 (read by the script)
+      Finneon used Gust
+      super effective
+      the foe's Skiddo: 14/28 HP
+      the foe's Skiddo used Vine Whip
+      super effective
+      Finneon: 25/37 HP
+  -> Finneon 25/37  vs  Skiddo 50%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Finneon 25/37  vs  Skiddo 50%
+  Trainer AI predicted (200 draws): Vine Whip 100%
+  Plan: Gust (plan rule: fallback-damage).
+    options: 1) Water Gun   2) Gust   3) Pound   4) switch to Bunnelby   5) switch to Chimchar   6) switch to Rookidee   7) switch to Houndour   8) switch to Steenee
+  You played [Enter = Gust]: 2
+    options: 1) Vine Whip   2) Tackle   3) Synthesis   4) switch to Litleo   5) switch to Psyduck   unseen) fainted before moving
+  Trainer played: 1
+    Finneon's Gust: no critical hit (from its HP bar, read by the script)
+    Skiddo's HP bar after Gust: 6/48 px (read by the script)
+    Skiddo's Vine Whip: no critical hit (from your HP, read by the script)
+    Finneon's HP after Vine Whip: 17/37 (read by the script)
+      Finneon used Gust
+      super effective
+      the foe's Skiddo: 4/28 HP
+      the foe's Skiddo used Vine Whip
+      super effective
+      Finneon: 17/37 HP
+      Finneon used up its Oran Berry
+      Finneon: 27/37 HP (Oran Berry)
+  -> Finneon 27/37  vs  Skiddo 14%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Finneon 27/37  vs  Skiddo 14%
+  Trainer AI predicted (200 draws): Vine Whip 100%
+  Plan: Water Gun (plan rule: ko-first).
+    options: 1) Water Gun   2) Gust   3) Pound   4) switch to Bunnelby   5) switch to Chimchar   6) switch to Rookidee   7) switch to Houndour   8) switch to Steenee
+  You played [Enter = Water Gun]: 1
+    options: 1) Vine Whip   2) Tackle   3) Synthesis   4) switch to Litleo   5) switch to Psyduck   unseen) fainted before moving
+  Trainer played: unseen
+    (not seen; the turn is replayed with Vine Whip)
+    Critical hit (Finneon's Water Gun on Skiddo)? [y/N]: n
+      Finneon used Water Gun
+      not very effective
+      the foe's Skiddo: fainted
+      the foe's Skiddo fainted
+  -> Finneon 27/37  vs  Skiddo fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Finneon 27/37  vs  Skiddo fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Litleo 100%
+    options: 1) switch to Litleo   2) switch to Psyduck   unseen) fainted before moving
+  Trainer played: 1
+      the foe's Litleo came in (25/25 HP)
+      the foe's Litleo's Unnerve
+  -> Finneon 27/37  vs  Litleo 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Finneon 27/37  vs  Litleo 100%
+  Trainer AI predicted (200 draws): Headbutt 100%
+  Plan: Water Gun (plan rule: fallback-damage).
+    options: 1) Water Gun   2) Gust   3) Pound   4) switch to Bunnelby   5) switch to Chimchar   6) switch to Rookidee   7) switch to Houndour   8) switch to Steenee
+  You played [Enter = Water Gun]: 1
+    options: 1) Headbutt   2) Ember   3) Work Up   4) switch to Psyduck   unseen) fainted before moving
+  Trainer played: 1
+    Finneon's Water Gun: no critical hit (from its HP bar, read by the script)
+    Litleo's HP bar after Water Gun: 9/48 px (read by the script)
+    Litleo's Headbutt: no critical hit (from your HP, read by the script)
+    Finneon's HP after Headbutt: 21/37 (read by the script)
+      Finneon used Water Gun
+      super effective
+      the foe's Litleo: 5/25 HP
+      the foe's Litleo used up its Oran Berry
+      the foe's Litleo: 15/25 HP (Oran Berry)
+      the foe's Litleo used Headbutt
+      Finneon: 21/37 HP
+  -> Finneon 21/37  vs  Litleo 60%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Finneon 21/37  vs  Litleo 60%
+  Trainer AI predicted (200 draws): Headbutt 100%
+  Plan: Water Gun (plan rule: ko-first).
+    options: 1) Water Gun   2) Gust   3) Pound   4) switch to Bunnelby   5) switch to Chimchar   6) switch to Rookidee   7) switch to Houndour   8) switch to Steenee
+  You played [Enter = Water Gun]: 1
+    options: 1) Headbutt   2) Ember   3) Work Up   4) switch to Psyduck   unseen) fainted before moving
+  Trainer played: unseen
+    (not seen; the turn is replayed with Headbutt)
+    Critical hit (Finneon's Water Gun on Litleo)? [y/N]: n
+      Finneon used Water Gun
+      super effective
+      the foe's Litleo: fainted
+      the foe's Litleo fainted
+  -> Finneon 21/37  vs  Litleo fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Finneon 21/37  vs  Litleo fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Psyduck 100%
+    options: 1) switch to Psyduck   unseen) fainted before moving
+  Trainer played: 1
+      the foe's Psyduck came in (26/26 HP)
+  -> Finneon 21/37  vs  Psyduck 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Finneon 21/37  vs  Psyduck 100%
+  Trainer AI predicted (200 draws): Psywave 100%
+  Plan: Gust (plan rule: fallback-damage).
+    options: 1) Water Gun   2) Gust   3) Pound   4) switch to Bunnelby   5) switch to Chimchar   6) switch to Rookidee   7) switch to Houndour   8) switch to Steenee
+  You played [Enter = Gust]: 2
+    options: 1) Bubble Beam   2) Psywave   unseen) fainted before moving
+  Trainer played: 2
+    Finneon's Gust: no critical hit (from its HP bar, read by the script)
+    Psyduck's HP bar after Gust: 35/48 px (read by the script)
+    Which of these happened (unclassified)?
+      1) Finneon: 18/37 HP   [50, 51, 52, 53, 54, 55, 56, 57; 8%]
+      2) Finneon: 17/37 HP   [58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71; 14%]
+      3) Finneon: 16/37 HP   [72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85; 14%]
+      4) Finneon: 15/37 HP   [86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99; 14%]
+      5) Finneon: 14/37 HP   [100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114; 15%]
+      6) Finneon: 13/37 HP   [115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128; 14%]
+      7) Finneon: 12/37 HP   [129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142; 14%]
+      8) Finneon: 11/37 HP   [143, 144, 145, 146, 147, 148, 149, 150; 8%]
+    number: 6
+      Finneon used Gust
+      the foe's Psyduck: 19/26 HP
+      the foe's Psyduck used Psywave
+      Finneon: 13/37 HP
+  -> Finneon 13/37  vs  Psyduck 73%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 8: Finneon 13/37  vs  Psyduck 73%
+  Trainer AI predicted (200 draws): Psywave 100%
+  Plan: Gust (plan rule: fallback-damage).
+    options: 1) Water Gun   2) Gust   3) Pound   4) switch to Bunnelby   5) switch to Chimchar   6) switch to Rookidee   7) switch to Houndour   8) switch to Steenee
+  You played [Enter = Gust]: 2
+    options: 1) Bubble Beam   2) Psywave   unseen) fainted before moving
+  Trainer played: 2
+    Finneon's Gust: no critical hit (from its HP bar, read by the script)
+    Psyduck's HP bar after Gust: 22/48 px (read by the script)
+    Which of these happened (unclassified)?
+      1) Finneon: 10/37 HP   [50, 51, 52, 53, 54, 55, 56, 57; 8%]
+      2) Finneon: 9/37 HP   [58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71; 14%]
+      3) Finneon: 8/37 HP   [72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85; 14%]
+      4) Finneon: 7/37 HP   [86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99; 14%]
+      5) Finneon: 6/37 HP   [100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114; 15%]
+      6) Finneon: 5/37 HP   [115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128; 14%]
+      7) Finneon: 4/37 HP   [129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142; 14%]
+      8) Finneon: 3/37 HP   [143, 144, 145, 146, 147, 148, 149, 150; 8%]
+    number: 3
+      Finneon used Gust
+      the foe's Psyduck: 12/26 HP
+      the foe's Psyduck used up its Oran Berry
+      the foe's Psyduck: 22/26 HP (Oran Berry)
+      the foe's Psyduck used Psywave
+      Finneon: 8/37 HP
+  -> Finneon 8/37  vs  Psyduck 85%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 9: Finneon 8/37  vs  Psyduck 85%
+  Trainer AI predicted (200 draws): Psywave 100%
+  Plan: switch to Steenee (plan rule: escape).
+    options: 1) Water Gun   2) Gust   3) Pound   4) switch to Bunnelby   5) switch to Chimchar   6) switch to Rookidee   7) switch to Houndour   8) switch to Steenee
+  You played [Enter = switch to Steenee]: 8
+    options: 1) Bubble Beam   2) Psywave   unseen) fainted before moving
+  Trainer played: 2
+    Which of these happened (unclassified)?
+      1) Steenee: 32/35 HP   [50, 51, 52, 53, 54, 55, 56, 57; 8%]
+      2) Steenee: 31/35 HP   [58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71; 14%]
+      3) Steenee: 30/35 HP   [72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85; 14%]
+      4) Steenee: 29/35 HP   [86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99; 14%]
+      5) Steenee: 28/35 HP   [100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114; 15%]
+      6) Steenee: 27/35 HP   [115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128; 14%]
+      7) Steenee: 26/35 HP   [129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142; 14%]
+      8) Steenee: 25/35 HP   [143, 144, 145, 146, 147, 148, 149, 150; 8%]
+    number: 6
+      Steenee came in (35/35 HP)
+      the foe's Psyduck used Psywave
+      Steenee: 27/35 HP
+  -> Steenee 27/35  vs  Psyduck 85%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 10: Steenee 27/35  vs  Psyduck 85%
+  Trainer AI predicted (200 draws): Psywave 99%, Bubble Beam 1%
+  Plan: Razor Leaf (plan rule: ko-first).
+    options: 1) Razor Leaf   2) Rapid Spin   3) Play Nice   4) Splash   5) switch to Bunnelby   6) switch to Chimchar   7) switch to Rookidee   8) switch to Houndour   9) switch to Finneon
+  You played [Enter = Razor Leaf]: 1
+    options: 1) Bubble Beam   2) Psywave   unseen) fainted before moving
+  Trainer played: unseen
+    (not seen; the turn is replayed with Psywave)
+    Critical hit (Steenee's Razor Leaf on Psyduck)? [y/N]: n
+      Steenee used Razor Leaf
+      super effective
+      the foe's Psyduck: fainted
+      the foe's Psyduck fainted
+      the battle is won
+  -> Steenee 27/35  vs  Psyduck fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 100.0%, no death 100.0%, deaths per battle 0.00.

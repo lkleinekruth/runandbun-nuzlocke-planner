@@ -1,0 +1,188 @@
+[
+ {
+  "name": "Togedemaru (real-10)",
+  "species": "Togedemaru",
+  "ability": "Iron Barbs",
+  "nature": "Careful",
+  "level": 17,
+  "ivs": {
+   "hp": 27,
+   "atk": 7,
+   "def": 16,
+   "spa": 20,
+   "spd": 13,
+   "spe": 16
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Twineedle",
+   "Spark",
+   "Fake Out",
+   "U-turn"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Monferno (real-4)",
+  "species": "Monferno",
+  "ability": "Vital Spirit",
+  "nature": "Calm",
+  "level": 17,
+  "ivs": {
+   "hp": 25,
+   "atk": 31,
+   "def": 31,
+   "spa": 31,
+   "spd": 21,
+   "spe": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Flame Wheel",
+   "Hidden Power",
+   "Mach Punch",
+   "Ember"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Tentacool (real-1)",
+  "species": "Tentacool",
+  "ability": "Liquid Ooze",
+  "nature": "Timid",
+  "level": 17,
+  "ivs": {
+   "hp": 24,
+   "atk": 19,
+   "def": 28,
+   "spa": 23,
+   "spd": 19,
+   "spe": 26
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Water Pulse",
+   "Acid",
+   "Confuse Ray",
+   "Hidden Power"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Houndour (real-8)",
+  "species": "Houndour",
+  "ability": "Early Bird",
+  "nature": "Hardy",
+  "level": 17,
+  "ivs": {
+   "hp": 8,
+   "atk": 20,
+   "def": 11,
+   "spa": 8,
+   "spd": 24,
+   "spe": 14
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Smog",
+   "Bite",
+   "Ember",
+   "Secret Power"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Chewtle (real-2)",
+  "species": "Chewtle",
+  "ability": "Strong Jaw",
+  "nature": "Bashful",
+  "level": 17,
+  "ivs": {
+   "hp": 16,
+   "atk": 8,
+   "def": 1,
+   "spa": 3,
+   "spd": 31,
+   "spe": 3
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Ice Fang",
+   "Bite",
+   "Water Pulse",
+   "Secret Power"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Rookidee (real-12)",
+  "species": "Rookidee",
+  "ability": "Unnerve",
+  "nature": "Lonely",
+  "level": 17,
+  "ivs": {
+   "hp": 26,
+   "atk": 24,
+   "def": 6,
+   "spa": 18,
+   "spd": 1,
+   "spe": 12
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Pluck",
+   "Secret Power",
+   "Peck",
+   "Fury Attack"
+  ],
+  "item": "Oran Berry"
+ }
+]

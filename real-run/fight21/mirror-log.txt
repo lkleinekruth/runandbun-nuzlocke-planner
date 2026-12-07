@@ -1,0 +1,113 @@
+Battle Girl Laura (Dewford Gym): lead Corvisquire; online engine off
+
+=== Turn 1: Corvisquire 65/65  vs  Riolu 100%
+  Trainer AI predicted (200 draws): Body Slam 100%
+  Plan: Steel Wing (plan rule: move).
+    options: 1) Pluck   2) Peck   3) Secret Power   4) Steel Wing   5) switch to Diggersby   6) switch to Lumineon   7) switch to Seadra   8) switch to Monferno   9) switch to Pancham
+  You played [Enter = Steel Wing]: 4
+    options: 1) Force Palm   2) Body Slam   3) switch to Stufful   4) switch to Mankey   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Corvisquire's Steel Wing: no critical hit (from its HP bar, read by the script)
+    Riolu's HP bar after Steel Wing: 31/48 px (read by the script)
+    Did this happen (secondary effect, Steel Wing, 10%): Corvisquire: def +1? [y/N]: n
+    Riolu's Body Slam: no critical hit (from your HP, read by the script)
+    Corvisquire's HP after Body Slam: 44/65 (read by the script)
+    Did this happen (secondary effect, Body Slam, 30%): Corvisquire was paralysed? [y/N]: n
+      Corvisquire used Steel Wing
+      the foe's Riolu: 31/47 HP
+      the foe's Riolu used Body Slam
+      Corvisquire: 44/65 HP
+  -> Corvisquire 44/65  vs  Riolu 66%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Corvisquire 44/65  vs  Riolu 66%
+  Trainer AI predicted (200 draws): Body Slam 100%
+  Plan: Pluck (plan rule: ko-first).
+    options: 1) Pluck   2) Peck   3) Secret Power   4) Steel Wing   5) switch to Diggersby   6) switch to Lumineon   7) switch to Seadra   8) switch to Monferno   9) switch to Pancham
+  You played [Enter = Pluck]: 1
+    options: 1) Force Palm   2) Body Slam   3) switch to Stufful   4) switch to Mankey   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Body Slam)
+    Critical hit (Corvisquire's Pluck on Riolu)? [y/N]: n
+      Corvisquire used Pluck
+      super effective
+      the foe's Riolu: fainted
+      the foe's Riolu fainted
+  -> Corvisquire 44/65  vs  Riolu fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Corvisquire 44/65  vs  Riolu fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Stufful 100%
+    options: 1) switch to Stufful   2) switch to Mankey   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Stufful came in (56/56 HP)
+  -> Corvisquire 44/65  vs  Stufful 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Corvisquire 44/65  vs  Stufful 100%
+  Trainer AI predicted (200 draws): Body Slam 100%
+  Plan: Pluck (plan rule: fallback-damage).
+    options: 1) Pluck   2) Peck   3) Secret Power   4) Steel Wing   5) switch to Diggersby   6) switch to Lumineon   7) switch to Seadra   8) switch to Monferno   9) switch to Pancham
+  You played [Enter = Pluck]: 1
+    options: 1) Body Slam   2) Force Palm   3) Bulk Up   4) switch to Mankey   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Corvisquire's Pluck: a critical hit (from its HP bar, read by the script)
+    Stufful's HP bar after Pluck: 12/48 px (read by the script)
+    Stufful's Body Slam: no critical hit (from your HP, read by the script)
+    Corvisquire's HP after Body Slam: 32/65 (read by the script)
+    Did this happen (secondary effect, Body Slam, 30%): Corvisquire was paralysed? [y/N]: n
+      Corvisquire used Pluck
+      super effective
+      a critical hit
+      the foe's Stufful: 14/56 HP
+      the foe's Stufful used up its Sitrus Berry
+      Corvisquire: 60/65 HP (Sitrus Berry)
+      the foe's Stufful used Body Slam
+      Corvisquire: 32/65 HP
+  -> Corvisquire 32/65  vs  Stufful 25%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Corvisquire 32/65  vs  Stufful 25%
+  Trainer AI predicted (200 draws): Body Slam 100%
+  Plan: Pluck (plan rule: ko-first).
+    options: 1) Pluck   2) Peck   3) Secret Power   4) Steel Wing   5) switch to Diggersby   6) switch to Lumineon   7) switch to Seadra   8) switch to Monferno   9) switch to Pancham
+  You played [Enter = Pluck]: 1
+    options: 1) Body Slam   2) Force Palm   3) Bulk Up   4) switch to Mankey   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Body Slam)
+    Critical hit (Corvisquire's Pluck on Stufful)? [y/N]: n
+      Corvisquire used Pluck
+      super effective
+      the foe's Stufful: fainted
+      the foe's Stufful fainted
+  -> Corvisquire 32/65  vs  Stufful fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Corvisquire 32/65  vs  Stufful fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Mankey 100%
+    options: 1) switch to Mankey   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Mankey came in (45/45 HP)
+  -> Corvisquire 32/65  vs  Mankey 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Corvisquire 32/65  vs  Mankey 100%
+  Trainer AI predicted (200 draws): Outrage 56%, Thrash 44%
+  Plan: Pluck (plan rule: ko-first).
+    options: 1) Pluck   2) Peck   3) Secret Power   4) Steel Wing   5) switch to Diggersby   6) switch to Lumineon   7) switch to Seadra   8) switch to Monferno   9) switch to Pancham
+  You played [Enter = Pluck]: 1
+    options: 1) Outrage   2) Thrash   3) Stomping Tantrum   4) Smelling Salts   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Outrage)
+    Critical hit (Corvisquire's Pluck on Mankey)? [y/N]: n
+      Corvisquire used Pluck
+      super effective
+      the foe's Mankey: fainted
+      the foe's Mankey used up its Lum Berry
+      the foe's Mankey fainted
+      the battle is won
+  -> Corvisquire 32/65  vs  Mankey fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 100.0%, no death 99.4%, deaths per battle 0.01.

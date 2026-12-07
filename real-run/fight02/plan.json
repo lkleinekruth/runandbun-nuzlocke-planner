@@ -1,0 +1,20 @@
+{
+ "lead": "Houndour",
+ "openings": {
+  "steenee|lillipup": "playnice"
+ },
+ "moves": {
+  "chimchar|lillipup": "ember"
+ },
+ "rules": {
+  "fallback": "damage"
+ },
+ "answers": {
+  "poochyena": [
+   "steenee"
+  ],
+  "rookidee": [
+   "finneon"
+  ]
+ }
+}

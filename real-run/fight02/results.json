@@ -1,0 +1,1194 @@
+{
+ "unit": "fight02",
+ "fights": [
+  2
+ ],
+ "label": "Youngster Calvin (Route 102)",
+ "optional": false,
+ "box_seed": 0,
+ "starter": "Chimchar",
+ "starting_item": null,
+ "heart_scales": 0,
+ "trainers": [
+  "Youngster Calvin"
+ ],
+ "box": [
+  "Chimchar",
+  "Finneon",
+  "Bunnelby",
+  "Steenee",
+  "Houndour",
+  "Rookidee"
+ ],
+ "party": [
+  "Houndour",
+  "Chimchar",
+  "Bunnelby",
+  "Rookidee",
+  "Finneon",
+  "Steenee"
+ ],
+ "party_keys": [
+  "real-5",
+  "real-1",
+  "real-3",
+  "real-6",
+  "real-2",
+  "real-4"
+ ],
+ "party_steps": [],
+ "screened_party": [
+  "Houndour",
+  "Chimchar",
+  "Bunnelby",
+  "Rookidee",
+  "Finneon",
+  "Steenee"
+ ],
+ "screened_party_keys": [
+  "real-5",
+  "real-1",
+  "real-3",
+  "real-6",
+  "real-2",
+  "real-4"
+ ],
+ "party_restarts": [],
+ "tier": "searched",
+ "checks": [
+  {
+   "label": "after round 1",
+   "battles": 300,
+   "deathless": 0.9766666666666667,
+   "win": 1.0
+  },
+  {
+   "label": "after round 2",
+   "battles": 300,
+   "deathless": 0.9833333333333333,
+   "win": 1.0
+  },
+  {
+   "label": "searched",
+   "battles": 300,
+   "deathless": 0.9833333333333333,
+   "win": 1.0
+  }
+ ],
+ "restarts": [],
+ "reports": [
+  {
+   "label": "screened-damage",
+   "plan": {
+    "rules": {
+     "fallback": "damage"
+    }
+   },
+   "team": [
+    {
+     "name": "Houndour (real-5)",
+     "species": "Houndour",
+     "ability": "Early Bird",
+     "nature": "Hardy",
+     "level": 12,
+     "ivs": {
+      "hp": 8,
+      "atk": 20,
+      "def": 11,
+      "spa": 8,
+      "spd": 24,
+      "spe": 14
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Ember",
+      "Bite",
+      "Smog",
+      "Leer"
+     ]
+    },
+    {
+     "name": "Chimchar (real-1)",
+     "species": "Chimchar",
+     "ability": "Vital Spirit",
+     "nature": "Calm",
+     "level": 12,
+     "ivs": {
+      "hp": 25,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 21,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Ember",
+      "Mach Punch",
+      "Scratch",
+      "Leer"
+     ]
+    },
+    {
+     "name": "Bunnelby (real-3)",
+     "species": "Bunnelby",
+     "ability": "Cheek Pouch",
+     "nature": "Quirky",
+     "level": 12,
+     "ivs": {
+      "hp": 15,
+      "atk": 20,
+      "def": 13,
+      "spa": 14,
+      "spd": 1,
+      "spe": 26
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Double Slap",
+      "Quick Attack",
+      "Tackle",
+      "Leer"
+     ]
+    },
+    {
+     "name": "Rookidee (real-6)",
+     "species": "Rookidee",
+     "ability": "Unnerve",
+     "nature": "Lonely",
+     "level": 12,
+     "ivs": {
+      "hp": 26,
+      "atk": 24,
+      "def": 6,
+      "spa": 18,
+      "spd": 1,
+      "spe": 12
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Fury Attack",
+      "Peck",
+      "Leer",
+      "Sand Attack"
+     ]
+    },
+    {
+     "name": "Finneon (real-2)",
+     "species": "Finneon",
+     "ability": "Water Veil",
+     "nature": "Docile",
+     "level": 12,
+     "ivs": {
+      "hp": 29,
+      "atk": 12,
+      "def": 25,
+      "spa": 14,
+      "spd": 17,
+      "spe": 20
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Water Gun",
+      "Gust",
+      "Pound"
+     ]
+    },
+    {
+     "name": "Steenee (real-4)",
+     "species": "Steenee",
+     "ability": "Oblivious",
+     "nature": "Quiet",
+     "level": 12,
+     "ivs": {
+      "hp": 12,
+      "atk": 15,
+      "def": 24,
+      "spa": 2,
+      "spd": 18,
+      "spe": 17
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Razor Leaf",
+      "Rapid Spin",
+      "Play Nice",
+      "Splash"
+     ]
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 1000,
+    "win_rate": 1.0,
+    "win_rate_95ci": [
+     0.9961731014136095,
+     1.0
+    ],
+    "deathless_wins": 966,
+    "mean_removed": 3.0,
+    "soft_win": 1.0,
+    "removed_fraction": 1.0,
+    "mean_player_fainted": 0.034,
+    "errors": 0,
+    "death_histogram": {
+     "0": 966,
+     "1": 34
+    },
+    "removed_histogram": {
+     "3": 1000
+    },
+    "win_death_histogram": {
+     "0": 966,
+     "1": 34
+    },
+    "win_within_deaths": {
+     "0": 0.966,
+     "1": 1.0,
+     "2": 1.0,
+     "3": 1.0,
+     "4": 1.0,
+     "5": 1.0
+    },
+    "nuzlocke_value": 0.9915
+   },
+   "objective": 0.9915,
+   "ko_share": {
+    "Poochyena": 1.0,
+    "Lillipup": 1.0,
+    "Rookidee": 1.0
+   },
+   "death_pairs": {
+    "houndour|rookidee": 31,
+    "houndour|lillipup": 3
+   }
+  },
+  {
+   "label": "final",
+   "plan": {
+    "lead": "Houndour",
+    "openings": {
+     "steenee|lillipup": "playnice"
+    },
+    "moves": {
+     "chimchar|lillipup": "ember"
+    },
+    "rules": {
+     "fallback": "damage"
+    },
+    "answers": {
+     "poochyena": [
+      "steenee"
+     ],
+     "rookidee": [
+      "finneon"
+     ]
+    }
+   },
+   "team": [
+    {
+     "name": "Houndour (real-5)",
+     "species": "Houndour",
+     "ability": "Early Bird",
+     "nature": "Hardy",
+     "level": 12,
+     "ivs": {
+      "hp": 8,
+      "atk": 20,
+      "def": 11,
+      "spa": 8,
+      "spd": 24,
+      "spe": 14
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Ember",
+      "Bite",
+      "Smog",
+      "Leer"
+     ]
+    },
+    {
+     "name": "Chimchar (real-1)",
+     "species": "Chimchar",
+     "ability": "Vital Spirit",
+     "nature": "Calm",
+     "level": 12,
+     "ivs": {
+      "hp": 25,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 21,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Ember",
+      "Mach Punch",
+      "Scratch",
+      "Leer"
+     ]
+    },
+    {
+     "name": "Bunnelby (real-3)",
+     "species": "Bunnelby",
+     "ability": "Cheek Pouch",
+     "nature": "Quirky",
+     "level": 12,
+     "ivs": {
+      "hp": 15,
+      "atk": 20,
+      "def": 13,
+      "spa": 14,
+      "spd": 1,
+      "spe": 26
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Double Slap",
+      "Quick Attack",
+      "Tackle",
+      "Leer"
+     ]
+    },
+    {
+     "name": "Rookidee (real-6)",
+     "species": "Rookidee",
+     "ability": "Unnerve",
+     "nature": "Lonely",
+     "level": 12,
+     "ivs": {
+      "hp": 26,
+      "atk": 24,
+      "def": 6,
+      "spa": 18,
+      "spd": 1,
+      "spe": 12
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Fury Attack",
+      "Peck",
+      "Leer",
+      "Sand Attack"
+     ]
+    },
+    {
+     "name": "Finneon (real-2)",
+     "species": "Finneon",
+     "ability": "Water Veil",
+     "nature": "Docile",
+     "level": 12,
+     "ivs": {
+      "hp": 29,
+      "atk": 12,
+      "def": 25,
+      "spa": 14,
+      "spd": 17,
+      "spe": 20
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Water Gun",
+      "Gust",
+      "Pound"
+     ]
+    },
+    {
+     "name": "Steenee (real-4)",
+     "species": "Steenee",
+     "ability": "Oblivious",
+     "nature": "Quiet",
+     "level": 12,
+     "ivs": {
+      "hp": 12,
+      "atk": 15,
+      "def": 24,
+      "spa": 2,
+      "spd": 18,
+      "spe": 17
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Razor Leaf",
+      "Rapid Spin",
+      "Play Nice",
+      "Splash"
+     ]
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 1000,
+    "win_rate": 1.0,
+    "win_rate_95ci": [
+     0.9961731014136095,
+     1.0
+    ],
+    "deathless_wins": 991,
+    "mean_removed": 3.0,
+    "soft_win": 1.0,
+    "removed_fraction": 1.0,
+    "mean_player_fainted": 0.009,
+    "errors": 0,
+    "death_histogram": {
+     "0": 991,
+     "1": 9
+    },
+    "removed_histogram": {
+     "3": 1000
+    },
+    "win_death_histogram": {
+     "0": 991,
+     "1": 9
+    },
+    "win_within_deaths": {
+     "0": 0.991,
+     "1": 1.0,
+     "2": 1.0,
+     "3": 1.0,
+     "4": 1.0,
+     "5": 1.0
+    },
+    "nuzlocke_value": 0.99775
+   },
+   "objective": 0.99775,
+   "ko_share": {
+    "Poochyena": 1.0,
+    "Lillipup": 1.0,
+    "Rookidee": 1.0
+   },
+   "death_pairs": {
+    "finneon|rookidee": 7,
+    "steenee|lillipup": 2
+   }
+  }
+ ],
+ "start_policy": "damage-fallback",
+ "screened_policies": {
+  "ai-fallback": {
+   "battles": 1000,
+   "wins": 1000,
+   "win_rate": 1.0,
+   "win_rate_95ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "deathless_wins": 940,
+   "mean_removed": 3.0,
+   "soft_win": 1.0,
+   "removed_fraction": 1.0,
+   "mean_player_fainted": 0.061,
+   "errors": 0,
+   "death_histogram": {
+    "0": 940,
+    "1": 59,
+    "2": 1
+   },
+   "removed_histogram": {
+    "3": 1000
+   },
+   "win_death_histogram": {
+    "0": 940,
+    "1": 59,
+    "2": 1
+   },
+   "win_within_deaths": {
+    "0": 0.94,
+    "1": 0.999,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0
+   },
+   "nuzlocke_value": 0.9848125
+  },
+  "damage-fallback": {
+   "battles": 1000,
+   "wins": 1000,
+   "win_rate": 1.0,
+   "win_rate_95ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "deathless_wins": 966,
+   "mean_removed": 3.0,
+   "soft_win": 1.0,
+   "removed_fraction": 1.0,
+   "mean_player_fainted": 0.034,
+   "errors": 0,
+   "death_histogram": {
+    "0": 966,
+    "1": 34
+   },
+   "removed_histogram": {
+    "3": 1000
+   },
+   "win_death_histogram": {
+    "0": 966,
+    "1": 34
+   },
+   "win_within_deaths": {
+    "0": 0.966,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0
+   },
+   "nuzlocke_value": 0.9915
+  }
+ },
+ "final_deathless": 0.991,
+ "final_stages": null,
+ "death_pairs": {
+  "finneon|rookidee": 7,
+  "steenee|lillipup": 2
+ },
+ "ko_share": {
+  "Poochyena": 1.0,
+  "Lillipup": 1.0,
+  "Rookidee": 1.0
+ },
+ "steps": [
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": null,
+   "current_objective": 0.990234375,
+   "best_objective": 0.990234375,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": null,
+   "current_objective": 0.990234375,
+   "best_objective": 0.990234375,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Poochyena]",
+   "accepted": "answer[Poochyena]=Chimchar",
+   "current_objective": 0.990234375,
+   "best_objective": 0.994140625,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Lillipup]",
+   "accepted": null,
+   "current_objective": 0.9928385416666666,
+   "best_objective": 0.9928385416666666,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Rookidee]",
+   "accepted": "answer[Rookidee]=Finneon",
+   "current_objective": 0.990234375,
+   "best_objective": 0.9973958333333334,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "pair[finneon|rookidee]",
+   "accepted": null,
+   "current_objective": 0.9973958333333334,
+   "best_objective": 0.9973958333333334,
+   "candidates": 7
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chimchar|lillipup]",
+   "accepted": "moves[chimchar|lillipup]=ember",
+   "current_objective": 0.994140625,
+   "best_objective": 0.9973958333333334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chimchar|poochyena]",
+   "accepted": null,
+   "current_objective": 0.9934895833333334,
+   "best_objective": 0.9934895833333334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[houndour|poochyena]",
+   "accepted": null,
+   "current_objective": 0.9954427083333334,
+   "best_objective": 0.9954427083333334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chimchar|rookidee]",
+   "accepted": null,
+   "current_objective": 0.9934895833333334,
+   "best_objective": 0.9934895833333334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[houndour|rookidee]",
+   "accepted": null,
+   "current_objective": 0.9973958333333334,
+   "best_objective": 0.9973958333333334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": null,
+   "current_objective": 0.9947916666666666,
+   "best_objective": 0.9947916666666666,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": null,
+   "current_objective": 0.9967447916666666,
+   "best_objective": 0.9967447916666666,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Poochyena]",
+   "accepted": "answer[Poochyena]=Steenee",
+   "current_objective": 0.994140625,
+   "best_objective": 0.9973958333333334,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Lillipup]",
+   "accepted": null,
+   "current_objective": 0.9973958333333334,
+   "best_objective": 0.9973958333333334,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Rookidee]",
+   "accepted": null,
+   "current_objective": 0.9986979166666666,
+   "best_objective": 0.9986979166666666,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "pair[finneon|rookidee]",
+   "accepted": null,
+   "current_objective": 0.9954427083333334,
+   "best_objective": 0.9954427083333334,
+   "candidates": 7
+  },
+  {
+   "kind": "plan",
+   "member": "pair[steenee|lillipup]",
+   "accepted": "openings[steenee|lillipup]=playnice",
+   "current_objective": 0.994140625,
+   "best_objective": 0.9973958333333334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[steenee|poochyena]",
+   "accepted": null,
+   "current_objective": 0.9954427083333334,
+   "best_objective": 0.9954427083333334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[houndour|poochyena]",
+   "accepted": null,
+   "current_objective": 0.994140625,
+   "best_objective": 0.994140625,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[steenee|rookidee]",
+   "accepted": null,
+   "current_objective": 0.998046875,
+   "best_objective": 0.998046875,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": null,
+   "current_objective": 0.9967447916666666,
+   "best_objective": 0.9967447916666666,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": null,
+   "current_objective": 0.9973958333333334,
+   "best_objective": 0.9973958333333334,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Poochyena]",
+   "accepted": null,
+   "current_objective": 0.9967447916666666,
+   "best_objective": 0.9967447916666666,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Lillipup]",
+   "accepted": null,
+   "current_objective": 0.998046875,
+   "best_objective": 0.998046875,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Rookidee]",
+   "accepted": null,
+   "current_objective": 0.9967447916666666,
+   "best_objective": 0.9967447916666666,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "pair[steenee|lillipup]",
+   "accepted": null,
+   "current_objective": 0.9973958333333334,
+   "best_objective": 0.9973958333333334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[finneon|rookidee]",
+   "accepted": null,
+   "current_objective": 0.99609375,
+   "best_objective": 0.99609375,
+   "candidates": 7
+  },
+  {
+   "kind": "plan",
+   "member": "pair[steenee|poochyena]",
+   "accepted": null,
+   "current_objective": 0.99609375,
+   "best_objective": 0.99609375,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[houndour|poochyena]",
+   "accepted": null,
+   "current_objective": 0.998046875,
+   "best_objective": 0.998046875,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[steenee|rookidee]",
+   "accepted": null,
+   "current_objective": 0.9993489583333334,
+   "best_objective": 0.9993489583333334,
+   "candidates": 9
+  }
+ ],
+ "final_setup": {
+  "format_id": "gen8runbun@@@Run and Bun Base PP",
+  "trainer": "Youngster Calvin",
+  "player_team": [
+   {
+    "name": "Houndour (real-5)",
+    "species": "Houndour",
+    "ability": "Early Bird",
+    "nature": "Hardy",
+    "level": 12,
+    "ivs": {
+     "hp": 8,
+     "atk": 20,
+     "def": 11,
+     "spa": 8,
+     "spd": 24,
+     "spe": 14
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Ember",
+     "Bite",
+     "Smog",
+     "Leer"
+    ]
+   },
+   {
+    "name": "Chimchar (real-1)",
+    "species": "Chimchar",
+    "ability": "Vital Spirit",
+    "nature": "Calm",
+    "level": 12,
+    "ivs": {
+     "hp": 25,
+     "atk": 31,
+     "def": 31,
+     "spa": 31,
+     "spd": 21,
+     "spe": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Ember",
+     "Mach Punch",
+     "Scratch",
+     "Leer"
+    ]
+   },
+   {
+    "name": "Bunnelby (real-3)",
+    "species": "Bunnelby",
+    "ability": "Cheek Pouch",
+    "nature": "Quirky",
+    "level": 12,
+    "ivs": {
+     "hp": 15,
+     "atk": 20,
+     "def": 13,
+     "spa": 14,
+     "spd": 1,
+     "spe": 26
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Double Slap",
+     "Quick Attack",
+     "Tackle",
+     "Leer"
+    ]
+   },
+   {
+    "name": "Rookidee (real-6)",
+    "species": "Rookidee",
+    "ability": "Unnerve",
+    "nature": "Lonely",
+    "level": 12,
+    "ivs": {
+     "hp": 26,
+     "atk": 24,
+     "def": 6,
+     "spa": 18,
+     "spd": 1,
+     "spe": 12
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Fury Attack",
+     "Peck",
+     "Leer",
+     "Sand Attack"
+    ]
+   },
+   {
+    "name": "Finneon (real-2)",
+    "species": "Finneon",
+    "ability": "Water Veil",
+    "nature": "Docile",
+    "level": 12,
+    "ivs": {
+     "hp": 29,
+     "atk": 12,
+     "def": 25,
+     "spa": 14,
+     "spd": 17,
+     "spe": 20
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Water Gun",
+     "Gust",
+     "Pound"
+    ]
+   },
+   {
+    "name": "Steenee (real-4)",
+    "species": "Steenee",
+    "ability": "Oblivious",
+    "nature": "Quiet",
+    "level": 12,
+    "ivs": {
+     "hp": 12,
+     "atk": 15,
+     "def": 24,
+     "spa": 2,
+     "spd": 18,
+     "spe": 17
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Razor Leaf",
+     "Rapid Spin",
+     "Play Nice",
+     "Splash"
+    ]
+   }
+  ],
+  "opponent_team": [
+   {
+    "species": "Poochyena",
+    "level": 5,
+    "moves": [
+     "Bite",
+     "Quick Attack",
+     "Sand Attack"
+    ],
+    "nature": "Bashful",
+    "ability": "Rattled"
+   },
+   {
+    "species": "Lillipup",
+    "level": 6,
+    "moves": [
+     "Tackle",
+     "Bite",
+     "Sand Attack"
+    ],
+    "nature": "Bashful",
+    "ability": "Vital Spirit"
+   },
+   {
+    "species": "Rookidee",
+    "level": 6,
+    "moves": [
+     "Wing Attack",
+     "Sand Attack",
+     "Swagger"
+    ],
+    "nature": "Bashful",
+    "ability": "Keen Eye"
+   }
+  ],
+  "max_turns": 100
+ },
+ "seconds": 345,
+ "timings": {
+  "party": 0.8,
+  "screened_heldout": 10.8,
+  "search": 323.7,
+  "final_heldout": 8.8
+ },
+ "workers": 10,
+ "host": "pc",
+ "battles_played": 66396,
+ "evaluations_logged": 409,
+ "budget": {
+  "held_out": 1000,
+  "trivial_deathless": 0.995,
+  "stop_deathless": 0.995,
+  "check_battles": 300,
+  "hard_below": 0.8,
+  "party_restarts": 3,
+  "rank_battles": 300,
+  "restarts": 0,
+  "restart_rounds": 6,
+  "restart_battles_small": 25000,
+  "restart_battles": 35000,
+  "restart_start": "scratch",
+  "validation_battles": 2000,
+  "plan": {
+   "screen_battles": 96,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "rounds": 2,
+   "top_pairs": 6,
+   "removed_weight": 0.2,
+   "objective": "nuzlocke",
+   "soft_base": 2.0,
+   "death_factor": 0.75,
+   "death_pairs": 4,
+   "death_mass": 0.0,
+   "death_mass_pairs": 14,
+   "min_improvement": 0.003,
+   "accept_z": 1.0,
+   "seed": 1,
+   "vocabulary": "base",
+   "max_battles": 0,
+   "condition_hp_levels": [
+    0.25,
+    0.5
+   ],
+   "condition_statuses": [
+    "slp"
+   ],
+   "max_condition_rules": 2,
+   "condition_pairs": 8,
+   "answer_gates": [
+    50
+   ],
+   "search_lead": true
+  },
+  "party": {
+   "screen_battles": 32,
+   "confirm_battles": 96,
+   "finalists": 3,
+   "iterations": 6,
+   "neighbours": 12
+  },
+  "moveset": {
+   "rounds": 3,
+   "screen_battles": 64,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "plan_rounds": 1,
+   "search_items": true
+  }
+ }
+}

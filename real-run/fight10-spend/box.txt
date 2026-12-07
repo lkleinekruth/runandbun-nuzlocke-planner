@@ -1,0 +1,105 @@
+Houndour @ Cheri Berry
+Ability: Early Bird
+Level: 12
+Hardy Nature
+IVs: 8 HP / 20 Atk / 11 Def / 8 SpA / 24 SpD / 14 Spe
+- Leer
+- Ember
+- Smog
+- Bite
+
+Paras @ Oran Berry
+Ability: Effect Spore
+Level: 12
+Docile Nature
+IVs: 1 HP / 28 Atk / 26 Def / 18 SpA / 1 SpD / 15 Spe
+- Absorb
+- Stun Spore
+- Poison Powder
+- Bug Bite
+
+Steenee
+Ability: Oblivious
+Level: 12
+Quiet Nature
+IVs: 12 HP / 15 Atk / 24 Def / 2 SpA / 18 SpD / 17 Spe
+- Splash
+- Play Nice
+- Rapid Spin
+- Razor Leaf
+
+Finneon @ Oran Berry
+Ability: Water Veil
+Level: 12
+Docile Nature
+IVs: 29 HP / 12 Atk / 25 Def / 14 SpA / 17 SpD / 20 Spe
+- Pound
+- Water Gun
+- Gust
+
+Croagunk
+Ability: Poison Touch
+Level: 12
+Hardy Nature
+IVs: 16 HP / 29 Atk / 21 Def / 0 SpA / 31 SpD / 31 Spe
+- Poison Sting
+- Mud-Slap
+- Fake Out
+- Vacuum Wave
+
+Rookidee
+Ability: Unnerve
+Level: 12
+Lonely Nature
+IVs: 26 HP / 24 Atk / 6 Def / 18 SpA / 1 SpD / 12 Spe
+- Peck
+- Leer
+- Fury Attack
+- Sand Attack
+
+Bunnelby @ Oran Berry
+Ability: Cheek Pouch
+Level: 12
+Quirky Nature
+IVs: 15 HP / 20 Atk / 13 Def / 14 SpA / 1 SpD / 26 Spe
+- Tackle
+- Leer
+- Quick Attack
+- Double Slap
+
+Chimchar
+Ability: Vital Spirit
+Level: 12
+Calm Nature
+IVs: 25 HP / 31 Atk / 31 Def / 31 SpA / 21 SpD / 31 Spe
+- Scratch
+- Leer
+- Ember
+- Mach Punch
+
+Horsea @ Dragon Scale
+Ability: Sniper
+Level: 8
+Impish Nature
+IVs: 10 HP / 9 Atk / 7 Def / 29 SpA / 20 SpD / 19 Spe
+- Bubble
+- Smokescreen
+
+Chewtle
+Ability: Strong Jaw
+Level: 8
+Bashful Nature
+IVs: 16 HP / 8 Atk / 1 Def / 3 SpA / 31 SpD / 3 Spe
+- Tackle
+- Water Pulse
+- Bite
+
+Pancham
+Ability: Iron Fist
+Level: 8
+Quirky Nature
+IVs: 0 HP / 31 Atk / 23 Def / 1 SpA / 2 SpD / 30 Spe
+- Tackle
+- Leer
+- Arm Thrust
+

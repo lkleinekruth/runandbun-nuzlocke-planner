@@ -1,0 +1,22 @@
+{
+ "lead": "Paras",
+ "openings": {
+  "paras|lombre": "bugbite"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage",
+  "koFirst": false
+ },
+ "answers": {
+  "arrokuda": [
+   "pancham"
+  ],
+  "lombre": [
+   "paras"
+  ],
+  "staryu": [
+   "monferno"
+  ]
+ }
+}

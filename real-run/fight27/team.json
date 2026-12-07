@@ -1,0 +1,188 @@
+[
+ {
+  "name": "Lumineon (real-4)",
+  "species": "Lumineon",
+  "ability": "Water Veil",
+  "nature": "Docile",
+  "level": 22,
+  "ivs": {
+   "hp": 29,
+   "atk": 12,
+   "def": 25,
+   "spa": 14,
+   "spd": 17,
+   "spe": 20
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Bounce",
+   "Air Cutter",
+   "Gust",
+   "Hidden Power"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Monferno (real-1)",
+  "species": "Monferno",
+  "ability": "Vital Spirit",
+  "nature": "Calm",
+  "level": 21,
+  "ivs": {
+   "hp": 25,
+   "atk": 31,
+   "def": 31,
+   "spa": 31,
+   "spd": 21,
+   "spe": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Low Sweep",
+   "Mach Punch",
+   "Flame Wheel",
+   "Hidden Power"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Diggersby (real-9)",
+  "species": "Diggersby",
+  "ability": "Cheek Pouch",
+  "nature": "Quirky",
+  "level": 21,
+  "ivs": {
+   "hp": 15,
+   "atk": 20,
+   "def": 13,
+   "spa": 14,
+   "spd": 1,
+   "spe": 26
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Dig",
+   "Hidden Power",
+   "Quick Attack",
+   "Secret Power"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Corvisquire (real-5)",
+  "species": "Corvisquire",
+  "ability": "Unnerve",
+  "nature": "Lonely",
+  "level": 21,
+  "ivs": {
+   "hp": 26,
+   "atk": 24,
+   "def": 6,
+   "spa": 18,
+   "spd": 1,
+   "spe": 12
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Pluck",
+   "Peck",
+   "Secret Power",
+   "Hidden Power"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Pancham (real-11)",
+  "species": "Pancham",
+  "ability": "Iron Fist",
+  "nature": "Quirky",
+  "level": 21,
+  "ivs": {
+   "hp": 0,
+   "atk": 31,
+   "def": 23,
+   "spa": 1,
+   "spd": 2,
+   "spe": 30
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Circle Throw",
+   "Covet",
+   "Karate Chop",
+   "Secret Power"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Croagunk (real-3)",
+  "species": "Croagunk",
+  "ability": "Poison Touch",
+  "nature": "Hardy",
+  "level": 21,
+  "ivs": {
+   "hp": 16,
+   "atk": 29,
+   "def": 21,
+   "spa": 0,
+   "spd": 31,
+   "spe": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Seismic Toss",
+   "Hidden Power",
+   "Sludge",
+   "Secret Power"
+  ],
+  "item": "Oran Berry"
+ }
+]

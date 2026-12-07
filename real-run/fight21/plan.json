@@ -1,0 +1,16 @@
+{
+ "lead": "Corvisquire",
+ "moves": {
+  "corvisquire|riolu": "steelwing"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 1.25,
+  "fallback": "damage"
+ },
+ "answers": {
+  "mankey": [
+   "diggersby"
+  ]
+ }
+}

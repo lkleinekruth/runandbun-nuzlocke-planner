@@ -1,0 +1,68 @@
+[fight06 real box] Triathlete Mikey (Route 104 (South)); box: Chimchar, Finneon, Bunnelby, Steenee, Houndour, Rookidee, Croagunk, Paras
+  note: Bag before this fight: 0 Heart Scales, TMs none, no Rare Candy (the campaign data).
+  note: Held items assumed owned (no 'Items:' line): Oran Berry, Pecha Berry.
+  party 1: 12 swaps, current 0.439 -> accepted Steenee->Paras (0.453)
+  party 2: 12 swaps, current 0.461 -> accepted Houndour->Bunnelby (0.471)
+  party 3: 12 swaps, current 0.465 -> kept
+  party: Rookidee, Chimchar, Finneon, Croagunk, Bunnelby, Paras
+  screened-ai     win 100.0% [99.6%, 100.0%]  wins with deaths <=0:0.0% <=1:2.5% <=2:26.1% <=3:95.8%  removed 100.0%  deaths 2.76  errors 0
+  screened-damage win 100.0% [99.6%, 100.0%]  wins with deaths <=0:0.0% <=1:4.7% <=2:36.0% <=3:100.0%  removed 100.0%  deaths 2.59  errors 0
+round 1: moves
+round 1: items
+  item[Rookidee]: 1 options, current 0.479 -> kept
+  item[Chimchar]: 1 options, current 0.481 -> kept
+  item[Finneon]: 1 options, current 0.476 -> kept
+  item[Croagunk]: 1 options, current 0.473 -> kept
+  item[Bunnelby]: 1 options, current 0.487 -> kept
+  item[Paras]: 1 options, current 0.478 -> kept
+round 1: plan
+round 1
+  lead: 5 options, current 0.480 -> accepted lead=Finneon (0.648)
+  rules: 6 options, current 0.649 -> accepted escape=True (0.942)
+  answer[Krabby]: 6 options, current 0.929 -> accepted answer[Krabby]=Paras (0.980)
+  answer[Clobbopus]: 6 options, current 0.977 -> accepted answer[Clobbopus]=Rookidee (0.998)
+  answer[Yanma]: 6 options, current 0.995 -> kept
+  pair[rookidee|clobbopus]: 9 options, current 0.995 -> kept
+  pair[paras|krabby]: 9 options, current 0.996 -> kept
+  pair[finneon|yanma]: 7 options, current 0.993 -> kept
+  pair[chimchar|yanma]: 9 options, current 0.994 -> kept
+  pair[finneon|krabby]: 7 options, current 0.993 -> kept
+  pair[chimchar|clobbopus]: 9 options, current 0.993 -> kept
+  pair[paras|yanma]: 9 options, current 0.996 -> kept
+  check after round 1: deathless 99.7%
+round 1: stopping early
+  check searched: deathless 98.7%
+  final           win 100.0% [99.6%, 100.0%]  wins with deaths <=0:98.0% <=1:99.1% <=2:99.8% <=3:100.0%  removed 100.0%  deaths 0.03  errors 0
+    Rookidee @ Oran Berry (Unnerve): Peck / Fury Attack / Leer / Sand Attack
+    Chimchar @ Oran Berry (Vital Spirit): Ember / Mach Punch / Scratch / Leer
+    Finneon @ Oran Berry (Water Veil): Gust / Water Gun / Pound
+    Croagunk @ Oran Berry (Poison Touch): Vacuum Wave / Fake Out / Poison Sting / Mud-Slap
+    Bunnelby @ Oran Berry (Cheek Pouch): Double Slap / Quick Attack / Tackle / Leer
+    Paras @ Oran Berry (Effect Spore): Absorb / Bug Bite / Stun Spore / Poison Powder
+    * = changed by the search
+    Lead: Finneon
+    Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+      Krabby -> Paras
+      Clobbopus -> Rookidee
+    Everything else: take a sure KO when moving first; switch out of any predicted KO (margin 1.0); otherwise use the highest expected-damage move.
+  done in 6.4 min: tier searched, final win 100.0%, deathless 98.0%
+Triathlete Mikey (Route 104 (South)): tier searched, level cap 12
+  plan alone, 1000 battles: win 100.0%, without a death 98.0%, deaths per battle 0.03
+
+Before the fight:
+  Rookidee: nothing to change.  [Peck / Fury Attack / Leer / Sand Attack]
+  Chimchar: nothing to change.  [Ember / Mach Punch / Scratch / Leer]
+  Finneon: nothing to change.  [Gust / Water Gun / Pound]
+  Croagunk: level 5 -> 12; learn Vacuum Wave (level-up); learn Fake Out (level-up); hold Oran Berry.  [Vacuum Wave / Fake Out / Poison Sting / Mud-Slap]
+  Bunnelby: nothing to change.  [Double Slap / Quick Attack / Tackle / Leer]
+  Paras: level 5 -> 12; learn Bug Bite (level-up); learn Stun Spore (level-up); learn Poison Powder (level-up); hold Oran Berry.  [Absorb / Bug Bite / Stun Spore / Poison Powder]
+  Uses up: nothing.
+  Lead: Finneon.
+  Then export the box again into the run's box.txt: the fight app checks the team against it.
+
+Notes:
+  Bag before this fight: 0 Heart Scales, TMs none, no Rare Candy (the campaign data).
+  Held items assumed owned (no 'Items:' line): Oran Berry, Pecha Berry.
+
+Play it with:  python -m team_composition.real_run_app --fight-folder "real-run/fight06"
+(in the terminal: python -m battle_solver.run_battle_mirror --fight-folder "real-run/fight06")

@@ -1,0 +1,14 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "lumineon|stufful": "aircutter"
+ },
+ "moves": {
+  "lumineon|riolu": "waterpulse",
+  "lumineon|stufful": "waterpulse"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ }
+}

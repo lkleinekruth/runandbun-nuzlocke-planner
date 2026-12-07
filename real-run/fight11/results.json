@@ -1,0 +1,1564 @@
+{
+ "unit": "fight11",
+ "fights": [
+  11
+ ],
+ "label": "Ruin Maniac Georgie (Route 106)",
+ "optional": false,
+ "box_seed": 0,
+ "starter": "Chimchar",
+ "starting_item": "Oran Berry",
+ "heart_scales": 0,
+ "trainers": [
+  "Ruin Maniac Georgie"
+ ],
+ "box": [
+  "Paras",
+  "Monferno",
+  "Steenee",
+  "Pancham",
+  "Croagunk",
+  "Rookidee",
+  "Bunnelby",
+  "Houndour",
+  "Horsea",
+  "Chewtle",
+  "Finneon"
+ ],
+ "party": [
+  "Monferno",
+  "Finneon",
+  "Horsea",
+  "Chewtle",
+  "Houndour",
+  "Croagunk"
+ ],
+ "party_keys": [
+  "real-2",
+  "real-11",
+  "real-9",
+  "real-10",
+  "real-8",
+  "real-5"
+ ],
+ "party_steps": [
+  {
+   "accepted": "Pancham->Croagunk",
+   "current_objective": 0.60357666015625,
+   "best_objective": 0.6085205078125,
+   "candidates": 30
+  },
+  {
+   "accepted": null,
+   "current_objective": 0.612091064453125,
+   "best_objective": 0.612091064453125,
+   "candidates": 30
+  }
+ ],
+ "screened_party": [
+  "Monferno",
+  "Finneon",
+  "Horsea",
+  "Chewtle",
+  "Houndour",
+  "Croagunk"
+ ],
+ "screened_party_keys": [
+  "real-2",
+  "real-11",
+  "real-9",
+  "real-10",
+  "real-8",
+  "real-5"
+ ],
+ "party_restarts": [],
+ "tier": "searched",
+ "checks": [
+  {
+   "label": "after round 1",
+   "battles": 300,
+   "deathless": 0.9566666666666667,
+   "win": 1.0
+  },
+  {
+   "label": "after round 2",
+   "battles": 300,
+   "deathless": 0.9666666666666667,
+   "win": 1.0
+  },
+  {
+   "label": "searched",
+   "battles": 300,
+   "deathless": 0.96,
+   "win": 1.0
+  }
+ ],
+ "restarts": [],
+ "reports": [
+  {
+   "label": "screened-damage",
+   "plan": {
+    "rules": {
+     "fallback": "damage"
+    }
+   },
+   "team": [
+    {
+     "name": "Monferno (real-2)",
+     "species": "Monferno",
+     "ability": "Vital Spirit",
+     "nature": "Calm",
+     "level": 17,
+     "ivs": {
+      "hp": 25,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 21,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Ember",
+      "Low Sweep",
+      "Mach Punch",
+      "Flame Wheel"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Finneon (real-11)",
+     "species": "Finneon",
+     "ability": "Water Veil",
+     "nature": "Docile",
+     "level": 17,
+     "ivs": {
+      "hp": 29,
+      "atk": 12,
+      "def": 25,
+      "spa": 14,
+      "spd": 17,
+      "spe": 20
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Water Pulse",
+      "Water Gun",
+      "Gust",
+      "Pound"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Horsea (real-9)",
+     "species": "Horsea",
+     "ability": "Sniper",
+     "nature": "Impish",
+     "level": 17,
+     "ivs": {
+      "hp": 10,
+      "atk": 9,
+      "def": 7,
+      "spa": 29,
+      "spd": 20,
+      "spe": 19
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Bubble Beam",
+      "Bubble",
+      "Twister",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Chewtle (real-10)",
+     "species": "Chewtle",
+     "ability": "Strong Jaw",
+     "nature": "Bashful",
+     "level": 17,
+     "ivs": {
+      "hp": 16,
+      "atk": 8,
+      "def": 1,
+      "spa": 3,
+      "spd": 31,
+      "spe": 3
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Water Pulse",
+      "Ice Fang",
+      "Bite",
+      "Tackle"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Houndour (real-8)",
+     "species": "Houndour",
+     "ability": "Early Bird",
+     "nature": "Hardy",
+     "level": 17,
+     "ivs": {
+      "hp": 8,
+      "atk": 20,
+      "def": 11,
+      "spa": 8,
+      "spd": 24,
+      "spe": 14
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Ember",
+      "Bite",
+      "Fire Fang",
+      "Smog"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Croagunk (real-5)",
+     "species": "Croagunk",
+     "ability": "Poison Touch",
+     "nature": "Hardy",
+     "level": 17,
+     "ivs": {
+      "hp": 16,
+      "atk": 29,
+      "def": 21,
+      "spa": 0,
+      "spd": 31,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Mud Shot",
+      "Vacuum Wave",
+      "Sludge",
+      "Poison Sting"
+     ],
+     "item": "Oran Berry"
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 1000,
+    "win_rate": 1.0,
+    "win_rate_95ci": [
+     0.9961731014136095,
+     1.0
+    ],
+    "deathless_wins": 102,
+    "mean_removed": 4.0,
+    "soft_win": 1.0,
+    "removed_fraction": 1.0,
+    "mean_player_fainted": 1.672,
+    "errors": 0,
+    "death_histogram": {
+     "0": 102,
+     "1": 169,
+     "2": 688,
+     "3": 37,
+     "4": 4
+    },
+    "removed_histogram": {
+     "4": 1000
+    },
+    "win_death_histogram": {
+     "0": 102,
+     "1": 169,
+     "2": 688,
+     "3": 37,
+     "4": 4
+    },
+    "win_within_deaths": {
+     "0": 0.102,
+     "1": 0.271,
+     "2": 0.959,
+     "3": 0.996,
+     "4": 1.0,
+     "5": 1.0
+    },
+    "nuzlocke_value": 0.632625
+   },
+   "objective": 0.632625,
+   "ko_share": {
+    "Dwebble": 1.0,
+    "Sandygast": 1.0,
+    "Mawile": 1.0,
+    "Munchlax": 1.0
+   },
+   "death_pairs": {
+    "monferno|sandygast": 670,
+    "finneon|munchlax": 632,
+    "monferno|mawile": 141,
+    "finneon|mawile": 97,
+    "monferno|munchlax": 80,
+    "horsea|mawile": 32,
+    "monferno|dwebble": 7,
+    "horsea|munchlax": 5,
+    "chewtle|munchlax": 4,
+    "horsea|sandygast": 4
+   }
+  },
+  {
+   "label": "final",
+   "plan": {
+    "lead": "Horsea",
+    "rules": {
+     "escape": true,
+     "fallback": "damage"
+    },
+    "answers": {
+     "munchlax": [
+      "monferno"
+     ]
+    }
+   },
+   "team": [
+    {
+     "name": "Monferno (real-2)",
+     "species": "Monferno",
+     "ability": "Vital Spirit",
+     "nature": "Calm",
+     "level": 17,
+     "ivs": {
+      "hp": 25,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 21,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Ember",
+      "Low Sweep",
+      "Mach Punch",
+      "Flame Wheel"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Finneon (real-11)",
+     "species": "Finneon",
+     "ability": "Water Veil",
+     "nature": "Docile",
+     "level": 17,
+     "ivs": {
+      "hp": 29,
+      "atk": 12,
+      "def": 25,
+      "spa": 14,
+      "spd": 17,
+      "spe": 20
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Water Pulse",
+      "Water Gun",
+      "Gust",
+      "Pound"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Horsea (real-9)",
+     "species": "Horsea",
+     "ability": "Sniper",
+     "nature": "Impish",
+     "level": 17,
+     "ivs": {
+      "hp": 10,
+      "atk": 9,
+      "def": 7,
+      "spa": 29,
+      "spd": 20,
+      "spe": 19
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Bubble Beam",
+      "Bubble",
+      "Twister",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Chewtle (real-10)",
+     "species": "Chewtle",
+     "ability": "Strong Jaw",
+     "nature": "Bashful",
+     "level": 17,
+     "ivs": {
+      "hp": 16,
+      "atk": 8,
+      "def": 1,
+      "spa": 3,
+      "spd": 31,
+      "spe": 3
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Water Pulse",
+      "Ice Fang",
+      "Bite",
+      "Tackle"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Houndour (real-8)",
+     "species": "Houndour",
+     "ability": "Early Bird",
+     "nature": "Hardy",
+     "level": 17,
+     "ivs": {
+      "hp": 8,
+      "atk": 20,
+      "def": 11,
+      "spa": 8,
+      "spd": 24,
+      "spe": 14
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Ember",
+      "Bite",
+      "Fire Fang",
+      "Smog"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Croagunk (real-5)",
+     "species": "Croagunk",
+     "ability": "Poison Touch",
+     "nature": "Hardy",
+     "level": 17,
+     "ivs": {
+      "hp": 16,
+      "atk": 29,
+      "def": 21,
+      "spa": 0,
+      "spd": 31,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Mud Shot",
+      "Vacuum Wave",
+      "Sludge",
+      "Poison Sting"
+     ],
+     "item": "Oran Berry"
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 1000,
+    "win_rate": 1.0,
+    "win_rate_95ci": [
+     0.9961731014136095,
+     1.0
+    ],
+    "deathless_wins": 972,
+    "mean_removed": 4.0,
+    "soft_win": 1.0,
+    "removed_fraction": 1.0,
+    "mean_player_fainted": 0.028,
+    "errors": 0,
+    "death_histogram": {
+     "0": 972,
+     "1": 28
+    },
+    "removed_histogram": {
+     "4": 1000
+    },
+    "win_death_histogram": {
+     "0": 972,
+     "1": 28
+    },
+    "win_within_deaths": {
+     "0": 0.972,
+     "1": 1.0,
+     "2": 1.0,
+     "3": 1.0,
+     "4": 1.0,
+     "5": 1.0
+    },
+    "nuzlocke_value": 0.993
+   },
+   "objective": 0.993,
+   "ko_share": {
+    "Dwebble": 1.0,
+    "Sandygast": 1.0,
+    "Mawile": 1.0,
+    "Munchlax": 1.0
+   },
+   "death_pairs": {
+    "monferno|mawile": 15,
+    "monferno|sandygast": 5,
+    "finneon|mawile": 3,
+    "finneon|sandygast": 3,
+    "chewtle|mawile": 1,
+    "croagunk|sandygast": 1
+   }
+  }
+ ],
+ "start_policy": "damage-fallback",
+ "screened_policies": {
+  "ai-fallback": {
+   "battles": 1000,
+   "wins": 1000,
+   "win_rate": 1.0,
+   "win_rate_95ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "deathless_wins": 108,
+   "mean_removed": 4.0,
+   "soft_win": 1.0,
+   "removed_fraction": 1.0,
+   "mean_player_fainted": 1.915,
+   "errors": 0,
+   "death_histogram": {
+    "0": 108,
+    "1": 168,
+    "2": 450,
+    "3": 249,
+    "4": 25
+   },
+   "removed_histogram": {
+    "4": 1000
+   },
+   "win_death_histogram": {
+    "0": 108,
+    "1": 168,
+    "2": 450,
+    "3": 249,
+    "4": 25
+   },
+   "win_within_deaths": {
+    "0": 0.108,
+    "1": 0.276,
+    "2": 0.726,
+    "3": 0.975,
+    "4": 1.0,
+    "5": 1.0
+   },
+   "nuzlocke_value": 0.60008203125
+  },
+  "damage-fallback": {
+   "battles": 1000,
+   "wins": 1000,
+   "win_rate": 1.0,
+   "win_rate_95ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "deathless_wins": 102,
+   "mean_removed": 4.0,
+   "soft_win": 1.0,
+   "removed_fraction": 1.0,
+   "mean_player_fainted": 1.672,
+   "errors": 0,
+   "death_histogram": {
+    "0": 102,
+    "1": 169,
+    "2": 688,
+    "3": 37,
+    "4": 4
+   },
+   "removed_histogram": {
+    "4": 1000
+   },
+   "win_death_histogram": {
+    "0": 102,
+    "1": 169,
+    "2": 688,
+    "3": 37,
+    "4": 4
+   },
+   "win_within_deaths": {
+    "0": 0.102,
+    "1": 0.271,
+    "2": 0.959,
+    "3": 0.996,
+    "4": 1.0,
+    "5": 1.0
+   },
+   "nuzlocke_value": 0.632625
+  }
+ },
+ "final_deathless": 0.972,
+ "final_stages": null,
+ "death_pairs": {
+  "monferno|mawile": 15,
+  "monferno|sandygast": 5,
+  "finneon|mawile": 3,
+  "finneon|sandygast": 3,
+  "chewtle|mawile": 1,
+  "croagunk|sandygast": 1
+ },
+ "ko_share": {
+  "Dwebble": 1.0,
+  "Sandygast": 1.0,
+  "Mawile": 1.0,
+  "Munchlax": 1.0
+ },
+ "steps": [
+  {
+   "kind": "moves",
+   "member": "Horsea",
+   "accepted": null,
+   "current_objective": 0.6302046342329546,
+   "best_objective": 0.6302046342329546,
+   "candidates": 4
+  },
+  {
+   "kind": "moves",
+   "member": "Houndour",
+   "accepted": null,
+   "current_objective": 0.6393821022727273,
+   "best_objective": 0.6393821022727273,
+   "candidates": 4
+  },
+  {
+   "kind": "item",
+   "member": "Monferno",
+   "accepted": null,
+   "current_objective": 0.6260764382102273,
+   "best_objective": 0.6260764382102273,
+   "candidates": 4
+  },
+  {
+   "kind": "item",
+   "member": "Finneon",
+   "accepted": null,
+   "current_objective": 0.6390713778409091,
+   "best_objective": 0.6390713778409091,
+   "candidates": 4
+  },
+  {
+   "kind": "item",
+   "member": "Horsea",
+   "accepted": null,
+   "current_objective": 0.6289173473011364,
+   "best_objective": 0.6289173473011364,
+   "candidates": 4
+  },
+  {
+   "kind": "item",
+   "member": "Chewtle",
+   "accepted": null,
+   "current_objective": 0.6233243075284091,
+   "best_objective": 0.6233243075284091,
+   "candidates": 4
+  },
+  {
+   "kind": "item",
+   "member": "Houndour",
+   "accepted": null,
+   "current_objective": 0.6393044211647727,
+   "best_objective": 0.6393044211647727,
+   "candidates": 4
+  },
+  {
+   "kind": "item",
+   "member": "Croagunk",
+   "accepted": null,
+   "current_objective": 0.6351207386363636,
+   "best_objective": 0.6351207386363636,
+   "candidates": 4
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": "lead=Horsea",
+   "current_objective": 0.6261494954427084,
+   "best_objective": 0.71630859375,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": "escape=True",
+   "current_objective": 0.7097981770833334,
+   "best_objective": 0.7997639973958334,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Dwebble]",
+   "accepted": null,
+   "current_objective": 0.8065999348958334,
+   "best_objective": 0.8065999348958334,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Sandygast]",
+   "accepted": null,
+   "current_objective": 0.8040771484375,
+   "best_objective": 0.8040771484375,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Mawile]",
+   "accepted": null,
+   "current_objective": 0.8110758463541666,
+   "best_objective": 0.8110758463541666,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Munchlax]",
+   "accepted": "answer[Munchlax]=Monferno",
+   "current_objective": 0.8097737630208334,
+   "best_objective": 0.9930013020833334,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|sandygast]",
+   "accepted": null,
+   "current_objective": 0.9921875,
+   "best_objective": 0.9921875,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|mawile]",
+   "accepted": null,
+   "current_objective": 0.9921875,
+   "best_objective": 0.9921875,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[finneon|mawile]",
+   "accepted": null,
+   "current_objective": 0.9889322916666666,
+   "best_objective": 0.9889322916666666,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|munchlax]",
+   "accepted": null,
+   "current_objective": 0.9928385416666666,
+   "best_objective": 0.9928385416666666,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[horsea|dwebble]",
+   "accepted": null,
+   "current_objective": 0.9928385416666666,
+   "best_objective": 0.9928385416666666,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[horsea|munchlax]",
+   "accepted": null,
+   "current_objective": 0.9908854166666666,
+   "best_objective": 0.9908854166666666,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[finneon|sandygast]",
+   "accepted": null,
+   "current_objective": 0.9908854166666666,
+   "best_objective": 0.9908854166666666,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chewtle|sandygast]",
+   "accepted": null,
+   "current_objective": 0.994140625,
+   "best_objective": 0.994140625,
+   "candidates": 9
+  },
+  {
+   "kind": "moves",
+   "member": "Horsea",
+   "accepted": null,
+   "current_objective": 0.9900568181818182,
+   "best_objective": 0.9900568181818182,
+   "candidates": 4
+  },
+  {
+   "kind": "moves",
+   "member": "Houndour",
+   "accepted": null,
+   "current_objective": 0.9907670454545454,
+   "best_objective": 0.9907670454545454,
+   "candidates": 4
+  },
+  {
+   "kind": "item",
+   "member": "Monferno",
+   "accepted": null,
+   "current_objective": 0.9914772727272727,
+   "best_objective": 0.9914772727272727,
+   "candidates": 4
+  },
+  {
+   "kind": "item",
+   "member": "Finneon",
+   "accepted": null,
+   "current_objective": 0.9900568181818182,
+   "best_objective": 0.9900568181818182,
+   "candidates": 4
+  },
+  {
+   "kind": "item",
+   "member": "Horsea",
+   "accepted": null,
+   "current_objective": 0.9978693181818182,
+   "best_objective": 0.9978693181818182,
+   "candidates": 4
+  },
+  {
+   "kind": "item",
+   "member": "Chewtle",
+   "accepted": null,
+   "current_objective": 0.9936079545454546,
+   "best_objective": 0.9936079545454546,
+   "candidates": 4
+  },
+  {
+   "kind": "item",
+   "member": "Houndour",
+   "accepted": null,
+   "current_objective": 0.9921875,
+   "best_objective": 0.9921875,
+   "candidates": 4
+  },
+  {
+   "kind": "item",
+   "member": "Croagunk",
+   "accepted": null,
+   "current_objective": 0.9886363636363636,
+   "best_objective": 0.9886363636363636,
+   "candidates": 4
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": null,
+   "current_objective": 0.994140625,
+   "best_objective": 0.994140625,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": null,
+   "current_objective": 0.9908854166666666,
+   "best_objective": 0.9908854166666666,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Dwebble]",
+   "accepted": null,
+   "current_objective": 0.9949544270833334,
+   "best_objective": 0.9949544270833334,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Sandygast]",
+   "accepted": null,
+   "current_objective": 0.9928385416666666,
+   "best_objective": 0.9928385416666666,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Mawile]",
+   "accepted": null,
+   "current_objective": 0.9947916666666666,
+   "best_objective": 0.9947916666666666,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Munchlax]",
+   "accepted": null,
+   "current_objective": 0.9908854166666666,
+   "best_objective": 0.9908854166666666,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|mawile]",
+   "accepted": null,
+   "current_objective": 0.9876302083333334,
+   "best_objective": 0.9876302083333334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[croagunk|sandygast]",
+   "accepted": null,
+   "current_objective": 0.9915364583333334,
+   "best_objective": 0.9915364583333334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|sandygast]",
+   "accepted": null,
+   "current_objective": 0.994140625,
+   "best_objective": 0.994140625,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[finneon|mawile]",
+   "accepted": null,
+   "current_objective": 0.994140625,
+   "best_objective": 0.994140625,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|munchlax]",
+   "accepted": null,
+   "current_objective": 0.9930013020833334,
+   "best_objective": 0.9930013020833334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[horsea|dwebble]",
+   "accepted": null,
+   "current_objective": 0.9908854166666666,
+   "best_objective": 0.9908854166666666,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[horsea|munchlax]",
+   "accepted": null,
+   "current_objective": 0.994140625,
+   "best_objective": 0.994140625,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[finneon|sandygast]",
+   "accepted": null,
+   "current_objective": 0.98974609375,
+   "best_objective": 0.98974609375,
+   "candidates": 9
+  },
+  {
+   "kind": "moves",
+   "member": "Horsea",
+   "accepted": null,
+   "current_objective": 0.9914772727272727,
+   "best_objective": 0.9914772727272727,
+   "candidates": 4
+  },
+  {
+   "kind": "moves",
+   "member": "Houndour",
+   "accepted": null,
+   "current_objective": 0.9943181818181818,
+   "best_objective": 0.9943181818181818,
+   "candidates": 4
+  },
+  {
+   "kind": "item",
+   "member": "Monferno",
+   "accepted": null,
+   "current_objective": 0.9872159090909091,
+   "best_objective": 0.9872159090909091,
+   "candidates": 4
+  },
+  {
+   "kind": "item",
+   "member": "Finneon",
+   "accepted": null,
+   "current_objective": 0.9893465909090909,
+   "best_objective": 0.9893465909090909,
+   "candidates": 4
+  },
+  {
+   "kind": "item",
+   "member": "Horsea",
+   "accepted": null,
+   "current_objective": 0.9914772727272727,
+   "best_objective": 0.9914772727272727,
+   "candidates": 4
+  },
+  {
+   "kind": "item",
+   "member": "Chewtle",
+   "accepted": null,
+   "current_objective": 0.9914772727272727,
+   "best_objective": 0.9914772727272727,
+   "candidates": 4
+  },
+  {
+   "kind": "item",
+   "member": "Houndour",
+   "accepted": null,
+   "current_objective": 0.9914772727272727,
+   "best_objective": 0.9914772727272727,
+   "candidates": 4
+  },
+  {
+   "kind": "item",
+   "member": "Croagunk",
+   "accepted": null,
+   "current_objective": 0.9879261363636364,
+   "best_objective": 0.9879261363636364,
+   "candidates": 4
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": null,
+   "current_objective": 0.9889322916666666,
+   "best_objective": 0.9889322916666666,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": null,
+   "current_objective": 0.9928385416666666,
+   "best_objective": 0.9928385416666666,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Dwebble]",
+   "accepted": null,
+   "current_objective": 0.994140625,
+   "best_objective": 0.994140625,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Sandygast]",
+   "accepted": null,
+   "current_objective": 0.9947916666666666,
+   "best_objective": 0.9947916666666666,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Mawile]",
+   "accepted": null,
+   "current_objective": 0.990234375,
+   "best_objective": 0.990234375,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Munchlax]",
+   "accepted": null,
+   "current_objective": 0.9889322916666666,
+   "best_objective": 0.9889322916666666,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|mawile]",
+   "accepted": null,
+   "current_objective": 0.98828125,
+   "best_objective": 0.98828125,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[croagunk|sandygast]",
+   "accepted": null,
+   "current_objective": 0.9921875,
+   "best_objective": 0.9921875,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chewtle|sandygast]",
+   "accepted": null,
+   "current_objective": 0.9934895833333334,
+   "best_objective": 0.9934895833333334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|sandygast]",
+   "accepted": null,
+   "current_objective": 0.9908854166666666,
+   "best_objective": 0.9908854166666666,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[finneon|mawile]",
+   "accepted": null,
+   "current_objective": 0.9908854166666666,
+   "best_objective": 0.9908854166666666,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[finneon|sandygast]",
+   "accepted": null,
+   "current_objective": 0.9903971354166666,
+   "best_objective": 0.9903971354166666,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|munchlax]",
+   "accepted": null,
+   "current_objective": 0.9889322916666666,
+   "best_objective": 0.9889322916666666,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[horsea|dwebble]",
+   "accepted": null,
+   "current_objective": 0.9895833333333334,
+   "best_objective": 0.9895833333333334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[horsea|munchlax]",
+   "accepted": null,
+   "current_objective": 0.9934895833333334,
+   "best_objective": 0.9934895833333334,
+   "candidates": 9
+  }
+ ],
+ "final_setup": {
+  "format_id": "gen8runbun@@@Run and Bun Base PP",
+  "trainer": "Ruin Maniac Georgie",
+  "player_team": [
+   {
+    "name": "Monferno (real-2)",
+    "species": "Monferno",
+    "ability": "Vital Spirit",
+    "nature": "Calm",
+    "level": 17,
+    "ivs": {
+     "hp": 25,
+     "atk": 31,
+     "def": 31,
+     "spa": 31,
+     "spd": 21,
+     "spe": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Ember",
+     "Low Sweep",
+     "Mach Punch",
+     "Flame Wheel"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Finneon (real-11)",
+    "species": "Finneon",
+    "ability": "Water Veil",
+    "nature": "Docile",
+    "level": 17,
+    "ivs": {
+     "hp": 29,
+     "atk": 12,
+     "def": 25,
+     "spa": 14,
+     "spd": 17,
+     "spe": 20
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Water Pulse",
+     "Water Gun",
+     "Gust",
+     "Pound"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Horsea (real-9)",
+    "species": "Horsea",
+    "ability": "Sniper",
+    "nature": "Impish",
+    "level": 17,
+    "ivs": {
+     "hp": 10,
+     "atk": 9,
+     "def": 7,
+     "spa": 29,
+     "spd": 20,
+     "spe": 19
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Bubble Beam",
+     "Bubble",
+     "Twister",
+     "Leer"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Chewtle (real-10)",
+    "species": "Chewtle",
+    "ability": "Strong Jaw",
+    "nature": "Bashful",
+    "level": 17,
+    "ivs": {
+     "hp": 16,
+     "atk": 8,
+     "def": 1,
+     "spa": 3,
+     "spd": 31,
+     "spe": 3
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Water Pulse",
+     "Ice Fang",
+     "Bite",
+     "Tackle"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Houndour (real-8)",
+    "species": "Houndour",
+    "ability": "Early Bird",
+    "nature": "Hardy",
+    "level": 17,
+    "ivs": {
+     "hp": 8,
+     "atk": 20,
+     "def": 11,
+     "spa": 8,
+     "spd": 24,
+     "spe": 14
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Ember",
+     "Bite",
+     "Fire Fang",
+     "Smog"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Croagunk (real-5)",
+    "species": "Croagunk",
+    "ability": "Poison Touch",
+    "nature": "Hardy",
+    "level": 17,
+    "ivs": {
+     "hp": 16,
+     "atk": 29,
+     "def": 21,
+     "spa": 0,
+     "spd": 31,
+     "spe": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Mud Shot",
+     "Vacuum Wave",
+     "Sludge",
+     "Poison Sting"
+    ],
+    "item": "Oran Berry"
+   }
+  ],
+  "opponent_team": [
+   {
+    "species": "Dwebble",
+    "level": 13,
+    "moves": [
+     "Bug Bite",
+     "Rock Blast",
+     "Knock Off",
+     "Sticky Web"
+    ],
+    "nature": "Adamant",
+    "ability": "Weak Armor",
+    "item": "Berry Juice"
+   },
+   {
+    "species": "Sandygast",
+    "level": 14,
+    "moves": [
+     "Bulldoze",
+     "Astonish",
+     "Mega Drain",
+     "Hypnosis"
+    ],
+    "nature": "Lonely",
+    "ability": "Water Compaction",
+    "item": "Lum Berry"
+   },
+   {
+    "species": "Mawile",
+    "level": 13,
+    "moves": [
+     "Covet",
+     "Metal Claw",
+     "Fire Fang"
+    ],
+    "nature": "Adamant",
+    "ability": "Intimidate",
+    "item": "Leftovers"
+   },
+   {
+    "species": "Munchlax",
+    "level": 13,
+    "moves": [
+     "Headbutt",
+     "Belly Drum"
+    ],
+    "nature": "Jolly",
+    "ability": "Gluttony",
+    "item": "Salac Berry"
+   }
+  ],
+  "max_turns": 100
+ },
+ "seconds": 407,
+ "timings": {
+  "party": 18.9,
+  "screened_heldout": 9.5,
+  "search": 372.2,
+  "final_heldout": 3.8
+ },
+ "workers": 32,
+ "host": "hpc3-47",
+ "battles_played": 128572,
+ "evaluations_logged": 850,
+ "budget": {
+  "held_out": 1000,
+  "trivial_deathless": 0.995,
+  "stop_deathless": 0.995,
+  "check_battles": 300,
+  "hard_below": 0.8,
+  "party_restarts": 3,
+  "rank_battles": 300,
+  "restarts": 0,
+  "restart_rounds": 6,
+  "restart_battles_small": 25000,
+  "restart_battles": 35000,
+  "restart_start": "scratch",
+  "validation_battles": 2000,
+  "plan": {
+   "screen_battles": 96,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "rounds": 2,
+   "top_pairs": 6,
+   "removed_weight": 0.2,
+   "objective": "nuzlocke",
+   "soft_base": 2.0,
+   "death_factor": 0.75,
+   "death_pairs": 4,
+   "death_mass": 0.0,
+   "death_mass_pairs": 14,
+   "min_improvement": 0.003,
+   "accept_z": 1.0,
+   "seed": 1,
+   "vocabulary": "base",
+   "max_battles": 0,
+   "condition_hp_levels": [
+    0.25,
+    0.5
+   ],
+   "condition_statuses": [
+    "slp"
+   ],
+   "max_condition_rules": 2,
+   "condition_pairs": 8,
+   "answer_gates": [
+    50
+   ],
+   "search_lead": true
+  },
+  "party": {
+   "screen_battles": 32,
+   "confirm_battles": 96,
+   "finalists": 3,
+   "iterations": 6,
+   "neighbours": 12
+  },
+  "moveset": {
+   "rounds": 3,
+   "screen_battles": 64,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "plan_rounds": 1,
+   "search_items": true
+  }
+ }
+}

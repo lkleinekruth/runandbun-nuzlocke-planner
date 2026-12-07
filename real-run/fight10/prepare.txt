@@ -1,0 +1,7 @@
+Paras: level 12 -> 17; learn Mega Drain (level-up); forget Absorb.  [Bug Bite / Mega Drain / Stun Spore / Poison Powder]
+Chimchar: level 12 -> 17; evolve into Monferno; learn Low Sweep (level-up); learn Flame Wheel (level-up); forget Scratch, Leer; hold Oran Berry.  [Low Sweep / Mach Punch / Flame Wheel / Ember]
+Steenee: level 12 -> 17; hold Cheri Berry.  [Razor Leaf / Rapid Spin / Play Nice / Splash]
+Croagunk: level 12 -> 17; learn Sludge (level-up); learn Mud Shot (level-up); forget Mud-Slap, Fake Out; hold Oran Berry.  [Sludge / Vacuum Wave / Mud Shot / Poison Sting]
+Rookidee: level 12 -> 17; learn Pluck (level-up); forget Sand Attack; hold Oran Berry.  [Pluck / Peck / Fury Attack / Leer]
+Pancham: level 8 -> 17; learn Karate Chop (level-up); learn Covet (level-up); learn Feint Attack (level-up); forget Tackle, Arm Thrust; hold Oran Berry.  [Leer / Karate Chop / Covet / Feint Attack]
+Uses up: nothing.

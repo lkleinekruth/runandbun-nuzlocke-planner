@@ -1,0 +1,7 @@
+Lumineon: hold Oran Berry.  [Bounce / Air Cutter / Gust / Secret Power]
+Monferno: teach Hidden Power (tutor); forget Secret Power; hold Oran Berry.  [Low Sweep / Mach Punch / Flame Wheel / Hidden Power]
+Diggersby: teach Hidden Power (tutor); forget Take Down.  [Dig / Hidden Power / Quick Attack / Secret Power]
+Corvisquire: teach Hidden Power (tutor); forget Steel Wing; hold Oran Berry.  [Pluck / Peck / Secret Power / Hidden Power]
+Pancham: nothing to change.  [Circle Throw / Covet / Karate Chop / Secret Power]
+Croagunk: teach Hidden Power (tutor); forget Vacuum Wave.  [Seismic Toss / Hidden Power / Sludge / Secret Power]
+Uses up: nothing.

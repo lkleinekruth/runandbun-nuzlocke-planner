@@ -1,0 +1,12 @@
+Lead: Tentacool
+Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+  Buizel -> Paras
+  Palpitoad -> Pancham
+Matchup orders:
+  Chewtle vs Palpitoad: open with Ice Fang
+  Pancham vs Palpitoad: use Karate Chop
+  Paras vs Buizel: use Bug Bite
+  Steenee vs Buizel: use Razor Leaf
+  Tentacool vs Palpitoad: use Water Pulse
+  Tentacool vs Wingull: open with Acid
+Everything else: take a sure KO when moving first; switch out of any predicted KO (margin 1.0); otherwise click what the trainer AI would click for us.

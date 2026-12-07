@@ -1,0 +1,4 @@
+# Shell and SLURM scripts run on Linux: LF in every checkout, whatever core.autocrlf says
+# (sbatch refuses scripts with CRLF line endings).
+*.sh text eol=lf
+*.sbatch text eol=lf

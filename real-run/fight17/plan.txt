@@ -1,0 +1,8 @@
+Lead: Tentacool
+Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+  Nidorina -> Finneon
+  Flaaffy -> Pancham
+Matchup orders:
+  Croagunk vs Flaaffy: use Sludge
+  Tentacool vs Mienfoo: open with Acid
+Everything else: take a sure KO when moving first; switch out of any predicted KO (margin 1.25); otherwise use the highest expected-damage move.

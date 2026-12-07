@@ -1,0 +1,56 @@
+{
+ "fight": 15,
+ "unit": "fight15",
+ "spend": [
+  "heart-scales",
+  "tms",
+  "rare-candy"
+ ],
+ "smoke": false,
+ "engine": false,
+ "online": {
+  "objective": "nuzlocke",
+  "base": 2.0,
+  "deathFactor": 0.75,
+  "batches": [
+   16,
+   16,
+   32,
+   64,
+   128
+  ],
+  "zDrop": 2.0,
+  "zSelect": 2.0,
+  "confirm": 128,
+  "zConfirm": 2.0,
+  "minGain": 0.0,
+  "maxRollouts": 1500,
+  "horizon": 0,
+  "replacements": true,
+  "redrawHidden": true
+ },
+ "notes": [
+  "Bag before this fight: 2 Heart Scales, TMs Defog, Flash, Rock Blast, no Rare Candy (the campaign data).",
+  "Held items assumed owned (no 'Items:' line): Cheri Berry, Chesto Berry, Never-Melt Ice, Oran Berry, Pecha Berry, Silk Scarf, Soft Sand."
+ ],
+ "preparation": [
+  "Monferno: nothing to change.  [Flame Wheel / Mach Punch / Ember / Low Sweep]",
+  "Togedemaru: relearn Steel Roller (Heart Scale); forget Nuzzle.  [Steel Roller / Fake Out / Spark / Metal Claw]",
+  "Rookidee: teach Defog (TM); forget Leer.  [Pluck / Peck / Fury Attack / Defog]",
+  "Houndour: nothing to change.  [Fire Fang / Ember / Bite / Smog]",
+  "Croagunk: relearn Fake Out (Heart Scale); forget Vacuum Wave.  [Sludge / Fake Out / Mud Shot / Poison Sting]",
+  "Tentacool: nothing to change.  [Water Pulse / Confuse Ray / Acid / Poison Sting]",
+  "Uses up: 2 Heart Scales, TM Defog (Rookidee)."
+ ],
+ "spent": {
+  "heart_scales": 2,
+  "tms": [
+   "Defog (Rookidee)"
+  ],
+  "rare_candy": null
+ },
+ "level_cap": 17,
+ "played_after": null,
+ "campaign": "value_estimator/progression_to_brawly.json",
+ "format": "gen8runbun@@@Run and Bun Base PP"
+}

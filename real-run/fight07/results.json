@@ -1,0 +1,1051 @@
+{
+ "unit": "fight07",
+ "fights": [
+  7
+ ],
+ "label": "Fisherman Darian (Route 104 (South))",
+ "optional": false,
+ "box_seed": 0,
+ "starter": "Chimchar",
+ "starting_item": "Oran Berry",
+ "heart_scales": 0,
+ "trainers": [
+  "Fisherman Darian"
+ ],
+ "box": [
+  "Finneon",
+  "Chimchar",
+  "Bunnelby",
+  "Croagunk",
+  "Houndour",
+  "Rookidee",
+  "Steenee",
+  "Paras"
+ ],
+ "party": [
+  "Croagunk",
+  "Finneon",
+  "Houndour",
+  "Bunnelby",
+  "Rookidee",
+  "Chimchar"
+ ],
+ "party_keys": [
+  "real-4",
+  "real-1",
+  "real-5",
+  "real-3",
+  "real-6",
+  "real-2"
+ ],
+ "party_steps": [
+  {
+   "accepted": "Paras->Rookidee",
+   "current_objective": 0.632568359375,
+   "best_objective": 0.76513671875,
+   "candidates": 12
+  },
+  {
+   "accepted": "Steenee->Chimchar",
+   "current_objective": 0.7802734375,
+   "best_objective": 0.9111328125,
+   "candidates": 12
+  },
+  {
+   "accepted": null,
+   "current_objective": 0.91357421875,
+   "best_objective": 0.91357421875,
+   "candidates": 12
+  }
+ ],
+ "screened_party": [
+  "Croagunk",
+  "Finneon",
+  "Houndour",
+  "Bunnelby",
+  "Rookidee",
+  "Chimchar"
+ ],
+ "screened_party_keys": [
+  "real-4",
+  "real-1",
+  "real-5",
+  "real-3",
+  "real-6",
+  "real-2"
+ ],
+ "party_restarts": [],
+ "tier": "searched",
+ "checks": [
+  {
+   "label": "after round 1",
+   "battles": 300,
+   "deathless": 1.0,
+   "win": 1.0
+  },
+  {
+   "label": "searched",
+   "battles": 300,
+   "deathless": 0.9933333333333333,
+   "win": 1.0
+  }
+ ],
+ "restarts": [],
+ "reports": [
+  {
+   "label": "screened-ai",
+   "plan": {},
+   "team": [
+    {
+     "name": "Croagunk (real-4)",
+     "species": "Croagunk",
+     "ability": "Poison Touch",
+     "nature": "Hardy",
+     "level": 12,
+     "ivs": {
+      "hp": 16,
+      "atk": 29,
+      "def": 21,
+      "spa": 0,
+      "spd": 31,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Vacuum Wave",
+      "Fake Out",
+      "Mud-Slap",
+      "Poison Sting"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Finneon (real-1)",
+     "species": "Finneon",
+     "ability": "Water Veil",
+     "nature": "Docile",
+     "level": 12,
+     "ivs": {
+      "hp": 29,
+      "atk": 12,
+      "def": 25,
+      "spa": 14,
+      "spd": 17,
+      "spe": 20
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Gust",
+      "Water Gun",
+      "Pound"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Houndour (real-5)",
+     "species": "Houndour",
+     "ability": "Early Bird",
+     "nature": "Hardy",
+     "level": 12,
+     "ivs": {
+      "hp": 8,
+      "atk": 20,
+      "def": 11,
+      "spa": 8,
+      "spd": 24,
+      "spe": 14
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Bite",
+      "Smog",
+      "Ember",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Bunnelby (real-3)",
+     "species": "Bunnelby",
+     "ability": "Cheek Pouch",
+     "nature": "Quirky",
+     "level": 12,
+     "ivs": {
+      "hp": 15,
+      "atk": 20,
+      "def": 13,
+      "spa": 14,
+      "spd": 1,
+      "spe": 26
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Double Slap",
+      "Quick Attack",
+      "Tackle",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Rookidee (real-6)",
+     "species": "Rookidee",
+     "ability": "Unnerve",
+     "nature": "Lonely",
+     "level": 12,
+     "ivs": {
+      "hp": 26,
+      "atk": 24,
+      "def": 6,
+      "spa": 18,
+      "spd": 1,
+      "spe": 12
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Fury Attack",
+      "Peck",
+      "Leer",
+      "Sand Attack"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Chimchar (real-2)",
+     "species": "Chimchar",
+     "ability": "Vital Spirit",
+     "nature": "Calm",
+     "level": 12,
+     "ivs": {
+      "hp": 25,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 21,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Ember",
+      "Mach Punch",
+      "Scratch",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 1000,
+    "win_rate": 1.0,
+    "win_rate_95ci": [
+     0.9961731014136095,
+     1.0
+    ],
+    "deathless_wins": 634,
+    "mean_removed": 2.0,
+    "soft_win": 1.0,
+    "removed_fraction": 1.0,
+    "mean_player_fainted": 0.378,
+    "errors": 0,
+    "death_histogram": {
+     "0": 634,
+     "1": 354,
+     "2": 12
+    },
+    "removed_histogram": {
+     "2": 1000
+    },
+    "win_death_histogram": {
+     "0": 634,
+     "1": 354,
+     "2": 12
+    },
+    "win_within_deaths": {
+     "0": 0.634,
+     "1": 0.988,
+     "2": 1.0,
+     "3": 1.0,
+     "4": 1.0,
+     "5": 1.0
+    },
+    "nuzlocke_value": 0.90625
+   },
+   "objective": 0.90625,
+   "ko_share": {
+    "Magikarp": 2.0
+   },
+   "death_pairs": {
+    "croagunk|magikarp": 366,
+    "houndour|magikarp": 11,
+    "finneon|magikarp": 1
+   }
+  },
+  {
+   "label": "final",
+   "plan": {
+    "lead": "Finneon",
+    "rules": {
+     "escape": true
+    }
+   },
+   "team": [
+    {
+     "name": "Croagunk (real-4)",
+     "species": "Croagunk",
+     "ability": "Poison Touch",
+     "nature": "Hardy",
+     "level": 12,
+     "ivs": {
+      "hp": 16,
+      "atk": 29,
+      "def": 21,
+      "spa": 0,
+      "spd": 31,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Vacuum Wave",
+      "Fake Out",
+      "Mud-Slap",
+      "Poison Sting"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Finneon (real-1)",
+     "species": "Finneon",
+     "ability": "Water Veil",
+     "nature": "Docile",
+     "level": 12,
+     "ivs": {
+      "hp": 29,
+      "atk": 12,
+      "def": 25,
+      "spa": 14,
+      "spd": 17,
+      "spe": 20
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Gust",
+      "Water Gun",
+      "Pound"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Houndour (real-5)",
+     "species": "Houndour",
+     "ability": "Early Bird",
+     "nature": "Hardy",
+     "level": 12,
+     "ivs": {
+      "hp": 8,
+      "atk": 20,
+      "def": 11,
+      "spa": 8,
+      "spd": 24,
+      "spe": 14
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Bite",
+      "Smog",
+      "Ember",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Bunnelby (real-3)",
+     "species": "Bunnelby",
+     "ability": "Cheek Pouch",
+     "nature": "Quirky",
+     "level": 12,
+     "ivs": {
+      "hp": 15,
+      "atk": 20,
+      "def": 13,
+      "spa": 14,
+      "spd": 1,
+      "spe": 26
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Double Slap",
+      "Quick Attack",
+      "Tackle",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Rookidee (real-6)",
+     "species": "Rookidee",
+     "ability": "Unnerve",
+     "nature": "Lonely",
+     "level": 12,
+     "ivs": {
+      "hp": 26,
+      "atk": 24,
+      "def": 6,
+      "spa": 18,
+      "spd": 1,
+      "spe": 12
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Fury Attack",
+      "Peck",
+      "Leer",
+      "Sand Attack"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Chimchar (real-2)",
+     "species": "Chimchar",
+     "ability": "Vital Spirit",
+     "nature": "Calm",
+     "level": 12,
+     "ivs": {
+      "hp": 25,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 21,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Ember",
+      "Mach Punch",
+      "Scratch",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 1000,
+    "win_rate": 1.0,
+    "win_rate_95ci": [
+     0.9961731014136095,
+     1.0
+    ],
+    "deathless_wins": 993,
+    "mean_removed": 2.0,
+    "soft_win": 1.0,
+    "removed_fraction": 1.0,
+    "mean_player_fainted": 0.007,
+    "errors": 0,
+    "death_histogram": {
+     "0": 993,
+     "1": 7
+    },
+    "removed_histogram": {
+     "2": 1000
+    },
+    "win_death_histogram": {
+     "0": 993,
+     "1": 7
+    },
+    "win_within_deaths": {
+     "0": 0.993,
+     "1": 1.0,
+     "2": 1.0,
+     "3": 1.0,
+     "4": 1.0,
+     "5": 1.0
+    },
+    "nuzlocke_value": 0.99825
+   },
+   "objective": 0.99825,
+   "ko_share": {
+    "Magikarp": 2.0
+   },
+   "death_pairs": {
+    "finneon|magikarp": 7
+   }
+  }
+ ],
+ "start_policy": "ai-fallback",
+ "screened_policies": {
+  "ai-fallback": {
+   "battles": 1000,
+   "wins": 1000,
+   "win_rate": 1.0,
+   "win_rate_95ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "deathless_wins": 634,
+   "mean_removed": 2.0,
+   "soft_win": 1.0,
+   "removed_fraction": 1.0,
+   "mean_player_fainted": 0.378,
+   "errors": 0,
+   "death_histogram": {
+    "0": 634,
+    "1": 354,
+    "2": 12
+   },
+   "removed_histogram": {
+    "2": 1000
+   },
+   "win_death_histogram": {
+    "0": 634,
+    "1": 354,
+    "2": 12
+   },
+   "win_within_deaths": {
+    "0": 0.634,
+    "1": 0.988,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0
+   },
+   "nuzlocke_value": 0.90625
+  },
+  "damage-fallback": {
+   "battles": 1000,
+   "wins": 1000,
+   "win_rate": 1.0,
+   "win_rate_95ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "deathless_wins": 156,
+   "mean_removed": 2.0,
+   "soft_win": 1.0,
+   "removed_fraction": 1.0,
+   "mean_player_fainted": 0.859,
+   "errors": 0,
+   "death_histogram": {
+    "0": 156,
+    "1": 829,
+    "2": 15
+   },
+   "removed_histogram": {
+    "2": 1000
+   },
+   "win_death_histogram": {
+    "0": 156,
+    "1": 829,
+    "2": 15
+   },
+   "win_within_deaths": {
+    "0": 0.156,
+    "1": 0.985,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0
+   },
+   "nuzlocke_value": 0.7861875
+  }
+ },
+ "final_deathless": 0.993,
+ "final_stages": null,
+ "death_pairs": {
+  "finneon|magikarp": 7
+ },
+ "ko_share": {
+  "Magikarp": 2.0
+ },
+ "steps": [
+  {
+   "kind": "item",
+   "member": "Croagunk",
+   "accepted": null,
+   "current_objective": 0.8995028409090909,
+   "best_objective": 0.8995028409090909,
+   "candidates": 1
+  },
+  {
+   "kind": "item",
+   "member": "Finneon",
+   "accepted": null,
+   "current_objective": 0.9135298295454546,
+   "best_objective": 0.9135298295454546,
+   "candidates": 1
+  },
+  {
+   "kind": "item",
+   "member": "Houndour",
+   "accepted": null,
+   "current_objective": 0.9169034090909091,
+   "best_objective": 0.9169034090909091,
+   "candidates": 1
+  },
+  {
+   "kind": "item",
+   "member": "Bunnelby",
+   "accepted": null,
+   "current_objective": 0.9096235795454546,
+   "best_objective": 0.9096235795454546,
+   "candidates": 1
+  },
+  {
+   "kind": "item",
+   "member": "Rookidee",
+   "accepted": null,
+   "current_objective": 0.9060724431818182,
+   "best_objective": 0.9060724431818182,
+   "candidates": 1
+  },
+  {
+   "kind": "item",
+   "member": "Chimchar",
+   "accepted": null,
+   "current_objective": 0.9122869318181818,
+   "best_objective": 0.9122869318181818,
+   "candidates": 1
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": "lead=Finneon",
+   "current_objective": 0.9192708333333334,
+   "best_objective": 0.9850260416666666,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": "escape=True",
+   "current_objective": 0.982421875,
+   "best_objective": 0.9973958333333334,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Magikarp]",
+   "accepted": null,
+   "current_objective": 0.9993489583333334,
+   "best_objective": 0.9993489583333334,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Magikarp]",
+   "accepted": null,
+   "current_objective": 0.9986979166666666,
+   "best_objective": 0.9986979166666666,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "pair[finneon|magikarp]",
+   "accepted": null,
+   "current_objective": 0.998046875,
+   "best_objective": 0.998046875,
+   "candidates": 7
+  },
+  {
+   "kind": "plan",
+   "member": "pair[croagunk|magikarp]",
+   "accepted": null,
+   "current_objective": 1.0,
+   "best_objective": 1.0,
+   "candidates": 9
+  }
+ ],
+ "final_setup": {
+  "format_id": "gen8runbun@@@Run and Bun Base PP",
+  "trainer": "Fisherman Darian",
+  "player_team": [
+   {
+    "name": "Croagunk (real-4)",
+    "species": "Croagunk",
+    "ability": "Poison Touch",
+    "nature": "Hardy",
+    "level": 12,
+    "ivs": {
+     "hp": 16,
+     "atk": 29,
+     "def": 21,
+     "spa": 0,
+     "spd": 31,
+     "spe": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Vacuum Wave",
+     "Fake Out",
+     "Mud-Slap",
+     "Poison Sting"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Finneon (real-1)",
+    "species": "Finneon",
+    "ability": "Water Veil",
+    "nature": "Docile",
+    "level": 12,
+    "ivs": {
+     "hp": 29,
+     "atk": 12,
+     "def": 25,
+     "spa": 14,
+     "spd": 17,
+     "spe": 20
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Gust",
+     "Water Gun",
+     "Pound"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Houndour (real-5)",
+    "species": "Houndour",
+    "ability": "Early Bird",
+    "nature": "Hardy",
+    "level": 12,
+    "ivs": {
+     "hp": 8,
+     "atk": 20,
+     "def": 11,
+     "spa": 8,
+     "spd": 24,
+     "spe": 14
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Bite",
+     "Smog",
+     "Ember",
+     "Leer"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Bunnelby (real-3)",
+    "species": "Bunnelby",
+    "ability": "Cheek Pouch",
+    "nature": "Quirky",
+    "level": 12,
+    "ivs": {
+     "hp": 15,
+     "atk": 20,
+     "def": 13,
+     "spa": 14,
+     "spd": 1,
+     "spe": 26
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Double Slap",
+     "Quick Attack",
+     "Tackle",
+     "Leer"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Rookidee (real-6)",
+    "species": "Rookidee",
+    "ability": "Unnerve",
+    "nature": "Lonely",
+    "level": 12,
+    "ivs": {
+     "hp": 26,
+     "atk": 24,
+     "def": 6,
+     "spa": 18,
+     "spd": 1,
+     "spe": 12
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Fury Attack",
+     "Peck",
+     "Leer",
+     "Sand Attack"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Chimchar (real-2)",
+    "species": "Chimchar",
+    "ability": "Vital Spirit",
+    "nature": "Calm",
+    "level": 12,
+    "ivs": {
+     "hp": 25,
+     "atk": 31,
+     "def": 31,
+     "spa": 31,
+     "spd": 21,
+     "spe": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Ember",
+     "Mach Punch",
+     "Scratch",
+     "Leer"
+    ],
+    "item": "Oran Berry"
+   }
+  ],
+  "opponent_team": [
+   {
+    "species": "Magikarp",
+    "level": 12,
+    "moves": [
+     "Bounce"
+    ],
+    "nature": "Adamant",
+    "ability": "Rattled",
+    "item": "Choice Band"
+   },
+   {
+    "species": "Magikarp",
+    "level": 12,
+    "moves": [
+     "Hydro Pump",
+     "Tackle",
+     "Flail"
+    ],
+    "nature": "Hasty",
+    "ability": "Rattled",
+    "item": "Focus Sash",
+    "ivs": {
+     "hp": 0,
+     "atk": 31,
+     "def": 0,
+     "spa": 31,
+     "spd": 0,
+     "spe": 31
+    }
+   }
+  ],
+  "max_turns": 100
+ },
+ "seconds": 192,
+ "timings": {
+  "party": 25.2,
+  "screened_heldout": 12.8,
+  "search": 139.9,
+  "final_heldout": 13.4
+ },
+ "workers": 10,
+ "host": "pc",
+ "battles_played": 21552,
+ "evaluations_logged": 150,
+ "budget": {
+  "held_out": 1000,
+  "trivial_deathless": 0.995,
+  "stop_deathless": 0.995,
+  "check_battles": 300,
+  "hard_below": 0.8,
+  "party_restarts": 3,
+  "rank_battles": 300,
+  "restarts": 0,
+  "restart_rounds": 6,
+  "restart_battles_small": 25000,
+  "restart_battles": 35000,
+  "restart_start": "scratch",
+  "validation_battles": 2000,
+  "plan": {
+   "screen_battles": 96,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "rounds": 2,
+   "top_pairs": 6,
+   "removed_weight": 0.2,
+   "objective": "nuzlocke",
+   "soft_base": 2.0,
+   "death_factor": 0.75,
+   "death_pairs": 4,
+   "death_mass": 0.0,
+   "death_mass_pairs": 14,
+   "min_improvement": 0.003,
+   "accept_z": 1.0,
+   "seed": 1,
+   "vocabulary": "base",
+   "max_battles": 0,
+   "condition_hp_levels": [
+    0.25,
+    0.5
+   ],
+   "condition_statuses": [
+    "slp"
+   ],
+   "max_condition_rules": 2,
+   "condition_pairs": 8,
+   "answer_gates": [
+    50
+   ],
+   "search_lead": true
+  },
+  "party": {
+   "screen_battles": 32,
+   "confirm_battles": 96,
+   "finalists": 3,
+   "iterations": 6,
+   "neighbours": 12
+  },
+  "moveset": {
+   "rounds": 3,
+   "screen_battles": 64,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "plan_rounds": 1,
+   "search_items": true
+  }
+ }
+}

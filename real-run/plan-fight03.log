@@ -1,0 +1,54 @@
+[fight03 real box] Bug Catcher Rick (Route 102); box: Houndour, Finneon, Bunnelby, Steenee, Chimchar, Rookidee
+  note: Bag before this fight: 0 Heart Scales, TMs none, no Rare Candy (the campaign data).
+  party: Chimchar, Rookidee, Houndour, Finneon, Bunnelby, Steenee
+  screened-ai     win 100.0% [99.6%, 100.0%]  wins with deaths <=0:36.5% <=1:100.0% <=2:100.0% <=3:100.0%  removed 100.0%  deaths 0.64  errors 0
+  screened-damage win 100.0% [99.6%, 100.0%]  wins with deaths <=0:0.0% <=1:100.0% <=2:100.0% <=3:100.0%  removed 100.0%  deaths 1.00  errors 0
+round 1: moves
+round 1: plan
+round 1
+  lead: 5 options, current 0.833 -> accepted lead=Rookidee (0.939)
+  rules: 6 options, current 0.956 -> accepted escape=True (0.973)
+  answer[Grubbin]: 6 options, current 0.966 -> kept
+  answer[Pineco]: 6 options, current 0.961 -> kept
+  answer[Sizzlipede]: 6 options, current 0.957 -> accepted answer[Sizzlipede]=Finneon (0.997)
+  pair[rookidee|pineco]: 9 options, current 0.999 -> kept
+  pair[finneon|sizzlipede]: 7 options, current 0.998 -> kept
+  pair[rookidee|grubbin]: 9 options, current 0.998 -> kept
+  pair[rookidee|sizzlipede]: 9 options, current 0.998 -> kept
+  pair[chimchar|pineco]: 9 options, current 0.999 -> kept
+  pair[chimchar|sizzlipede]: 9 options, current 0.999 -> kept
+  check after round 1: deathless 99.7%
+round 1: stopping early
+  check searched: deathless 99.3%
+  final           win 100.0% [99.6%, 100.0%]  wins with deaths <=0:99.4% <=1:100.0% <=2:100.0% <=3:100.0%  removed 100.0%  deaths 0.01  errors 0
+    Chimchar (Vital Spirit): Ember / Mach Punch / Scratch / Leer
+    Rookidee (Unnerve): Peck / Fury Attack / Leer / Sand Attack
+    Houndour (Early Bird): Ember / Bite / Smog / Leer
+    Finneon (Water Veil): Gust / Water Gun / Pound
+    Bunnelby (Cheek Pouch): Double Slap / Quick Attack / Tackle / Leer
+    Steenee (Oblivious): Rapid Spin / Razor Leaf / Play Nice / Splash
+    * = changed by the search
+    Lead: Rookidee
+    Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+      Sizzlipede -> Finneon
+    Everything else: take a sure KO when moving first; switch out of any predicted KO (margin 1.0); otherwise click what the trainer AI would click for us.
+  done in 3.2 min: tier searched, final win 100.0%, deathless 99.4%
+Bug Catcher Rick (Route 102): tier searched, level cap 12
+  plan alone, 1000 battles: win 100.0%, without a death 99.4%, deaths per battle 0.01
+
+Before the fight:
+  Chimchar: nothing to change.  [Ember / Mach Punch / Scratch / Leer]
+  Rookidee: nothing to change.  [Peck / Fury Attack / Leer / Sand Attack]
+  Houndour: nothing to change.  [Ember / Bite / Smog / Leer]
+  Finneon: nothing to change.  [Gust / Water Gun / Pound]
+  Bunnelby: nothing to change.  [Double Slap / Quick Attack / Tackle / Leer]
+  Steenee: nothing to change.  [Rapid Spin / Razor Leaf / Play Nice / Splash]
+  Uses up: nothing.
+  Lead: Rookidee.
+  Then export the box again into the run's box.txt: the fight app checks the team against it.
+
+Notes:
+  Bag before this fight: 0 Heart Scales, TMs none, no Rare Candy (the campaign data).
+
+Play it with:  python -m team_composition.real_run_app --fight-folder "real-run/fight03"
+(in the terminal: python -m battle_solver.run_battle_mirror --fight-folder "real-run/fight03")

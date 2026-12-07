@@ -1,0 +1,1114 @@
+{
+ "unit": "fight22",
+ "fights": [
+  22
+ ],
+ "label": "Sailor Brenden (Dewford Gym)",
+ "optional": false,
+ "box_seed": 0,
+ "starter": "Chimchar",
+ "starting_item": "Oran Berry",
+ "heart_scales": 2,
+ "trainers": [
+  "Sailor Brenden"
+ ],
+ "box": [
+  "Corvisquire",
+  "Monferno",
+  "Diggersby",
+  "Diggersby (candy)",
+  "Lumineon",
+  "Lumineon (candy)",
+  "Seadra",
+  "Pancham",
+  "Croagunk",
+  "Houndour",
+  "Tentacool",
+  "Tentacool (candy)",
+  "Chewtle",
+  "Drednaw (candy)",
+  "Togedemaru",
+  "Steenee",
+  "Paras",
+  "Parasect (candy)",
+  "Remoraid",
+  "Remoraid (candy)",
+  "Eelektrik"
+ ],
+ "party": [
+  "Corvisquire",
+  "Togedemaru",
+  "Drednaw (candy)",
+  "Diggersby",
+  "Monferno",
+  "Seadra"
+ ],
+ "party_keys": [
+  "real-1",
+  "real-11",
+  "real-10:candy:drednaw",
+  "real-3",
+  "real-2",
+  "real-5"
+ ],
+ "party_steps": [
+  {
+   "accepted": "Lumineon->Drednaw (candy)",
+   "current_objective": 0.921875,
+   "best_objective": 0.9921875,
+   "candidates": 57
+  },
+  {
+   "accepted": null,
+   "current_objective": 0.99609375,
+   "best_objective": 0.99609375,
+   "candidates": 57
+  }
+ ],
+ "screened_party": [
+  "Corvisquire",
+  "Togedemaru",
+  "Drednaw (candy)",
+  "Diggersby",
+  "Monferno",
+  "Seadra"
+ ],
+ "screened_party_keys": [
+  "real-1",
+  "real-11",
+  "real-10:candy:drednaw",
+  "real-3",
+  "real-2",
+  "real-5"
+ ],
+ "party_restarts": [],
+ "tier": "searched",
+ "checks": [
+  {
+   "label": "after round 1",
+   "battles": 300,
+   "deathless": 0.9966666666666667,
+   "win": 1.0
+  },
+  {
+   "label": "searched",
+   "battles": 300,
+   "deathless": 0.9933333333333333,
+   "win": 1.0
+  }
+ ],
+ "restarts": [],
+ "reports": [
+  {
+   "label": "screened-ai",
+   "plan": {},
+   "team": [
+    {
+     "name": "Corvisquire (real-1)",
+     "species": "Corvisquire",
+     "ability": "Unnerve",
+     "nature": "Lonely",
+     "level": 21,
+     "ivs": {
+      "hp": 26,
+      "atk": 24,
+      "def": 6,
+      "spa": 18,
+      "spd": 1,
+      "spe": 12
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Pluck",
+      "Peck",
+      "Secret Power",
+      "Steel Wing"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Togedemaru (real-11)",
+     "species": "Togedemaru",
+     "ability": "Iron Barbs",
+     "nature": "Careful",
+     "level": 21,
+     "ivs": {
+      "hp": 27,
+      "atk": 7,
+      "def": 16,
+      "spa": 20,
+      "spd": 13,
+      "spe": 16
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Steel Roller",
+      "Fake Out",
+      "Spark",
+      "Metal Claw"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Drednaw (real-10)",
+     "species": "Drednaw",
+     "ability": "Strong Jaw",
+     "nature": "Bashful",
+     "level": 22,
+     "ivs": {
+      "hp": 16,
+      "atk": 8,
+      "def": 1,
+      "spa": 3,
+      "spd": 31,
+      "spe": 3
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Ice Fang",
+      "Rock Blast",
+      "Headbutt",
+      "Secret Power"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Diggersby (real-3)",
+     "species": "Diggersby",
+     "ability": "Cheek Pouch",
+     "nature": "Quirky",
+     "level": 21,
+     "ivs": {
+      "hp": 15,
+      "atk": 20,
+      "def": 13,
+      "spa": 14,
+      "spd": 1,
+      "spe": 26
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Take Down",
+      "Quick Attack",
+      "Dig",
+      "Secret Power"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Monferno (real-2)",
+     "species": "Monferno",
+     "ability": "Vital Spirit",
+     "nature": "Calm",
+     "level": 21,
+     "ivs": {
+      "hp": 25,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 21,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Flame Wheel",
+      "Mach Punch",
+      "Low Sweep",
+      "Ember"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Seadra (real-5)",
+     "species": "Seadra",
+     "ability": "Sniper",
+     "nature": "Impish",
+     "level": 21,
+     "ivs": {
+      "hp": 10,
+      "atk": 9,
+      "def": 7,
+      "spa": 29,
+      "spd": 20,
+      "spe": 19
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Bubble Beam",
+      "Bubble",
+      "Hidden Power",
+      "Secret Power"
+     ],
+     "item": "Oran Berry"
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 1000,
+    "win_rate": 1.0,
+    "win_rate_95ci": [
+     0.9961731014136095,
+     1.0
+    ],
+    "deathless_wins": 972,
+    "mean_removed": 2.0,
+    "soft_win": 1.0,
+    "removed_fraction": 1.0,
+    "mean_player_fainted": 0.028,
+    "errors": 0,
+    "death_histogram": {
+     "0": 972,
+     "1": 28
+    },
+    "removed_histogram": {
+     "2": 1000
+    },
+    "win_death_histogram": {
+     "0": 972,
+     "1": 28
+    },
+    "win_within_deaths": {
+     "0": 0.972,
+     "1": 1.0,
+     "2": 1.0,
+     "3": 1.0,
+     "4": 1.0,
+     "5": 1.0
+    },
+    "nuzlocke_value": 0.993
+   },
+   "objective": 0.993,
+   "ko_share": {
+    "Farfetch'd-Galar": 1.0,
+    "Heracross": 1.0
+   },
+   "death_pairs": {
+    "corvisquire|heracross": 28
+   }
+  },
+  {
+   "label": "final",
+   "plan": {
+    "lead": "Corvisquire",
+    "rules": {
+     "escape": true
+    }
+   },
+   "team": [
+    {
+     "name": "Corvisquire (real-1)",
+     "species": "Corvisquire",
+     "ability": "Unnerve",
+     "nature": "Lonely",
+     "level": 21,
+     "ivs": {
+      "hp": 26,
+      "atk": 24,
+      "def": 6,
+      "spa": 18,
+      "spd": 1,
+      "spe": 12
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Pluck",
+      "Peck",
+      "Secret Power",
+      "Steel Wing"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Togedemaru (real-11)",
+     "species": "Togedemaru",
+     "ability": "Iron Barbs",
+     "nature": "Careful",
+     "level": 21,
+     "ivs": {
+      "hp": 27,
+      "atk": 7,
+      "def": 16,
+      "spa": 20,
+      "spd": 13,
+      "spe": 16
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Steel Roller",
+      "Fake Out",
+      "Spark",
+      "Metal Claw"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Drednaw (real-10)",
+     "species": "Drednaw",
+     "ability": "Strong Jaw",
+     "nature": "Bashful",
+     "level": 22,
+     "ivs": {
+      "hp": 16,
+      "atk": 8,
+      "def": 1,
+      "spa": 3,
+      "spd": 31,
+      "spe": 3
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Ice Fang",
+      "Rock Blast",
+      "Headbutt",
+      "Secret Power"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Diggersby (real-3)",
+     "species": "Diggersby",
+     "ability": "Cheek Pouch",
+     "nature": "Quirky",
+     "level": 21,
+     "ivs": {
+      "hp": 15,
+      "atk": 20,
+      "def": 13,
+      "spa": 14,
+      "spd": 1,
+      "spe": 26
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Take Down",
+      "Quick Attack",
+      "Dig",
+      "Secret Power"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Monferno (real-2)",
+     "species": "Monferno",
+     "ability": "Vital Spirit",
+     "nature": "Calm",
+     "level": 21,
+     "ivs": {
+      "hp": 25,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 21,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Flame Wheel",
+      "Mach Punch",
+      "Low Sweep",
+      "Ember"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Seadra (real-5)",
+     "species": "Seadra",
+     "ability": "Sniper",
+     "nature": "Impish",
+     "level": 21,
+     "ivs": {
+      "hp": 10,
+      "atk": 9,
+      "def": 7,
+      "spa": 29,
+      "spd": 20,
+      "spe": 19
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Bubble Beam",
+      "Bubble",
+      "Hidden Power",
+      "Secret Power"
+     ],
+     "item": "Oran Berry"
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 1000,
+    "win_rate": 1.0,
+    "win_rate_95ci": [
+     0.9961731014136095,
+     1.0
+    ],
+    "deathless_wins": 992,
+    "mean_removed": 2.0,
+    "soft_win": 1.0,
+    "removed_fraction": 1.0,
+    "mean_player_fainted": 0.008,
+    "errors": 0,
+    "death_histogram": {
+     "0": 992,
+     "1": 8
+    },
+    "removed_histogram": {
+     "2": 1000
+    },
+    "win_death_histogram": {
+     "0": 992,
+     "1": 8
+    },
+    "win_within_deaths": {
+     "0": 0.992,
+     "1": 1.0,
+     "2": 1.0,
+     "3": 1.0,
+     "4": 1.0,
+     "5": 1.0
+    },
+    "nuzlocke_value": 0.998
+   },
+   "objective": 0.998,
+   "ko_share": {
+    "Farfetch'd-Galar": 1.0,
+    "Heracross": 1.0
+   },
+   "death_pairs": {
+    "corvisquire|heracross": 8
+   }
+  }
+ ],
+ "start_policy": "ai-fallback",
+ "screened_policies": {
+  "ai-fallback": {
+   "battles": 1000,
+   "wins": 1000,
+   "win_rate": 1.0,
+   "win_rate_95ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "deathless_wins": 972,
+   "mean_removed": 2.0,
+   "soft_win": 1.0,
+   "removed_fraction": 1.0,
+   "mean_player_fainted": 0.028,
+   "errors": 0,
+   "death_histogram": {
+    "0": 972,
+    "1": 28
+   },
+   "removed_histogram": {
+    "2": 1000
+   },
+   "win_death_histogram": {
+    "0": 972,
+    "1": 28
+   },
+   "win_within_deaths": {
+    "0": 0.972,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0
+   },
+   "nuzlocke_value": 0.993
+  },
+  "damage-fallback": {
+   "battles": 1000,
+   "wins": 1000,
+   "win_rate": 1.0,
+   "win_rate_95ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "deathless_wins": 972,
+   "mean_removed": 2.0,
+   "soft_win": 1.0,
+   "removed_fraction": 1.0,
+   "mean_player_fainted": 0.028,
+   "errors": 0,
+   "death_histogram": {
+    "0": 972,
+    "1": 28
+   },
+   "removed_histogram": {
+    "2": 1000
+   },
+   "win_death_histogram": {
+    "0": 972,
+    "1": 28
+   },
+   "win_within_deaths": {
+    "0": 0.972,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0
+   },
+   "nuzlocke_value": 0.993
+  }
+ },
+ "final_deathless": 0.992,
+ "final_stages": null,
+ "death_pairs": {
+  "corvisquire|heracross": 8
+ },
+ "ko_share": {
+  "Farfetch'd-Galar": 1.0,
+  "Heracross": 1.0
+ },
+ "steps": [
+  {
+   "kind": "moves",
+   "member": "Corvisquire",
+   "accepted": null,
+   "current_objective": 0.9928977272727273,
+   "best_objective": 0.9928977272727273,
+   "candidates": 12
+  },
+  {
+   "kind": "moves",
+   "member": "Togedemaru",
+   "accepted": null,
+   "current_objective": 0.9964488636363636,
+   "best_objective": 0.9964488636363636,
+   "candidates": 24
+  },
+  {
+   "kind": "moves",
+   "member": "Drednaw",
+   "accepted": null,
+   "current_objective": 0.9928977272727273,
+   "best_objective": 0.9928977272727273,
+   "candidates": 20
+  },
+  {
+   "kind": "moves",
+   "member": "Diggersby",
+   "accepted": null,
+   "current_objective": 0.9928977272727273,
+   "best_objective": 0.9928977272727273,
+   "candidates": 8
+  },
+  {
+   "kind": "moves",
+   "member": "Monferno",
+   "accepted": null,
+   "current_objective": 0.9964488636363636,
+   "best_objective": 0.9964488636363636,
+   "candidates": 12
+  },
+  {
+   "kind": "moves",
+   "member": "Seadra",
+   "accepted": null,
+   "current_objective": 0.9957386363636364,
+   "best_objective": 0.9957386363636364,
+   "candidates": 4
+  },
+  {
+   "kind": "item",
+   "member": "Corvisquire",
+   "accepted": null,
+   "current_objective": 0.9914772727272727,
+   "best_objective": 0.9914772727272727,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Togedemaru",
+   "accepted": null,
+   "current_objective": 0.9971590909090909,
+   "best_objective": 0.9971590909090909,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Drednaw",
+   "accepted": null,
+   "current_objective": 0.9936079545454546,
+   "best_objective": 0.9936079545454546,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Diggersby",
+   "accepted": null,
+   "current_objective": 0.9950284090909091,
+   "best_objective": 0.9950284090909091,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Monferno",
+   "accepted": null,
+   "current_objective": 0.9943181818181818,
+   "best_objective": 0.9943181818181818,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Seadra",
+   "accepted": null,
+   "current_objective": 0.9950284090909091,
+   "best_objective": 0.9950284090909091,
+   "candidates": 7
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": null,
+   "current_objective": 0.9915364583333334,
+   "best_objective": 0.9915364583333334,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": "escape=True",
+   "current_objective": 0.994140625,
+   "best_objective": 1.0,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Farfetch'd-Galar]",
+   "accepted": null,
+   "current_objective": 0.9993489583333334,
+   "best_objective": 0.9993489583333334,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Heracross]",
+   "accepted": null,
+   "current_objective": 0.9993489583333334,
+   "best_objective": 0.9993489583333334,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "pair[corvisquire|heracross]",
+   "accepted": null,
+   "current_objective": 0.9973958333333334,
+   "best_objective": 0.9973958333333334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[corvisquire|farfetchdgalar]",
+   "accepted": null,
+   "current_objective": 0.9993489583333334,
+   "best_objective": 0.9993489583333334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|heracross]",
+   "accepted": null,
+   "current_objective": 0.998046875,
+   "best_objective": 0.998046875,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|heracross]",
+   "accepted": null,
+   "current_objective": 0.9973958333333334,
+   "best_objective": 0.9973958333333334,
+   "candidates": 9
+  }
+ ],
+ "final_setup": {
+  "format_id": "gen8runbun@@@Run and Bun Base PP",
+  "trainer": "Sailor Brenden",
+  "player_team": [
+   {
+    "name": "Corvisquire (real-1)",
+    "species": "Corvisquire",
+    "ability": "Unnerve",
+    "nature": "Lonely",
+    "level": 21,
+    "ivs": {
+     "hp": 26,
+     "atk": 24,
+     "def": 6,
+     "spa": 18,
+     "spd": 1,
+     "spe": 12
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Pluck",
+     "Peck",
+     "Secret Power",
+     "Steel Wing"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Togedemaru (real-11)",
+    "species": "Togedemaru",
+    "ability": "Iron Barbs",
+    "nature": "Careful",
+    "level": 21,
+    "ivs": {
+     "hp": 27,
+     "atk": 7,
+     "def": 16,
+     "spa": 20,
+     "spd": 13,
+     "spe": 16
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Steel Roller",
+     "Fake Out",
+     "Spark",
+     "Metal Claw"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Drednaw (real-10)",
+    "species": "Drednaw",
+    "ability": "Strong Jaw",
+    "nature": "Bashful",
+    "level": 22,
+    "ivs": {
+     "hp": 16,
+     "atk": 8,
+     "def": 1,
+     "spa": 3,
+     "spd": 31,
+     "spe": 3
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Ice Fang",
+     "Rock Blast",
+     "Headbutt",
+     "Secret Power"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Diggersby (real-3)",
+    "species": "Diggersby",
+    "ability": "Cheek Pouch",
+    "nature": "Quirky",
+    "level": 21,
+    "ivs": {
+     "hp": 15,
+     "atk": 20,
+     "def": 13,
+     "spa": 14,
+     "spd": 1,
+     "spe": 26
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Take Down",
+     "Quick Attack",
+     "Dig",
+     "Secret Power"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Monferno (real-2)",
+    "species": "Monferno",
+    "ability": "Vital Spirit",
+    "nature": "Calm",
+    "level": 21,
+    "ivs": {
+     "hp": 25,
+     "atk": 31,
+     "def": 31,
+     "spa": 31,
+     "spd": 21,
+     "spe": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Flame Wheel",
+     "Mach Punch",
+     "Low Sweep",
+     "Ember"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Seadra (real-5)",
+    "species": "Seadra",
+    "ability": "Sniper",
+    "nature": "Impish",
+    "level": 21,
+    "ivs": {
+     "hp": 10,
+     "atk": 9,
+     "def": 7,
+     "spa": 29,
+     "spd": 20,
+     "spe": 19
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Bubble Beam",
+     "Bubble",
+     "Hidden Power",
+     "Secret Power"
+    ],
+    "item": "Oran Berry"
+   }
+  ],
+  "opponent_team": [
+   {
+    "species": "Farfetch'd-Galar",
+    "level": 18,
+    "moves": [
+     "Rock Smash",
+     "Knock Off",
+     "Dual Wingbeat",
+     "Quick Attack"
+    ],
+    "nature": "Adamant",
+    "ability": "Inner Focus",
+    "item": "Sitrus Berry"
+   },
+   {
+    "species": "Heracross",
+    "level": 19,
+    "moves": [
+     "Pin Missile",
+     "Rock Smash"
+    ],
+    "nature": "Jolly",
+    "ability": "Swarm",
+    "item": "Lum Berry"
+   }
+  ],
+  "max_turns": 100
+ },
+ "seconds": 64,
+ "timings": {
+  "party": 10.4,
+  "screened_heldout": 1.9,
+  "search": 48.3,
+  "final_heldout": 1.6
+ },
+ "workers": 32,
+ "host": "hpc3-44",
+ "battles_played": 46224,
+ "evaluations_logged": 411,
+ "budget": {
+  "held_out": 1000,
+  "trivial_deathless": 0.995,
+  "stop_deathless": 0.995,
+  "check_battles": 300,
+  "hard_below": 0.8,
+  "party_restarts": 3,
+  "rank_battles": 300,
+  "restarts": 0,
+  "restart_rounds": 6,
+  "restart_battles_small": 25000,
+  "restart_battles": 35000,
+  "restart_start": "scratch",
+  "validation_battles": 2000,
+  "plan": {
+   "screen_battles": 96,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "rounds": 2,
+   "top_pairs": 6,
+   "removed_weight": 0.2,
+   "objective": "nuzlocke",
+   "soft_base": 2.0,
+   "death_factor": 0.75,
+   "death_pairs": 4,
+   "death_mass": 0.0,
+   "death_mass_pairs": 14,
+   "min_improvement": 0.003,
+   "accept_z": 1.0,
+   "seed": 1,
+   "vocabulary": "base",
+   "max_battles": 0,
+   "condition_hp_levels": [
+    0.25,
+    0.5
+   ],
+   "condition_statuses": [
+    "slp"
+   ],
+   "max_condition_rules": 2,
+   "condition_pairs": 8,
+   "answer_gates": [
+    50
+   ],
+   "search_lead": true
+  },
+  "party": {
+   "screen_battles": 32,
+   "confirm_battles": 96,
+   "finalists": 3,
+   "iterations": 6,
+   "neighbours": 12
+  },
+  "moveset": {
+   "rounds": 3,
+   "screen_battles": 64,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "plan_rounds": 1,
+   "search_items": true
+  }
+ }
+}

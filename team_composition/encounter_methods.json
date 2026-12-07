@@ -1,0 +1,2142 @@
+{
+ "source": "reference/Pokémon Locations.xlsx, sheet Encounter Tables",
+ "places": {
+  "route101": {
+   "name": "Route 101",
+   "methods": {
+    "Land": [
+     "Lillipup",
+     "Bunnelby",
+     "Buneary",
+     "Skitty",
+     "Zigzagoon-G",
+     "Poochyena",
+     "Starly",
+     "Pidgey",
+     "Litleo",
+     "Deerling",
+     "Deerling-A"
+    ]
+   }
+  },
+  "oldaletown": {
+   "name": "Oldale Town",
+   "methods": {
+    "Land": [
+     "Ponyta",
+     "Growlithe",
+     "Houndour",
+     "Fletchling",
+     "Sizzlipede",
+     "Salandit",
+     "Litleo"
+    ]
+   }
+  },
+  "route103": {
+   "name": "Route 103",
+   "methods": {
+    "Land": [
+     "Gossifleur",
+     "Bounsweet",
+     "Exeggcute",
+     "Budew",
+     "Seedot",
+     "Lotad",
+     "Deerling",
+     "Deerling-S"
+    ],
+    "Fishing": [
+     "Tentacool",
+     "Skrelp",
+     "Chinchou",
+     "Lotad"
+    ],
+    "Surf": [
+     "Tentacruel",
+     "Dragalge",
+     "Lanturn",
+     "Ludicolo"
+    ]
+   }
+  },
+  "route102": {
+   "name": "Route 102",
+   "methods": {
+    "Land": [
+     "Starly",
+     "Pidgey",
+     "Rookidee",
+     "Fletchling",
+     "Natu",
+     "Abra",
+     "Ralts"
+    ],
+    "Fishing": [
+     "Surskit",
+     "Psyduck",
+     "Remoraid",
+     "Carvanha"
+    ],
+    "Surf": [
+     "Golduck",
+     "Octillery",
+     "Floatzel"
+    ]
+   }
+  },
+  "route104": {
+   "name": "Route 104",
+   "methods": {
+    "Land": [
+     "Paras",
+     "Weedle",
+     "Scatterbug",
+     "Blipbug",
+     "Sizzlipede",
+     "Ekans",
+     "Salandit",
+     "Venipede",
+     "Combee",
+     "Yanma",
+     "Ledyba"
+    ],
+    "Fishing": [
+     "Horsea",
+     "Remoraid",
+     "Buizel",
+     "Krabby",
+     "Clauncher"
+    ],
+    "Surf": [
+     "Gyarados",
+     "Starmie",
+     "Sharpedo",
+     "Kingdra"
+    ]
+   }
+  },
+  "dewfordtown": {
+   "name": "Dewford Town",
+   "methods": {
+    "Land": [
+     "Tyrogue",
+     "Timburr",
+     "Makuhita",
+     "Farfetch'd-G",
+     "Mienfoo",
+     "Pancham",
+     "Meditite",
+     "Stufful",
+     "Croagunk"
+    ],
+    "Fishing": [
+     "Remoraid",
+     "Horsea",
+     "Carvanha",
+     "Spheal",
+     "Chewtle",
+     "Shellder",
+     "Staryu"
+    ],
+    "Surf": [
+     "Starmie",
+     "Sharpedo",
+     "Cloyster",
+     "Wailord"
+    ]
+   }
+  },
+  "granitecave1f": {
+   "name": "Granite Cave 1F",
+   "methods": {
+    "Land": [
+     "Phanpy",
+     "Cufant",
+     "Rhyhorn",
+     "Onix",
+     "Aron",
+     "Togedemaru",
+     "Sandile"
+    ]
+   }
+  },
+  "granitecaveb1f": {
+   "name": "Granite Cave B1F",
+   "methods": {
+    "Land": [
+     "Cufant",
+     "Geodude-A",
+     "Dwebble",
+     "Nosepass",
+     "Togedemaru",
+     "Amaura",
+     "Sandshrew-A"
+    ]
+   }
+  },
+  "granitecaveb2f": {
+   "name": "Granite Cave B2F",
+   "methods": {
+    "Land": [
+     "Amaura",
+     "Sandshrew-A",
+     "Sneasel",
+     "Snover",
+     "Spheal",
+     "Snorunt",
+     "Swinub",
+     "Bergmite"
+    ],
+    "Rock Smash": [
+     "Geodude-A",
+     "Bergmite"
+    ]
+   }
+  },
+  "stevensroom": {
+   "name": "Steven's Room",
+   "methods": {
+    "Land": [
+     "Abra",
+     "Hatenna",
+     "Gligar",
+     "Nosepass",
+     "Magnemite",
+     "Baltoy",
+     "Dottler",
+     "Meditite",
+     "Drowzee"
+    ]
+   }
+  },
+  "route110": {
+   "name": "Route 110",
+   "methods": {
+    "Land": [
+     "Shinx",
+     "Mareep",
+     "Tynamo",
+     "Yamper",
+     "Electrike"
+    ],
+    "Fishing": [
+     "Tynamo",
+     "Eelektrik",
+     "Chinchou",
+     "Tentacool",
+     "Skrelp",
+     "Seadra"
+    ],
+    "Surf": [
+     "Lanturn",
+     "Eelektross"
+    ]
+   }
+  },
+  "petalburgwoods": {
+   "name": "Petalburg Woods",
+   "methods": {
+    "Land": [
+     "Carnivine",
+     "Shroomish",
+     "Steenee",
+     "Chikorita",
+     "Bellsprout",
+     "Gossifleur",
+     "Paras",
+     "Weepinbell",
+     "Deerling",
+     "Deerling-W"
+    ]
+   }
+  },
+  "rustborocity": {
+   "name": "Rustboro City",
+   "methods": {
+    "Land": [
+     "Rockruff",
+     "Mudbray",
+     "Phanpy",
+     "Growlithe",
+     "Houndour",
+     "Meowth-G",
+     "Togedemaru",
+     "Herdier",
+     "Stantler"
+    ]
+   }
+  },
+  "route115": {
+   "name": "Route 115",
+   "methods": {
+    "Land": [
+     "Gallade",
+     "Gardevoir",
+     "Lopunny",
+     "Alakazam",
+     "Altaria",
+     "Gengar",
+     "Greninja"
+    ],
+    "Fishing": [
+     "Clamperl",
+     "Krabby",
+     "Corphish",
+     "Shellder",
+     "Clauncher",
+     "Remoraid",
+     "Qwilfish",
+     "Basculin",
+     "Basculin-BS"
+    ],
+    "Surf": [
+     "Frillish",
+     "Bruxish",
+     "Jellicent",
+     "Tentacruel",
+     "Gyarados"
+    ]
+   }
+  },
+  "route116": {
+   "name": "Route 116",
+   "methods": {
+    "Land": [
+     "Makuhita",
+     "Tyrogue",
+     "Munna",
+     "Hatenna",
+     "Zigzagoon-G",
+     "Yanma",
+     "Nidoran-F",
+     "Nidoran-M"
+    ]
+   }
+  },
+  "rusturftunnel": {
+   "name": "Rusturf Tunnel",
+   "methods": {
+    "Land": [
+     "Teddiursa",
+     "Trapinch",
+     "Gligar",
+     "Swinub",
+     "Sandile",
+     "Rockruff",
+     "Geodude-A",
+     "Roggenrola"
+    ]
+   }
+  },
+  "verdanturftown": {
+   "name": "Verdanturf Town",
+   "methods": {
+    "Land": [
+     "Petilil",
+     "Foongus",
+     "Phanpy",
+     "Mudbray",
+     "Nidorina",
+     "Nidorino",
+     "Roselia",
+     "Weepinbell",
+     "Flaaffy",
+     "Shroomish",
+     "Breloom"
+    ]
+   }
+  },
+  "route117": {
+   "name": "Route 117",
+   "methods": {
+    "Land": [
+     "Pikachu",
+     "Electrike",
+     "Joltik",
+     "Magnemite",
+     "Togedemaru",
+     "Toxel",
+     "Meowth-G",
+     "Yamper",
+     "Luxio",
+     "Flaaffy"
+    ],
+    "Fishing": [
+     "Tynamo",
+     "Eelektrik",
+     "Chinchou",
+     "Stunfisk",
+     "Palpitoad",
+     "Grimer-A"
+    ],
+    "Surf": [
+     "Grimer-A",
+     "Muk-A",
+     "Lanturn"
+    ]
+   }
+  },
+  "route111": {
+   "name": "Route 111",
+   "methods": {
+    "Land": [
+     "Vibrava",
+     "Donphan",
+     "Drilbur",
+     "Onix",
+     "Boldore",
+     "Dwebble",
+     "Maractus",
+     "Trapinch",
+     "Krokorok",
+     "Excadrill",
+     "Krookodile"
+    ],
+    "Fishing": [
+     "Shellos",
+     "Tympole",
+     "Palpitoad",
+     "Stunfisk",
+     "Croagunk",
+     "Chinchou"
+    ],
+    "Surf": [
+     "Seismitoad",
+     "Gastrodon",
+     "Toxicroak",
+     "Stunfisk"
+    ],
+    "Rock Smash": [
+     "Roggenrola",
+     "Geodude-A",
+     "Dwebble"
+    ]
+   }
+  },
+  "route118": {
+   "name": "Route 118",
+   "methods": {
+    "Land": [
+     "Swablu",
+     "Altaria",
+     "Kangaskhan",
+     "Beedrill",
+     "Absol",
+     "Araquanid",
+     "Galvantula",
+     "Carnivine"
+    ],
+    "Fishing": [
+     "Tentacool",
+     "Qwilfish",
+     "Dewpider",
+     "Basculin",
+     "Bruxish",
+     "Skrelp",
+     "Araquanid"
+    ],
+    "Surf": [
+     "Qwilfish",
+     "Tentacruel",
+     "Araquanid",
+     "Gyarados"
+    ]
+   }
+  },
+  "alteringcave": {
+   "name": "Altering Cave",
+   "methods": {
+    "Land": [
+     "Riolu",
+     "Timburr",
+     "Sandshrew-A",
+     "Magnemite",
+     "Bergmite",
+     "Numel",
+     "Porygon",
+     "Gurdurr",
+     "Sandslash-A",
+     "Magneton",
+     "Torkoal"
+    ]
+   }
+  },
+  "miragetower1f": {
+   "name": "Mirage Tower 1F",
+   "methods": {
+    "Land": [
+     "Drilbur",
+     "Baltoy",
+     "Lairon",
+     "Skorupi",
+     "Krokorok",
+     "Excadrill",
+     "Claydol",
+     "Krookodile",
+     "Solosis",
+     "Duosion"
+    ]
+   }
+  },
+  "miragetower2f": {
+   "name": "Mirage Tower 2F",
+   "methods": {
+    "Land": [
+     "Baltoy",
+     "Claydol",
+     "Solosis",
+     "Duosion",
+     "Munna",
+     "Musharna",
+     "Mawile",
+     "Nosepass",
+     "Lairon",
+     "Sigilyph",
+     "Hattrem",
+     "Hatterene"
+    ]
+   }
+  },
+  "miragetower3f": {
+   "name": "Mirage Tower 3F",
+   "methods": {
+    "Land": [
+     "Sigilyph",
+     "Orbeetle",
+     "Claydol",
+     "Zubat",
+     "Golbat",
+     "Karrablast",
+     "Shelmet",
+     "Gliscor",
+     "Galvantula",
+     "Skorupi",
+     "Noibat",
+     "Noivern"
+    ]
+   }
+  },
+  "miragetower4f": {
+   "name": "Mirage Tower 4F",
+   "methods": {
+    "Land": [
+     "Zorua",
+     "Zoroark",
+     "Xatu",
+     "Hattrem",
+     "Sigilyph",
+     "Absol",
+     "Hypno",
+     "Drapion",
+     "Hatterene",
+     "Kirlia",
+     "Claydol"
+    ]
+   }
+  },
+  "route113": {
+   "name": "Route 113",
+   "methods": {
+    "Land": [
+     "Murkrow",
+     "Stunky",
+     "Skorupi",
+     "Zoroark",
+     "Koffing",
+     "Houndoom",
+     "Salazzle",
+     "Skuntank",
+     "Drapion",
+     "Yanmega",
+     "Toxel",
+     "Toxtricity"
+    ]
+   }
+  },
+  "fallarbortown": {
+   "name": "Fallarbor Town",
+   "methods": {
+    "Land": [
+     "Perrserker",
+     "Copperajah",
+     "Karrablast",
+     "Snubbull",
+     "Lairon",
+     "Clefairy",
+     "Granbull",
+     "Azumarill",
+     "Scyther"
+    ]
+   }
+  },
+  "desertunderpass": {
+   "name": "Desert Underpass",
+   "methods": {
+    "Land": [
+     "Crustle",
+     "Scolipede",
+     "Nidoqueen",
+     "Nidoking",
+     "Drapion",
+     "Skuntank",
+     "Druddigon"
+    ]
+   }
+  },
+  "route114": {
+   "name": "Route 114",
+   "methods": {
+    "Land": [
+     "Cutiefly",
+     "Ribombee",
+     "Vespiquen",
+     "Ledian",
+     "Yanmega",
+     "Staraptor",
+     "Talonflame",
+     "Corviknight",
+     "Roserade",
+     "Mudsdale",
+     "Sirfetch'd"
+    ],
+    "Fishing": [
+     "Azumarill",
+     "Araquanid",
+     "Bruxish",
+     "Magikarp",
+     "Gyarados",
+     "Slowpoke",
+     "Marill",
+     "Azurill"
+    ],
+    "Surf": [
+     "Slowbro",
+     "Slowking",
+     "Gyarados",
+     "Clawitzer",
+     "Kingler"
+    ],
+    "Rock Smash": [
+     "Geodude-A",
+     "Graveler-A"
+    ]
+   }
+  },
+  "meteorfalls1f1": {
+   "name": "Meteor Falls 1F1",
+   "methods": {
+    "Land": [
+     "Rhydon",
+     "Aggron",
+     "Donphan",
+     "Excadrill",
+     "Gigalith",
+     "Mamoswine",
+     "Steelix",
+     "Aurorus",
+     "Clefable",
+     "Ursaring",
+     "Larvitar",
+     "Pupitar"
+    ],
+    "Fishing": [
+     "Magikarp"
+    ],
+    "Surf": [
+     "Armaldo",
+     "Cradily"
+    ]
+   }
+  },
+  "meteorfalls1f2": {
+   "name": "Meteor Falls 1F2",
+   "methods": {
+    "Land": [
+     "Ursaluna",
+     "Mawile",
+     "Aggron",
+     "Steelix",
+     "Swampert",
+     "Rhyperior",
+     "Metagross"
+    ],
+    "Fishing": [
+     "Anorith",
+     "Lileep",
+     "Kabuto",
+     "Omanyte",
+     "Tirtouga",
+     "Feebas",
+     "Magikarp"
+    ],
+    "Surf": [
+     "Gastrodon",
+     "Seismitoad",
+     "Swampert",
+     "Armaldo",
+     "Cradily"
+    ]
+   }
+  },
+  "meteorfallsb1f1": {
+   "name": "Meteor Falls B1F1",
+   "methods": {
+    "Land": [
+     "Goodra-H",
+     "Garchomp",
+     "Altaria",
+     "Ampharos",
+     "Clefable",
+     "Kommo-o",
+     "Ursaluna",
+     "Aggron",
+     "Steelix",
+     "Tyranitar"
+    ],
+    "Fishing": [
+     "Gyarados",
+     "Milotic",
+     "Dragonair",
+     "Armaldo",
+     "Cradily",
+     "Kabutops",
+     "Omastar",
+     "Relicanth"
+    ],
+    "Surf": [
+     "Noivern",
+     "Crobat",
+     "Hydreigon",
+     "Dragonite"
+    ]
+   }
+  },
+  "meteorfallsb1f2": {
+   "name": "Meteor Falls B1F2",
+   "methods": {
+    "Land": [
+     "Dragapult",
+     "Dragonite",
+     "Goodra",
+     "Hydreigon",
+     "Salamence"
+    ],
+    "Fishing": [
+     "Feebas",
+     "Magikarp"
+    ],
+    "Surf": [
+     "Gyarados",
+     "Milotic",
+     "Dragapult",
+     "Dragonite"
+    ]
+   }
+  },
+  "route112": {
+   "name": "Route 112",
+   "methods": {
+    "Land": [
+     "Arcanine",
+     "Pyroar",
+     "Rapidash",
+     "Centiskorch",
+     "Houndoom",
+     "Salazzle",
+     "Camerupt",
+     "Koffing",
+     "Weezing"
+    ]
+   }
+  },
+  "fierypath": {
+   "name": "Fiery Path",
+   "methods": {
+    "Land": [
+     "Camerupt",
+     "Torkoal",
+     "Turtonator",
+     "Weezing",
+     "Magby",
+     "Magmar",
+     "Magmortar"
+    ]
+   }
+  },
+  "mtchimney": {
+   "name": "Mt. Chimney",
+   "methods": {
+    "Land": [
+     "Lucario",
+     "Lycanroc",
+     "Lycanroc-Dusk",
+     "Lycanroc-Midnight",
+     "Hariyama",
+     "Conkeldurr",
+     "Ampharos",
+     "Altaria",
+     "Druddigon",
+     "Turtonator",
+     "Jangmo-o",
+     "Hakomo-o"
+    ]
+   }
+  },
+  "jaggedpass": {
+   "name": "Jagged Pass",
+   "methods": {
+    "Land": [
+     "Turtonator",
+     "Druddigon",
+     "Magmortar",
+     "Ursaring",
+     "Wyrdeer",
+     "Lycanroc",
+     "Lycanroc-Dusk",
+     "Lycanroc-Midnight",
+     "Gible",
+     "Gabite"
+    ]
+   }
+  },
+  "newmauvilleoutside": {
+   "name": "New Mauville (Outside)",
+   "methods": {
+    "Land": [
+     "Togedemaru",
+     "Manectric",
+     "Galvantula",
+     "Boltund",
+     "Probopass",
+     "Porygon2",
+     "Raichu",
+     "Raichu-A",
+     "Beldum",
+     "Metang"
+    ]
+   }
+  },
+  "newmauvilleinside": {
+   "name": "New Mauville (Inside)",
+   "methods": {
+    "Land": [
+     "Magneton",
+     "Magnezone",
+     "Ampharos",
+     "Golem-A",
+     "Probopass",
+     "Raichu",
+     "Raichu-A",
+     "Elekid",
+     "Electabuzz",
+     "Electivire"
+    ],
+    "Other": [
+     "Static Voltorb-H",
+     "Static Electrode-H"
+    ]
+   }
+  },
+  "route105": {
+   "name": "Route 105",
+   "methods": {
+    "Land": [
+     "Corviknight",
+     "Ribombee",
+     "Stufful",
+     "Audino",
+     "Breloom",
+     "Hawlucha",
+     "Bewear",
+     "Aipom",
+     "Ambipom",
+     "Exeggutor-A"
+    ],
+    "Fishing": [
+     "Barraskewda",
+     "Lumineon",
+     "Bruxish",
+     "Clawitzer",
+     "Crawdaunt",
+     "Wailmer",
+     "Wailord"
+    ],
+    "Surf": [
+     "Arrokuda",
+     "Lumineon",
+     "Barraskewda",
+     "Bruxish",
+     "Dratini"
+    ]
+   }
+  },
+  "route119": {
+   "name": "Route 119",
+   "methods": {
+    "Land": [
+     "Escavalier",
+     "Accelgor",
+     "Toxicroak",
+     "Seismitoad",
+     "Gastrodon",
+     "Araquanid",
+     "Galvantula",
+     "Pinsir",
+     "Heracross",
+     "Scyther",
+     "Goomy",
+     "Sliggoo"
+    ],
+    "Fishing": [
+     "Magikarp",
+     "Feebas",
+     "Skrelp",
+     "Frillish",
+     "Dragalge"
+    ],
+    "Surf": [
+     "Milotic",
+     "Dragalge",
+     "Gyarados",
+     "Jellicent"
+    ],
+    "Other": [
+     "Gift Castform"
+    ]
+   }
+  },
+  "route120": {
+   "name": "Route 120",
+   "methods": {
+    "Land": [
+     "Hawlucha",
+     "Gligar",
+     "Gliscor",
+     "Sneasel-H",
+     "Sneasler",
+     "Mienshao",
+     "Bewear",
+     "Altaria",
+     "Noivern",
+     "Tsareena",
+     "Larvesta",
+     "Volcarona"
+    ],
+    "Fishing": [
+     "Slowbro",
+     "Slowking",
+     "Golisopod",
+     "Gyarados",
+     "Jellicent",
+     "Qwilfish-H",
+     "Grimer-A",
+     "Muk-A"
+    ],
+    "Surf": [
+     "Overqwil",
+     "Wimpod",
+     "Slowpoke",
+     "Grimer-A",
+     "Muk-A"
+    ],
+    "Other": [
+     "Static Kecleon"
+    ]
+   }
+  },
+  "scorchedslab": {
+   "name": "Scorched Slab",
+   "methods": {
+    "Land": [
+     "Litwick",
+     "Tepig",
+     "Fennekin",
+     "Litten",
+     "Lampent",
+     "Crobat",
+     "Noivern",
+     "Pignite",
+     "Braixen",
+     "Torracat",
+     "Larvesta",
+     "Volcarona"
+    ],
+    "Fishing": [
+     "Golisopod",
+     "Gyarados",
+     "Slowbro",
+     "Slowking",
+     "Octillery",
+     "Grimer-A",
+     "Muk-A"
+    ],
+    "Surf": [
+     "Azumarill",
+     "Wimpod",
+     "Brionne",
+     "Crobat",
+     "Noivern"
+    ]
+   }
+  },
+  "route121": {
+   "name": "Route 121",
+   "methods": {
+    "Land": [
+     "Pidgeot",
+     "Kirlia",
+     "Kadabra",
+     "Lopunny",
+     "Medicham",
+     "Mienshao",
+     "Weavile",
+     "Gardevoir",
+     "Gallade",
+     "Alakazam",
+     "Scizor",
+     "Kleavor"
+    ]
+   }
+  },
+  "safarizonesouth": {
+   "name": "Safari Zone (South)",
+   "methods": {
+    "Land": [
+     "Nuzleaf",
+     "Sawsbuck",
+     "Sawsbuck-A",
+     "Sawsbuck-S",
+     "Sawsbuck-W",
+     "Maractus",
+     "Shiftry",
+     "Bulbasaur",
+     "Ivysaur",
+     "Venusaur"
+    ]
+   }
+  },
+  "safarizonesouthwest": {
+   "name": "Safari Zone (Southwest)",
+   "methods": {
+    "Land": [
+     "Vivillon-Archipelago",
+     "Vivillon-Continental",
+     "Vivillon-Elegant",
+     "Vivillon-Fancy",
+     "Vivillon-Garden",
+     "Vivillon-High-Plains",
+     "Vivillon-Jungle",
+     "Vivillon-Marine",
+     "Vivillon-Meadow",
+     "Vivillon-Modern",
+     "Vivillon-Monsoon",
+     "Vivillon-Ocean"
+    ],
+    "Fishing": [
+     "Golduck",
+     "Octillery",
+     "Floatzel",
+     "Gorebyss",
+     "Huntail",
+     "Araquanid"
+    ],
+    "Surf": [
+     "Vivillon-Polar",
+     "Vivillon-River",
+     "Vivillon-Sandstorm",
+     "Vivillon-Savanna",
+     "Vivillon-Sun"
+    ]
+   }
+  },
+  "safarizonenorthwest": {
+   "name": "Safari Zone (Northwest)",
+   "methods": {
+    "Land": [
+     "Amoonguss",
+     "Morelull",
+     "Shiinotic",
+     "Parasect",
+     "Snivy",
+     "Rowlett",
+     "Chespin",
+     "Grookey",
+     "Chikorita",
+     "Bayleef"
+    ],
+    "Fishing": [
+     "Wartortle",
+     "Blastoise",
+     "Carracosta",
+     "Drednaw",
+     "Grimer-A"
+    ],
+    "Surf": [
+     "Carracosta",
+     "Drednaw",
+     "Blastoise",
+     "Froakie"
+    ]
+   }
+  },
+  "safarizonenorth": {
+   "name": "Safari Zone (North)",
+   "methods": {
+    "Land": [
+     "Donphan",
+     "Mudsdale",
+     "Vibrava",
+     "Flygon",
+     "Larvitar",
+     "Pupitar",
+     "Diggersby",
+     "Maractus",
+     "Herdier",
+     "Stoutland"
+    ],
+    "Rock Smash": [
+     "Crustle",
+     "Golem-A",
+     "Glalie"
+    ]
+   }
+  },
+  "lilycovecity": {
+   "name": "Lilycove City",
+   "methods": {
+    "Land": [
+     "Manectric",
+     "Toxtricity",
+     "Toxtricity-Low-Key",
+     "Eelektross",
+     "Carracosta",
+     "Drednaw",
+     "Luxio",
+     "Luxray",
+     "Ampharos",
+     "Beldum",
+     "Metang"
+    ],
+    "Fishing": [
+     "Muk-A",
+     "Carracosta",
+     "Drednaw",
+     "Lanturn",
+     "Dragonair",
+     "Eelektrik",
+     "Eelektross"
+    ],
+    "Surf": [
+     "Carracosta",
+     "Drednaw",
+     "Muk-A",
+     "Dragonite"
+    ]
+   }
+  },
+  "route123": {
+   "name": "Route 123",
+   "methods": {
+    "Land": [
+     "Weavile",
+     "Blastoise",
+     "Primarina",
+     "Samurott-H",
+     "Absol",
+     "Goodra-H",
+     "Lopunny",
+     "Mawile"
+    ],
+    "Fishing": [
+     "Froakie",
+     "Azumarill",
+     "Frogadier",
+     "Slowbro",
+     "Slowking",
+     "Magikarp",
+     "Feebas",
+     "Greninja",
+     "Sharpedo"
+    ],
+    "Surf": [
+     "Gyarados",
+     "Milotic",
+     "Greninja",
+     "Slowbro",
+     "Slowking"
+    ]
+   }
+  },
+  "mtpyre1f2f": {
+   "name": "Mt. Pyre 1F-2F",
+   "methods": {
+    "Land": [
+     "Litwick",
+     "Gastly",
+     "Shuppet",
+     "Kadabra",
+     "Kirlia",
+     "Lampent",
+     "Haunter",
+     "Banette",
+     "Froslass"
+    ]
+   }
+  },
+  "mtpyre3f4f": {
+   "name": "Mt. Pyre 3F-4F",
+   "methods": {
+    "Land": [
+     "Lampent",
+     "Chandelure",
+     "Haunter",
+     "Gengar",
+     "Alakazam",
+     "Banette",
+     "Gardevoir",
+     "Gallade",
+     "Froslass"
+    ]
+   }
+  },
+  "mtpyre5f6f": {
+   "name": "Mt. Pyre 5F-6F",
+   "methods": {
+    "Land": [
+     "Pangoro",
+     "Obstagoon",
+     "Weavile",
+     "Kangaskhan",
+     "Alakazam",
+     "Gengar",
+     "Gardevoir",
+     "Gallade"
+    ]
+   }
+  },
+  "mtpyreexterior": {
+   "name": "Mt. Pyre (Exterior)",
+   "methods": {
+    "Land": [
+     "Phantump",
+     "Drifloon",
+     "Drifblim",
+     "Deino",
+     "Zweilous",
+     "Dreepy",
+     "Honchkrow",
+     "Drakloak",
+     "Pumpkaboo-Super",
+     "Pumpkaboo-Small",
+     "Pumpkaboo-Large",
+     "Pumpkaboo"
+    ]
+   }
+  },
+  "mtpyresummit": {
+   "name": "Mt. Pyre (Summit)",
+   "methods": {
+    "Land": [
+     "Froslass",
+     "Absol",
+     "Weavile",
+     "Sableye",
+     "Spiritomb",
+     "Zoroark",
+     "Gengar",
+     "Chandelure",
+     "Dreepy",
+     "Drakloak"
+    ]
+   }
+  },
+  "magmahideoutroom1": {
+   "name": "Magma Hideout Room 1",
+   "methods": {
+    "Land": [
+     "Granbull",
+     "Ursaring",
+     "Ursaluna",
+     "Salazzle",
+     "Centiskorch",
+     "Weezing",
+     "Exeggutor",
+     "Shiftry",
+     "Victreebel",
+     "Torchic",
+     "Combusken"
+    ]
+   }
+  },
+  "magmahideoutroom24": {
+   "name": "Magma Hideout Room 2-4",
+   "methods": {
+    "Land": [
+     "Exeggutor",
+     "Shiftry",
+     "Victreebel",
+     "Lilligant",
+     "Lilligant-H",
+     "Arcanine",
+     "Houndoom",
+     "Volcarona",
+     "Charmander",
+     "Charmeleon"
+    ]
+   }
+  },
+  "magmahideoutroom5": {
+   "name": "Magma Hideout Room 5",
+   "methods": {
+    "Land": [
+     "Hydreigon",
+     "Excadrill",
+     "Garchomp",
+     "Flygon",
+     "Tyranitar",
+     "Ursaluna",
+     "Volcarona",
+     "Camerupt",
+     "Charizard",
+     "Houndoom",
+     "Bagon",
+     "Shelgon"
+    ]
+   }
+  },
+  "magmahideoutroom67": {
+   "name": "Magma Hideout Room 6-7",
+   "methods": {
+    "Land": [
+     "Houndoom",
+     "Aggron",
+     "Charizard",
+     "Garchomp",
+     "Steelix",
+     "Tyranitar",
+     "Torkoal",
+     "Turtonator",
+     "Ursaluna",
+     "Cyndaquill",
+     "Quilava"
+    ]
+   }
+  },
+  "shoalcaveentranceinner": {
+   "name": "Shoal Cave (Entrance/Inner)",
+   "methods": {
+    "Land": [
+     "Sneasler",
+     "Starmie",
+     "Audino",
+     "Avalugg-H",
+     "Duraludon",
+     "Goodra",
+     "Hatterene",
+     "Musharna",
+     "Reuniclus",
+     "Mudkip",
+     "Marshtomp"
+    ],
+    "Fishing": [
+     "Starmie",
+     "Cloyster",
+     "Golduck",
+     "Walrein"
+    ],
+    "Surf": [
+     "Cloyster",
+     "Golduck",
+     "Walrein",
+     "Starmie"
+    ]
+   }
+  },
+  "shoalcaveotherrooms": {
+   "name": "Shoal Cave (Other Rooms)",
+   "methods": {
+    "Land": [
+     "Sneasler",
+     "Sliggoo-H",
+     "Audino",
+     "Avalugg",
+     "Avalugg-H",
+     "Duraludon",
+     "Mamoswine",
+     "Goodra-H",
+     "Sandslash-A",
+     "Impidimp",
+     "Morgrem",
+     "Grimmsnarl"
+    ]
+   }
+  },
+  "shoalcaveiceroom": {
+   "name": "Shoal Cave (Ice Room)",
+   "methods": {
+    "Land": [
+     "Abomasnow",
+     "Glalie",
+     "Cryogonal",
+     "Avalugg",
+     "Mamoswine",
+     "Weavile",
+     "Smoochum",
+     "Jynx"
+    ]
+   }
+  },
+  "route127": {
+   "name": "Route 127",
+   "methods": {
+    "Land": [
+     "Ludicolo",
+     "Heracross",
+     "Pidgeot",
+     "Pinsir",
+     "Scyther",
+     "Staraptor",
+     "Talonflame",
+     "Togepi",
+     "Togetic",
+     "Volcarona",
+     "Scorbunny",
+     "Raboot"
+    ],
+    "Fishing": [
+     "Barraskewda",
+     "Dhelmise",
+     "Sharpedo",
+     "Bruxish",
+     "Gyarados",
+     "Milotic",
+     "Ludicolo",
+     "Kabutops"
+    ],
+    "Surf": [
+     "Ludicolo",
+     "Sharpedo",
+     "Gyarados",
+     "Milotic"
+    ]
+   }
+  },
+  "sootopoliscity": {
+   "name": "Sootopolis City",
+   "methods": {
+    "Land": [
+     "Petilil",
+     "Flabébé",
+     "Flabébé-Yellow",
+     "Flabébé-Orange",
+     "Flabébé-Blue",
+     "Flabébé-White",
+     "Beedrill",
+     "Riolu",
+     "Durant",
+     "Ferroseed",
+     "Treecko",
+     "Grovyle"
+    ],
+    "Fishing": [
+     "Feebas",
+     "Magikarp"
+    ],
+    "Surf": [
+     "Feebas",
+     "Magikarp"
+    ]
+   }
+  },
+  "evergrandecity": {
+   "name": "Ever Grande City",
+   "methods": {
+    "Land": [
+     "Togekiss",
+     "Florges",
+     "Florges-Yellow",
+     "Florges-Orange",
+     "Florges-Blue",
+     "Florges-White",
+     "Ferrothorn",
+     "Mudkip",
+     "Treecko",
+     "Torchic",
+     "Mawile"
+    ],
+    "Fishing": [
+     "Slowbro",
+     "Slowking",
+     "Cloyster",
+     "Drednaw",
+     "Ludicolo",
+     "Seismitoad"
+    ],
+    "Surf": [
+     "Slowbro",
+     "Slowking",
+     "Seismitoad",
+     "Cloyster",
+     "Drednaw"
+    ]
+   }
+  },
+  "seafloorcavernrooms15": {
+   "name": "Seafloor Cavern Rooms 1-5",
+   "methods": {
+    "Land": [
+     "Absol",
+     "Muk-A",
+     "Aggron",
+     "Avalugg-H",
+     "Slowbro",
+     "Slowking",
+     "Walrein",
+     "Primarina",
+     "Samurott-H",
+     "Starmie"
+    ],
+    "Rock Smash": [
+     "Gigalith",
+     "Avalugg-H",
+     "Glalie"
+    ]
+   }
+  },
+  "seafloorcavernrooms67": {
+   "name": "Seafloor Cavern Rooms 6-7",
+   "methods": {
+    "Land": [
+     "Absol",
+     "Audino",
+     "Avalugg",
+     "Slowbro",
+     "Starmie",
+     "Walrein",
+     "Weavile",
+     "Goodra",
+     "Froslass",
+     "Glalie"
+    ],
+    "Fishing": [
+     "Dhelmise",
+     "Jellicent",
+     "Basculegion",
+     "Dragonair",
+     "Eelektross",
+     "Milotic",
+     "Bruxish",
+     "Muk-A"
+    ],
+    "Surf": [
+     "Slowbro",
+     "Slowking",
+     "Dragonair",
+     "Dragonite",
+     "Muk-A"
+    ]
+   }
+  },
+  "seafloorcavernroom8": {
+   "name": "Seafloor Cavern Room 8",
+   "methods": {
+    "Land": [
+     "Absol",
+     "Weavile",
+     "Grimmsnarl",
+     "Zoroark-H",
+     "Samurott-H",
+     "Avalugg-H",
+     "Goodra-H",
+     "Sneasler",
+     "Zoroark",
+     "Starmie"
+    ]
+   }
+  },
+  "caveoforiginentrance1f": {
+   "name": "Cave of Origin Entrance/1F",
+   "methods": {
+    "Land": [
+     "Grimmsnarl",
+     "Ursaluna",
+     "Wyrdeer",
+     "Audino",
+     "Clefable",
+     "Mawile",
+     "Sableye",
+     "Obstagoon",
+     "Dragapult"
+    ]
+   }
+  },
+  "route130": {
+   "name": "Route 130",
+   "methods": {
+    "Land": [
+     "Zorua",
+     "Zorua-H",
+     "Zoroark",
+     "Zoroark-H"
+    ],
+    "Fishing": [
+     "Clawitzer",
+     "Crawdaunt",
+     "Dragalge",
+     "Gyarados",
+     "Milotic",
+     "Dratini",
+     "Dragonair"
+    ],
+    "Surf": [
+     "Pidgeot",
+     "Gyarados",
+     "Dragalge",
+     "Milotic",
+     "Altaria"
+    ]
+   }
+  },
+  "skypillar1fand3f": {
+   "name": "Sky Pillar 1F and 3F",
+   "methods": {
+    "Land": [
+     "Togekiss",
+     "Corviknight",
+     "Aerodactyl",
+     "Banette",
+     "Dragapult",
+     "Gengar",
+     "Kleavor",
+     "Sableye",
+     "Scizor",
+     "Zorua-H",
+     "Zoroark-H"
+    ]
+   }
+  },
+  "skypillar5f": {
+   "name": "Sky Pillar 5F",
+   "methods": {
+    "Land": [
+     "Altaria",
+     "Dragonite",
+     "Salamence",
+     "Flygon",
+     "Hydreigon",
+     "Corviknight",
+     "Aerodactyl",
+     "Togekiss",
+     "Archen",
+     "Archeops"
+    ]
+   }
+  },
+  "victoryroad1f": {
+   "name": "Victory Road 1F",
+   "methods": {
+    "Land": [
+     "Blastoise",
+     "Charizard",
+     "Venusaur",
+     "Metagross",
+     "Tyranitar",
+     "Salamence"
+    ]
+   }
+  },
+  "victoryroadb1f": {
+   "name": "Victory Road B1F",
+   "methods": {
+    "Land": [
+     "Gengar",
+     "Dragapult",
+     "Alakazam",
+     "Chandelure",
+     "Grimmsnarl",
+     "Kommo-o",
+     "Incineroar",
+     "Garchomp",
+     "Hydreigon",
+     "Tyranitar"
+    ],
+    "Fishing": [
+     "Sharpedo",
+     "Gyarados",
+     "Slowbro",
+     "Cloyster",
+     "Walrein",
+     "Slowking"
+    ],
+    "Surf": [
+     "Greninja",
+     "Samurott-H",
+     "Starmie",
+     "Primarina"
+    ],
+    "Rock Smash": [
+     "Aggron",
+     "Steelix",
+     "Mawile",
+     "Metagross"
+    ]
+   }
+  },
+  "victoryroadb2f": {
+   "name": "Victory Road B2F",
+   "methods": {
+    "Land": [
+     "Weavile",
+     "Glalie",
+     "Mamoswine",
+     "Alakazam",
+     "Gengar",
+     "Greninja",
+     "Mawile",
+     "Metagross",
+     "Froslass"
+    ],
+    "Rock Smash": [
+     "Avalugg-H",
+     "Glalie",
+     "Mawile",
+     "Metagross"
+    ]
+   }
+  },
+  "littleroottown": {
+   "name": "Littleroot Town",
+   "methods": {
+    "Fishing": [
+     "Surskit",
+     "Lotad",
+     "Finneon",
+     "Tympole"
+    ],
+    "Surf": [
+     "Squirtle",
+     "Totodile",
+     "Oshawott",
+     "Sobble"
+    ]
+   }
+  },
+  "petalburgcity": {
+   "name": "Petalburg City",
+   "methods": {
+    "Fishing": [
+     "Croagunk",
+     "Shellos",
+     "Surskit",
+     "Tympole",
+     "Lotad",
+     "Shellos-East"
+    ],
+    "Surf": [
+     "Froakie",
+     "Popplio"
+    ]
+   }
+  },
+  "route107": {
+   "name": "Route 107",
+   "methods": {
+    "Fishing": [
+     "Remoraid",
+     "Horsea",
+     "Carvanha"
+    ],
+    "Surf": [
+     "Seadra",
+     "Kingdra",
+     "Octillery",
+     "Cloyster",
+     "Wailord"
+    ]
+   }
+  },
+  "route106": {
+   "name": "Route 106",
+   "methods": {
+    "Fishing": [
+     "Spheal",
+     "Chewtle",
+     "Shellder",
+     "Staryu"
+    ],
+    "Surf": [
+     "Sealeo",
+     "Walrein",
+     "Drednaw",
+     "Starmie",
+     "Wailord"
+    ]
+   }
+  },
+  "route109": {
+   "name": "Route 109",
+   "methods": {
+    "Fishing": [
+     "Chewtle",
+     "Tirtouga",
+     "Krabby",
+     "Corphish",
+     "Clauncher",
+     "Tentacool",
+     "Tynamo"
+    ],
+    "Surf": [
+     "Wailord",
+     "Drednaw",
+     "Carracosta"
+    ]
+   }
+  },
+  "slateportcity": {
+   "name": "Slateport City",
+   "methods": {
+    "Fishing": [
+     "Horsea",
+     "Remoraid",
+     "Buizel",
+     "Qwilfish"
+    ],
+    "Surf": [
+     "Anorith",
+     "Lileep",
+     "Slowpoke",
+     "Slowbro",
+     "Slowking"
+    ]
+   }
+  },
+  "route134": {
+   "name": "Route 134",
+   "methods": {
+    "Fishing": [
+     "Sharpedo",
+     "Barraskewda",
+     "Lanturn",
+     "Seadra",
+     "Kingdra",
+     "Qwilfish-H",
+     "Skrelp",
+     "Dragalge"
+    ],
+    "Surf": [
+     "Barraskewda",
+     "Kingdra",
+     "Overqwil",
+     "Sharpedo"
+    ]
+   }
+  },
+  "route108": {
+   "name": "Route 108",
+   "methods": {
+    "Fishing": [
+     "Dhelmise",
+     "Basculin",
+     "Tentacruel",
+     "Barraskewda",
+     "Jellicent",
+     "Lanturn",
+     "Dratini",
+     "Dragonair"
+    ],
+    "Surf": [
+     "Basculin",
+     "Arrokuda",
+     "Dhelmise",
+     "Basculegion",
+     "Barraskewda"
+    ]
+   }
+  },
+  "abandonedshipb1frooms": {
+   "name": "Abandoned Ship B1F Rooms",
+   "methods": {
+    "Fishing": [
+     "Dhelmise",
+     "Lanturn",
+     "Grimer-A",
+     "Muk-A",
+     "Basculin",
+     "Eelektross",
+     "Basculegion"
+    ],
+    "Surf": [
+     "Muk-A",
+     "Basculin-BS",
+     "Lanturn"
+    ]
+   }
+  },
+  "route122": {
+   "name": "Route 122",
+   "methods": {
+    "Fishing": [
+     "Slowbro",
+     "Slowking",
+     "Jellicent",
+     "Basculegion",
+     "Bruxish",
+     "Sharpedo"
+    ],
+    "Surf": [
+     "Crobat",
+     "Noivern",
+     "Honchkrow",
+     "Gastly",
+     "Dreepy"
+    ]
+   }
+  },
+  "route124": {
+   "name": "Route 124",
+   "methods": {
+    "Fishing": [
+     "Overqwil",
+     "Dragalge",
+     "Basculegion",
+     "Barraskewda",
+     "Bruxish",
+     "Tentacruel",
+     "Slowking",
+     "Slowbro",
+     "Armaldo"
+    ],
+    "Surf": [
+     "Basculegion",
+     "Barraskewda",
+     "Bruxish",
+     "Overqwil"
+    ]
+   }
+  },
+  "mossdeepcity": {
+   "name": "Mossdeep City",
+   "methods": {
+    "Fishing": [
+     "Eelektross",
+     "Lanturn",
+     "Jellicent",
+     "Drednaw",
+     "Cloyster",
+     "Golduck",
+     "Carracosta"
+    ],
+    "Surf": [
+     "Carracosta",
+     "Drednaw",
+     "Jellicent",
+     "Eelektross",
+     "Lanturn"
+    ],
+    "Other": [
+     "Gift Kubfu"
+    ]
+   }
+  },
+  "route125": {
+   "name": "Route 125",
+   "methods": {
+    "Fishing": [
+     "Bergmite",
+     "Walrein",
+     "Avalugg",
+     "Milotic",
+     "Cloyster",
+     "Slowbro",
+     "Slowking",
+     "Starmie"
+    ],
+    "Surf": [
+     "Avalugg",
+     "Slowbro",
+     "Walrein",
+     "Slowking",
+     "Starmie"
+    ]
+   }
+  },
+  "route126": {
+   "name": "Route 126",
+   "methods": {
+    "Fishing": [
+     "Sharpedo",
+     "Gyarados",
+     "Kingdra",
+     "Starmie",
+     "Cradily"
+    ],
+    "Surf": [
+     "Aerodactyl",
+     "Sharpedo",
+     "Gyarados",
+     "Archeops",
+     "Corviknight"
+    ]
+   }
+  },
+  "route128": {
+   "name": "Route 128",
+   "methods": {
+    "Fishing": [
+     "Barraskewda",
+     "Golduck",
+     "Kingdra",
+     "Gorebyss",
+     "Huntail",
+     "Relicanth",
+     "Omastar"
+    ],
+    "Surf": [
+     "Gorebyss",
+     "Huntail",
+     "Golduck",
+     "Relicanth",
+     "Omastar"
+    ]
+   }
+  },
+  "route129": {
+   "name": "Route 129",
+   "methods": {
+    "Fishing": [
+     "Dhelmise",
+     "Barraskewda",
+     "Gyarados",
+     "Stunfisk",
+     "Overqwil",
+     "Starmie"
+    ],
+    "Surf": [
+     "Barraskewda",
+     "Dhelmise",
+     "Gyarados",
+     "Pidgeot"
+    ]
+   }
+  },
+  "seafloorcavernentrance": {
+   "name": "Seafloor Cavern Entrance",
+   "methods": {
+    "Fishing": [
+     "Primarina",
+     "Samurott-H",
+     "Swampert",
+     "Overqwil",
+     "Cloyster",
+     "Jellicent",
+     "Walrein",
+     "Starmie"
+    ],
+    "Surf": [
+     "Muk-A",
+     "Overqwil",
+     "Tentacruel",
+     "Primarina",
+     "Samurott-H"
+    ]
+   }
+  },
+  "route131": {
+   "name": "Route 131",
+   "methods": {
+    "Fishing": [
+     "Gyarados",
+     "Overqwil",
+     "Stunfisk",
+     "Bruxish",
+     "Eelektross",
+     "Octillery",
+     "Sharpedo",
+     "Dratini",
+     "Dragonair"
+    ],
+    "Surf": [
+     "Aerodactyl",
+     "Gyarados",
+     "Bruxish",
+     "Sharpedo",
+     "Salamence"
+    ]
+   }
+  },
+  "pacifidlogtown": {
+   "name": "Pacifidlog Town",
+   "methods": {
+    "Fishing": [
+     "Reuniclus",
+     "Gastly",
+     "Gengar",
+     "Shuppet",
+     "Banette",
+     "Sableye",
+     "Froslass"
+    ],
+    "Surf": [
+     "Gastly",
+     "Shuppet",
+     "Dreepy",
+     "Sableye"
+    ]
+   }
+  },
+  "route132": {
+   "name": "Route 132",
+   "methods": {
+    "Fishing": [
+     "Basculegion",
+     "Reuniclus",
+     "Froslass",
+     "Banette",
+     "Gengar",
+     "Jellicent"
+    ],
+    "Surf": [
+     "Froslass",
+     "Basculegion",
+     "Jellicent"
+    ]
+   }
+  },
+  "route133": {
+   "name": "Route 133",
+   "methods": {
+    "Fishing": [
+     "Basculegion",
+     "Sharpedo",
+     "Lanturn",
+     "Eelektross",
+     "Kingdra",
+     "Overqwil",
+     "Dragalge"
+    ],
+    "Surf": [
+     "Lanturn",
+     "Kingdra",
+     "Dragalge"
+    ]
+   }
+  },
+  "fortreecity": {
+   "name": "Fortree City",
+   "methods": {
+    "Other": [
+     "Static Kecleon"
+    ]
+   }
+  },
+  "aquahideoutb1f": {
+   "name": "Aqua Hideout B1F",
+   "methods": {
+    "Other": [
+     "Static Electrode-H"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "fight": 22,
+ "unit": "fight22",
+ "spend": [],
+ "smoke": false,
+ "engine": false,
+ "online": {
+  "objective": "nuzlocke",
+  "base": 2.0,
+  "deathFactor": 0.75,
+  "batches": [
+   16,
+   16,
+   32,
+   64,
+   128
+  ],
+  "zDrop": 2.0,
+  "zSelect": 2.0,
+  "confirm": 128,
+  "zConfirm": 2.0,
+  "minGain": 0.0,
+  "maxRollouts": 1500,
+  "horizon": 0,
+  "replacements": true,
+  "redrawHidden": true
+ },
+ "notes": [
+  "Bag before this fight: 2 Heart Scales, TMs Defog, Flash, Rock Blast, Swagger, the Rare Candy (the campaign data).",
+  "Not used in this plan: Heart Scales, TMs, the Rare Candy (--spend allows them).",
+  "Held items assumed owned (no 'Items:' line): Black Glasses, Cheri Berry, Chesto Berry, Never-Melt Ice, Oran Berry, Pecha Berry, Silk Scarf, Soft Sand."
+ ],
+ "preparation": [
+  "Corvisquire: hold Oran Berry.  [Pluck / Peck / Secret Power / Steel Wing]",
+  "Lumineon: nothing to change.  [Air Cutter / Water Pulse / Secret Power / Hidden Power]",
+  "Diggersby: nothing to change.  [Take Down / Quick Attack / Dig / Secret Power]",
+  "Togedemaru: hold Oran Berry.  [Spark / Fake Out / Secret Power / Pin Missile]",
+  "Monferno: nothing to change.  [Flame Wheel / Mach Punch / Low Sweep / Ember]",
+  "Seadra: nothing to change.  [Bubble Beam / Bubble / Hidden Power / Secret Power]",
+  "Uses up: nothing."
+ ],
+ "spent": {
+  "heart_scales": 0,
+  "tms": [],
+  "rare_candy": null
+ },
+ "level_cap": 21,
+ "played_after": null,
+ "campaign": "value_estimator/progression_to_brawly.json",
+ "format": "gen8runbun@@@Run and Bun Base PP"
+}

@@ -1,0 +1,24 @@
+{
+ "lead": "Croagunk",
+ "openings": {
+  "croagunk|mienfoo": "mudshot",
+  "croagunk|nidorina": "fakeout"
+ },
+ "moves": {
+  "pancham|flaaffy": "feintattack"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 1.25,
+  "fallback": "damage"
+ },
+ "answers": {
+  "flaaffy": [
+   "pancham",
+   "finneon"
+  ],
+  "nidorina": [
+   "tentacool"
+  ]
+ }
+}

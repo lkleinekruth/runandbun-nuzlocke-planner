@@ -1,0 +1,8 @@
+Lead: Houndour
+Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+  Poochyena -> Steenee
+  Rookidee -> Finneon
+Matchup orders:
+  Chimchar vs Lillipup: use Ember
+  Steenee vs Lillipup: open with Play Nice
+Everything else: take a sure KO when moving first; otherwise use the highest expected-damage move.

@@ -1,0 +1,529 @@
+Battle Girl Jocelyn (Dewford Gym): lead Monferno; online engine on
+
+=== Turn 1: Monferno 63/63  vs  Kecleon 100%
+  Trainer AI predicted (200 draws): Thunder Wave 82%, Dizzy Punch 18%
+  (online engine searching, up to about a minute ...)
+  Plan: Low Sweep (plan rule: fallback-damage). Engine: keep the plan. [304 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Low Sweep                        64  100.0%     100.0%    0.25  (plan's choice)        -
+    Flame Wheel                      32   90.6%      87.5%    1.19  -0.128 +/- 0.056 x     -
+    Mach Punch                       64   98.4%      96.9%    0.58  -0.064 +/- 0.027 x     -
+    Secret Power                     64   96.9%      95.3%    0.88  -0.126 +/- 0.032 x     -
+    switch to Corvisquire            16   87.5%      68.8%    2.25  -0.298 +/- 0.072 x     -
+    switch to Lumineon               16  100.0%      75.0%    1.81  -0.241 +/- 0.077 x     -
+    switch to Tentacool              16   68.8%      25.0%    3.69  -0.485 +/- 0.098 x     -
+    switch to Croagunk               16  100.0%      75.0%    1.69  -0.217 +/- 0.064 x     -
+    switch to Eelektrik              16  100.0%      93.8%    1.12  -0.134 +/- 0.055 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Low Sweep   2) Flame Wheel   3) Mach Punch   4) Secret Power   5) switch to Corvisquire   6) switch to Lumineon   7) switch to Tentacool   8) switch to Croagunk   9) switch to Eelektrik
+  You played [Enter = Low Sweep]: 1
+    options: 1) Drain Punch   2) Dizzy Punch   3) Shadow Punch   4) Thunder Wave   5) switch to Golett   6) switch to Pignite   7) switch to Hakamo-O   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Monferno's Low Sweep: no critical hit (from its HP bar, read by the script)
+    Kecleon's HP bar after Low Sweep: 9/48 px (read by the script)
+    (no reading from the script: answer it yourself)
+    Did Kecleon's Thunder Wave hit? [Y/n]: y
+      Monferno used Low Sweep
+      super effective
+      the foe's Kecleon: 10/52 HP
+      the foe's Kecleon: spe -1
+      the foe's Kecleon used Thunder Wave
+      the foe's Kecleon: typechange started
+      Monferno was paralysed
+      Monferno used up its Cheri Berry
+      Monferno is no longer paralysed
+  -> Monferno 63/63  vs  Kecleon 19% (spe -1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Monferno 63/63  vs  Kecleon 19% (spe -1)
+  Trainer AI predicted (200 draws): Thunder Wave 78%, Drain Punch 18%, Dizzy Punch 4%
+  (online engine searching, up to about a minute ...)
+  Plan: Mach Punch (plan rule: ko-first). Engine: keep the plan. [1392 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Low Sweep                       256  100.0%      99.6%    0.26  -0.007 +/- 0.009       -
+    Flame Wheel                     256  100.0%      99.6%    0.26  -0.007 +/- 0.009       -
+    Mach Punch                      256  100.0%     100.0%    0.23  (plan's choice)        -
+    Secret Power                    256  100.0%      99.6%    0.26  -0.007 +/- 0.009       -
+    switch to Corvisquire            16  100.0%      81.2%    1.38  -0.202 +/- 0.065 x     -
+    switch to Lumineon               16  100.0%      93.8%    1.44  -0.208 +/- 0.073 x     -
+    switch to Tentacool              64  100.0%      98.4%    0.47  -0.052 +/- 0.022 x     -
+    switch to Croagunk               16  100.0%      93.8%    0.94  -0.118 +/- 0.056 x     -
+    switch to Eelektrik             256  100.0%     100.0%    0.39  -0.037 +/- 0.011 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Low Sweep   2) Flame Wheel   3) Mach Punch   4) Secret Power   5) switch to Corvisquire   6) switch to Lumineon   7) switch to Tentacool   8) switch to Croagunk   9) switch to Eelektrik
+  You played [Enter = Mach Punch]: 3
+    options: 1) Drain Punch   2) Dizzy Punch   3) Shadow Punch   4) Thunder Wave   5) switch to Golett   6) switch to Pignite   7) switch to Hakamo-O   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Thunder Wave)
+    Critical hit (Monferno's Mach Punch on Kecleon)? [y/N]: n
+      Monferno used Mach Punch
+      the foe's Kecleon: fainted
+      the foe's Kecleon fainted
+  -> Monferno 63/63  vs  Kecleon fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Monferno 63/63  vs  Kecleon fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Golett 100%
+    options: 1) switch to Golett   2) switch to Pignite   3) switch to Hakamo-O   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Golett came in (57/57 HP)
+  -> Monferno 63/63  vs  Golett 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Monferno 63/63  vs  Golett 100%
+  Trainer AI predicted (200 draws): Shadow Punch 97%, Mega Punch 3%
+  (online engine searching, up to about a minute ...)
+  Plan: Flame Wheel (plan rule: fallback-damage). Engine: keep the plan. [288 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Low Sweep                        32  100.0%     100.0%    0.44  -0.066 +/- 0.028 x     -
+    Flame Wheel                      64  100.0%     100.0%    0.23  (plan's choice)        -
+    Mach Punch                       32  100.0%     100.0%    0.44  -0.066 +/- 0.028 x     -
+    Secret Power                     32  100.0%     100.0%    0.44  -0.066 +/- 0.028 x     -
+    switch to Corvisquire            64  100.0%     100.0%    0.41  -0.041 +/- 0.020 x     -
+    switch to Lumineon               16  100.0%     100.0%    0.44  -0.078 +/- 0.030 x     -
+    switch to Tentacool              16  100.0%     100.0%    0.50  -0.094 +/- 0.031 x     -
+    switch to Croagunk               16  100.0%     100.0%    0.44  -0.078 +/- 0.030 x     -
+    switch to Eelektrik              16  100.0%     100.0%    0.69  -0.133 +/- 0.043 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Low Sweep   2) Flame Wheel   3) Mach Punch   4) Secret Power   5) switch to Corvisquire   6) switch to Lumineon   7) switch to Tentacool   8) switch to Croagunk   9) switch to Eelektrik
+  You played [Enter = Flame Wheel]: 2
+    options: 1) Shadow Punch   2) Mega Punch   3) Drain Punch   4) switch to Pignite   5) switch to Hakamo-O   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Monferno's Flame Wheel: no critical hit (from its HP bar, read by the script)
+    Golett's HP bar after Flame Wheel: 35/48 px (read by the script)
+    Did this happen (secondary effect, Flame Wheel, 10%): the foe's Golett was burned? [y/N]: n
+    Golett's Shadow Punch: no critical hit (from your HP, read by the script)
+    Monferno's HP after Shadow Punch: 39/63 (read by the script)
+      Monferno used Flame Wheel
+      the foe's Golett: 42/57 HP
+      the foe's Golett used Shadow Punch
+      Monferno: 39/63 HP
+  -> Monferno 39/63  vs  Golett 74%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Monferno 39/63  vs  Golett 74%
+  Trainer AI predicted (200 draws): Shadow Punch 98%, Mega Punch 2%, Drain Punch 0%
+  (online engine searching, up to about a minute ...)
+  Plan: Flame Wheel (plan rule: fallback-damage). Engine: keep the plan. [704 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Low Sweep                        32  100.0%     100.0%    0.38  -0.059 +/- 0.028 x     Monferno 3%
+    Flame Wheel                     256  100.0%      98.8%    0.29  (plan's choice)        Monferno 2%
+    Mach Punch                       32  100.0%     100.0%    0.38  -0.059 +/- 0.028 x     Monferno 3%
+    Secret Power                     32  100.0%     100.0%    0.38  -0.059 +/- 0.028 x     Monferno 3%
+    switch to Corvisquire            32  100.0%     100.0%    0.47  -0.084 +/- 0.028 x     -
+    switch to Lumineon              256  100.0%      99.6%    0.29  -0.000 +/- 0.010       -
+    switch to Tentacool              16  100.0%     100.0%    0.44  -0.062 +/- 0.028 x     -
+    switch to Croagunk               16  100.0%     100.0%    0.69  -0.125 +/- 0.040 x     -
+    switch to Eelektrik              32  100.0%     100.0%    0.44  -0.078 +/- 0.026 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Low Sweep   2) Flame Wheel   3) Mach Punch   4) Secret Power   5) switch to Corvisquire   6) switch to Lumineon   7) switch to Tentacool   8) switch to Croagunk   9) switch to Eelektrik
+  You played [Enter = Flame Wheel]: 2
+    options: 1) Shadow Punch   2) Mega Punch   3) Drain Punch   4) switch to Pignite   5) switch to Hakamo-O   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Monferno's Flame Wheel: no critical hit (from its HP bar, read by the script)
+    Golett's HP bar after Flame Wheel: 21/48 px (read by the script)
+    Did this happen (secondary effect, Flame Wheel, 10%): the foe's Golett was burned? [y/N]: n
+    Golett's Shadow Punch: no critical hit (from your HP, read by the script)
+    Monferno's HP after Shadow Punch: 12/63 (read by the script)
+      Monferno used Flame Wheel
+      the foe's Golett: 26/57 HP
+      the foe's Golett used Shadow Punch
+      Monferno: 12/63 HP
+  -> Monferno 12/63  vs  Golett 46%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Monferno 12/63  vs  Golett 46%
+  Trainer AI predicted (200 draws): Mega Punch 36%, Shadow Punch 32%, Drain Punch 32%
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Lumineon (plan rule: escape). Engine: keep the plan. [880 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Low Sweep                        16  100.0%     100.0%    1.00  -0.172 +/- 0.030 x     Monferno 100%
+    Flame Wheel                      16  100.0%     100.0%    1.00  -0.172 +/- 0.030 x     Monferno 100%
+    Mach Punch                       16  100.0%     100.0%    1.00  -0.172 +/- 0.030 x     Monferno 100%
+    Secret Power                     16  100.0%     100.0%    1.00  -0.172 +/- 0.030 x     Monferno 100%
+    switch to Corvisquire           256  100.0%     100.0%    0.37  -0.006 +/- 0.011       -
+    switch to Lumineon              256  100.0%      99.2%    0.34  (plan's choice)        -
+    switch to Tentacool             256  100.0%     100.0%    0.41  -0.016 +/- 0.011       -
+    switch to Croagunk               32  100.0%     100.0%    0.66  -0.090 +/- 0.037 x     -
+    switch to Eelektrik              16  100.0%     100.0%    0.69  -0.090 +/- 0.043 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Low Sweep   2) Flame Wheel   3) Mach Punch   4) Secret Power   5) switch to Corvisquire   6) switch to Lumineon   7) switch to Tentacool   8) switch to Croagunk   9) switch to Eelektrik
+  You played [Enter = switch to Lumineon]: 6
+    options: 1) Shadow Punch   2) Mega Punch   3) Drain Punch   4) switch to Pignite   5) switch to Hakamo-O   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Golett's Mega Punch: no critical hit (from your HP, read by the script)
+    Lumineon's HP after Mega Punch: 53/68 (read by the script)
+      Lumineon came in (68/68 HP)
+      the foe's Golett used Mega Punch
+      Lumineon: 53/68 HP
+  -> Lumineon 53/68  vs  Golett 46%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Lumineon 53/68  vs  Golett 46%
+  Trainer AI predicted (200 draws): Shadow Punch 94%, Mega Punch 4%, Drain Punch 2%
+  (online engine searching, up to about a minute ...)
+  Plan: Bounce (plan rule: fallback-damage). Engine: keep the plan. [928 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                          256  100.0%      99.6%    0.27  (plan's choice)        -
+    Air Cutter                      256  100.0%      99.6%    0.28  -0.003 +/- 0.010       -
+    Gust                            128  100.0%     100.0%    0.38  -0.035 +/- 0.014 x     -
+    Secret Power                     32  100.0%     100.0%    0.44  -0.055 +/- 0.024 x     -
+    switch to Corvisquire            64  100.0%     100.0%    0.52  -0.066 +/- 0.021 x     -
+    switch to Monferno               16  100.0%     100.0%    1.00  -0.188 +/- 0.028 x     Monferno 100%
+    switch to Tentacool              16  100.0%     100.0%    0.62  -0.094 +/- 0.039 x     -
+    switch to Croagunk               32  100.0%     100.0%    0.62  -0.096 +/- 0.032 x     -
+    switch to Eelektrik             128  100.0%     100.0%    0.46  -0.054 +/- 0.016 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Air Cutter   3) Gust   4) Secret Power   5) switch to Corvisquire   6) switch to Monferno   7) switch to Tentacool   8) switch to Croagunk   9) switch to Eelektrik
+  You played [Enter = Bounce]: 1
+    options: 1) Shadow Punch   2) Mega Punch   3) Drain Punch   4) switch to Pignite   5) switch to Hakamo-O   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      Lumineon used Bounce
+      Lumineon is preparing Bounce
+      the foe's Golett used Shadow Punch
+      the foe's Golett missed
+  -> Lumineon 53/68  vs  Golett 46%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Lumineon 53/68  vs  Golett 46%
+  Trainer AI predicted (200 draws): Shadow Punch 93%, Mega Punch 6%, Drain Punch 2%
+  Plan: Bounce (plan rule: fallback-damage).
+    options: 1) Bounce
+  You played [Enter = Bounce]: 1
+    options: 1) Shadow Punch   2) Mega Punch   3) Drain Punch   4) switch to Pignite   5) switch to Hakamo-O   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Lumineon's Bounce: hit (from its HP bar, read by the script)
+    Lumineon's Bounce: no critical hit (from its HP bar, read by the script)
+    Golett's HP bar after Bounce: 8/48 px (read by the script)
+    Did this happen (secondary effect, Bounce, 30%): the foe's Golett was paralysed? [y/N]: n
+    Golett's Shadow Punch: no critical hit (from your HP, read by the script)
+    Lumineon's HP after Shadow Punch: 35/68 (read by the script)
+      Lumineon used Bounce
+      the foe's Golett: 10/57 HP
+      the foe's Golett used Shadow Punch
+      Lumineon: 35/68 HP
+  -> Lumineon 35/68  vs  Golett 18%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 8: Lumineon 35/68  vs  Golett 18%
+  Trainer AI predicted (200 draws): Shadow Punch 90%, Mega Punch 9%, Drain Punch 1%
+  (online engine searching, up to about a minute ...)
+  Plan: Air Cutter (plan rule: ko-first). Engine: keep the plan. [688 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                          256  100.0%     100.0%    0.25  -0.020 +/- 0.009 x     -
+    Air Cutter                      256  100.0%     100.0%    0.18  (plan's choice)        -
+    Gust                             64  100.0%     100.0%    0.36  -0.047 +/- 0.017 x     -
+    Secret Power                     16  100.0%     100.0%    0.75  -0.137 +/- 0.039 x     -
+    switch to Corvisquire            32  100.0%     100.0%    0.38  -0.055 +/- 0.024 x     -
+    switch to Monferno               16  100.0%     100.0%    1.19  -0.238 +/- 0.035 x     Monferno 100%
+    switch to Tentacool              16  100.0%     100.0%    0.69  -0.125 +/- 0.046 x     -
+    switch to Croagunk               16  100.0%     100.0%    0.56  -0.094 +/- 0.039 x     -
+    switch to Eelektrik              16  100.0%     100.0%    1.00  -0.191 +/- 0.048 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Air Cutter   3) Gust   4) Secret Power   5) switch to Corvisquire   6) switch to Monferno   7) switch to Tentacool   8) switch to Croagunk   9) switch to Eelektrik
+  You played [Enter = Air Cutter]: 2
+    options: 1) Shadow Punch   2) Mega Punch   3) Drain Punch   4) switch to Pignite   5) switch to Hakamo-O   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Shadow Punch)
+    Critical hit (Lumineon's Air Cutter on Golett)? [y/N]: n
+      Lumineon used Air Cutter
+      the foe's Golett: fainted
+      the foe's Golett fainted
+  -> Lumineon 35/68  vs  Golett fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 8: Lumineon 35/68  vs  Golett fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Pignite 100%
+    options: 1) switch to Pignite   2) switch to Hakamo-O   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Pignite came in (65/65 HP)
+  -> Lumineon 35/68  vs  Pignite 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 9: Lumineon 35/68  vs  Pignite 100%
+  Trainer AI predicted (200 draws): Take Down 92%, Arm Thrust 8%
+  (online engine searching, up to about a minute ...)
+  Plan: Bounce (plan rule: fallback-damage). Engine: keep the plan. [992 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                          256  100.0%     100.0%    0.23  (plan's choice)        -
+    Air Cutter                      256  100.0%     100.0%    0.22  +0.002 +/- 0.005       -
+    Gust                            256  100.0%     100.0%    0.29  -0.014 +/- 0.006 x     -
+    Secret Power                     64  100.0%     100.0%    0.42  -0.050 +/- 0.018 x     -
+    switch to Corvisquire            64  100.0%     100.0%    0.48  -0.062 +/- 0.023 x     -
+    switch to Monferno               16  100.0%     100.0%    1.00  -0.188 +/- 0.028 x     Monferno 100%
+    switch to Tentacool              16  100.0%     100.0%    0.62  -0.094 +/- 0.039 x     -
+    switch to Croagunk               32  100.0%     100.0%    0.56  -0.094 +/- 0.029 x     -
+    switch to Eelektrik              32  100.0%     100.0%    0.50  -0.078 +/- 0.028 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Air Cutter   3) Gust   4) Secret Power   5) switch to Corvisquire   6) switch to Monferno   7) switch to Tentacool   8) switch to Croagunk   9) switch to Eelektrik
+  You played [Enter = Bounce]: 1
+    options: 1) Incinerate   2) Flame Charge   3) Arm Thrust   4) Take Down   5) switch to Hakamo-O   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+      Lumineon used Bounce
+      Lumineon is preparing Bounce
+      the foe's Pignite used Flame Charge
+      the foe's Pignite missed
+  -> Lumineon 35/68  vs  Pignite 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 10: Lumineon 35/68  vs  Pignite 100%
+  Trainer AI predicted (200 draws): Take Down 93%, Arm Thrust 7%
+  Plan: Bounce (plan rule: fallback-damage).
+    options: 1) Bounce
+  You played [Enter = Bounce]: 1
+    options: 1) Incinerate   2) Flame Charge   3) Arm Thrust   4) Take Down   5) switch to Hakamo-O   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Lumineon's Bounce: hit (from its HP bar, read by the script)
+    Lumineon's Bounce: no critical hit (from its HP bar, read by the script)
+    Pignite's HP bar after Bounce: 18/48 px (read by the script)
+    Did this happen (secondary effect, Bounce, 30%): the foe's Pignite was paralysed? [y/N]: n
+    Pignite's Flame Charge: no critical hit (from your HP, read by the script)
+    Lumineon's HP after Flame Charge: 28/68 (read by the script)
+      Lumineon used Bounce
+      super effective
+      the foe's Pignite: 25/65 HP
+      the foe's Pignite used Flame Charge
+      not very effective
+      Lumineon: 28/68 HP
+      the foe's Pignite: spe +1
+      Lumineon used up its Oran Berry
+      Lumineon: 38/68 HP (Oran Berry)
+  -> Lumineon 38/68  vs  Pignite 38% (spe +1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 11: Lumineon 38/68  vs  Pignite 38% (spe +1)
+  Trainer AI predicted (200 draws): Take Down 94%, Arm Thrust 6%
+  (online engine searching, up to about a minute ...)
+  Plan: Air Cutter (plan rule: ko-first). Engine: keep the plan. [1104 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                          256  100.0%     100.0%    0.15  +0.006 +/- 0.007       -
+    Air Cutter                      256  100.0%     100.0%    0.17  (plan's choice)        -
+    Gust                            256  100.0%     100.0%    0.22  -0.012 +/- 0.008       -
+    Secret Power                    256  100.0%     100.0%    0.26  -0.022 +/- 0.009 x     -
+    switch to Corvisquire            16  100.0%     100.0%    0.69  -0.133 +/- 0.043 x     -
+    switch to Monferno               16  100.0%     100.0%    1.00  -0.219 +/- 0.021 x     Monferno 100%
+    switch to Tentacool              16  100.0%     100.0%    0.44  -0.078 +/- 0.038 x     -
+    switch to Croagunk               16  100.0%     100.0%    0.81  -0.164 +/- 0.040 x     -
+    switch to Eelektrik              16  100.0%     100.0%    0.56  -0.109 +/- 0.032 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Air Cutter   3) Gust   4) Secret Power   5) switch to Corvisquire   6) switch to Monferno   7) switch to Tentacool   8) switch to Croagunk   9) switch to Eelektrik
+  You played [Enter = Air Cutter]: 2
+    options: 1) Incinerate   2) Flame Charge   3) Arm Thrust   4) Take Down   5) switch to Hakamo-O   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Take Down)
+    Critical hit (Lumineon's Air Cutter on Pignite)? [y/N]: n
+      Lumineon used Air Cutter
+      super effective
+      the foe's Pignite: fainted
+      the foe's Pignite fainted
+  -> Lumineon 38/68  vs  Pignite fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 11: Lumineon 38/68  vs  Pignite fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Hakamo-O 100%
+    options: 1) switch to Hakamo-O   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Hakamo-o came in (53/53 HP)
+  -> Lumineon 38/68  vs  Hakamo-o 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 12: Lumineon 38/68  vs  Hakamo-o 100%
+  Trainer AI predicted (200 draws): Dragon Tail 98%, Dragon Breath 2%
+  (online engine searching, up to about a minute ...)
+  Plan: Bounce (plan rule: fallback-damage). Engine: keep the plan. [656 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                          128  100.0%     100.0%    0.17  (plan's choice)        -
+    Air Cutter                       64  100.0%     100.0%    0.30  -0.039 +/- 0.019 x     -
+    Gust                             64  100.0%     100.0%    0.33  -0.047 +/- 0.018 x     -
+    Secret Power                    128  100.0%     100.0%    0.27  -0.023 +/- 0.012 x     -
+    switch to Corvisquire            64  100.0%     100.0%    0.36  -0.055 +/- 0.018 x     -
+    switch to Monferno               16  100.0%     100.0%    1.00  -0.203 +/- 0.025 x     Monferno 100%
+    switch to Tentacool              64  100.0%     100.0%    0.38  -0.059 +/- 0.019 x     -
+    switch to Croagunk               64  100.0%     100.0%    0.36  -0.055 +/- 0.019 x     -
+    switch to Eelektrik              64  100.0%     100.0%    0.31  -0.043 +/- 0.019 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Air Cutter   3) Gust   4) Secret Power   5) switch to Corvisquire   6) switch to Monferno   7) switch to Tentacool   8) switch to Croagunk   9) switch to Eelektrik
+  You played [Enter = Bounce]: 1
+    options: 1) Dragon Breath   2) Dragon Tail   3) Iron Defense   4) Protect   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+      Lumineon used Bounce
+      Lumineon is preparing Bounce
+      the foe's Hakamo-o used Dragon Tail
+      the foe's Hakamo-o missed
+  -> Lumineon 38/68  vs  Hakamo-o 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 13: Lumineon 38/68  vs  Hakamo-o 100%
+  Trainer AI predicted (200 draws): Dragon Tail 62%, Protect 36%, Dragon Breath 2%
+  Plan: Bounce (plan rule: fallback-damage).
+    options: 1) Bounce
+  You played [Enter = Bounce]: 1
+    options: 1) Dragon Breath   2) Dragon Tail   3) Iron Defense   4) Protect   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+      the foe's Hakamo-o used Protect
+      the foe's Hakamo-o protected itself
+      Lumineon used Bounce
+      the foe's Hakamo-o protected itself
+  -> Lumineon 38/68  vs  Hakamo-o 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 14: Lumineon 38/68  vs  Hakamo-o 100%
+  Trainer AI predicted (200 draws): Dragon Tail 82%, Protect 16%, Dragon Breath 1%
+  (online engine searching, up to about a minute ...)
+  Plan: Bounce (plan rule: fallback-damage). Engine: keep the plan. [1424 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                          256  100.0%     100.0%    0.15  (plan's choice)        -
+    Air Cutter                      256  100.0%     100.0%    0.20  -0.012 +/- 0.009       -
+    Gust                            256  100.0%     100.0%    0.23  -0.019 +/- 0.009 x     -
+    Secret Power                    256  100.0%     100.0%    0.22  -0.016 +/- 0.008       -
+    switch to Corvisquire           128  100.0%     100.0%    0.29  -0.027 +/- 0.013 x     -
+    switch to Monferno               16  100.0%     100.0%    1.00  -0.188 +/- 0.028 x     Monferno 75%
+    switch to Tentacool              64  100.0%     100.0%    0.36  -0.043 +/- 0.016 x     -
+    switch to Croagunk               64  100.0%     100.0%    0.36  -0.043 +/- 0.018 x     -
+    switch to Eelektrik             128  100.0%     100.0%    0.35  -0.043 +/- 0.013 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Air Cutter   3) Gust   4) Secret Power   5) switch to Corvisquire   6) switch to Monferno   7) switch to Tentacool   8) switch to Croagunk   9) switch to Eelektrik
+  You played [Enter = Bounce]: 1
+    options: 1) Dragon Breath   2) Dragon Tail   3) Iron Defense   4) Protect   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+      Lumineon used Bounce
+      Lumineon is preparing Bounce
+      the foe's Hakamo-o used Dragon Tail
+      the foe's Hakamo-o missed
+  -> Lumineon 38/68  vs  Hakamo-o 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 15: Lumineon 38/68  vs  Hakamo-o 100%
+  Trainer AI predicted (200 draws): Dragon Tail 58%, Protect 40%, Dragon Breath 2%
+  Plan: Bounce (plan rule: fallback-damage).
+    options: 1) Bounce
+  You played [Enter = Bounce]: 1
+    options: 1) Dragon Breath   2) Dragon Tail   3) Iron Defense   4) Protect   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Lumineon's Bounce: hit (from its HP bar, read by the script)
+    Lumineon's Bounce: no critical hit (from its HP bar, read by the script)
+    Hakamo-o's HP bar after Bounce: 20/48 px (read by the script)
+    Did this happen (secondary effect, Bounce, 30%): the foe's Hakamo-o was paralysed? [y/N]: n
+    Hakamo-o's Dragon Tail: hit (from your HP, read by the script)
+    Hakamo-o's Dragon Tail: no critical hit (from your HP, read by the script)
+    Lumineon's HP after Dragon Tail: 25/68 (read by the script)
+    Which of these happened (random switch)?
+      1) Corvisquire came in (65/65 HP); Corvisquire's Unnerve   [p1: Corvisquire (real-5); 20%]
+      2) Monferno came in (12/63 HP)   [p1: Monferno (real-4); 20%]
+      3) Tentacool came in (52/52 HP)   [p1: Tentacool (real-9); 20%]
+      4) Croagunk came in (54/54 HP)   [p1: Croagunk (real-6); 20%]
+      5) Eelektrik came in (61/61 HP)   [p1: Eelektrik (real-11); 20%]
+    number: 5
+      Lumineon used Bounce
+      super effective
+      the foe's Hakamo-o: 23/53 HP
+      the foe's Hakamo-o used up its Sitrus Berry
+      the foe's Hakamo-o: 36/53 HP (Sitrus Berry)
+      the foe's Hakamo-o used Dragon Tail
+      Lumineon: 25/68 HP
+      Eelektrik came in (61/61 HP)
+  -> Eelektrik 61/61  vs  Hakamo-o 68%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 16: Eelektrik 61/61  vs  Hakamo-o 68%
+  Trainer AI predicted (200 draws): Dragon Tail 39%, Protect 25%, Iron Defense 22%, Dragon Breath 14%
+  (online engine searching, up to about a minute ...)
+  Plan: Hidden Power (plan rule: fallback-damage). Engine: keep the plan. [1040 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Hidden Power                    128  100.0%     100.0%    0.08  (plan's choice)        -
+    Spark                           128  100.0%     100.0%    0.12  -0.010 +/- 0.006       -
+    Thunder Wave                    128  100.0%     100.0%    0.18  -0.025 +/- 0.009 x     -
+    Shock Wave                      128  100.0%     100.0%    0.14  -0.016 +/- 0.008 x     -
+    switch to Corvisquire           128  100.0%     100.0%    0.12  -0.010 +/- 0.009       -
+    switch to Monferno               16  100.0%     100.0%    0.94  -0.219 +/- 0.021 x     Monferno 50%
+    switch to Tentacool             128  100.0%     100.0%    0.18  -0.025 +/- 0.010 x     -
+    switch to Croagunk              128  100.0%     100.0%    0.11  -0.008 +/- 0.009       -
+    switch to Lumineon              128  100.0%     100.0%    0.17  -0.023 +/- 0.011 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Hidden Power   2) Spark   3) Thunder Wave   4) Shock Wave   5) switch to Corvisquire   6) switch to Monferno   7) switch to Tentacool   8) switch to Croagunk   9) switch to Lumineon
+  You played [Enter = Hidden Power]: 1
+    options: 1) Dragon Breath   2) Dragon Tail   3) Iron Defense   4) Protect   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Eelektrik's Hidden Power: no critical hit (from its HP bar, read by the script)
+    Hakamo-o's HP bar after Hidden Power: 20/48 px (read by the script)
+    Hakamo-o's Dragon Tail: hit (from your HP, read by the script)
+    Hakamo-o's Dragon Tail: no critical hit (from your HP, read by the script)
+    Eelektrik's HP after Dragon Tail: 46/61 (read by the script)
+    Which of these happened (random switch)?
+      1) Corvisquire came in (65/65 HP); Corvisquire's Unnerve   [p1: Corvisquire (real-5); 20%]
+      2) Monferno came in (12/63 HP)   [p1: Monferno (real-4); 20%]
+      3) Tentacool came in (52/52 HP)   [p1: Tentacool (real-9); 20%]
+      4) Croagunk came in (54/54 HP)   [p1: Croagunk (real-6); 20%]
+      5) Lumineon came in (25/68 HP)   [p1: Lumineon (real-1); 20%]
+    number: 5
+      Eelektrik used Hidden Power
+      the foe's Hakamo-o: 23/53 HP
+      the foe's Hakamo-o used Dragon Tail
+      Eelektrik: 46/61 HP
+      Lumineon came in (25/68 HP)
+  -> Lumineon 25/68  vs  Hakamo-o 43%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 17: Lumineon 25/68  vs  Hakamo-o 43%
+  Trainer AI predicted (200 draws): Dragon Tail 60%, Protect 38%, Dragon Breath 2%
+  (online engine searching, up to about a minute ...)
+  Plan: Air Cutter (plan rule: ko-first). Engine: keep the plan. [224 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                           16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Air Cutter                       32  100.0%     100.0%    0.00  (plan's choice)        -
+    Gust                             16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Secret Power                     16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Corvisquire            32  100.0%     100.0%    0.12  -0.031 +/- 0.015 x     -
+    switch to Monferno               16  100.0%     100.0%    1.00  -0.250 +/- 0.000 x     Monferno 50%
+    switch to Tentacool              32  100.0%     100.0%    0.12  -0.031 +/- 0.015 x     -
+    switch to Croagunk               32  100.0%     100.0%    0.12  -0.031 +/- 0.015 x     -
+    switch to Eelektrik              32  100.0%     100.0%    0.12  -0.031 +/- 0.015 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Air Cutter   3) Gust   4) Secret Power   5) switch to Corvisquire   6) switch to Monferno   7) switch to Tentacool   8) switch to Croagunk   9) switch to Eelektrik
+  You played [Enter = Air Cutter]: 2
+    options: 1) Dragon Breath   2) Dragon Tail   3) Iron Defense   4) Protect   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Lumineon's Air Cutter: no critical hit (from its HP bar, read by the script)
+    Hakamo-o's HP bar after Air Cutter: 1/48 px (read by the script)
+    Hakamo-o's Dragon Breath: no critical hit (from your HP, read by the script)
+    Lumineon's HP after Dragon Breath: 13/68 (read by the script)
+    Did this happen (secondary effect, Dragon Breath, 30%): Lumineon was paralysed? [y/N]: n
+      Lumineon used Air Cutter
+      super effective
+      the foe's Hakamo-o: 1/53 HP
+      the foe's Hakamo-o used Dragon Breath
+      Lumineon: 13/68 HP
+  -> Lumineon 13/68  vs  Hakamo-o 2%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 18: Lumineon 13/68  vs  Hakamo-o 2%
+  Trainer AI predicted (200 draws): Dragon Tail 98%, Dragon Breath 2%
+  (online engine searching, up to about a minute ...)
+  Plan: Air Cutter (plan rule: ko-first). Engine: keep the plan. [240 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Bounce                           64  100.0%     100.0%    0.08  -0.020 +/- 0.008 x     -
+    Air Cutter                       64  100.0%     100.0%    0.00  (plan's choice)        -
+    Gust                             16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Secret Power                     16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Corvisquire            16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Monferno               16  100.0%     100.0%    1.00  -0.250 +/- 0.000 x     Monferno 100%
+    switch to Tentacool              16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Croagunk               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Eelektrik              16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Bounce   2) Air Cutter   3) Gust   4) Secret Power   5) switch to Corvisquire   6) switch to Monferno   7) switch to Tentacool   8) switch to Croagunk   9) switch to Eelektrik
+  You played [Enter = Air Cutter]: 2
+    options: 1) Dragon Breath   2) Dragon Tail   3) Iron Defense   4) Protect   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Dragon Tail)
+    Critical hit (Lumineon's Air Cutter on Hakamo-o)? [y/N]: n
+      Lumineon used Air Cutter
+      super effective
+      the foe's Hakamo-o: fainted
+      the foe's Hakamo-o fainted
+      the battle is won
+  -> Lumineon 13/68  vs  Hakamo-o fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 100.0%, no death 76.0%, deaths per battle 0.27.

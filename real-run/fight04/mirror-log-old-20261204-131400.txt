@@ -1,0 +1,21 @@
+Youngster Allen (Route 102): lead Houndour; online engine off
+
+=== Turn 1: Houndour 33/33  vs  Skiddo 100%
+  Trainer AI predicted (200 draws): Tackle 98%, Vine Whip 2%
+  Plan: switch to Finneon (plan rule: assign).
+    options: 1) Bite   2) Ember   3) Smog   4) Leer   5) switch to Bunnelby   6) switch to Chimchar   7) switch to Rookidee   8) switch to Finneon   9) switch to Steenee
+  You played [Enter = switch to Finneon]: 8
+    options: 1) Vine Whip   2) Tackle   3) Synthesis   4) switch to Litleo   5) switch to Psyduck   unseen) fainted before moving
+  Trainer played: 2
+    Skiddo's Tackle: no critical hit (from your HP, read by the script)
+    Finneon's HP after Tackle: 34/37 (read by the script)
+      Finneon came in (37/37 HP)
+      the foe's Skiddo used Tackle
+      Finneon: 34/37 HP
+  -> Finneon 34/37  vs  Skiddo 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Finneon 34/37  vs  Skiddo 100%
+  Trainer AI predicted (200 draws): Vine Whip 100%
+  Plan: Gust (plan rule: fallback-damage).
+    options: 1) Water Gun   2) Gust   3) Pound   4) switch to Bunnelby   5) switch to Chimchar   6) switch to Rookidee   7) switch to Houndour   8) switch to Steenee

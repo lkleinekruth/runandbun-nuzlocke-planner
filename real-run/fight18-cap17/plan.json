@@ -1,0 +1,28 @@
+{
+ "lead": "Tentacool",
+ "openings": {
+  "togedemaru|bibarel": "fakeout"
+ },
+ "moves": {
+  "croagunk|ponyta": "mudshot",
+  "tentacool|ponyta": "waterpulse"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 0.85
+ },
+ "answers": {
+  "bibarel": [
+   "togedemaru"
+  ],
+  "dustox": [
+   "monferno"
+  ],
+  "ponyta": [
+   "croagunk"
+  ],
+  "sunflora": [
+   "houndour"
+  ]
+ }
+}

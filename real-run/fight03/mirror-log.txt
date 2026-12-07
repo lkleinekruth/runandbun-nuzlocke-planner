@@ -1,0 +1,140 @@
+Bug Catcher Rick (Route 102): lead Rookidee; online engine off
+
+=== Turn 1: Rookidee 34/34  vs  Grubbin 100%
+  Trainer AI predicted (200 draws): Spark 100%
+  Plan: Peck (plan rule: fallback-ai).
+    options: 1) Peck   2) Fury Attack   3) Leer   4) Sand Attack   5) switch to Chimchar   6) switch to Houndour   7) switch to Finneon   8) switch to Bunnelby   9) switch to Steenee
+  You played [Enter = Peck]: 1
+    options: 1) Bug Bite   2) Spark   3) visegrip   4) switch to Pineco   5) switch to Sizzlipede   unseen) fainted before moving
+  Trainer played: unseen
+    (not seen; the turn is replayed with Spark)
+    Critical hit (Rookidee's Peck on Grubbin)? [y/N]: n
+      Rookidee used Peck
+      super effective
+      the foe's Grubbin: fainted
+      the foe's Grubbin fainted
+  -> Rookidee 34/34  vs  Grubbin fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 1: Rookidee 34/34  vs  Grubbin fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Pineco 100%
+    options: 1) switch to Pineco   2) switch to Sizzlipede   unseen) fainted before moving
+  Trainer played: 1
+      the foe's Pineco came in (23/23 HP)
+  -> Rookidee 34/34  vs  Pineco 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Rookidee 34/34  vs  Pineco 100%
+  Trainer AI predicted (200 draws): Pin Missile 100%
+  Plan: Peck (plan rule: fallback-ai).
+    options: 1) Peck   2) Fury Attack   3) Leer   4) Sand Attack   5) switch to Chimchar   6) switch to Houndour   7) switch to Finneon   8) switch to Bunnelby   9) switch to Steenee
+  You played [Enter = Peck]: 1
+    options: 1) Pin Missile   2) Iron Defense   3) switch to Sizzlipede   unseen) fainted before moving
+  Trainer played: 1
+    Rookidee's Peck: no critical hit (from its HP bar, read by the script)
+    Pineco's HP bar after Peck: 18/48 px (read by the script)
+    How many times did Pineco's Pin Missile hit?
+      1) hit 2 times   [2; 35%]
+      2) Rookidee: 25/34 HP; hit 3 times   [3; 35%]
+      3) Rookidee: 25/34 HP; Rookidee: 22/34 HP; hit 4 times   [4; 15%]
+      4) Rookidee: 25/34 HP; Rookidee: 22/34 HP; Rookidee: 19/34 HP   [5; 15%]
+    number: 1
+    Pineco's Pin Missile: no critical hit (from your HP, read by the script)
+    Rookidee's HP after Pin Missile: 32/34 (read by the script)
+    Pineco's Pin Missile: no critical hit (from your HP, read by the script)
+    Rookidee's HP after Pin Missile: 30/34 (read by the script)
+      Rookidee used Peck
+      super effective
+      the foe's Pineco: 9/23 HP
+      the foe's Pineco used Pin Missile
+      not very effective
+      Rookidee: 32/34 HP
+      not very effective
+      Rookidee: 30/34 HP
+      hit 2 times
+  -> Rookidee 30/34  vs  Pineco 39%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Rookidee 30/34  vs  Pineco 39%
+  Trainer AI predicted (200 draws): Pin Missile 100%
+  Plan: Peck (plan rule: ko-first).
+    options: 1) Peck   2) Fury Attack   3) Leer   4) Sand Attack   5) switch to Chimchar   6) switch to Houndour   7) switch to Finneon   8) switch to Bunnelby   9) switch to Steenee
+  You played [Enter = Peck]: 1
+    options: 1) Pin Missile   2) Iron Defense   3) switch to Sizzlipede   unseen) fainted before moving
+  Trainer played: unseen
+    (not seen; the turn is replayed with Pin Missile)
+    Critical hit (Rookidee's Peck on Pineco)? [y/N]: n
+      Rookidee used Peck
+      super effective
+      the foe's Pineco: fainted
+      the foe's Pineco fainted
+  -> Rookidee 30/34  vs  Pineco fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Rookidee 30/34  vs  Pineco fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Sizzlipede 100%
+    options: 1) switch to Sizzlipede   unseen) fainted before moving
+  Trainer played: 1
+      the foe's Sizzlipede came in (26/26 HP)
+  -> Rookidee 30/34  vs  Sizzlipede 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Rookidee 30/34  vs  Sizzlipede 100%
+  Trainer AI predicted (200 draws): Wrap 52%, Ember 46%, Bug Bite 2%
+  Plan: switch to Finneon (plan rule: assign).
+    options: 1) Peck   2) Fury Attack   3) Leer   4) Sand Attack   5) switch to Chimchar   6) switch to Houndour   7) switch to Finneon   8) switch to Bunnelby   9) switch to Steenee
+  You played [Enter = switch to Finneon]: 7
+    options: 1) Bug Bite   2) Ember   3) Wrap   unseen) fainted before moving
+  Trainer played: 3
+    Sizzlipede's Wrap: no critical hit (from your HP, read by the script)
+    Finneon's HP after Wrap: 36/37 (read by the script)
+      Finneon came in (37/37 HP)
+      the foe's Sizzlipede used Wrap
+      Finneon: 36/37 HP
+      Finneon: Wrap
+      Finneon: 32/37 HP (Wrap)
+  -> Finneon 32/37 (trapped)  vs  Sizzlipede 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Finneon 32/37 (trapped)  vs  Sizzlipede 100%
+  Trainer AI predicted (200 draws): Wrap 53%, Bug Bite 47%
+  Plan: Water Gun (plan rule: fallback-ai).
+    options: 1) Gust   2) Water Gun   3) Pound
+  You played [Enter = Water Gun]: 2
+    options: 1) Bug Bite   2) Ember   3) Wrap   unseen) fainted before moving
+  Trainer played: 1
+    Finneon's Water Gun: no critical hit (from its HP bar, read by the script)
+    Sizzlipede's HP bar after Water Gun: 14/48 px (read by the script)
+    Critical hit (Sizzlipede's Bug Bite on Finneon)? [y/N]: y
+    the simulator cannot leave 32 HP here; it takes 25 (logged)
+      Finneon used Water Gun
+      super effective
+      the foe's Sizzlipede: 8/26 HP
+      the foe's Sizzlipede used up its Oran Berry
+      the foe's Sizzlipede: 18/26 HP (Oran Berry)
+      the foe's Sizzlipede used Bug Bite
+      a critical hit
+      Finneon: 25/37 HP
+      Finneon: 21/37 HP (Wrap)
+  -> Finneon 21/37 (trapped)  vs  Sizzlipede 69%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Finneon 21/37 (trapped)  vs  Sizzlipede 69%
+  Trainer AI predicted (200 draws): Bug Bite 52%, Wrap 48%
+  Plan: Water Gun (plan rule: ko-first).
+    options: 1) Gust   2) Water Gun   3) Pound
+  You played [Enter = Water Gun]: 2
+    options: 1) Bug Bite   2) Ember   3) Wrap   unseen) fainted before moving
+  Trainer played: unseen
+    (not seen; the turn is replayed with Bug Bite)
+    Critical hit (Finneon's Water Gun on Sizzlipede)? [y/N]: n
+      Finneon used Water Gun
+      super effective
+      the foe's Sizzlipede: fainted
+      the foe's Sizzlipede fainted
+      the battle is won
+  -> Finneon 21/37 (trapped)  vs  Sizzlipede fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 100.0%, no death 99.4%, deaths per battle 0.01.

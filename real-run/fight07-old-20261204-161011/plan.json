@@ -1,0 +1,7 @@
+{
+ "lead": "Finneon",
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ }
+}

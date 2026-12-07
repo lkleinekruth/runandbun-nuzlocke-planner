@@ -1,0 +1,7 @@
+Finneon: level 12 -> 17; learn Water Pulse (level-up); hold Cheri Berry.  [Water Pulse / Water Gun / Gust / Pound]
+Horsea: level 8 -> 17; learn Bubble Beam (level-up); learn Twister (level-up); learn Leer (level-up); forget Smokescreen; hold Oran Berry.  [Bubble Beam / Bubble / Twister / Leer]
+Pancham: nothing to change.  [Leer / Feint Attack / Karate Chop / Covet]
+Chewtle: level 8 -> 17; learn Ice Fang (level-up); hold Oran Berry.  [Water Pulse / Ice Fang / Bite / Tackle]
+Houndour: level 12 -> 17; learn Fire Fang (level-up); forget Leer; hold Oran Berry.  [Ember / Bite / Fire Fang / Smog]
+Croagunk: relearn Mud-Slap (Heart Scale); forget Poison Sting.  [Mud Shot / Vacuum Wave / Sludge / Mud-Slap]
+Uses up: 1 Heart Scale.

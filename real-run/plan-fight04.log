@@ -1,0 +1,62 @@
+[fight04 real box] Youngster Allen (Route 102); box: Rookidee, Finneon, Bunnelby, Steenee, Chimchar, Houndour
+  note: Bag before this fight: 0 Heart Scales, TMs none, no Rare Candy (the campaign data).
+  note: Held items assumed owned (no 'Items:' line): Oran Berry, Pecha Berry.
+  party: Houndour, Bunnelby, Chimchar, Rookidee, Finneon, Steenee
+  screened-ai     win 100.0% [99.6%, 100.0%]  wins with deaths <=0:73.8% <=1:100.0% <=2:100.0% <=3:100.0%  removed 100.0%  deaths 0.26  errors 0
+  screened-damage win 100.0% [99.6%, 100.0%]  wins with deaths <=0:79.2% <=1:100.0% <=2:100.0% <=3:100.0%  removed 100.0%  deaths 0.21  errors 0
+round 1: moves
+round 1: items
+  item[Houndour]: 1 options, current 0.949 -> kept
+  item[Bunnelby]: 1 options, current 0.950 -> kept
+  item[Chimchar]: 1 options, current 0.952 -> kept
+  item[Rookidee]: 1 options, current 0.946 -> kept
+  item[Finneon]: 1 options, current 0.950 -> kept
+  item[Steenee]: 1 options, current 0.947 -> kept
+round 1: plan
+round 1
+  lead: 5 options, current 0.948 -> kept
+  rules: 6 options, current 0.945 -> accepted escape=True (0.992)
+  answer[Skiddo]: 6 options, current 0.990 -> accepted answer[Skiddo]=Finneon (1.000)
+  answer[Litleo]: 6 options, current 0.999 -> kept
+  answer[Psyduck]: 6 options, current 1.000 -> kept
+  pair[finneon|psyduck]: 7 options, current 0.999 -> kept
+  pair[finneon|skiddo]: 7 options, current 1.000 -> kept
+  pair[finneon|litleo]: 7 options, current 1.000 -> kept
+  pair[houndour|skiddo]: 9 options, current 1.000 -> kept
+  pair[steenee|psyduck]: 9 options, current 1.000 -> kept
+  check after round 1: deathless 100.0%
+round 1: stopping early
+  check searched: deathless 100.0%
+  final           win 100.0% [99.6%, 100.0%]  wins with deaths <=0:100.0% <=1:100.0% <=2:100.0% <=3:100.0%  removed 100.0%  deaths 0.00  errors 0
+    Houndour @ Oran Berry (Early Bird): Bite / Ember / Smog / Leer
+    Bunnelby @ Oran Berry (Cheek Pouch): Double Slap / Quick Attack / Tackle / Leer
+    Chimchar @ Oran Berry (Vital Spirit): Mach Punch / Ember / Scratch / Leer
+    Rookidee @ Oran Berry (Unnerve): Peck / Fury Attack / Leer / Sand Attack
+    Finneon @ Oran Berry (Water Veil): Water Gun / Gust / Pound
+    Steenee @ Oran Berry (Oblivious): Razor Leaf / Rapid Spin / Play Nice / Splash
+    * = changed by the search
+    Lead: Houndour
+    Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+      Skiddo -> Finneon
+    Everything else: take a sure KO when moving first; switch out of any predicted KO (margin 1.0); otherwise use the highest expected-damage move.
+  done in 3.1 min: tier searched, final win 100.0%, deathless 100.0%
+Youngster Allen (Route 102): tier searched, level cap 12
+  plan alone, 1000 battles: win 100.0%, without a death 100.0%, deaths per battle 0.00
+
+Before the fight:
+  Houndour: hold Oran Berry.  [Bite / Ember / Smog / Leer]
+  Bunnelby: hold Oran Berry.  [Double Slap / Quick Attack / Tackle / Leer]
+  Chimchar: hold Oran Berry.  [Mach Punch / Ember / Scratch / Leer]
+  Rookidee: hold Oran Berry.  [Peck / Fury Attack / Leer / Sand Attack]
+  Finneon: hold Oran Berry.  [Water Gun / Gust / Pound]
+  Steenee: hold Oran Berry.  [Razor Leaf / Rapid Spin / Play Nice / Splash]
+  Uses up: nothing.
+  Lead: Houndour.
+  Then export the box again into the run's box.txt: the fight app checks the team against it.
+
+Notes:
+  Bag before this fight: 0 Heart Scales, TMs none, no Rare Candy (the campaign data).
+  Held items assumed owned (no 'Items:' line): Oran Berry, Pecha Berry.
+
+Play it with:  python -m team_composition.real_run_app --fight-folder "real-run/fight04"
+(in the terminal: python -m battle_solver.run_battle_mirror --fight-folder "real-run/fight04")

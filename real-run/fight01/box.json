@@ -1,0 +1,50 @@
+[
+ {
+  "key": "real-1",
+  "species": "Chimchar",
+  "caught": "Chimchar",
+  "catch_level": 5,
+  "level": 12,
+  "candy": false,
+  "scales": 0,
+  "gender": "M",
+  "solo_score": 1.112,
+  "starting_moves": [
+   "Mach Punch",
+   "Scratch",
+   "Ember",
+   "Leer"
+  ],
+  "legal": [
+   "Ember",
+   "Leer",
+   "Mach Punch",
+   "Scratch"
+  ],
+  "relearn": [],
+  "set": {
+   "name": "Chimchar (real-1)",
+   "species": "Chimchar",
+   "ability": "Vital Spirit",
+   "nature": "Calm",
+   "level": 12,
+   "ivs": {
+    "hp": 25,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 21,
+    "spe": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "gender": "M"
+  }
+ }
+]

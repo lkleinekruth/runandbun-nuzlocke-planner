@@ -1,0 +1,7 @@
+Houndour: level 2 -> 12; learn Bite (level-up); learn Smog (level-up).  [Ember / Bite / Smog / Leer]
+Chimchar: nothing to change.  [Ember / Mach Punch / Scratch / Leer]
+Bunnelby: level 2 -> 12; learn Double Slap (level-up); learn Quick Attack (level-up).  [Double Slap / Quick Attack / Tackle / Leer]
+Rookidee: level 5 -> 12; learn Sand Attack (level-up).  [Fury Attack / Peck / Leer / Sand Attack]
+Finneon: level 3 -> 12; learn Water Gun (level-up); learn Gust (level-up).  [Water Gun / Gust / Pound]
+Bounsweet: level 3 -> 12; evolve into Steenee; learn Razor Leaf (level-up); learn Rapid Spin (level-up); learn Play Nice (level-up).  [Razor Leaf / Rapid Spin / Play Nice / Splash]
+Uses up: nothing.

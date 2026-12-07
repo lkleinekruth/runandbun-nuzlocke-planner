@@ -1,0 +1,188 @@
+[
+ {
+  "name": "Corvisquire (real-5)",
+  "species": "Corvisquire",
+  "ability": "Unnerve",
+  "nature": "Lonely",
+  "level": 21,
+  "ivs": {
+   "hp": 26,
+   "atk": 24,
+   "def": 6,
+   "spa": 18,
+   "spd": 1,
+   "spe": 12
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Pluck",
+   "Peck",
+   "Secret Power",
+   "Steel Wing"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Lumineon (real-1)",
+  "species": "Lumineon",
+  "ability": "Water Veil",
+  "nature": "Docile",
+  "level": 22,
+  "ivs": {
+   "hp": 29,
+   "atk": 12,
+   "def": 25,
+   "spa": 14,
+   "spd": 17,
+   "spe": 20
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Bounce",
+   "Air Cutter",
+   "Gust",
+   "Defog"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Monferno (real-4)",
+  "species": "Monferno",
+  "ability": "Vital Spirit",
+  "nature": "Calm",
+  "level": 21,
+  "ivs": {
+   "hp": 25,
+   "atk": 31,
+   "def": 31,
+   "spa": 31,
+   "spd": 21,
+   "spe": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Low Sweep",
+   "Flame Wheel",
+   "Ember",
+   "Secret Power"
+  ],
+  "item": "Cheri Berry"
+ },
+ {
+  "name": "Tentacool (real-9)",
+  "species": "Tentacool",
+  "ability": "Liquid Ooze",
+  "nature": "Timid",
+  "level": 21,
+  "ivs": {
+   "hp": 24,
+   "atk": 19,
+   "def": 28,
+   "spa": 23,
+   "spd": 19,
+   "spe": 26
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Water Pulse",
+   "Acid",
+   "Confuse Ray",
+   "Hidden Power"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Croagunk (real-6)",
+  "species": "Croagunk",
+  "ability": "Poison Touch",
+  "nature": "Hardy",
+  "level": 21,
+  "ivs": {
+   "hp": 16,
+   "atk": 29,
+   "def": 21,
+   "spa": 0,
+   "spd": 31,
+   "spe": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Seismic Toss",
+   "Vacuum Wave",
+   "Hidden Power",
+   "Secret Power"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Eelektrik (real-11)",
+  "species": "Eelektrik",
+  "ability": "Levitate",
+  "nature": "Relaxed",
+  "level": 21,
+  "ivs": {
+   "hp": 14,
+   "atk": 29,
+   "def": 1,
+   "spa": 28,
+   "spd": 12,
+   "spe": 5
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Hidden Power",
+   "Flash",
+   "Thunder Wave",
+   "Shock Wave"
+  ],
+  "item": "Soft Sand"
+ }
+]

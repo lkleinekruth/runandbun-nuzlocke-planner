@@ -1,0 +1,3062 @@
+{
+ "unit": "fight27",
+ "fights": [
+  27
+ ],
+ "label": "Leader Brawly (Dewford Gym)",
+ "optional": false,
+ "box_seed": 0,
+ "starter": "Chimchar",
+ "starting_item": "Oran Berry",
+ "heart_scales": 0,
+ "trainers": [
+  "Leader Brawly"
+ ],
+ "box": [
+  "Monferno",
+  "Tentacool",
+  "Croagunk",
+  "Lumineon",
+  "Corvisquire",
+  "Eelektrik",
+  "Togedemaru",
+  "Houndour",
+  "Diggersby",
+  "Chewtle",
+  "Pancham",
+  "Steenee",
+  "Paras",
+  "Remoraid"
+ ],
+ "party": [
+  "Lumineon",
+  "Monferno",
+  "Diggersby",
+  "Corvisquire",
+  "Pancham",
+  "Croagunk"
+ ],
+ "party_keys": [
+  "real-4",
+  "real-1",
+  "real-9",
+  "real-5",
+  "real-11",
+  "real-3"
+ ],
+ "party_steps": [
+  {
+   "accepted": "Togedemaru->Croagunk",
+   "current_objective": 0.08139967918395996,
+   "best_objective": 0.20320308208465576,
+   "candidates": 48
+  },
+  {
+   "accepted": null,
+   "current_objective": 0.195481538772583,
+   "best_objective": 0.195481538772583,
+   "candidates": 48
+  }
+ ],
+ "screened_party": [
+  "Lumineon",
+  "Monferno",
+  "Diggersby",
+  "Corvisquire",
+  "Pancham",
+  "Croagunk"
+ ],
+ "screened_party_keys": [
+  "real-4",
+  "real-1",
+  "real-9",
+  "real-5",
+  "real-11",
+  "real-3"
+ ],
+ "party_restarts": [
+  {
+   "party": [
+    "real-4",
+    "real-1",
+    "real-9",
+    "real-5",
+    "real-11",
+    "real-3"
+   ],
+   "names": [
+    "Lumineon",
+    "Monferno",
+    "Diggersby",
+    "Corvisquire",
+    "Pancham",
+    "Croagunk"
+   ],
+   "rank_objective": 0.20353271484375,
+   "tier": "hard",
+   "start_policy": "ai-fallback",
+   "checks": [
+    {
+     "label": "after round 1",
+     "battles": 300,
+     "deathless": 0.013333333333333334,
+     "win": 0.9
+    },
+    {
+     "label": "after round 2",
+     "battles": 300,
+     "deathless": 0.006666666666666667,
+     "win": 0.96
+    },
+    {
+     "label": "searched",
+     "battles": 300,
+     "deathless": 0.26,
+     "win": 0.98
+    }
+   ],
+   "restarts": [],
+   "steps": 90,
+   "plan": {
+    "lead": "Corvisquire",
+    "openings": {
+     "corvisquire|kubfu": "peck",
+     "croagunk|hitmontop": "seismictoss"
+    },
+    "moves": {
+     "lumineon|lopunny": "secretpower",
+     "lumineon|poliwhirl": "secretpower",
+     "monferno|lopunny": "machpunch"
+    },
+    "escapes": {
+     "lumineon|lopunny": "auto"
+    },
+    "answers": {
+     "combusken": [
+      "diggersby"
+     ],
+     "hitmontop": [
+      "croagunk"
+     ],
+     "kubfu": [
+      "corvisquire"
+     ],
+     "lopunny": [
+      "diggersby",
+      "monferno"
+     ],
+     "poliwhirl": [
+      "lumineon"
+     ],
+     "scraggy": [
+      "pancham"
+     ]
+    }
+   },
+   "final_setup": {
+    "format_id": "gen8runbun@@@Run and Bun Base PP",
+    "trainer": "Leader Brawly",
+    "player_team": [
+     {
+      "name": "Lumineon (real-4)",
+      "species": "Lumineon",
+      "ability": "Water Veil",
+      "nature": "Docile",
+      "level": 22,
+      "ivs": {
+       "hp": 29,
+       "atk": 12,
+       "def": 25,
+       "spa": 14,
+       "spd": 17,
+       "spe": 20
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "F",
+      "moves": [
+       "Bounce",
+       "Air Cutter",
+       "Gust",
+       "Secret Power"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Monferno (real-1)",
+      "species": "Monferno",
+      "ability": "Vital Spirit",
+      "nature": "Calm",
+      "level": 21,
+      "ivs": {
+       "hp": 25,
+       "atk": 31,
+       "def": 31,
+       "spa": 31,
+       "spd": 21,
+       "spe": 31
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Low Sweep",
+       "Mach Punch",
+       "Flame Wheel",
+       "Hidden Power"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Diggersby (real-9)",
+      "species": "Diggersby",
+      "ability": "Cheek Pouch",
+      "nature": "Quirky",
+      "level": 21,
+      "ivs": {
+       "hp": 15,
+       "atk": 20,
+       "def": 13,
+       "spa": 14,
+       "spd": 1,
+       "spe": 26
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "F",
+      "moves": [
+       "Dig",
+       "Hidden Power",
+       "Quick Attack",
+       "Secret Power"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Corvisquire (real-5)",
+      "species": "Corvisquire",
+      "ability": "Unnerve",
+      "nature": "Lonely",
+      "level": 21,
+      "ivs": {
+       "hp": 26,
+       "atk": 24,
+       "def": 6,
+       "spa": 18,
+       "spd": 1,
+       "spe": 12
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Pluck",
+       "Peck",
+       "Secret Power",
+       "Hidden Power"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Pancham (real-11)",
+      "species": "Pancham",
+      "ability": "Iron Fist",
+      "nature": "Quirky",
+      "level": 21,
+      "ivs": {
+       "hp": 0,
+       "atk": 31,
+       "def": 23,
+       "spa": 1,
+       "spd": 2,
+       "spe": 30
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Circle Throw",
+       "Covet",
+       "Karate Chop",
+       "Secret Power"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Croagunk (real-3)",
+      "species": "Croagunk",
+      "ability": "Poison Touch",
+      "nature": "Hardy",
+      "level": 21,
+      "ivs": {
+       "hp": 16,
+       "atk": 29,
+       "def": 21,
+       "spa": 0,
+       "spd": 31,
+       "spe": 31
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Seismic Toss",
+       "Hidden Power",
+       "Sludge",
+       "Secret Power"
+      ],
+      "item": "Oran Berry"
+     }
+    ],
+    "opponent_team": [
+     {
+      "species": "Kubfu",
+      "level": 20,
+      "moves": [
+       "Brick Break",
+       "Mega Punch",
+       "Zen Headbutt",
+       "Sucker Punch"
+      ],
+      "nature": "Jolly",
+      "ability": "Inner Focus",
+      "item": "Iapapa Berry"
+     },
+     {
+      "species": "Lopunny",
+      "level": 19,
+      "moves": [
+       "Retaliate",
+       "Headbutt",
+       "Drain Punch"
+      ],
+      "nature": "Jolly",
+      "ability": "Limber",
+      "item": "Eject Button"
+     },
+     {
+      "species": "Combusken",
+      "level": 20,
+      "moves": [
+       "Double Kick",
+       "Incinerate",
+       "Thunder Punch",
+       "Work Up"
+      ],
+      "nature": "Naughty",
+      "ability": "Speed Boost",
+      "item": "Lum Berry"
+     },
+     {
+      "species": "Hitmontop",
+      "level": 20,
+      "moves": [
+       "Mach Punch",
+       "Rock Slide",
+       "Fake Out",
+       "Pursuit"
+      ],
+      "nature": "Adamant",
+      "ability": "Technician",
+      "item": "Protective Pads"
+     },
+     {
+      "species": "Poliwhirl",
+      "level": 19,
+      "moves": [
+       "Bubble Beam",
+       "Ice Beam",
+       "Hidden Power Grass",
+       "Superpower"
+      ],
+      "nature": "Mild",
+      "ability": "Water Absorb",
+      "item": "Expert Belt",
+      "ivs": {
+       "hp": 31,
+       "atk": 31,
+       "def": 31,
+       "spa": 30,
+       "spd": 31,
+       "spe": 31
+      }
+     },
+     {
+      "species": "Scraggy",
+      "level": 21,
+      "moves": [
+       "Feint Attack",
+       "Power Up Punch",
+       "Rock Tomb",
+       "Rest"
+      ],
+      "nature": "Impish",
+      "ability": "Shed Skin",
+      "item": "Eviolite"
+     }
+    ],
+    "max_turns": 100
+   },
+   "battles": 181556,
+   "seconds": 2033,
+   "objective": 0.6175201416015625,
+   "validation": {
+    "battles": 2000,
+    "wins": 1970,
+    "win_rate": 0.985,
+    "win_rate_95ci": [
+     0.9786674260479482,
+     0.9894729698795544
+    ],
+    "deathless_wins": 533,
+    "mean_removed": 5.9805,
+    "soft_win": 0.9915,
+    "removed_fraction": 0.99675,
+    "mean_player_fainted": 1.993,
+    "errors": 0,
+    "death_histogram": {
+     "0": 533,
+     "1": 178,
+     "2": 482,
+     "3": 536,
+     "4": 149,
+     "5": 92,
+     "6": 30
+    },
+    "removed_histogram": {
+     "3": 2,
+     "4": 5,
+     "5": 23,
+     "6": 1970
+    },
+    "win_death_histogram": {
+     "0": 533,
+     "1": 178,
+     "2": 482,
+     "3": 536,
+     "4": 149,
+     "5": 92
+    },
+    "win_within_deaths": {
+     "0": 0.2665,
+     "1": 0.3555,
+     "2": 0.5965,
+     "3": 0.8645,
+     "4": 0.939,
+     "5": 0.985
+    },
+    "nuzlocke_value": 0.6175201416015625
+   }
+  },
+  {
+   "party": [
+    "real-4",
+    "real-1",
+    "real-5",
+    "real-11",
+    "real-6",
+    "real-3"
+   ],
+   "names": [
+    "Lumineon",
+    "Monferno",
+    "Corvisquire",
+    "Pancham",
+    "Eelektrik",
+    "Croagunk"
+   ],
+   "rank_objective": 0.19623779296875,
+   "tier": "hard",
+   "start_policy": "damage-fallback",
+   "checks": [
+    {
+     "label": "after round 1",
+     "battles": 300,
+     "deathless": 0.0033333333333333335,
+     "win": 0.9033333333333333
+    },
+    {
+     "label": "after round 2",
+     "battles": 300,
+     "deathless": 0.04666666666666667,
+     "win": 0.8833333333333333
+    },
+    {
+     "label": "searched",
+     "battles": 300,
+     "deathless": 0.05333333333333334,
+     "win": 0.86
+    }
+   ],
+   "restarts": [],
+   "steps": 90,
+   "plan": {
+    "lead": "Lumineon",
+    "openings": {
+     "pancham|scraggy": "circlethrow"
+    },
+    "moves": {
+     "croagunk|lopunny": "vacuumwave",
+     "eelektrik|poliwhirl": "thunderwave",
+     "monferno|lopunny": "machpunch"
+    },
+    "escapes": {
+     "croagunk|hitmontop": "auto"
+    },
+    "rules": {
+     "escapeMargin": 1.25,
+     "fallback": "damage"
+    },
+    "answers": {
+     "hitmontop": [
+      "croagunk"
+     ],
+     "kubfu": [
+      "corvisquire"
+     ],
+     "lopunny": [
+      "monferno",
+      "croagunk"
+     ],
+     "poliwhirl": [
+      "eelektrik"
+     ],
+     "scraggy": [
+      "pancham"
+     ]
+    }
+   },
+   "final_setup": {
+    "format_id": "gen8runbun@@@Run and Bun Base PP",
+    "trainer": "Leader Brawly",
+    "player_team": [
+     {
+      "name": "Lumineon (real-4)",
+      "species": "Lumineon",
+      "ability": "Water Veil",
+      "nature": "Docile",
+      "level": 22,
+      "ivs": {
+       "hp": 29,
+       "atk": 12,
+       "def": 25,
+       "spa": 14,
+       "spd": 17,
+       "spe": 20
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "F",
+      "moves": [
+       "Bounce",
+       "Defog",
+       "Gust",
+       "Secret Power"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Monferno (real-1)",
+      "species": "Monferno",
+      "ability": "Vital Spirit",
+      "nature": "Calm",
+      "level": 21,
+      "ivs": {
+       "hp": 25,
+       "atk": 31,
+       "def": 31,
+       "spa": 31,
+       "spd": 21,
+       "spe": 31
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Low Sweep",
+       "Mach Punch",
+       "Flame Wheel",
+       "Hidden Power"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Corvisquire (real-5)",
+      "species": "Corvisquire",
+      "ability": "Unnerve",
+      "nature": "Lonely",
+      "level": 21,
+      "ivs": {
+       "hp": 26,
+       "atk": 24,
+       "def": 6,
+       "spa": 18,
+       "spd": 1,
+       "spe": 12
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Pluck",
+       "Peck",
+       "Secret Power",
+       "Steel Wing"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Pancham (real-11)",
+      "species": "Pancham",
+      "ability": "Iron Fist",
+      "nature": "Quirky",
+      "level": 21,
+      "ivs": {
+       "hp": 0,
+       "atk": 31,
+       "def": 23,
+       "spa": 1,
+       "spd": 2,
+       "spe": 30
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Circle Throw",
+       "Covet",
+       "Karate Chop",
+       "Secret Power"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Eelektrik (real-6)",
+      "species": "Eelektrik",
+      "ability": "Levitate",
+      "nature": "Relaxed",
+      "level": 21,
+      "ivs": {
+       "hp": 14,
+       "atk": 29,
+       "def": 1,
+       "spa": 28,
+       "spd": 12,
+       "spe": 5
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "F",
+      "moves": [
+       "Spark",
+       "Thunder Wave",
+       "Shock Wave",
+       "Secret Power"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Croagunk (real-3)",
+      "species": "Croagunk",
+      "ability": "Poison Touch",
+      "nature": "Hardy",
+      "level": 21,
+      "ivs": {
+       "hp": 16,
+       "atk": 29,
+       "def": 21,
+       "spa": 0,
+       "spd": 31,
+       "spe": 31
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Seismic Toss",
+       "Vacuum Wave",
+       "Sludge",
+       "Secret Power"
+      ],
+      "item": "Oran Berry"
+     }
+    ],
+    "opponent_team": [
+     {
+      "species": "Kubfu",
+      "level": 20,
+      "moves": [
+       "Brick Break",
+       "Mega Punch",
+       "Zen Headbutt",
+       "Sucker Punch"
+      ],
+      "nature": "Jolly",
+      "ability": "Inner Focus",
+      "item": "Iapapa Berry"
+     },
+     {
+      "species": "Lopunny",
+      "level": 19,
+      "moves": [
+       "Retaliate",
+       "Headbutt",
+       "Drain Punch"
+      ],
+      "nature": "Jolly",
+      "ability": "Limber",
+      "item": "Eject Button"
+     },
+     {
+      "species": "Combusken",
+      "level": 20,
+      "moves": [
+       "Double Kick",
+       "Incinerate",
+       "Thunder Punch",
+       "Work Up"
+      ],
+      "nature": "Naughty",
+      "ability": "Speed Boost",
+      "item": "Lum Berry"
+     },
+     {
+      "species": "Hitmontop",
+      "level": 20,
+      "moves": [
+       "Mach Punch",
+       "Rock Slide",
+       "Fake Out",
+       "Pursuit"
+      ],
+      "nature": "Adamant",
+      "ability": "Technician",
+      "item": "Protective Pads"
+     },
+     {
+      "species": "Poliwhirl",
+      "level": 19,
+      "moves": [
+       "Bubble Beam",
+       "Ice Beam",
+       "Hidden Power Grass",
+       "Superpower"
+      ],
+      "nature": "Mild",
+      "ability": "Water Absorb",
+      "item": "Expert Belt",
+      "ivs": {
+       "hp": 31,
+       "atk": 31,
+       "def": 31,
+       "spa": 30,
+       "spd": 31,
+       "spe": 31
+      }
+     },
+     {
+      "species": "Scraggy",
+      "level": 21,
+      "moves": [
+       "Feint Attack",
+       "Power Up Punch",
+       "Rock Tomb",
+       "Rest"
+      ],
+      "nature": "Impish",
+      "ability": "Shed Skin",
+      "item": "Eviolite"
+     }
+    ],
+    "max_turns": 100
+   },
+   "battles": 182068,
+   "seconds": 1464,
+   "objective": 0.4958524322509766,
+   "validation": {
+    "battles": 2000,
+    "wins": 1758,
+    "win_rate": 0.879,
+    "win_rate_95ci": [
+     0.8639754880915621,
+     0.8925713367672491
+    ],
+    "deathless_wins": 49,
+    "mean_removed": 5.8125,
+    "soft_win": 0.9250625,
+    "removed_fraction": 0.96875,
+    "mean_player_fainted": 2.6615,
+    "errors": 0,
+    "death_histogram": {
+     "0": 49,
+     "1": 409,
+     "2": 670,
+     "3": 450,
+     "4": 128,
+     "5": 52,
+     "6": 242
+    },
+    "removed_histogram": {
+     "3": 35,
+     "4": 63,
+     "5": 144,
+     "6": 1758
+    },
+    "win_death_histogram": {
+     "0": 49,
+     "1": 409,
+     "2": 670,
+     "3": 450,
+     "4": 128,
+     "5": 52
+    },
+    "win_within_deaths": {
+     "0": 0.0245,
+     "1": 0.229,
+     "2": 0.564,
+     "3": 0.789,
+     "4": 0.853,
+     "5": 0.879
+    },
+    "nuzlocke_value": 0.4958524322509766
+   }
+  },
+  {
+   "party": [
+    "real-4",
+    "real-1",
+    "real-5",
+    "real-11",
+    "real-3",
+    "real-14"
+   ],
+   "names": [
+    "Lumineon",
+    "Monferno",
+    "Corvisquire",
+    "Pancham",
+    "Croagunk",
+    "Remoraid"
+   ],
+   "rank_objective": 0.17288909912109374,
+   "tier": "hard",
+   "start_policy": "ai-fallback",
+   "checks": [
+    {
+     "label": "after round 1",
+     "battles": 300,
+     "deathless": 0.0,
+     "win": 0.7133333333333334
+    },
+    {
+     "label": "after round 2",
+     "battles": 300,
+     "deathless": 0.0,
+     "win": 0.8466666666666667
+    },
+    {
+     "label": "searched",
+     "battles": 300,
+     "deathless": 0.0,
+     "win": 0.8066666666666666
+    }
+   ],
+   "restarts": [],
+   "steps": 90,
+   "plan": {
+    "lead": "Lumineon",
+    "openings": {
+     "corvisquire|lopunny": "secretpower",
+     "lumineon|combusken": "aircutter",
+     "lumineon|kubfu": "aircutter"
+    },
+    "moves": {
+     "corvisquire|kubfu": "pluck",
+     "croagunk|hitmontop": "seismictoss",
+     "monferno|combusken": "lowsweep"
+    },
+    "answers": {
+     "hitmontop": [
+      "croagunk"
+     ],
+     "kubfu": [
+      "corvisquire"
+     ],
+     "poliwhirl": [
+      "lumineon"
+     ],
+     "scraggy": [
+      "pancham"
+     ]
+    }
+   },
+   "final_setup": {
+    "format_id": "gen8runbun@@@Run and Bun Base PP",
+    "trainer": "Leader Brawly",
+    "player_team": [
+     {
+      "name": "Lumineon (real-4)",
+      "species": "Lumineon",
+      "ability": "Water Veil",
+      "nature": "Docile",
+      "level": 22,
+      "ivs": {
+       "hp": 29,
+       "atk": 12,
+       "def": 25,
+       "spa": 14,
+       "spd": 17,
+       "spe": 20
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "F",
+      "moves": [
+       "Bounce",
+       "Air Cutter",
+       "Gust",
+       "Secret Power"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Monferno (real-1)",
+      "species": "Monferno",
+      "ability": "Vital Spirit",
+      "nature": "Calm",
+      "level": 21,
+      "ivs": {
+       "hp": 25,
+       "atk": 31,
+       "def": 31,
+       "spa": 31,
+       "spd": 21,
+       "spe": 31
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Low Sweep",
+       "Mach Punch",
+       "Flame Wheel",
+       "Hidden Power"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Corvisquire (real-5)",
+      "species": "Corvisquire",
+      "ability": "Unnerve",
+      "nature": "Lonely",
+      "level": 21,
+      "ivs": {
+       "hp": 26,
+       "atk": 24,
+       "def": 6,
+       "spa": 18,
+       "spd": 1,
+       "spe": 12
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Pluck",
+       "Peck",
+       "Secret Power",
+       "Steel Wing"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Pancham (real-11)",
+      "species": "Pancham",
+      "ability": "Iron Fist",
+      "nature": "Quirky",
+      "level": 21,
+      "ivs": {
+       "hp": 0,
+       "atk": 31,
+       "def": 23,
+       "spa": 1,
+       "spd": 2,
+       "spe": 30
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Circle Throw",
+       "Covet",
+       "Karate Chop",
+       "Secret Power"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Croagunk (real-3)",
+      "species": "Croagunk",
+      "ability": "Poison Touch",
+      "nature": "Hardy",
+      "level": 21,
+      "ivs": {
+       "hp": 16,
+       "atk": 29,
+       "def": 21,
+       "spa": 0,
+       "spd": 31,
+       "spe": 31
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Seismic Toss",
+       "Vacuum Wave",
+       "Sludge",
+       "Secret Power"
+      ],
+      "item": "Oran Berry"
+     },
+     {
+      "name": "Remoraid (real-14)",
+      "species": "Remoraid",
+      "ability": "Hustle",
+      "nature": "Hasty",
+      "level": 21,
+      "ivs": {
+       "hp": 20,
+       "atk": 1,
+       "def": 27,
+       "spa": 2,
+       "spd": 3,
+       "spe": 11
+      },
+      "evs": {
+       "hp": 0,
+       "atk": 0,
+       "def": 0,
+       "spa": 0,
+       "spd": 0,
+       "spe": 0
+      },
+      "gender": "M",
+      "moves": [
+       "Bubble Beam",
+       "Secret Power",
+       "Psybeam",
+       "Water Gun"
+      ],
+      "item": "Oran Berry"
+     }
+    ],
+    "opponent_team": [
+     {
+      "species": "Kubfu",
+      "level": 20,
+      "moves": [
+       "Brick Break",
+       "Mega Punch",
+       "Zen Headbutt",
+       "Sucker Punch"
+      ],
+      "nature": "Jolly",
+      "ability": "Inner Focus",
+      "item": "Iapapa Berry"
+     },
+     {
+      "species": "Lopunny",
+      "level": 19,
+      "moves": [
+       "Retaliate",
+       "Headbutt",
+       "Drain Punch"
+      ],
+      "nature": "Jolly",
+      "ability": "Limber",
+      "item": "Eject Button"
+     },
+     {
+      "species": "Combusken",
+      "level": 20,
+      "moves": [
+       "Double Kick",
+       "Incinerate",
+       "Thunder Punch",
+       "Work Up"
+      ],
+      "nature": "Naughty",
+      "ability": "Speed Boost",
+      "item": "Lum Berry"
+     },
+     {
+      "species": "Hitmontop",
+      "level": 20,
+      "moves": [
+       "Mach Punch",
+       "Rock Slide",
+       "Fake Out",
+       "Pursuit"
+      ],
+      "nature": "Adamant",
+      "ability": "Technician",
+      "item": "Protective Pads"
+     },
+     {
+      "species": "Poliwhirl",
+      "level": 19,
+      "moves": [
+       "Bubble Beam",
+       "Ice Beam",
+       "Hidden Power Grass",
+       "Superpower"
+      ],
+      "nature": "Mild",
+      "ability": "Water Absorb",
+      "item": "Expert Belt",
+      "ivs": {
+       "hp": 31,
+       "atk": 31,
+       "def": 31,
+       "spa": 30,
+       "spd": 31,
+       "spe": 31
+      }
+     },
+     {
+      "species": "Scraggy",
+      "level": 21,
+      "moves": [
+       "Feint Attack",
+       "Power Up Punch",
+       "Rock Tomb",
+       "Rest"
+      ],
+      "nature": "Impish",
+      "ability": "Shed Skin",
+      "item": "Eviolite"
+     }
+    ],
+    "max_turns": 100
+   },
+   "battles": 182516,
+   "seconds": 1890,
+   "objective": 0.38964649200439455,
+   "validation": {
+    "battles": 2000,
+    "wins": 1653,
+    "win_rate": 0.8265,
+    "win_rate_95ci": [
+     0.8092818294903797,
+     0.8424662927164853
+    ],
+    "deathless_wins": 0,
+    "mean_removed": 5.7,
+    "soft_win": 0.88378125,
+    "removed_fraction": 0.9500000000000001,
+    "mean_player_fainted": 3.4065,
+    "errors": 0,
+    "death_histogram": {
+     "1": 79,
+     "2": 678,
+     "3": 455,
+     "4": 274,
+     "5": 167,
+     "6": 347
+    },
+    "removed_histogram": {
+     "2": 1,
+     "3": 32,
+     "4": 186,
+     "5": 128,
+     "6": 1653
+    },
+    "win_death_histogram": {
+     "1": 79,
+     "2": 678,
+     "3": 455,
+     "4": 274,
+     "5": 167
+    },
+    "win_within_deaths": {
+     "0": 0.0,
+     "1": 0.0395,
+     "2": 0.3785,
+     "3": 0.606,
+     "4": 0.743,
+     "5": 0.8265
+    },
+    "nuzlocke_value": 0.38964649200439455
+   }
+  },
+  {
+   "chosen": 0
+  }
+ ],
+ "tier": "hard",
+ "checks": [
+  {
+   "label": "after round 1",
+   "battles": 300,
+   "deathless": 0.013333333333333334,
+   "win": 0.9
+  },
+  {
+   "label": "after round 2",
+   "battles": 300,
+   "deathless": 0.006666666666666667,
+   "win": 0.96
+  },
+  {
+   "label": "searched",
+   "battles": 300,
+   "deathless": 0.26,
+   "win": 0.98
+  }
+ ],
+ "restarts": [],
+ "reports": [
+  {
+   "label": "screened-ai",
+   "plan": {},
+   "team": [
+    {
+     "name": "Lumineon (real-4)",
+     "species": "Lumineon",
+     "ability": "Water Veil",
+     "nature": "Docile",
+     "level": 22,
+     "ivs": {
+      "hp": 29,
+      "atk": 12,
+      "def": 25,
+      "spa": 14,
+      "spd": 17,
+      "spe": 20
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Bounce",
+      "Air Cutter",
+      "Gust",
+      "Secret Power"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Monferno (real-1)",
+     "species": "Monferno",
+     "ability": "Vital Spirit",
+     "nature": "Calm",
+     "level": 21,
+     "ivs": {
+      "hp": 25,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 21,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Low Sweep",
+      "Mach Punch",
+      "Flame Wheel",
+      "Hidden Power"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Diggersby (real-9)",
+     "species": "Diggersby",
+     "ability": "Cheek Pouch",
+     "nature": "Quirky",
+     "level": 21,
+     "ivs": {
+      "hp": 15,
+      "atk": 20,
+      "def": 13,
+      "spa": 14,
+      "spd": 1,
+      "spe": 26
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Dig",
+      "Take Down",
+      "Quick Attack",
+      "Secret Power"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Corvisquire (real-5)",
+     "species": "Corvisquire",
+     "ability": "Unnerve",
+     "nature": "Lonely",
+     "level": 21,
+     "ivs": {
+      "hp": 26,
+      "atk": 24,
+      "def": 6,
+      "spa": 18,
+      "spd": 1,
+      "spe": 12
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Pluck",
+      "Peck",
+      "Secret Power",
+      "Steel Wing"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Pancham (real-11)",
+     "species": "Pancham",
+     "ability": "Iron Fist",
+     "nature": "Quirky",
+     "level": 21,
+     "ivs": {
+      "hp": 0,
+      "atk": 31,
+      "def": 23,
+      "spa": 1,
+      "spd": 2,
+      "spe": 30
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Circle Throw",
+      "Covet",
+      "Karate Chop",
+      "Secret Power"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Croagunk (real-3)",
+     "species": "Croagunk",
+     "ability": "Poison Touch",
+     "nature": "Hardy",
+     "level": 21,
+     "ivs": {
+      "hp": 16,
+      "atk": 29,
+      "def": 21,
+      "spa": 0,
+      "spd": 31,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Seismic Toss",
+      "Vacuum Wave",
+      "Sludge",
+      "Secret Power"
+     ],
+     "item": "Oran Berry"
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 723,
+    "win_rate": 0.723,
+    "win_rate_95ci": [
+     0.6944492173416589,
+     0.749843985888811
+    ],
+    "deathless_wins": 0,
+    "mean_removed": 5.542,
+    "soft_win": 0.8211875,
+    "removed_fraction": 0.9236666666666666,
+    "mean_player_fainted": 5.14,
+    "errors": 0,
+    "death_histogram": {
+     "3": 6,
+     "4": 125,
+     "5": 592,
+     "6": 277
+    },
+    "removed_histogram": {
+     "2": 1,
+     "3": 37,
+     "4": 104,
+     "5": 135,
+     "6": 723
+    },
+    "win_death_histogram": {
+     "3": 6,
+     "4": 125,
+     "5": 592
+    },
+    "win_within_deaths": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.006,
+     "4": 0.131,
+     "5": 0.723
+    },
+    "nuzlocke_value": 0.2000416717529297
+   },
+   "objective": 0.2000416717529297,
+   "ko_share": {
+    "Kubfu": 1.0,
+    "Lopunny": 0.866,
+    "Combusken": 0.994,
+    "Hitmontop": 0.993,
+    "Poliwhirl": 0.877,
+    "Scraggy": 0.812
+   },
+   "death_pairs": {
+    "lumineon|combusken": 788,
+    "monferno|hitmontop": 758,
+    "diggersby|hitmontop": 684,
+    "corvisquire|lopunny": 641,
+    "pancham|scraggy": 295,
+    "pancham|lopunny": 293,
+    "pancham|poliwhirl": 224,
+    "lumineon|lopunny": 204,
+    "monferno|poliwhirl": 169,
+    "corvisquire|poliwhirl": 162,
+    "corvisquire|hitmontop": 138,
+    "diggersby|scraggy": 124
+   }
+  },
+  {
+   "label": "final",
+   "plan": {
+    "lead": "Corvisquire",
+    "openings": {
+     "corvisquire|kubfu": "peck",
+     "croagunk|hitmontop": "seismictoss"
+    },
+    "moves": {
+     "lumineon|lopunny": "secretpower",
+     "lumineon|poliwhirl": "secretpower",
+     "monferno|lopunny": "machpunch"
+    },
+    "escapes": {
+     "lumineon|lopunny": "auto"
+    },
+    "answers": {
+     "combusken": [
+      "diggersby"
+     ],
+     "hitmontop": [
+      "croagunk"
+     ],
+     "kubfu": [
+      "corvisquire"
+     ],
+     "lopunny": [
+      "diggersby",
+      "monferno"
+     ],
+     "poliwhirl": [
+      "lumineon"
+     ],
+     "scraggy": [
+      "pancham"
+     ]
+    }
+   },
+   "team": [
+    {
+     "name": "Lumineon (real-4)",
+     "species": "Lumineon",
+     "ability": "Water Veil",
+     "nature": "Docile",
+     "level": 22,
+     "ivs": {
+      "hp": 29,
+      "atk": 12,
+      "def": 25,
+      "spa": 14,
+      "spd": 17,
+      "spe": 20
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Bounce",
+      "Air Cutter",
+      "Gust",
+      "Secret Power"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Monferno (real-1)",
+     "species": "Monferno",
+     "ability": "Vital Spirit",
+     "nature": "Calm",
+     "level": 21,
+     "ivs": {
+      "hp": 25,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 21,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Low Sweep",
+      "Mach Punch",
+      "Flame Wheel",
+      "Hidden Power"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Diggersby (real-9)",
+     "species": "Diggersby",
+     "ability": "Cheek Pouch",
+     "nature": "Quirky",
+     "level": 21,
+     "ivs": {
+      "hp": 15,
+      "atk": 20,
+      "def": 13,
+      "spa": 14,
+      "spd": 1,
+      "spe": 26
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Dig",
+      "Hidden Power",
+      "Quick Attack",
+      "Secret Power"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Corvisquire (real-5)",
+     "species": "Corvisquire",
+     "ability": "Unnerve",
+     "nature": "Lonely",
+     "level": 21,
+     "ivs": {
+      "hp": 26,
+      "atk": 24,
+      "def": 6,
+      "spa": 18,
+      "spd": 1,
+      "spe": 12
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Pluck",
+      "Peck",
+      "Secret Power",
+      "Hidden Power"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Pancham (real-11)",
+     "species": "Pancham",
+     "ability": "Iron Fist",
+     "nature": "Quirky",
+     "level": 21,
+     "ivs": {
+      "hp": 0,
+      "atk": 31,
+      "def": 23,
+      "spa": 1,
+      "spd": 2,
+      "spe": 30
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Circle Throw",
+      "Covet",
+      "Karate Chop",
+      "Secret Power"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Croagunk (real-3)",
+     "species": "Croagunk",
+     "ability": "Poison Touch",
+     "nature": "Hardy",
+     "level": 21,
+     "ivs": {
+      "hp": 16,
+      "atk": 29,
+      "def": 21,
+      "spa": 0,
+      "spd": 31,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Seismic Toss",
+      "Hidden Power",
+      "Sludge",
+      "Secret Power"
+     ],
+     "item": "Oran Berry"
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 985,
+    "win_rate": 0.985,
+    "win_rate_95ci": [
+     0.9753988052083976,
+     0.9908891031628037
+    ],
+    "deathless_wins": 264,
+    "mean_removed": 5.982,
+    "soft_win": 0.99175,
+    "removed_fraction": 0.997,
+    "mean_player_fainted": 1.998,
+    "errors": 0,
+    "death_histogram": {
+     "0": 264,
+     "1": 85,
+     "2": 245,
+     "3": 272,
+     "4": 78,
+     "5": 41,
+     "6": 15
+    },
+    "removed_histogram": {
+     "4": 3,
+     "5": 12,
+     "6": 985
+    },
+    "win_death_histogram": {
+     "0": 264,
+     "1": 85,
+     "2": 245,
+     "3": 272,
+     "4": 78,
+     "5": 41
+    },
+    "win_within_deaths": {
+     "0": 0.264,
+     "1": 0.349,
+     "2": 0.594,
+     "3": 0.866,
+     "4": 0.944,
+     "5": 0.985
+    },
+    "nuzlocke_value": 0.6159230346679687
+   },
+   "objective": 0.6159230346679687,
+   "ko_share": {
+    "Kubfu": 1.0,
+    "Lopunny": 0.998,
+    "Combusken": 1.0,
+    "Hitmontop": 0.998,
+    "Poliwhirl": 1.0,
+    "Scraggy": 0.986
+   },
+   "death_pairs": {
+    "croagunk|hitmontop": 544,
+    "diggersby|lopunny": 314,
+    "diggersby|hitmontop": 309,
+    "lumineon|hitmontop": 250,
+    "corvisquire|kubfu": 168,
+    "monferno|lopunny": 68,
+    "lumineon|combusken": 62,
+    "monferno|hitmontop": 61,
+    "diggersby|combusken": 60,
+    "croagunk|lopunny": 39,
+    "lumineon|lopunny": 33,
+    "pancham|scraggy": 27
+   }
+  }
+ ],
+ "start_policy": "ai-fallback",
+ "screened_policies": {
+  "ai-fallback": {
+   "battles": 1000,
+   "wins": 723,
+   "win_rate": 0.723,
+   "win_rate_95ci": [
+    0.6944492173416589,
+    0.749843985888811
+   ],
+   "deathless_wins": 0,
+   "mean_removed": 5.542,
+   "soft_win": 0.8211875,
+   "removed_fraction": 0.9236666666666666,
+   "mean_player_fainted": 5.14,
+   "errors": 0,
+   "death_histogram": {
+    "3": 6,
+    "4": 125,
+    "5": 592,
+    "6": 277
+   },
+   "removed_histogram": {
+    "2": 1,
+    "3": 37,
+    "4": 104,
+    "5": 135,
+    "6": 723
+   },
+   "win_death_histogram": {
+    "3": 6,
+    "4": 125,
+    "5": 592
+   },
+   "win_within_deaths": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.006,
+    "4": 0.131,
+    "5": 0.723
+   },
+   "nuzlocke_value": 0.2000416717529297
+  },
+  "damage-fallback": {
+   "battles": 1000,
+   "wins": 684,
+   "win_rate": 0.684,
+   "win_rate_95ci": [
+    0.6545268222727973,
+    0.7120648790474111
+   ],
+   "deathless_wins": 0,
+   "mean_removed": 5.477,
+   "soft_win": 0.794875,
+   "removed_fraction": 0.9128333333333334,
+   "mean_player_fainted": 5.194,
+   "errors": 0,
+   "death_histogram": {
+    "3": 5,
+    "4": 112,
+    "5": 567,
+    "6": 316
+   },
+   "removed_histogram": {
+    "3": 37,
+    "4": 133,
+    "5": 146,
+    "6": 684
+   },
+   "win_death_histogram": {
+    "3": 5,
+    "4": 112,
+    "5": 567
+   },
+   "win_within_deaths": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.005,
+    "4": 0.117,
+    "5": 0.684
+   },
+   "nuzlocke_value": 0.19183200073242188
+  }
+ },
+ "final_deathless": 0.264,
+ "final_stages": null,
+ "death_pairs": {
+  "croagunk|hitmontop": 544,
+  "diggersby|lopunny": 314,
+  "diggersby|hitmontop": 309,
+  "lumineon|hitmontop": 250,
+  "corvisquire|kubfu": 168,
+  "monferno|lopunny": 68,
+  "lumineon|combusken": 62,
+  "monferno|hitmontop": 61,
+  "diggersby|combusken": 60,
+  "croagunk|lopunny": 39,
+  "lumineon|lopunny": 33,
+  "pancham|scraggy": 27
+ },
+ "ko_share": {
+  "Kubfu": 1.0,
+  "Lopunny": 0.998,
+  "Combusken": 1.0,
+  "Hitmontop": 0.998,
+  "Poliwhirl": 1.0,
+  "Scraggy": 0.986
+ },
+ "steps": [
+  {
+   "kind": "moves",
+   "member": "Lumineon",
+   "accepted": "gust->flash",
+   "current_objective": 0.19227166609330612,
+   "best_objective": 0.1979844786904075,
+   "candidates": 16
+  },
+  {
+   "kind": "moves",
+   "member": "Monferno",
+   "accepted": null,
+   "current_objective": 0.20462894439697266,
+   "best_objective": 0.20462894439697266,
+   "candidates": 8
+  },
+  {
+   "kind": "moves",
+   "member": "Diggersby",
+   "accepted": "takedown->hiddenpower",
+   "current_objective": 0.20233726501464844,
+   "best_objective": 0.23001883246681906,
+   "candidates": 8
+  },
+  {
+   "kind": "moves",
+   "member": "Corvisquire",
+   "accepted": null,
+   "current_objective": 0.22326902909712357,
+   "best_objective": 0.22326902909712357,
+   "candidates": 12
+  },
+  {
+   "kind": "moves",
+   "member": "Pancham",
+   "accepted": null,
+   "current_objective": 0.23808769746260208,
+   "best_objective": 0.23808769746260208,
+   "candidates": 8
+  },
+  {
+   "kind": "moves",
+   "member": "Croagunk",
+   "accepted": null,
+   "current_objective": 0.22951204126531427,
+   "best_objective": 0.22951204126531427,
+   "candidates": 8
+  },
+  {
+   "kind": "item",
+   "member": "Lumineon",
+   "accepted": null,
+   "current_objective": 0.22221331162886185,
+   "best_objective": 0.22221331162886185,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Monferno",
+   "accepted": null,
+   "current_objective": 0.22946522452614523,
+   "best_objective": 0.22946522452614523,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Diggersby",
+   "accepted": null,
+   "current_objective": 0.22005857120860706,
+   "best_objective": 0.22005857120860706,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Corvisquire",
+   "accepted": null,
+   "current_objective": 0.2326780232516202,
+   "best_objective": 0.2326780232516202,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Pancham",
+   "accepted": null,
+   "current_objective": 0.22363068840720438,
+   "best_objective": 0.22363068840720438,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Croagunk",
+   "accepted": null,
+   "current_objective": 0.23458931662819602,
+   "best_objective": 0.23458931662819602,
+   "candidates": 7
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": null,
+   "current_objective": 0.22468328475952148,
+   "best_objective": 0.22468328475952148,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": null,
+   "current_objective": 0.22288942337036133,
+   "best_objective": 0.22288942337036133,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Kubfu]",
+   "accepted": "answer[Kubfu]=Corvisquire",
+   "current_objective": 0.2245502471923828,
+   "best_objective": 0.23564600944519043,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Lopunny]",
+   "accepted": "answer[Lopunny]=Diggersby",
+   "current_objective": 0.23187947273254395,
+   "best_objective": 0.275540828704834,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Combusken]",
+   "accepted": null,
+   "current_objective": 0.2642970085144043,
+   "best_objective": 0.2642970085144043,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Hitmontop]",
+   "accepted": "answer[Hitmontop]=Croagunk",
+   "current_objective": 0.2776343822479248,
+   "best_objective": 0.3422420024871826,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Poliwhirl]",
+   "accepted": "answer[Poliwhirl]=Lumineon",
+   "current_objective": 0.3329594135284424,
+   "best_objective": 0.39176106452941895,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Scraggy]",
+   "accepted": "answer[Scraggy]=Pancham",
+   "current_objective": 0.3960059881210327,
+   "best_objective": 0.47912538051605225,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "pair[diggersby|lopunny]",
+   "accepted": null,
+   "current_objective": 0.47616108258565265,
+   "best_objective": 0.47616108258565265,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[croagunk|hitmontop]",
+   "accepted": null,
+   "current_objective": 0.45989735921223956,
+   "best_objective": 0.45989735921223956,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[corvisquire|kubfu]",
+   "accepted": null,
+   "current_objective": 0.4773836334546407,
+   "best_objective": 0.4773836334546407,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[lumineon|combusken]",
+   "accepted": null,
+   "current_objective": 0.4667652448018392,
+   "best_objective": 0.4667652448018392,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[lumineon|poliwhirl]",
+   "accepted": "moves[lumineon|poliwhirl]=secretpower",
+   "current_objective": 0.4583201805750529,
+   "best_objective": 0.4749571879704793,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[pancham|scraggy]",
+   "accepted": null,
+   "current_objective": 0.4735264778137207,
+   "best_objective": 0.4735264778137207,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|combusken]",
+   "accepted": null,
+   "current_objective": 0.4617037773132324,
+   "best_objective": 0.4617037773132324,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[diggersby|combusken]",
+   "accepted": null,
+   "current_objective": 0.474340279897054,
+   "best_objective": 0.474340279897054,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[lumineon|kubfu]",
+   "accepted": null,
+   "current_objective": 0.4796963532765706,
+   "best_objective": 0.4796963532765706,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|lopunny]",
+   "accepted": null,
+   "current_objective": 0.4813876946767171,
+   "best_objective": 0.4813876946767171,
+   "candidates": 9
+  },
+  {
+   "kind": "moves",
+   "member": "Lumineon",
+   "accepted": "flash->gust",
+   "current_objective": 0.48309352181174536,
+   "best_objective": 0.48960703069513495,
+   "candidates": 16
+  },
+  {
+   "kind": "moves",
+   "member": "Monferno",
+   "accepted": null,
+   "current_objective": 0.4724710637872869,
+   "best_objective": 0.4724710637872869,
+   "candidates": 8
+  },
+  {
+   "kind": "moves",
+   "member": "Diggersby",
+   "accepted": null,
+   "current_objective": 0.4918629906394265,
+   "best_objective": 0.4918629906394265,
+   "candidates": 8
+  },
+  {
+   "kind": "moves",
+   "member": "Corvisquire",
+   "accepted": null,
+   "current_objective": 0.4749259081753818,
+   "best_objective": 0.4749259081753818,
+   "candidates": 12
+  },
+  {
+   "kind": "moves",
+   "member": "Pancham",
+   "accepted": null,
+   "current_objective": 0.44750547409057617,
+   "best_objective": 0.44750547409057617,
+   "candidates": 8
+  },
+  {
+   "kind": "moves",
+   "member": "Croagunk",
+   "accepted": null,
+   "current_objective": 0.48963468725031073,
+   "best_objective": 0.48963468725031073,
+   "candidates": 8
+  },
+  {
+   "kind": "item",
+   "member": "Lumineon",
+   "accepted": null,
+   "current_objective": 0.4780204079367898,
+   "best_objective": 0.4780204079367898,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Monferno",
+   "accepted": null,
+   "current_objective": 0.46679566123268823,
+   "best_objective": 0.46679566123268823,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Diggersby",
+   "accepted": null,
+   "current_objective": 0.48115071383389557,
+   "best_objective": 0.48115071383389557,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Corvisquire",
+   "accepted": null,
+   "current_objective": 0.4649213444102894,
+   "best_objective": 0.4649213444102894,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Pancham",
+   "accepted": null,
+   "current_objective": 0.4798568378795277,
+   "best_objective": 0.4798568378795277,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Croagunk",
+   "accepted": null,
+   "current_objective": 0.4779599796641957,
+   "best_objective": 0.4779599796641957,
+   "candidates": 7
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": null,
+   "current_objective": 0.4924032688140869,
+   "best_objective": 0.4924032688140869,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": null,
+   "current_objective": 0.4975264072418213,
+   "best_objective": 0.4975264072418213,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Kubfu]",
+   "accepted": null,
+   "current_objective": 0.4759921232859294,
+   "best_objective": 0.4759921232859294,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Lopunny]",
+   "accepted": "answer[Lopunny]=diggersby,Monferno",
+   "current_objective": 0.4958922068277995,
+   "best_objective": 0.5032102266947428,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Combusken]",
+   "accepted": null,
+   "current_objective": 0.4791819254557292,
+   "best_objective": 0.4791819254557292,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Hitmontop]",
+   "accepted": null,
+   "current_objective": 0.48928380012512207,
+   "best_objective": 0.48928380012512207,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Poliwhirl]",
+   "accepted": null,
+   "current_objective": 0.49308355649312335,
+   "best_objective": 0.49308355649312335,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Scraggy]",
+   "accepted": null,
+   "current_objective": 0.4711698691050212,
+   "best_objective": 0.4711698691050212,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "pair[diggersby|lopunny]",
+   "accepted": null,
+   "current_objective": 0.48773829142252606,
+   "best_objective": 0.48773829142252606,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[croagunk|hitmontop]",
+   "accepted": "openings[croagunk|hitmontop]=seismictoss",
+   "current_objective": 0.4804922739664714,
+   "best_objective": 0.4863284428914388,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[corvisquire|kubfu]",
+   "accepted": null,
+   "current_objective": 0.4841490586598714,
+   "best_objective": 0.4841490586598714,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[lumineon|lopunny]",
+   "accepted": "moves[lumineon|lopunny]=secretpower",
+   "current_objective": 0.48290061950683594,
+   "best_objective": 0.4890570640563965,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[pancham|scraggy]",
+   "accepted": null,
+   "current_objective": 0.4905683994293213,
+   "best_objective": 0.4905683994293213,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[lumineon|poliwhirl]",
+   "accepted": null,
+   "current_objective": 0.49057936668395996,
+   "best_objective": 0.49057936668395996,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|combusken]",
+   "accepted": null,
+   "current_objective": 0.4877780278523763,
+   "best_objective": 0.4877780278523763,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|lopunny]",
+   "accepted": "moves[monferno|lopunny]=machpunch",
+   "current_objective": 0.47490795453389484,
+   "best_objective": 0.4810500939687093,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[diggersby|combusken]",
+   "accepted": null,
+   "current_objective": 0.47880204518636066,
+   "best_objective": 0.47880204518636066,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[lumineon|kubfu]",
+   "accepted": null,
+   "current_objective": 0.4895741939544678,
+   "best_objective": 0.4895741939544678,
+   "candidates": 13
+  },
+  {
+   "kind": "moves",
+   "member": "Lumineon",
+   "accepted": null,
+   "current_objective": 0.479300238869407,
+   "best_objective": 0.479300238869407,
+   "candidates": 16
+  },
+  {
+   "kind": "moves",
+   "member": "Monferno",
+   "accepted": null,
+   "current_objective": 0.4830343073064631,
+   "best_objective": 0.4830343073064631,
+   "candidates": 8
+  },
+  {
+   "kind": "moves",
+   "member": "Diggersby",
+   "accepted": null,
+   "current_objective": 0.48991463401100854,
+   "best_objective": 0.48991463401100854,
+   "candidates": 8
+  },
+  {
+   "kind": "moves",
+   "member": "Corvisquire",
+   "accepted": "steelwing->hiddenpower",
+   "current_objective": 0.5030912919477983,
+   "best_objective": 0.5112089677290483,
+   "candidates": 12
+  },
+  {
+   "kind": "moves",
+   "member": "Pancham",
+   "accepted": null,
+   "current_objective": 0.4732002778486772,
+   "best_objective": 0.4732002778486772,
+   "candidates": 8
+  },
+  {
+   "kind": "moves",
+   "member": "Croagunk",
+   "accepted": "vacuumwave->hiddenpower",
+   "current_objective": 0.49069734053178266,
+   "best_objective": 0.49515377391468396,
+   "candidates": 8
+  },
+  {
+   "kind": "item",
+   "member": "Lumineon",
+   "accepted": null,
+   "current_objective": 0.4891997250643643,
+   "best_objective": 0.4891997250643643,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Monferno",
+   "accepted": null,
+   "current_objective": 0.4785924391313033,
+   "best_objective": 0.4785924391313033,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Diggersby",
+   "accepted": null,
+   "current_objective": 0.49066933718594635,
+   "best_objective": 0.49066933718594635,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Corvisquire",
+   "accepted": null,
+   "current_objective": 0.4935137141834606,
+   "best_objective": 0.4935137141834606,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Pancham",
+   "accepted": null,
+   "current_objective": 0.4783255403692072,
+   "best_objective": 0.4783255403692072,
+   "candidates": 7
+  },
+  {
+   "kind": "item",
+   "member": "Croagunk",
+   "accepted": null,
+   "current_objective": 0.4955694025213068,
+   "best_objective": 0.4955694025213068,
+   "candidates": 7
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": "lead=Corvisquire",
+   "current_objective": 0.4723037878672282,
+   "best_objective": 0.49789273738861084,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": null,
+   "current_objective": 0.4961954752604167,
+   "best_objective": 0.4961954752604167,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Kubfu]",
+   "accepted": null,
+   "current_objective": 0.4938029448191325,
+   "best_objective": 0.4938029448191325,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Lopunny]",
+   "accepted": null,
+   "current_objective": 0.506120522816976,
+   "best_objective": 0.506120522816976,
+   "candidates": 10
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Combusken]",
+   "accepted": "answer[Combusken]=Diggersby",
+   "current_objective": 0.4968874454498291,
+   "best_objective": 0.5349552631378174,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Hitmontop]",
+   "accepted": null,
+   "current_objective": 0.5410305658976237,
+   "best_objective": 0.5410305658976237,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Poliwhirl]",
+   "accepted": null,
+   "current_objective": 0.5351914167404175,
+   "best_objective": 0.5351914167404175,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Scraggy]",
+   "accepted": null,
+   "current_objective": 0.5230124791463217,
+   "best_objective": 0.5230124791463217,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "pair[diggersby|lopunny]",
+   "accepted": null,
+   "current_objective": 0.5485709508260092,
+   "best_objective": 0.5485709508260092,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[croagunk|hitmontop]",
+   "accepted": null,
+   "current_objective": 0.5399114290873209,
+   "best_objective": 0.5399114290873209,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[lumineon|lopunny]",
+   "accepted": "escapes[lumineon|lopunny]=auto",
+   "current_objective": 0.5320281187693278,
+   "best_objective": 0.5677057107289633,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[corvisquire|kubfu]",
+   "accepted": "openings[corvisquire|kubfu]=peck",
+   "current_objective": 0.5706399281819662,
+   "best_objective": 0.6182950337727865,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[pancham|scraggy]",
+   "accepted": null,
+   "current_objective": 0.627207616964976,
+   "best_objective": 0.627207616964976,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[lumineon|poliwhirl]",
+   "accepted": null,
+   "current_objective": 0.6112116177876791,
+   "best_objective": 0.6112116177876791,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[diggersby|combusken]",
+   "accepted": null,
+   "current_objective": 0.6140952905019125,
+   "best_objective": 0.6140952905019125,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|lopunny]",
+   "accepted": null,
+   "current_objective": 0.6227379639943441,
+   "best_objective": 0.6227379639943441,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[monferno|hitmontop]",
+   "accepted": null,
+   "current_objective": 0.6043807665506998,
+   "best_objective": 0.6043807665506998,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[lumineon|combusken]",
+   "accepted": null,
+   "current_objective": 0.6124351819356283,
+   "best_objective": 0.6124351819356283,
+   "candidates": 9
+  }
+ ],
+ "final_setup": {
+  "format_id": "gen8runbun@@@Run and Bun Base PP",
+  "trainer": "Leader Brawly",
+  "player_team": [
+   {
+    "name": "Lumineon (real-4)",
+    "species": "Lumineon",
+    "ability": "Water Veil",
+    "nature": "Docile",
+    "level": 22,
+    "ivs": {
+     "hp": 29,
+     "atk": 12,
+     "def": 25,
+     "spa": 14,
+     "spd": 17,
+     "spe": 20
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Bounce",
+     "Air Cutter",
+     "Gust",
+     "Secret Power"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Monferno (real-1)",
+    "species": "Monferno",
+    "ability": "Vital Spirit",
+    "nature": "Calm",
+    "level": 21,
+    "ivs": {
+     "hp": 25,
+     "atk": 31,
+     "def": 31,
+     "spa": 31,
+     "spd": 21,
+     "spe": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Low Sweep",
+     "Mach Punch",
+     "Flame Wheel",
+     "Hidden Power"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Diggersby (real-9)",
+    "species": "Diggersby",
+    "ability": "Cheek Pouch",
+    "nature": "Quirky",
+    "level": 21,
+    "ivs": {
+     "hp": 15,
+     "atk": 20,
+     "def": 13,
+     "spa": 14,
+     "spd": 1,
+     "spe": 26
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Dig",
+     "Hidden Power",
+     "Quick Attack",
+     "Secret Power"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Corvisquire (real-5)",
+    "species": "Corvisquire",
+    "ability": "Unnerve",
+    "nature": "Lonely",
+    "level": 21,
+    "ivs": {
+     "hp": 26,
+     "atk": 24,
+     "def": 6,
+     "spa": 18,
+     "spd": 1,
+     "spe": 12
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Pluck",
+     "Peck",
+     "Secret Power",
+     "Hidden Power"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Pancham (real-11)",
+    "species": "Pancham",
+    "ability": "Iron Fist",
+    "nature": "Quirky",
+    "level": 21,
+    "ivs": {
+     "hp": 0,
+     "atk": 31,
+     "def": 23,
+     "spa": 1,
+     "spd": 2,
+     "spe": 30
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Circle Throw",
+     "Covet",
+     "Karate Chop",
+     "Secret Power"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Croagunk (real-3)",
+    "species": "Croagunk",
+    "ability": "Poison Touch",
+    "nature": "Hardy",
+    "level": 21,
+    "ivs": {
+     "hp": 16,
+     "atk": 29,
+     "def": 21,
+     "spa": 0,
+     "spd": 31,
+     "spe": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Seismic Toss",
+     "Hidden Power",
+     "Sludge",
+     "Secret Power"
+    ],
+    "item": "Oran Berry"
+   }
+  ],
+  "opponent_team": [
+   {
+    "species": "Kubfu",
+    "level": 20,
+    "moves": [
+     "Brick Break",
+     "Mega Punch",
+     "Zen Headbutt",
+     "Sucker Punch"
+    ],
+    "nature": "Jolly",
+    "ability": "Inner Focus",
+    "item": "Iapapa Berry"
+   },
+   {
+    "species": "Lopunny",
+    "level": 19,
+    "moves": [
+     "Retaliate",
+     "Headbutt",
+     "Drain Punch"
+    ],
+    "nature": "Jolly",
+    "ability": "Limber",
+    "item": "Eject Button"
+   },
+   {
+    "species": "Combusken",
+    "level": 20,
+    "moves": [
+     "Double Kick",
+     "Incinerate",
+     "Thunder Punch",
+     "Work Up"
+    ],
+    "nature": "Naughty",
+    "ability": "Speed Boost",
+    "item": "Lum Berry"
+   },
+   {
+    "species": "Hitmontop",
+    "level": 20,
+    "moves": [
+     "Mach Punch",
+     "Rock Slide",
+     "Fake Out",
+     "Pursuit"
+    ],
+    "nature": "Adamant",
+    "ability": "Technician",
+    "item": "Protective Pads"
+   },
+   {
+    "species": "Poliwhirl",
+    "level": 19,
+    "moves": [
+     "Bubble Beam",
+     "Ice Beam",
+     "Hidden Power Grass",
+     "Superpower"
+    ],
+    "nature": "Mild",
+    "ability": "Water Absorb",
+    "item": "Expert Belt",
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spa": 30,
+     "spd": 31,
+     "spe": 31
+    }
+   },
+   {
+    "species": "Scraggy",
+    "level": 21,
+    "moves": [
+     "Feint Attack",
+     "Power Up Punch",
+     "Rock Tomb",
+     "Rest"
+    ],
+    "nature": "Impish",
+    "ability": "Shed Skin",
+    "item": "Eviolite"
+   }
+  ],
+  "max_turns": 100
+ },
+ "seconds": 5523,
+ "timings": {
+  "party": 50.5,
+  "screened_heldout": 20.5,
+  "search": 2009.1,
+  "party_restarts": 3430.3,
+  "final_heldout": 10.1
+ },
+ "workers": 32,
+ "host": "hpc3-44",
+ "battles_played": 558844,
+ "evaluations_logged": 3926,
+ "budget": {
+  "held_out": 1000,
+  "trivial_deathless": 0.995,
+  "stop_deathless": 0.995,
+  "check_battles": 300,
+  "hard_below": 0.8,
+  "party_restarts": 3,
+  "rank_battles": 300,
+  "restarts": 0,
+  "restart_rounds": 6,
+  "restart_battles_small": 25000,
+  "restart_battles": 35000,
+  "restart_start": "scratch",
+  "validation_battles": 2000,
+  "plan": {
+   "screen_battles": 96,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "rounds": 2,
+   "top_pairs": 6,
+   "removed_weight": 0.2,
+   "objective": "nuzlocke",
+   "soft_base": 2.0,
+   "death_factor": 0.75,
+   "death_pairs": 4,
+   "death_mass": 0.0,
+   "death_mass_pairs": 14,
+   "min_improvement": 0.003,
+   "accept_z": 1.0,
+   "seed": 1,
+   "vocabulary": "base",
+   "max_battles": 0,
+   "condition_hp_levels": [
+    0.25,
+    0.5
+   ],
+   "condition_statuses": [
+    "slp"
+   ],
+   "max_condition_rules": 2,
+   "condition_pairs": 8,
+   "answer_gates": [
+    50
+   ],
+   "search_lead": true
+  },
+  "party": {
+   "screen_battles": 32,
+   "confirm_battles": 96,
+   "finalists": 3,
+   "iterations": 6,
+   "neighbours": 12
+  },
+  "moveset": {
+   "rounds": 3,
+   "screen_battles": 64,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "plan_rounds": 1,
+   "search_items": true
+  }
+ }
+}

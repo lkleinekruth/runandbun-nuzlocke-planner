@@ -1,0 +1,301 @@
+Youngster Calvin (Route 102): lead Houndour; online engine off
+
+=== Turn 1: Houndour 33/33  vs  Poochyena 100%
+  Trainer AI predicted (200 draws): Quick Attack 100%
+  Plan: switch to Steenee (plan rule: assign).
+    options: 1) Ember   2) Bite   3) Smog   4) Leer   5) switch to Chimchar   6) switch to Bunnelby   7) switch to Rookidee   8) switch to Finneon   9) switch to Steenee
+  You played [Enter = switch to Steenee]: 9
+    options: 1) Bite   2) Quick Attack   3) Sand Attack   4) switch to Lillipup   5) switch to Rookidee   unseen) fainted before moving
+  Trainer played: 2
+    Poochyena's Quick Attack: no critical hit (from your HP, read by the script)
+    Steenee's HP after Quick Attack: 32/35 (read by the script)
+      Steenee came in (35/35 HP)
+      the foe's Poochyena used Quick Attack
+      Steenee: 32/35 HP
+  -> Steenee 32/35  vs  Poochyena 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Steenee 32/35  vs  Poochyena 100%
+  Trainer AI predicted (200 draws): Bite 65%, Sand Attack 35%
+  Plan: Razor Leaf (plan rule: fallback-damage).
+    options: 1) Razor Leaf   2) Rapid Spin   3) Play Nice   4) Splash   5) switch to Chimchar   6) switch to Bunnelby   7) switch to Rookidee   8) switch to Finneon   9) switch to Houndour
+  You played [Enter = Razor Leaf]: 1
+    options: 1) Bite   2) Quick Attack   3) Sand Attack   4) switch to Lillipup   5) switch to Rookidee   unseen) fainted before moving
+  Trainer played: unseen
+    (not seen; the turn is replayed with Bite)
+    Steenee's Razor Leaf: a critical hit (from the opponent fainted before it moved)
+      Steenee used Razor Leaf
+      a critical hit
+      the foe's Poochyena: fainted
+      the foe's Poochyena fainted
+  -> Steenee 32/35  vs  Poochyena fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Steenee 32/35  vs  Poochyena fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Lillipup 100%
+    options: 1) switch to Lillipup   2) switch to Rookidee   unseen) fainted before moving
+  Trainer played: 1
+      the foe's Lillipup came in (23/23 HP)
+  -> Steenee 32/35  vs  Lillipup 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Steenee 32/35  vs  Lillipup 100%
+  Trainer AI predicted (200 draws): Tackle 40%, Bite 39%, Sand Attack 21%
+  Plan: Play Nice (plan rule: opening).
+    options: 1) Razor Leaf   2) Rapid Spin   3) Play Nice   4) Splash   5) switch to Chimchar   6) switch to Bunnelby   7) switch to Rookidee   8) switch to Finneon   9) switch to Houndour
+  You played [Enter = Play Nice]: 3
+    options: 1) Tackle   2) Bite   3) Sand Attack   4) switch to Rookidee   unseen) fainted before moving
+  Trainer played: 3
+      Steenee used Play Nice
+      the foe's Lillipup: atk -1
+      the foe's Lillipup used Sand Attack
+      Steenee: accuracy -1
+  -> Steenee 32/35 (accuracy -1)  vs  Lillipup 100% (atk -1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Steenee 32/35 (accuracy -1)  vs  Lillipup 100% (atk -1)
+  Trainer AI predicted (200 draws): Tackle 43%, Bite 38%, Sand Attack 20%
+  Plan: Razor Leaf (plan rule: fallback-damage).
+    options: 1) Razor Leaf   2) Rapid Spin   3) Play Nice   4) Splash   5) switch to Chimchar   6) switch to Bunnelby   7) switch to Rookidee   8) switch to Finneon   9) switch to Houndour
+  You played [Enter = Razor Leaf]: 1
+    options: 1) Tackle   2) Bite   3) Sand Attack   4) switch to Rookidee   unseen) fainted before moving
+  Trainer played: 3
+    (no reading from the script: answer from the bar yourself)
+    Did Steenee's Razor Leaf hit? [Y/n]: n
+      Steenee used Razor Leaf
+      Steenee missed
+      the foe's Lillipup used Sand Attack
+      Steenee: accuracy -1
+  -> Steenee 32/35 (accuracy -2)  vs  Lillipup 100% (atk -1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Steenee 32/35 (accuracy -2)  vs  Lillipup 100% (atk -1)
+  Trainer AI predicted (200 draws): Tackle 39%, Bite 32%, Sand Attack 28%
+  Plan: Razor Leaf (plan rule: fallback-damage).
+    options: 1) Razor Leaf   2) Rapid Spin   3) Play Nice   4) Splash   5) switch to Chimchar   6) switch to Bunnelby   7) switch to Rookidee   8) switch to Finneon   9) switch to Houndour
+  You played [Enter = Razor Leaf]: 1
+    options: 1) Tackle   2) Bite   3) Sand Attack   4) switch to Rookidee   unseen) fainted before moving
+  Trainer played: 2
+    Did Steenee's Razor Leaf hit? [Y/n]: n
+    Lillipup's Bite: no critical hit (from your HP, read by the script)
+    Steenee's HP after Bite: 29/35 (read by the script)
+      Steenee used Razor Leaf
+      Steenee missed
+      the foe's Lillipup used Bite
+      Steenee: 29/35 HP
+  -> Steenee 29/35 (accuracy -2)  vs  Lillipup 100% (atk -1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Steenee 29/35 (accuracy -2)  vs  Lillipup 100% (atk -1)
+  Trainer AI predicted (200 draws): Bite 41%, Tackle 36%, Sand Attack 22%
+  Plan: Razor Leaf (plan rule: fallback-damage).
+    options: 1) Razor Leaf   2) Rapid Spin   3) Play Nice   4) Splash   5) switch to Chimchar   6) switch to Bunnelby   7) switch to Rookidee   8) switch to Finneon   9) switch to Houndour
+  You played [Enter = Razor Leaf]: 1
+    options: 1) Tackle   2) Bite   3) Sand Attack   4) switch to Rookidee   unseen) fainted before moving
+  Trainer played: 3
+    Did Steenee's Razor Leaf hit? [Y/n]: n
+      Steenee used Razor Leaf
+      Steenee missed
+      the foe's Lillipup used Sand Attack
+      Steenee: accuracy -1
+  -> Steenee 29/35 (accuracy -3)  vs  Lillipup 100% (atk -1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Steenee 29/35 (accuracy -3)  vs  Lillipup 100% (atk -1)
+  Trainer AI predicted (200 draws): Tackle 38%, Bite 35%, Sand Attack 28%
+  Plan: Razor Leaf (plan rule: fallback-damage).
+    options: 1) Razor Leaf   2) Rapid Spin   3) Play Nice   4) Splash   5) switch to Chimchar   6) switch to Bunnelby   7) switch to Rookidee   8) switch to Finneon   9) switch to Houndour
+  You played [Enter = Razor Leaf]: 1
+    options: 1) Tackle   2) Bite   3) Sand Attack   4) switch to Rookidee   unseen) fainted before moving
+  Trainer played: 3
+    Did Steenee's Razor Leaf hit? [y/N]: n
+      Steenee used Razor Leaf
+      Steenee missed
+      the foe's Lillipup used Sand Attack
+      Steenee: accuracy -1
+  -> Steenee 29/35 (accuracy -4)  vs  Lillipup 100% (atk -1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 8: Steenee 29/35 (accuracy -4)  vs  Lillipup 100% (atk -1)
+  Trainer AI predicted (200 draws): Tackle 38%, Bite 37%, Sand Attack 25%
+  Plan: Razor Leaf (plan rule: fallback-damage).
+    options: 1) Razor Leaf   2) Rapid Spin   3) Play Nice   4) Splash   5) switch to Chimchar   6) switch to Bunnelby   7) switch to Rookidee   8) switch to Finneon   9) switch to Houndour
+  You played [Enter = Razor Leaf]: 1
+    options: 1) Tackle   2) Bite   3) Sand Attack   4) switch to Rookidee   unseen) fainted before moving
+  Trainer played: 1
+    Steenee's Razor Leaf: hit (from its HP bar, read by the script)
+    Steenee's Razor Leaf: no critical hit (from its HP bar, read by the script)
+    Lillipup's HP bar after Razor Leaf: 20/48 px (read by the script)
+    Lillipup's Tackle: no critical hit (from your HP, read by the script)
+    Steenee's HP after Tackle: 26/35 (read by the script)
+      Steenee used Razor Leaf
+      the foe's Lillipup: 10/23 HP
+      the foe's Lillipup used Tackle
+      Steenee: 26/35 HP
+  -> Steenee 26/35 (accuracy -4)  vs  Lillipup 43% (atk -1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 9: Steenee 26/35 (accuracy -4)  vs  Lillipup 43% (atk -1)
+  Trainer AI predicted (200 draws): Bite 40%, Sand Attack 30%, Tackle 30%
+  Plan: Razor Leaf (plan rule: ko-first).
+    options: 1) Razor Leaf   2) Rapid Spin   3) Play Nice   4) Splash   5) switch to Chimchar   6) switch to Bunnelby   7) switch to Rookidee   8) switch to Finneon   9) switch to Houndour
+  You played [Enter = Razor Leaf]: 1
+    options: 1) Tackle   2) Bite   3) Sand Attack   4) switch to Rookidee   unseen) fainted before moving
+  Trainer played: 2
+    Did Steenee's Razor Leaf hit? [y/N]: n
+    Lillipup's Bite: a critical hit (from your HP, read by the script)
+    Steenee's HP after Bite: 20/35 (read by the script)
+      Steenee used Razor Leaf
+      Steenee missed
+      the foe's Lillipup used Bite
+      a critical hit
+      Steenee: 20/35 HP
+  -> Steenee 20/35 (accuracy -4)  vs  Lillipup 43% (atk -1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 10: Steenee 20/35 (accuracy -4)  vs  Lillipup 43% (atk -1)
+  Trainer AI predicted (200 draws): Tackle 42%, Bite 36%, Sand Attack 22%
+  Plan: Razor Leaf (plan rule: ko-first).
+    options: 1) Razor Leaf   2) Rapid Spin   3) Play Nice   4) Splash   5) switch to Chimchar   6) switch to Bunnelby   7) switch to Rookidee   8) switch to Finneon   9) switch to Houndour
+  You played [Enter = Razor Leaf]: 1
+    options: 1) Tackle   2) Bite   3) Sand Attack   4) switch to Rookidee   unseen) fainted before moving
+  Trainer played: 2
+    Did Steenee's Razor Leaf hit? [y/N]: n
+    Lillipup's Bite: no critical hit (from your HP, read by the script)
+    Steenee's HP after Bite: 17/35 (read by the script)
+      Steenee used Razor Leaf
+      Steenee missed
+      the foe's Lillipup used Bite
+      Steenee: 17/35 HP
+  -> Steenee 17/35 (accuracy -4)  vs  Lillipup 43% (atk -1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 11: Steenee 17/35 (accuracy -4)  vs  Lillipup 43% (atk -1)
+  Trainer AI predicted (200 draws): Bite 40%, Tackle 38%, Sand Attack 22%
+  Plan: Razor Leaf (plan rule: ko-first).
+    options: 1) Razor Leaf   2) Rapid Spin   3) Play Nice   4) Splash   5) switch to Chimchar   6) switch to Bunnelby   7) switch to Rookidee   8) switch to Finneon   9) switch to Houndour
+  You played [Enter = Razor Leaf]: 1
+    options: 1) Tackle   2) Bite   3) Sand Attack   4) switch to Rookidee   unseen) fainted before moving
+  Trainer played: 1
+    Did Steenee's Razor Leaf hit? [y/N]: n
+    Lillipup's Tackle: no critical hit (from your HP, read by the script)
+    Steenee's HP after Tackle: 14/35 (read by the script)
+      Steenee used Razor Leaf
+      Steenee missed
+      the foe's Lillipup used Tackle
+      Steenee: 14/35 HP
+  -> Steenee 14/35 (accuracy -4)  vs  Lillipup 43% (atk -1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 12: Steenee 14/35 (accuracy -4)  vs  Lillipup 43% (atk -1)
+  Trainer AI predicted (200 draws): Tackle 41%, Bite 34%, Sand Attack 26%
+  Plan: Razor Leaf (plan rule: ko-first).
+    options: 1) Razor Leaf   2) Rapid Spin   3) Play Nice   4) Splash   5) switch to Chimchar   6) switch to Bunnelby   7) switch to Rookidee   8) switch to Finneon   9) switch to Houndour
+  You played [Enter = Razor Leaf]: 1
+    options: 1) Tackle   2) Bite   3) Sand Attack   4) switch to Rookidee   unseen) fainted before moving
+  Trainer played: unseen
+    (not seen; the turn is replayed with Tackle)
+    Steenee's Razor Leaf: hit (from the opponent fainted before it moved)
+    Critical hit (Steenee's Razor Leaf on Lillipup)? [y/N]: y
+      Steenee used Razor Leaf
+      a critical hit
+      the foe's Lillipup: fainted
+      the foe's Lillipup fainted
+  -> Steenee 14/35 (accuracy -4)  vs  Lillipup fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 12: Steenee 14/35 (accuracy -4)  vs  Lillipup fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Rookidee 100%
+    options: 1) switch to Rookidee   unseen) fainted before moving
+  Trainer played: 1
+      the foe's Rookidee came in (22/22 HP)
+  -> Steenee 14/35 (accuracy -4)  vs  Rookidee 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 13: Steenee 14/35 (accuracy -4)  vs  Rookidee 100%
+  Trainer AI predicted (200 draws): Wing Attack 74%, Sand Attack 17%, Swagger 10%
+  Plan: switch to Finneon (plan rule: assign).
+    options: 1) Razor Leaf   2) Rapid Spin   3) Play Nice   4) Splash   5) switch to Chimchar   6) switch to Bunnelby   7) switch to Rookidee   8) switch to Finneon   9) switch to Houndour
+  You played [Enter = switch to Finneon]: 8
+    options: 1) Wing Attack   2) Sand Attack   3) Swagger   unseen) fainted before moving
+  Trainer played: 1
+    Rookidee's Wing Attack: no critical hit (from your HP, read by the script)
+    Finneon's HP after Wing Attack: 33/37 (read by the script)
+      Finneon came in (37/37 HP)
+      the foe's Rookidee used Wing Attack
+      Finneon: 33/37 HP
+  -> Finneon 33/37  vs  Rookidee 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 14: Finneon 33/37  vs  Rookidee 100%
+  Trainer AI predicted (200 draws): Wing Attack 43%, Sand Attack 30%, Swagger 28%
+  Plan: Water Gun (plan rule: fallback-damage).
+    options: 1) Water Gun   2) Gust   3) Pound   4) switch to Chimchar   5) switch to Bunnelby   6) switch to Rookidee   7) switch to Steenee   8) switch to Houndour
+  You played [Enter = Water Gun]: 1
+    options: 1) Wing Attack   2) Sand Attack   3) Swagger   unseen) fainted before moving
+  Trainer played: 2
+    Finneon's Water Gun: no critical hit (from its HP bar, read by the script)
+    Rookidee's HP bar after Water Gun: 21/48 px (read by the script)
+      Finneon used Water Gun
+      the foe's Rookidee: 10/22 HP
+      the foe's Rookidee used Sand Attack
+      Finneon: accuracy -1
+  -> Finneon 33/37 (accuracy -1)  vs  Rookidee 45%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 15: Finneon 33/37 (accuracy -1)  vs  Rookidee 45%
+  Trainer AI predicted (200 draws): Wing Attack 44%, Sand Attack 30%, Swagger 26%
+  Plan: Water Gun (plan rule: ko-first).
+    options: 1) Water Gun   2) Gust   3) Pound   4) switch to Chimchar   5) switch to Bunnelby   6) switch to Rookidee   7) switch to Steenee   8) switch to Houndour
+  You played [Enter = Water Gun]: 1
+    options: 1) Wing Attack   2) Sand Attack   3) Swagger   unseen) fainted before moving
+  Trainer played: 3
+    Did Finneon's Water Gun hit? [Y/n]: n
+    Did Rookidee's Swagger hit? [Y/n]: y
+      Finneon used Water Gun
+      Finneon missed
+      the foe's Rookidee used Swagger
+      Finneon: atk +2
+      -start p1a: Finneon (real-2) confusion
+  -> Finneon 33/37 (atk +2, accuracy -1)  vs  Rookidee 45%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 16: Finneon 33/37 (atk +2, accuracy -1)  vs  Rookidee 45%
+  Trainer AI predicted (200 draws): Wing Attack 60%, Sand Attack 40%
+  Plan: Water Gun (plan rule: ko-first).
+    options: 1) Water Gun   2) Gust   3) Pound   4) switch to Chimchar   5) switch to Bunnelby   6) switch to Rookidee   7) switch to Steenee   8) switch to Houndour
+  You played [Enter = Water Gun]: 1
+    options: 1) Wing Attack   2) Sand Attack   3) Swagger   unseen) fainted before moving
+  Trainer played: 1
+    Did this happen (unclassified, 33%): Finneon: 23/37 HP (confusion); the foe's Rookidee used Wing Attack; Finneon: 17/37 HP? [y/N]: y
+    Finneon's HP after -: 23/37 (read by the script)
+    Rookidee's Wing Attack: no critical hit (from your HP, read by the script)
+    Finneon's HP after Wing Attack: 19/37 (read by the script)
+      -activate p1a: Finneon (real-2) confusion
+      Finneon: 23/37 HP (confusion)
+      the foe's Rookidee used Wing Attack
+      Finneon: 19/37 HP
+  -> Finneon 19/37 (atk +2, accuracy -1)  vs  Rookidee 45%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 17: Finneon 19/37 (atk +2, accuracy -1)  vs  Rookidee 45%
+  Trainer AI predicted (200 draws): Wing Attack 56%, Sand Attack 44%
+  Plan: Water Gun (plan rule: ko-first).
+    options: 1) Water Gun   2) Gust   3) Pound   4) switch to Chimchar   5) switch to Bunnelby   6) switch to Rookidee   7) switch to Steenee   8) switch to Houndour
+  You played [Enter = Water Gun]: 1
+    options: 1) Wing Attack   2) Sand Attack   3) Swagger   unseen) fainted before moving
+  Trainer played: unseen
+    (not seen; the turn is replayed with Wing Attack)
+    Did this happen (unclassified, 33%): Finneon: 9/37 HP (confusion); the foe's Rookidee used Wing Attack; Finneon: 3/37 HP? [y/N]: n
+    Finneon's Water Gun: hit (from the opponent fainted before it moved)
+    Critical hit (Finneon's Water Gun on Rookidee)? [y/N]: n
+      -activate p1a: Finneon (real-2) confusion
+      Finneon used Water Gun
+      the foe's Rookidee: fainted
+      the foe's Rookidee fainted
+      the battle is won
+  -> Finneon 19/37 (atk +2, accuracy -1)  vs  Rookidee fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 100.0%, no death 99.1%, deaths per battle 0.01.

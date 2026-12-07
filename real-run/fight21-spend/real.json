@@ -1,0 +1,54 @@
+{
+ "fight": 21,
+ "unit": "fight21",
+ "spend": [
+  "heart-scales",
+  "tms",
+  "rare-candy"
+ ],
+ "smoke": false,
+ "engine": false,
+ "online": {
+  "objective": "nuzlocke",
+  "base": 2.0,
+  "deathFactor": 0.75,
+  "batches": [
+   16,
+   16,
+   32,
+   64,
+   128
+  ],
+  "zDrop": 2.0,
+  "zSelect": 2.0,
+  "confirm": 128,
+  "zConfirm": 2.0,
+  "minGain": 0.0,
+  "maxRollouts": 1500,
+  "horizon": 0,
+  "replacements": true,
+  "redrawHidden": true
+ },
+ "notes": [
+  "Bag before this fight: 2 Heart Scales, TMs Defog, Flash, Rock Blast, Swagger, the Rare Candy (the campaign data).",
+  "Held items assumed owned (no 'Items:' line): Black Glasses, Cheri Berry, Chesto Berry, Never-Melt Ice, Oran Berry, Pecha Berry, Silk Scarf, Soft Sand."
+ ],
+ "preparation": [
+  "Lumineon: level 21 -> 22 (Rare Candy); learn Bounce (level-up); relearn Gust (Heart Scale); forget Water Gun, Secret Power; hold Cheri Berry.  [Bounce / Air Cutter / Water Pulse / Gust]",
+  "Corvisquire: nothing to change.  [Pluck / Peck / Secret Power / Steel Wing]",
+  "Bunnelby: level 12 -> 22 (Rare Candy); evolve into Diggersby; learn Take Down (level-up); teach Secret Power (tutor); learn Dig (level-up); forget Tackle, Leer, Double Slap.  [Take Down / Secret Power / Quick Attack / Dig]",
+  "Togedemaru: relearn Steel Roller (Heart Scale); forget Pin Missile; hold Oran Berry.  [Steel Roller / Fake Out / Spark / Secret Power]",
+  "Horsea: level 17 -> 21; evolve into Seadra; teach Hidden Power (tutor); teach Secret Power (tutor); forget Leer, Twister; hold Oran Berry.  [Bubble Beam / Bubble / Hidden Power / Secret Power]",
+  "Monferno: teach Hidden Power (tutor); forget Ember.  [Low Sweep / Hidden Power / Mach Punch / Flame Wheel]",
+  "Uses up: 2 Heart Scales, the Rare Candy (Diggersby)."
+ ],
+ "spent": {
+  "heart_scales": 2,
+  "tms": [],
+  "rare_candy": "Diggersby"
+ },
+ "level_cap": 21,
+ "played_after": null,
+ "campaign": "value_estimator/progression_to_brawly.json",
+ "format": "gen8runbun@@@Run and Bun Base PP"
+}

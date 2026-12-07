@@ -1,0 +1,1365 @@
+{
+ "unit": "fight05",
+ "fights": [
+  5
+ ],
+ "label": "Lass Tiana (Route 102)",
+ "optional": false,
+ "box_seed": 0,
+ "starter": "Chimchar",
+ "starting_item": "Oran Berry",
+ "heart_scales": 0,
+ "trainers": [
+  "Lass Tiana"
+ ],
+ "box": [
+  "Houndour",
+  "Finneon",
+  "Bunnelby",
+  "Steenee",
+  "Chimchar",
+  "Rookidee"
+ ],
+ "party": [
+  "Houndour",
+  "Chimchar",
+  "Steenee",
+  "Bunnelby",
+  "Rookidee",
+  "Finneon"
+ ],
+ "party_keys": [
+  "real-1",
+  "real-5",
+  "real-4",
+  "real-3",
+  "real-6",
+  "real-2"
+ ],
+ "party_steps": [],
+ "screened_party": [
+  "Houndour",
+  "Chimchar",
+  "Steenee",
+  "Bunnelby",
+  "Rookidee",
+  "Finneon"
+ ],
+ "screened_party_keys": [
+  "real-1",
+  "real-5",
+  "real-4",
+  "real-3",
+  "real-6",
+  "real-2"
+ ],
+ "party_restarts": [],
+ "tier": "searched",
+ "checks": [
+  {
+   "label": "after round 1",
+   "battles": 300,
+   "deathless": 0.82,
+   "win": 1.0
+  },
+  {
+   "label": "after round 2",
+   "battles": 300,
+   "deathless": 0.8633333333333333,
+   "win": 1.0
+  },
+  {
+   "label": "searched",
+   "battles": 300,
+   "deathless": 0.86,
+   "win": 1.0
+  }
+ ],
+ "restarts": [],
+ "reports": [
+  {
+   "label": "screened-damage",
+   "plan": {
+    "rules": {
+     "fallback": "damage"
+    }
+   },
+   "team": [
+    {
+     "name": "Houndour (real-1)",
+     "species": "Houndour",
+     "ability": "Early Bird",
+     "nature": "Hardy",
+     "level": 12,
+     "ivs": {
+      "hp": 8,
+      "atk": 20,
+      "def": 11,
+      "spa": 8,
+      "spd": 24,
+      "spe": 14
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Ember",
+      "Bite",
+      "Smog",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Chimchar (real-5)",
+     "species": "Chimchar",
+     "ability": "Vital Spirit",
+     "nature": "Calm",
+     "level": 12,
+     "ivs": {
+      "hp": 25,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 21,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Ember",
+      "Mach Punch",
+      "Scratch",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Steenee (real-4)",
+     "species": "Steenee",
+     "ability": "Oblivious",
+     "nature": "Quiet",
+     "level": 12,
+     "ivs": {
+      "hp": 12,
+      "atk": 15,
+      "def": 24,
+      "spa": 2,
+      "spd": 18,
+      "spe": 17
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Razor Leaf",
+      "Rapid Spin",
+      "Play Nice",
+      "Splash"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Bunnelby (real-3)",
+     "species": "Bunnelby",
+     "ability": "Cheek Pouch",
+     "nature": "Quirky",
+     "level": 12,
+     "ivs": {
+      "hp": 15,
+      "atk": 20,
+      "def": 13,
+      "spa": 14,
+      "spd": 1,
+      "spe": 26
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Double Slap",
+      "Quick Attack",
+      "Tackle",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Rookidee (real-6)",
+     "species": "Rookidee",
+     "ability": "Unnerve",
+     "nature": "Lonely",
+     "level": 12,
+     "ivs": {
+      "hp": 26,
+      "atk": 24,
+      "def": 6,
+      "spa": 18,
+      "spd": 1,
+      "spe": 12
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Fury Attack",
+      "Peck",
+      "Leer",
+      "Sand Attack"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Finneon (real-2)",
+     "species": "Finneon",
+     "ability": "Water Veil",
+     "nature": "Docile",
+     "level": 12,
+     "ivs": {
+      "hp": 29,
+      "atk": 12,
+      "def": 25,
+      "spa": 14,
+      "spd": 17,
+      "spe": 20
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Water Gun",
+      "Gust",
+      "Pound"
+     ],
+     "item": "Oran Berry"
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 1000,
+    "win_rate": 1.0,
+    "win_rate_95ci": [
+     0.9961731014136095,
+     1.0
+    ],
+    "deathless_wins": 538,
+    "mean_removed": 2.0,
+    "soft_win": 1.0,
+    "removed_fraction": 1.0,
+    "mean_player_fainted": 0.47,
+    "errors": 0,
+    "death_histogram": {
+     "0": 538,
+     "1": 454,
+     "2": 8
+    },
+    "removed_histogram": {
+     "2": 1000
+    },
+    "win_death_histogram": {
+     "0": 538,
+     "1": 454,
+     "2": 8
+    },
+    "win_within_deaths": {
+     "0": 0.538,
+     "1": 0.992,
+     "2": 1.0,
+     "3": 1.0,
+     "4": 1.0,
+     "5": 1.0
+    },
+    "nuzlocke_value": 0.883
+   },
+   "objective": 0.883,
+   "ko_share": {
+    "Swirlix": 1.0,
+    "Spinda": 1.0
+   },
+   "death_pairs": {
+    "houndour|spinda": 440,
+    "houndour|swirlix": 15,
+    "chimchar|spinda": 8,
+    "bunnelby|spinda": 3,
+    "steenee|spinda": 2,
+    "finneon|spinda": 2
+   }
+  },
+  {
+   "label": "final",
+   "plan": {
+    "lead": "Chimchar",
+    "rules": {
+     "escape": true,
+     "escapeMargin": 1.25,
+     "fallback": "damage"
+    },
+    "answers": {
+     "spinda": [
+      "houndour"
+     ]
+    }
+   },
+   "team": [
+    {
+     "name": "Houndour (real-1)",
+     "species": "Houndour",
+     "ability": "Early Bird",
+     "nature": "Hardy",
+     "level": 12,
+     "ivs": {
+      "hp": 8,
+      "atk": 20,
+      "def": 11,
+      "spa": 8,
+      "spd": 24,
+      "spe": 14
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Ember",
+      "Bite",
+      "Smog",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Chimchar (real-5)",
+     "species": "Chimchar",
+     "ability": "Vital Spirit",
+     "nature": "Calm",
+     "level": 12,
+     "ivs": {
+      "hp": 25,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 21,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Ember",
+      "Mach Punch",
+      "Scratch",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Steenee (real-4)",
+     "species": "Steenee",
+     "ability": "Oblivious",
+     "nature": "Quiet",
+     "level": 12,
+     "ivs": {
+      "hp": 12,
+      "atk": 15,
+      "def": 24,
+      "spa": 2,
+      "spd": 18,
+      "spe": 17
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Razor Leaf",
+      "Rapid Spin",
+      "Play Nice",
+      "Splash"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Bunnelby (real-3)",
+     "species": "Bunnelby",
+     "ability": "Cheek Pouch",
+     "nature": "Quirky",
+     "level": 12,
+     "ivs": {
+      "hp": 15,
+      "atk": 20,
+      "def": 13,
+      "spa": 14,
+      "spd": 1,
+      "spe": 26
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Double Slap",
+      "Quick Attack",
+      "Tackle",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Rookidee (real-6)",
+     "species": "Rookidee",
+     "ability": "Unnerve",
+     "nature": "Lonely",
+     "level": 12,
+     "ivs": {
+      "hp": 26,
+      "atk": 24,
+      "def": 6,
+      "spa": 18,
+      "spd": 1,
+      "spe": 12
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Fury Attack",
+      "Peck",
+      "Leer",
+      "Sand Attack"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Finneon (real-2)",
+     "species": "Finneon",
+     "ability": "Water Veil",
+     "nature": "Docile",
+     "level": 12,
+     "ivs": {
+      "hp": 29,
+      "atk": 12,
+      "def": 25,
+      "spa": 14,
+      "spd": 17,
+      "spe": 20
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Water Gun",
+      "Gust",
+      "Pound"
+     ],
+     "item": "Oran Berry"
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 1000,
+    "win_rate": 1.0,
+    "win_rate_95ci": [
+     0.9961731014136095,
+     1.0
+    ],
+    "deathless_wins": 840,
+    "mean_removed": 2.0,
+    "soft_win": 1.0,
+    "removed_fraction": 1.0,
+    "mean_player_fainted": 0.161,
+    "errors": 0,
+    "death_histogram": {
+     "0": 840,
+     "1": 159,
+     "2": 1
+    },
+    "removed_histogram": {
+     "2": 1000
+    },
+    "win_death_histogram": {
+     "0": 840,
+     "1": 159,
+     "2": 1
+    },
+    "win_within_deaths": {
+     "0": 0.84,
+     "1": 0.999,
+     "2": 1.0,
+     "3": 1.0,
+     "4": 1.0,
+     "5": 1.0
+    },
+    "nuzlocke_value": 0.9598125
+   },
+   "objective": 0.9598125,
+   "ko_share": {
+    "Swirlix": 1.0,
+    "Spinda": 1.0
+   },
+   "death_pairs": {
+    "houndour|spinda": 150,
+    "finneon|spinda": 7,
+    "chimchar|swirlix": 2,
+    "chimchar|spinda": 2
+   }
+  }
+ ],
+ "start_policy": "damage-fallback",
+ "screened_policies": {
+  "ai-fallback": {
+   "battles": 1000,
+   "wins": 1000,
+   "win_rate": 1.0,
+   "win_rate_95ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "deathless_wins": 439,
+   "mean_removed": 2.0,
+   "soft_win": 1.0,
+   "removed_fraction": 1.0,
+   "mean_player_fainted": 0.574,
+   "errors": 0,
+   "death_histogram": {
+    "0": 439,
+    "1": 548,
+    "2": 13
+   },
+   "removed_histogram": {
+    "2": 1000
+   },
+   "win_death_histogram": {
+    "0": 439,
+    "1": 548,
+    "2": 13
+   },
+   "win_within_deaths": {
+    "0": 0.439,
+    "1": 0.987,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0
+   },
+   "nuzlocke_value": 0.8573125
+  },
+  "damage-fallback": {
+   "battles": 1000,
+   "wins": 1000,
+   "win_rate": 1.0,
+   "win_rate_95ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "deathless_wins": 538,
+   "mean_removed": 2.0,
+   "soft_win": 1.0,
+   "removed_fraction": 1.0,
+   "mean_player_fainted": 0.47,
+   "errors": 0,
+   "death_histogram": {
+    "0": 538,
+    "1": 454,
+    "2": 8
+   },
+   "removed_histogram": {
+    "2": 1000
+   },
+   "win_death_histogram": {
+    "0": 538,
+    "1": 454,
+    "2": 8
+   },
+   "win_within_deaths": {
+    "0": 0.538,
+    "1": 0.992,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0
+   },
+   "nuzlocke_value": 0.883
+  }
+ },
+ "final_deathless": 0.84,
+ "final_stages": null,
+ "death_pairs": {
+  "houndour|spinda": 150,
+  "finneon|spinda": 7,
+  "chimchar|swirlix": 2,
+  "chimchar|spinda": 2
+ },
+ "ko_share": {
+  "Swirlix": 1.0,
+  "Spinda": 1.0
+ },
+ "steps": [
+  {
+   "kind": "item",
+   "member": "Houndour",
+   "accepted": null,
+   "current_objective": 0.8870294744318182,
+   "best_objective": 0.8870294744318182,
+   "candidates": 1
+  },
+  {
+   "kind": "item",
+   "member": "Chimchar",
+   "accepted": null,
+   "current_objective": 0.8732244318181818,
+   "best_objective": 0.8732244318181818,
+   "candidates": 1
+  },
+  {
+   "kind": "item",
+   "member": "Steenee",
+   "accepted": null,
+   "current_objective": 0.8817471590909091,
+   "best_objective": 0.8817471590909091,
+   "candidates": 1
+  },
+  {
+   "kind": "item",
+   "member": "Bunnelby",
+   "accepted": null,
+   "current_objective": 0.8843661221590909,
+   "best_objective": 0.8843661221590909,
+   "candidates": 1
+  },
+  {
+   "kind": "item",
+   "member": "Rookidee",
+   "accepted": null,
+   "current_objective": 0.8812144886363636,
+   "best_objective": 0.8812144886363636,
+   "candidates": 1
+  },
+  {
+   "kind": "item",
+   "member": "Finneon",
+   "accepted": null,
+   "current_objective": 0.8913352272727273,
+   "best_objective": 0.8913352272727273,
+   "candidates": 1
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": "lead=Chimchar",
+   "current_objective": 0.8875325520833334,
+   "best_objective": 0.919921875,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": "escape=True",
+   "current_objective": 0.91552734375,
+   "best_objective": 0.9513346354166666,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Swirlix]",
+   "accepted": null,
+   "current_objective": 0.9482421875,
+   "best_objective": 0.9482421875,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Spinda]",
+   "accepted": "answer[Spinda]=Houndour",
+   "current_objective": 0.9361979166666666,
+   "best_objective": 0.9602864583333334,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "pair[houndour|spinda]",
+   "accepted": null,
+   "current_objective": 0.9583333333333334,
+   "best_objective": 0.9583333333333334,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chimchar|swirlix]",
+   "accepted": null,
+   "current_objective": 0.9538981119791666,
+   "best_objective": 0.9538981119791666,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chimchar|spinda]",
+   "accepted": null,
+   "current_objective": 0.95556640625,
+   "best_objective": 0.95556640625,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[finneon|spinda]",
+   "accepted": null,
+   "current_objective": 0.9521484375,
+   "best_objective": 0.9521484375,
+   "candidates": 10
+  },
+  {
+   "kind": "plan",
+   "member": "pair[bunnelby|swirlix]",
+   "accepted": null,
+   "current_objective": 0.95947265625,
+   "best_objective": 0.95947265625,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[rookidee|swirlix]",
+   "accepted": null,
+   "current_objective": 0.962890625,
+   "best_objective": 0.962890625,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[rookidee|spinda]",
+   "accepted": null,
+   "current_objective": 0.9599609375,
+   "best_objective": 0.9599609375,
+   "candidates": 13
+  },
+  {
+   "kind": "item",
+   "member": "Houndour",
+   "accepted": null,
+   "current_objective": 0.95703125,
+   "best_objective": 0.95703125,
+   "candidates": 1
+  },
+  {
+   "kind": "item",
+   "member": "Chimchar",
+   "accepted": null,
+   "current_objective": 0.96484375,
+   "best_objective": 0.96484375,
+   "candidates": 1
+  },
+  {
+   "kind": "item",
+   "member": "Steenee",
+   "accepted": null,
+   "current_objective": 0.9655539772727273,
+   "best_objective": 0.9655539772727273,
+   "candidates": 1
+  },
+  {
+   "kind": "item",
+   "member": "Bunnelby",
+   "accepted": null,
+   "current_objective": 0.9499289772727273,
+   "best_objective": 0.9499289772727273,
+   "candidates": 1
+  },
+  {
+   "kind": "item",
+   "member": "Rookidee",
+   "accepted": null,
+   "current_objective": 0.9675071022727273,
+   "best_objective": 0.9675071022727273,
+   "candidates": 1
+  },
+  {
+   "kind": "item",
+   "member": "Finneon",
+   "accepted": null,
+   "current_objective": 0.9547230113636364,
+   "best_objective": 0.9547230113636364,
+   "candidates": 1
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": null,
+   "current_objective": 0.9593098958333334,
+   "best_objective": 0.9593098958333334,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": null,
+   "current_objective": 0.9523111979166666,
+   "best_objective": 0.9523111979166666,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Swirlix]",
+   "accepted": null,
+   "current_objective": 0.9576822916666666,
+   "best_objective": 0.9576822916666666,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Spinda]",
+   "accepted": null,
+   "current_objective": 0.9645182291666666,
+   "best_objective": 0.9645182291666666,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "pair[houndour|spinda]",
+   "accepted": null,
+   "current_objective": 0.9602864583333334,
+   "best_objective": 0.9602864583333334,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chimchar|spinda]",
+   "accepted": null,
+   "current_objective": 0.9684244791666666,
+   "best_objective": 0.9684244791666666,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chimchar|swirlix]",
+   "accepted": null,
+   "current_objective": 0.9560546875,
+   "best_objective": 0.9560546875,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[finneon|spinda]",
+   "accepted": null,
+   "current_objective": 0.9518229166666666,
+   "best_objective": 0.9518229166666666,
+   "candidates": 10
+  },
+  {
+   "kind": "plan",
+   "member": "pair[houndour|swirlix]",
+   "accepted": null,
+   "current_objective": 0.94482421875,
+   "best_objective": 0.94482421875,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[steenee|swirlix]",
+   "accepted": null,
+   "current_objective": 0.95703125,
+   "best_objective": 0.95703125,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[steenee|spinda]",
+   "accepted": null,
+   "current_objective": 0.9602457682291666,
+   "best_objective": 0.9602457682291666,
+   "candidates": 13
+  },
+  {
+   "kind": "item",
+   "member": "Houndour",
+   "accepted": null,
+   "current_objective": 0.9534801136363636,
+   "best_objective": 0.9534801136363636,
+   "candidates": 1
+  },
+  {
+   "kind": "item",
+   "member": "Chimchar",
+   "accepted": null,
+   "current_objective": 0.9604048295454546,
+   "best_objective": 0.9604048295454546,
+   "candidates": 1
+  },
+  {
+   "kind": "item",
+   "member": "Steenee",
+   "accepted": null,
+   "current_objective": 0.9552112926136364,
+   "best_objective": 0.9552112926136364,
+   "candidates": 1
+  },
+  {
+   "kind": "item",
+   "member": "Bunnelby",
+   "accepted": null,
+   "current_objective": 0.9604048295454546,
+   "best_objective": 0.9604048295454546,
+   "candidates": 1
+  },
+  {
+   "kind": "item",
+   "member": "Rookidee",
+   "accepted": null,
+   "current_objective": 0.9611150568181818,
+   "best_objective": 0.9611150568181818,
+   "candidates": 1
+  },
+  {
+   "kind": "item",
+   "member": "Finneon",
+   "accepted": null,
+   "current_objective": 0.9609375,
+   "best_objective": 0.9609375,
+   "candidates": 1
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": null,
+   "current_objective": 0.9552408854166666,
+   "best_objective": 0.9552408854166666,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": "escapeMargin=1.25",
+   "current_objective": 0.95361328125,
+   "best_objective": 0.9567057291666666,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Swirlix]",
+   "accepted": null,
+   "current_objective": 0.958984375,
+   "best_objective": 0.958984375,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Spinda]",
+   "accepted": null,
+   "current_objective": 0.9645182291666666,
+   "best_objective": 0.9645182291666666,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "pair[houndour|spinda]",
+   "accepted": null,
+   "current_objective": 0.9591471354166666,
+   "best_objective": 0.9591471354166666,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chimchar|swirlix]",
+   "accepted": null,
+   "current_objective": 0.9593098958333334,
+   "best_objective": 0.9593098958333334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chimchar|spinda]",
+   "accepted": null,
+   "current_objective": 0.9664713541666666,
+   "best_objective": 0.9664713541666666,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[finneon|spinda]",
+   "accepted": null,
+   "current_objective": 0.9505208333333334,
+   "best_objective": 0.9505208333333334,
+   "candidates": 10
+  },
+  {
+   "kind": "plan",
+   "member": "pair[steenee|spinda]",
+   "accepted": null,
+   "current_objective": 0.9514973958333334,
+   "best_objective": 0.9514973958333334,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[bunnelby|spinda]",
+   "accepted": null,
+   "current_objective": 0.9596354166666666,
+   "best_objective": 0.9596354166666666,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[houndour|swirlix]",
+   "accepted": null,
+   "current_objective": 0.9676106770833334,
+   "best_objective": 0.9676106770833334,
+   "candidates": 9
+  }
+ ],
+ "final_setup": {
+  "format_id": "gen8runbun@@@Run and Bun Base PP",
+  "trainer": "Lass Tiana",
+  "player_team": [
+   {
+    "name": "Houndour (real-1)",
+    "species": "Houndour",
+    "ability": "Early Bird",
+    "nature": "Hardy",
+    "level": 12,
+    "ivs": {
+     "hp": 8,
+     "atk": 20,
+     "def": 11,
+     "spa": 8,
+     "spd": 24,
+     "spe": 14
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Ember",
+     "Bite",
+     "Smog",
+     "Leer"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Chimchar (real-5)",
+    "species": "Chimchar",
+    "ability": "Vital Spirit",
+    "nature": "Calm",
+    "level": 12,
+    "ivs": {
+     "hp": 25,
+     "atk": 31,
+     "def": 31,
+     "spa": 31,
+     "spd": 21,
+     "spe": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Ember",
+     "Mach Punch",
+     "Scratch",
+     "Leer"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Steenee (real-4)",
+    "species": "Steenee",
+    "ability": "Oblivious",
+    "nature": "Quiet",
+    "level": 12,
+    "ivs": {
+     "hp": 12,
+     "atk": 15,
+     "def": 24,
+     "spa": 2,
+     "spd": 18,
+     "spe": 17
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Razor Leaf",
+     "Rapid Spin",
+     "Play Nice",
+     "Splash"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Bunnelby (real-3)",
+    "species": "Bunnelby",
+    "ability": "Cheek Pouch",
+    "nature": "Quirky",
+    "level": 12,
+    "ivs": {
+     "hp": 15,
+     "atk": 20,
+     "def": 13,
+     "spa": 14,
+     "spd": 1,
+     "spe": 26
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Double Slap",
+     "Quick Attack",
+     "Tackle",
+     "Leer"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Rookidee (real-6)",
+    "species": "Rookidee",
+    "ability": "Unnerve",
+    "nature": "Lonely",
+    "level": 12,
+    "ivs": {
+     "hp": 26,
+     "atk": 24,
+     "def": 6,
+     "spa": 18,
+     "spd": 1,
+     "spe": 12
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Fury Attack",
+     "Peck",
+     "Leer",
+     "Sand Attack"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Finneon (real-2)",
+    "species": "Finneon",
+    "ability": "Water Veil",
+    "nature": "Docile",
+    "level": 12,
+    "ivs": {
+     "hp": 29,
+     "atk": 12,
+     "def": 25,
+     "spa": 14,
+     "spd": 17,
+     "spe": 20
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Water Gun",
+     "Gust",
+     "Pound"
+    ],
+    "item": "Oran Berry"
+   }
+  ],
+  "opponent_team": [
+   {
+    "species": "Swirlix",
+    "level": 7,
+    "moves": [
+     "Fairy Wind",
+     "Metronome"
+    ],
+    "nature": "Bashful",
+    "ability": "Unburden",
+    "item": "Berry Juice"
+   },
+   {
+    "species": "Spinda",
+    "level": 8,
+    "moves": [
+     "Fake Out",
+     "Metronome"
+    ],
+    "nature": "Bashful",
+    "ability": "Own Tempo",
+    "item": "Berry Juice"
+   }
+  ],
+  "max_turns": 100
+ },
+ "seconds": 677,
+ "timings": {
+  "party": 0.8,
+  "screened_heldout": 21.7,
+  "search": 644.2,
+  "final_heldout": 10.1
+ },
+ "workers": 10,
+ "host": "pc",
+ "battles_played": 87900,
+ "evaluations_logged": 557,
+ "budget": {
+  "held_out": 1000,
+  "trivial_deathless": 0.995,
+  "stop_deathless": 0.995,
+  "check_battles": 300,
+  "hard_below": 0.8,
+  "party_restarts": 3,
+  "rank_battles": 300,
+  "restarts": 0,
+  "restart_rounds": 6,
+  "restart_battles_small": 25000,
+  "restart_battles": 35000,
+  "restart_start": "scratch",
+  "validation_battles": 2000,
+  "plan": {
+   "screen_battles": 96,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "rounds": 2,
+   "top_pairs": 6,
+   "removed_weight": 0.2,
+   "objective": "nuzlocke",
+   "soft_base": 2.0,
+   "death_factor": 0.75,
+   "death_pairs": 4,
+   "death_mass": 0.0,
+   "death_mass_pairs": 14,
+   "min_improvement": 0.003,
+   "accept_z": 1.0,
+   "seed": 1,
+   "vocabulary": "base",
+   "max_battles": 0,
+   "condition_hp_levels": [
+    0.25,
+    0.5
+   ],
+   "condition_statuses": [
+    "slp"
+   ],
+   "max_condition_rules": 2,
+   "condition_pairs": 8,
+   "answer_gates": [
+    50
+   ],
+   "search_lead": true
+  },
+  "party": {
+   "screen_battles": 32,
+   "confirm_battles": 96,
+   "finalists": 3,
+   "iterations": 6,
+   "neighbours": 12
+  },
+  "moveset": {
+   "rounds": 3,
+   "screen_battles": 64,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "plan_rounds": 1,
+   "search_items": true
+  }
+ }
+}

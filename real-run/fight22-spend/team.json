@@ -1,0 +1,188 @@
+[
+ {
+  "name": "Corvisquire (real-1)",
+  "species": "Corvisquire",
+  "ability": "Unnerve",
+  "nature": "Lonely",
+  "level": 21,
+  "ivs": {
+   "hp": 26,
+   "atk": 24,
+   "def": 6,
+   "spa": 18,
+   "spd": 1,
+   "spe": 12
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Pluck",
+   "Peck",
+   "Secret Power",
+   "Steel Wing"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Togedemaru (real-11)",
+  "species": "Togedemaru",
+  "ability": "Iron Barbs",
+  "nature": "Careful",
+  "level": 21,
+  "ivs": {
+   "hp": 27,
+   "atk": 7,
+   "def": 16,
+   "spa": 20,
+   "spd": 13,
+   "spe": 16
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Steel Roller",
+   "Fake Out",
+   "Spark",
+   "Metal Claw"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Drednaw (real-10)",
+  "species": "Drednaw",
+  "ability": "Strong Jaw",
+  "nature": "Bashful",
+  "level": 22,
+  "ivs": {
+   "hp": 16,
+   "atk": 8,
+   "def": 1,
+   "spa": 3,
+   "spd": 31,
+   "spe": 3
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Ice Fang",
+   "Rock Blast",
+   "Headbutt",
+   "Secret Power"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Diggersby (real-3)",
+  "species": "Diggersby",
+  "ability": "Cheek Pouch",
+  "nature": "Quirky",
+  "level": 21,
+  "ivs": {
+   "hp": 15,
+   "atk": 20,
+   "def": 13,
+   "spa": 14,
+   "spd": 1,
+   "spe": 26
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Take Down",
+   "Quick Attack",
+   "Dig",
+   "Secret Power"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Monferno (real-2)",
+  "species": "Monferno",
+  "ability": "Vital Spirit",
+  "nature": "Calm",
+  "level": 21,
+  "ivs": {
+   "hp": 25,
+   "atk": 31,
+   "def": 31,
+   "spa": 31,
+   "spd": 21,
+   "spe": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Flame Wheel",
+   "Mach Punch",
+   "Low Sweep",
+   "Ember"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Seadra (real-5)",
+  "species": "Seadra",
+  "ability": "Sniper",
+  "nature": "Impish",
+  "level": 21,
+  "ivs": {
+   "hp": 10,
+   "atk": 9,
+   "def": 7,
+   "spa": 29,
+   "spd": 20,
+   "spe": 19
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Bubble Beam",
+   "Bubble",
+   "Hidden Power",
+   "Secret Power"
+  ],
+  "item": "Oran Berry"
+ }
+]

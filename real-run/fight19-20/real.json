@@ -1,0 +1,51 @@
+{
+ "fight": 19,
+ "unit": "fight19-20",
+ "spend": [],
+ "smoke": false,
+ "engine": true,
+ "online": {
+  "objective": "nuzlocke",
+  "base": 2.0,
+  "deathFactor": 0.75,
+  "batches": [
+   16,
+   16,
+   32,
+   64,
+   128
+  ],
+  "zDrop": 2.0,
+  "zSelect": 2.0,
+  "confirm": 128,
+  "zConfirm": 2.0,
+  "minGain": 0.0,
+  "maxRollouts": 1500,
+  "horizon": 0,
+  "replacements": true,
+  "redrawHidden": true
+ },
+ "notes": [
+  "Bag before this fight: 2 Heart Scales, TMs Defog, Flash, Rock Blast, Swagger, no Rare Candy (the campaign data; the Rare Candy only once Camper Gavi (fight 18) is beaten).",
+  "Not used in this plan: Heart Scales, TMs (--spend allows them).",
+  "Held items assumed owned (no 'Items:' line): Black Glasses, Cheri Berry, Chesto Berry, Never-Melt Ice, Oran Berry, Pecha Berry, Silk Scarf, Soft Sand."
+ ],
+ "preparation": [
+  "Togedemaru: teach Secret Power (tutor); forget Nuzzle; hold Pecha Berry.  [Spark / Fake Out / Metal Claw / Secret Power]",
+  "Pancham: teach Secret Power (tutor); forget Leer; hold Pecha Berry.  [Feint Attack / Covet / Karate Chop / Secret Power]",
+  "Croagunk: teach Secret Power (tutor); forget Poison Sting.  [Mud Shot / Vacuum Wave / Secret Power / Sludge]",
+  "Houndour: teach Hidden Power (tutor); forget Smog.  [Bite / Fire Fang / Ember / Hidden Power]",
+  "Tentacool: teach Hidden Power (tutor); forget Poison Sting; hold Oran Berry.  [Water Pulse / Hidden Power / Confuse Ray / Acid]",
+  "Steenee: teach Secret Power (tutor); teach Hidden Power (tutor); forget Splash, Play Nice; hold Oran Berry.  [Razor Leaf / Secret Power / Hidden Power / Rapid Spin]",
+  "Uses up: nothing."
+ ],
+ "spent": {
+  "heart_scales": 0,
+  "tms": [],
+  "rare_candy": null
+ },
+ "level_cap": 17,
+ "played_after": null,
+ "campaign": "value_estimator/progression_to_brawly.json",
+ "format": "gen8runbun@@@Run and Bun Base PP"
+}

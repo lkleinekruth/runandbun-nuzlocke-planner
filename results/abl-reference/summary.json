@@ -1,0 +1,1285 @@
+{
+ "fights": [
+  {
+   "unit": "fight01",
+   "label": "Pokemon Trainer May (Route 103)",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "trivial": 5
+   },
+   "screened_win": 1.0,
+   "screened_deathless": 1.0,
+   "win": 1.0,
+   "within": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0
+   },
+   "deaths": 0.0,
+   "worst_box_deathless": 1.0,
+   "minutes": 0.060000000000000005,
+   "killers": {},
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight02",
+   "label": "Youngster Calvin (Route 102)",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "trivial": 1,
+    "searched": 4
+   },
+   "screened_win": 1.0,
+   "screened_deathless": 0.9843999999999999,
+   "win": 1.0,
+   "within": {
+    "0": 0.9874,
+    "1": 1.0,
+    "2": 1.0
+   },
+   "deaths": 0.0126,
+   "worst_box_deathless": 0.982,
+   "minutes": 2.7333333333333334,
+   "killers": {
+    "rookidee": 61,
+    "lillipup": 2
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight03",
+   "label": "Bug Catcher Rick (Route 102)",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "trivial": 4,
+    "searched": 1
+   },
+   "screened_win": 1.0,
+   "screened_deathless": 0.8,
+   "win": 1.0,
+   "within": {
+    "0": 0.9996,
+    "1": 1.0,
+    "2": 1.0
+   },
+   "deaths": 0.0004,
+   "worst_box_deathless": 0.998,
+   "minutes": 1.0133333333333332,
+   "killers": {
+    "grubbin": 1,
+    "pineco": 1
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight04",
+   "label": "Youngster Allen (Route 102)",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "trivial": 3,
+    "searched": 2
+   },
+   "screened_win": 1.0,
+   "screened_deathless": 0.9366,
+   "win": 1.0,
+   "within": {
+    "0": 0.9982,
+    "1": 1.0,
+    "2": 1.0
+   },
+   "deaths": 0.0018000000000000002,
+   "worst_box_deathless": 0.992,
+   "minutes": 1.28,
+   "killers": {
+    "psyduck": 9
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight05",
+   "label": "Lass Tiana (Route 102)",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "searched": 5
+   },
+   "screened_win": 1.0,
+   "screened_deathless": 0.734,
+   "win": 1.0,
+   "within": {
+    "0": 0.8873999999999999,
+    "1": 0.9958,
+    "2": 0.9997999999999999
+   },
+   "deaths": 0.11699999999999999,
+   "worst_box_deathless": 0.826,
+   "minutes": 6.506666666666666,
+   "killers": {
+    "spinda": 558,
+    "swirlix": 27
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight06",
+   "label": "Triathlete Mikey (Route 104 (South))",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "searched": 4,
+    "trivial": 1
+   },
+   "screened_win": 1.0,
+   "screened_deathless": 0.4258,
+   "win": 0.9994,
+   "within": {
+    "0": 0.9853999999999999,
+    "1": 0.9986,
+    "2": 0.9994
+   },
+   "deaths": 0.0184,
+   "worst_box_deathless": 0.963,
+   "minutes": 6.516666666666667,
+   "killers": {
+    "yanma": 42,
+    "clobbopus": 25,
+    "krabby": 25
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight07",
+   "label": "Fisherman Darian (Route 104 (South))",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "searched": 5
+   },
+   "screened_win": 1.0,
+   "screened_deathless": 0.6648000000000001,
+   "win": 1.0,
+   "within": {
+    "0": 0.9742000000000001,
+    "1": 0.9960000000000001,
+    "2": 1.0
+   },
+   "deaths": 0.029800000000000004,
+   "worst_box_deathless": 0.932,
+   "minutes": 5.053333333333333,
+   "killers": {
+    "magikarp": 149
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight08",
+   "label": "Lady Cindy (Route 104 (South))",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "searched": 5
+   },
+   "screened_win": 0.9974000000000001,
+   "screened_deathless": 0.0664,
+   "win": 0.9994,
+   "within": {
+    "0": 0.9342,
+    "1": 0.9875999999999999,
+    "2": 0.9952
+   },
+   "deaths": 0.08580000000000002,
+   "worst_box_deathless": 0.88,
+   "minutes": 18.509999999999998,
+   "killers": {
+    "phanpy": 266,
+    "jigglypuff": 141,
+    "minccino": 22
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight09",
+   "label": "Team Aqua Grunt (Route 104 (South))",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "searched": 2,
+    "trivial": 2,
+    "hard": 1
+   },
+   "screened_win": 0.8906000000000001,
+   "screened_deathless": 0.4018,
+   "win": 0.9818,
+   "within": {
+    "0": 0.8694,
+    "1": 0.954,
+    "2": 0.9715999999999999
+   },
+   "deaths": 0.26380000000000003,
+   "worst_box_deathless": 0.49,
+   "minutes": 11.270000000000001,
+   "killers": {
+    "exeggcute": 482,
+    "croagunk": 442,
+    "carvanha": 277
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight10",
+   "label": "Fisherman Elliot (Route 106)",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "searched": 3,
+    "trivial": 2
+   },
+   "screened_win": 1.0,
+   "screened_deathless": 0.7784,
+   "win": 1.0,
+   "within": {
+    "0": 0.99,
+    "1": 0.9992000000000001,
+    "2": 1.0
+   },
+   "deaths": 0.0108,
+   "worst_box_deathless": 0.979,
+   "minutes": 5.343333333333334,
+   "killers": {
+    "lombre": 43,
+    "arrokuda": 6,
+    "staryu": 5
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight11",
+   "label": "Ruin Maniac Georgie (Route 106)",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "searched": 4,
+    "trivial": 1
+   },
+   "screened_win": 1.0,
+   "screened_deathless": 0.6824,
+   "win": 1.0,
+   "within": {
+    "0": 0.9875999999999999,
+    "1": 0.9984,
+    "2": 1.0
+   },
+   "deaths": 0.014000000000000002,
+   "worst_box_deathless": 0.962,
+   "minutes": 6.4399999999999995,
+   "killers": {
+    "mawile": 27,
+    "sandygast": 17,
+    "munchlax": 15,
+    "dwebble": 11
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight12",
+   "label": "Tuber Chandler (Route 109)",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "searched": 4,
+    "trivial": 1
+   },
+   "screened_win": 1.0,
+   "screened_deathless": 0.5982000000000001,
+   "win": 0.9997999999999999,
+   "within": {
+    "0": 0.9907999999999999,
+    "1": 0.999,
+    "2": 0.9996
+   },
+   "deaths": 0.011199999999999998,
+   "worst_box_deathless": 0.974,
+   "minutes": 7.22,
+   "killers": {
+    "magby": 31,
+    "elekid": 17,
+    "smoochum": 8
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight13",
+   "label": "Tuber Lola (Route 109)",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "searched": 5
+   },
+   "screened_win": 1.0,
+   "screened_deathless": 0.8311999999999999,
+   "win": 0.9997999999999999,
+   "within": {
+    "0": 0.9938,
+    "1": 0.9992000000000001,
+    "2": 0.9997999999999999
+   },
+   "deaths": 0.0078,
+   "worst_box_deathless": 0.986,
+   "minutes": 6.586666666666667,
+   "killers": {
+    "herdier": 39
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight14",
+   "label": "Sailor Edmond (Route 109)",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "searched": 2,
+    "trivial": 2,
+    "hard": 1
+   },
+   "screened_win": 1.0,
+   "screened_deathless": 0.449,
+   "win": 1.0,
+   "within": {
+    "0": 0.9199999999999999,
+    "1": 0.9884000000000001,
+    "2": 0.9982
+   },
+   "deaths": 0.094,
+   "worst_box_deathless": 0.701,
+   "minutes": 8.81,
+   "killers": {
+    "buizel": 330,
+    "palpitoad": 92,
+    "wingull": 47
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight15",
+   "label": "Fisherman Bill (Route 109)",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "trivial": 5
+   },
+   "screened_win": 1.0,
+   "screened_deathless": 1.0,
+   "win": 1.0,
+   "within": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0
+   },
+   "deaths": 0.0,
+   "worst_box_deathless": 1.0,
+   "minutes": 0.26666666666666666,
+   "killers": {},
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight16",
+   "label": "Tuber Ricky (Route 109)",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "searched": 5
+   },
+   "screened_win": 0.999,
+   "screened_deathless": 0.19480000000000003,
+   "win": 0.9997999999999999,
+   "within": {
+    "0": 0.9846,
+    "1": 0.9970000000000001,
+    "2": 0.9987999999999999
+   },
+   "deaths": 0.020999999999999998,
+   "worst_box_deathless": 0.966,
+   "minutes": 16.59,
+   "killers": {
+    "luxio": 63,
+    "nidorino": 36,
+    "aipom": 6
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight17",
+   "label": "Tuber Hailey (Route 109)",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "searched": 5
+   },
+   "screened_win": 0.9997999999999999,
+   "screened_deathless": 0.3928,
+   "win": 1.0,
+   "within": {
+    "0": 0.9602,
+    "1": 0.9938,
+    "2": 0.998
+   },
+   "deaths": 0.048799999999999996,
+   "worst_box_deathless": 0.913,
+   "minutes": 14.03,
+   "killers": {
+    "flaaffy": 128,
+    "nidorina": 102,
+    "mienfoo": 13
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight18",
+   "label": "Camper Gavi (Route 110 (South))",
+   "optional": true,
+   "boxes": 5,
+   "tiers": {
+    "hard": 5
+   },
+   "screened_win": 0.5674,
+   "screened_deathless": 0.0,
+   "win": 0.8932,
+   "within": {
+    "0": 0.13340000000000002,
+    "1": 0.3448,
+    "2": 0.6096
+   },
+   "deaths": 2.4259999999999997,
+   "worst_box_deathless": 0.0,
+   "minutes": 43.57,
+   "killers": {
+    "eelektrik": 4197,
+    "ponyta": 2501,
+    "sunflora": 2376,
+    "dustox": 2268
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight19-20",
+   "label": "Team Aqua Grunt 1 + Team Aqua Grunt 2 (Slateport Museum), gauntlet",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "hard": 3,
+    "searched": 2
+   },
+   "screened_win": 0.9602,
+   "screened_deathless": 0.0,
+   "win": 0.9907999999999999,
+   "within": {
+    "0": 0.4934,
+    "1": 0.8123999999999999,
+    "2": 0.9391999999999999
+   },
+   "deaths": 0.7974,
+   "worst_box_deathless": 0.162,
+   "minutes": 41.663333333333334,
+   "killers": {
+    "whirlipede": 1611,
+    "skrelp": 673,
+    "tirtouga": 552,
+    "frillish": 512
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": [
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.577
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.996,
+      "mean_deaths_after": 1.132
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.074
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.999,
+      "mean_deaths_after": 0.14
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.046
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.14
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 1.0,
+      "mean_deaths_after": 0.086
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.991,
+      "mean_deaths_after": 1.023
+     }
+    ],
+    [
+     {
+      "battle": 1,
+      "trainer": "Team Aqua Grunt",
+      "reached": 1.0,
+      "won": 0.997,
+      "mean_deaths_after": 0.954
+     },
+     {
+      "battle": 2,
+      "trainer": "Team Aqua Grunt",
+      "reached": 0.997,
+      "won": 0.968,
+      "mean_deaths_after": 1.538615847542628
+     }
+    ]
+   ]
+  },
+  {
+   "unit": "fight21",
+   "label": "Battle Girl Laura (Dewford Gym)",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "trivial": 4,
+    "searched": 1
+   },
+   "screened_win": 1.0,
+   "screened_deathless": 0.8732,
+   "win": 1.0,
+   "within": {
+    "0": 0.9879999999999999,
+    "1": 0.9996,
+    "2": 0.9997999999999999
+   },
+   "deaths": 0.0126,
+   "worst_box_deathless": 0.94,
+   "minutes": 3.45,
+   "killers": {
+    "stufful": 55,
+    "mankey": 8
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight22",
+   "label": "Sailor Brenden (Dewford Gym)",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "searched": 2,
+    "trivial": 3
+   },
+   "screened_win": 1.0,
+   "screened_deathless": 0.9094,
+   "win": 0.9997999999999999,
+   "within": {
+    "0": 0.9654,
+    "1": 0.9838000000000001,
+    "2": 0.9965999999999999
+   },
+   "deaths": 0.0558,
+   "worst_box_deathless": 0.834,
+   "minutes": 1.6966666666666665,
+   "killers": {
+    "heracross": 279
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight23",
+   "label": "Battle Girl Lilith (Dewford Gym)",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "trivial": 4,
+    "searched": 1
+   },
+   "screened_win": 1.0,
+   "screened_deathless": 0.9507999999999999,
+   "win": 1.0,
+   "within": {
+    "0": 0.9972,
+    "1": 1.0,
+    "2": 1.0
+   },
+   "deaths": 0.0028,
+   "worst_box_deathless": 0.986,
+   "minutes": 2.9466666666666668,
+   "killers": {
+    "mankey": 14
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight24",
+   "label": "Black Belt Cristian (Dewford Gym)",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "searched": 5
+   },
+   "screened_win": 1.0,
+   "screened_deathless": 0.4404,
+   "win": 1.0,
+   "within": {
+    "0": 0.9576,
+    "1": 0.9987999999999999,
+    "2": 1.0
+   },
+   "deaths": 0.0436,
+   "worst_box_deathless": 0.889,
+   "minutes": 14.379999999999999,
+   "killers": {
+    "meditite": 118,
+    "gurdurr": 86,
+    "machoke": 14
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight25",
+   "label": "Black Belt Takao (Dewford Gym)",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "searched": 3,
+    "trivial": 2
+   },
+   "screened_win": 1.0,
+   "screened_deathless": 0.5372,
+   "win": 1.0,
+   "within": {
+    "0": 0.9922000000000001,
+    "1": 1.0,
+    "2": 1.0
+   },
+   "deaths": 0.0078,
+   "worst_box_deathless": 0.976,
+   "minutes": 8.01,
+   "killers": {
+    "mienfoo": 21,
+    "buneary": 18
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight26",
+   "label": "Battle Girl Jocelyn (Dewford Gym)",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "searched": 5
+   },
+   "screened_win": 1.0,
+   "screened_deathless": 0.3204,
+   "win": 1.0,
+   "within": {
+    "0": 0.9334,
+    "1": 0.9902,
+    "2": 0.9986
+   },
+   "deaths": 0.0782,
+   "worst_box_deathless": 0.858,
+   "minutes": 24.883333333333333,
+   "killers": {
+    "golett": 113,
+    "hakamoo": 108,
+    "kecleon": 96,
+    "pignite": 69
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  },
+  {
+   "unit": "fight27",
+   "label": "Leader Brawly (Dewford Gym)",
+   "optional": false,
+   "boxes": 5,
+   "tiers": {
+    "hard": 5
+   },
+   "screened_win": 0.4318000000000001,
+   "screened_deathless": 0.0,
+   "win": 0.8502000000000001,
+   "within": {
+    "0": 0.0004,
+    "1": 0.1256,
+    "2": 0.26080000000000003
+   },
+   "deaths": 3.4478,
+   "worst_box_deathless": 0.0,
+   "minutes": 66.82,
+   "killers": {
+    "hitmontop": 4916,
+    "scraggy": 3738,
+    "lopunny": 2417,
+    "combusken": 2417
+   },
+   "engine": {
+    "boxes": 0,
+    "deathless_plan": null,
+    "deathless_engine": null,
+    "deaths_plan": null,
+    "deaths_engine": null,
+    "value_difference": null
+   },
+   "stages": []
+  }
+ ],
+ "boxes": [
+  {
+   "box": 1,
+   "units": 26,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight01": 1.0,
+    "fight02": 0.995,
+    "fight03": 1.0,
+    "fight04": 1.0,
+    "fight05": 0.952,
+    "fight06": 0.997,
+    "fight07": 0.985,
+    "fight08": 0.948,
+    "fight09": 0.981,
+    "fight10": 0.989,
+    "fight11": 0.991,
+    "fight12": 0.993,
+    "fight13": 0.998,
+    "fight14": 0.996,
+    "fight15": 1.0,
+    "fight16": 0.995,
+    "fight17": 0.992,
+    "fight18": 0.245,
+    "fight19-20": 0.259,
+    "fight21": 1.0,
+    "fight22": 0.834,
+    "fight23": 1.0,
+    "fight24": 0.974,
+    "fight25": 0.985,
+    "fight26": 0.955,
+    "fight27": 0.002
+   },
+   "deaths": {
+    "fight01": 0.0,
+    "fight02": 0.005,
+    "fight03": 0.0,
+    "fight04": 0.0,
+    "fight05": 0.049,
+    "fight06": 0.018,
+    "fight07": 0.016,
+    "fight08": 0.062,
+    "fight09": 0.068,
+    "fight10": 0.014,
+    "fight11": 0.01,
+    "fight12": 0.007,
+    "fight13": 0.002,
+    "fight14": 0.004,
+    "fight15": 0.0,
+    "fight16": 0.005,
+    "fight17": 0.009,
+    "fight18": 1.388,
+    "fight19-20": 1.132,
+    "fight21": 0.0,
+    "fight22": 0.272,
+    "fight23": 0.0,
+    "fight24": 0.026,
+    "fight25": 0.015,
+    "fight26": 0.048,
+    "fight27": 3.068
+   },
+   "total_mean_deaths": 6.218,
+   "lowest_win": 0.894
+  },
+  {
+   "box": 2,
+   "units": 26,
+   "starter": "Piplup",
+   "deathless": {
+    "fight01": 1.0,
+    "fight02": 0.988,
+    "fight03": 1.0,
+    "fight04": 1.0,
+    "fight05": 0.946,
+    "fight06": 1.0,
+    "fight07": 0.932,
+    "fight08": 0.93,
+    "fight09": 0.998,
+    "fight10": 1.0,
+    "fight11": 0.994,
+    "fight12": 0.999,
+    "fight13": 0.99,
+    "fight14": 0.995,
+    "fight15": 1.0,
+    "fight16": 0.993,
+    "fight17": 0.98,
+    "fight18": 0.382,
+    "fight19-20": 0.882,
+    "fight21": 1.0,
+    "fight22": 1.0,
+    "fight23": 1.0,
+    "fight24": 1.0,
+    "fight25": 1.0,
+    "fight26": 0.858,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight01": 0.0,
+    "fight02": 0.012,
+    "fight03": 0.0,
+    "fight04": 0.0,
+    "fight05": 0.054,
+    "fight06": 0.0,
+    "fight07": 0.083,
+    "fight08": 0.085,
+    "fight09": 0.002,
+    "fight10": 0.0,
+    "fight11": 0.008,
+    "fight12": 0.001,
+    "fight13": 0.011,
+    "fight14": 0.005,
+    "fight15": 0.0,
+    "fight16": 0.009,
+    "fight17": 0.024,
+    "fight18": 1.024,
+    "fight19-20": 0.14,
+    "fight21": 0.0,
+    "fight22": 0.0,
+    "fight23": 0.0,
+    "fight24": 0.0,
+    "fight25": 0.0,
+    "fight26": 0.159,
+    "fight27": 3.872
+   },
+   "total_mean_deaths": 5.489,
+   "lowest_win": 0.891
+  },
+  {
+   "box": 3,
+   "units": 26,
+   "starter": "Turtwig",
+   "deathless": {
+    "fight01": 1.0,
+    "fight02": 0.989,
+    "fight03": 0.998,
+    "fight04": 0.992,
+    "fight05": 0.826,
+    "fight06": 0.999,
+    "fight07": 0.974,
+    "fight08": 0.964,
+    "fight09": 0.999,
+    "fight10": 1.0,
+    "fight11": 1.0,
+    "fight12": 1.0,
+    "fight13": 0.998,
+    "fight14": 1.0,
+    "fight15": 1.0,
+    "fight16": 0.982,
+    "fight17": 0.997,
+    "fight18": 0.0,
+    "fight19-20": 0.874,
+    "fight21": 1.0,
+    "fight22": 1.0,
+    "fight23": 1.0,
+    "fight24": 1.0,
+    "fight25": 1.0,
+    "fight26": 0.99,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight01": 0.0,
+    "fight02": 0.011,
+    "fight03": 0.002,
+    "fight04": 0.008,
+    "fight05": 0.186,
+    "fight06": 0.001,
+    "fight07": 0.029,
+    "fight08": 0.06,
+    "fight09": 0.001,
+    "fight10": 0.0,
+    "fight11": 0.0,
+    "fight12": 0.0,
+    "fight13": 0.002,
+    "fight14": 0.0,
+    "fight15": 0.0,
+    "fight16": 0.021,
+    "fight17": 0.003,
+    "fight18": 4.395,
+    "fight19-20": 0.14,
+    "fight21": 0.0,
+    "fight22": 0.0,
+    "fight23": 0.0,
+    "fight24": 0.0,
+    "fight25": 0.0,
+    "fight26": 0.013,
+    "fight27": 1.914
+   },
+   "total_mean_deaths": 6.785999999999999,
+   "lowest_win": 0.774
+  },
+  {
+   "box": 4,
+   "units": 26,
+   "starter": "Piplup",
+   "deathless": {
+    "fight01": 1.0,
+    "fight02": 0.982,
+    "fight03": 1.0,
+    "fight04": 1.0,
+    "fight05": 0.875,
+    "fight06": 0.963,
+    "fight07": 0.983,
+    "fight08": 0.949,
+    "fight09": 0.879,
+    "fight10": 0.982,
+    "fight11": 0.991,
+    "fight12": 0.974,
+    "fight13": 0.986,
+    "fight14": 0.908,
+    "fight15": 1.0,
+    "fight16": 0.987,
+    "fight17": 0.919,
+    "fight18": 0.04,
+    "fight19-20": 0.29,
+    "fight21": 0.94,
+    "fight22": 0.995,
+    "fight23": 0.986,
+    "fight24": 0.889,
+    "fight25": 0.976,
+    "fight26": 0.952,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight01": 0.0,
+    "fight02": 0.018,
+    "fight03": 0.0,
+    "fight04": 0.0,
+    "fight05": 0.13,
+    "fight06": 0.041,
+    "fight07": 0.017,
+    "fight08": 0.084,
+    "fight09": 0.126,
+    "fight10": 0.018,
+    "fight11": 0.011,
+    "fight12": 0.036,
+    "fight13": 0.02,
+    "fight14": 0.093,
+    "fight15": 0.0,
+    "fight16": 0.013,
+    "fight17": 0.103,
+    "fight18": 2.43,
+    "fight19-20": 1.023,
+    "fight21": 0.063,
+    "fight22": 0.005,
+    "fight23": 0.014,
+    "fight24": 0.114,
+    "fight25": 0.024,
+    "fight26": 0.076,
+    "fight27": 4.739
+   },
+   "total_mean_deaths": 9.198,
+   "lowest_win": 0.562
+  },
+  {
+   "box": 5,
+   "units": 26,
+   "starter": "Chimchar",
+   "deathless": {
+    "fight01": 1.0,
+    "fight02": 0.983,
+    "fight03": 1.0,
+    "fight04": 0.999,
+    "fight05": 0.838,
+    "fight06": 0.968,
+    "fight07": 0.997,
+    "fight08": 0.88,
+    "fight09": 0.49,
+    "fight10": 0.979,
+    "fight11": 0.962,
+    "fight12": 0.988,
+    "fight13": 0.997,
+    "fight14": 0.701,
+    "fight15": 1.0,
+    "fight16": 0.966,
+    "fight17": 0.913,
+    "fight18": 0.0,
+    "fight19-20": 0.162,
+    "fight21": 1.0,
+    "fight22": 0.998,
+    "fight23": 1.0,
+    "fight24": 0.925,
+    "fight25": 1.0,
+    "fight26": 0.912,
+    "fight27": 0.0
+   },
+   "deaths": {
+    "fight01": 0.0,
+    "fight02": 0.017,
+    "fight03": 0.0,
+    "fight04": 0.001,
+    "fight05": 0.166,
+    "fight06": 0.032,
+    "fight07": 0.004,
+    "fight08": 0.138,
+    "fight09": 1.122,
+    "fight10": 0.022,
+    "fight11": 0.041,
+    "fight12": 0.012,
+    "fight13": 0.004,
+    "fight14": 0.368,
+    "fight15": 0.0,
+    "fight16": 0.057,
+    "fight17": 0.105,
+    "fight18": 2.893,
+    "fight19-20": 1.552,
+    "fight21": 0.0,
+    "fight22": 0.002,
+    "fight23": 0.0,
+    "fight24": 0.078,
+    "fight25": 0.0,
+    "fight26": 0.095,
+    "fight27": 3.646
+   },
+   "total_mean_deaths": 10.354999999999999,
+   "lowest_win": 0.862
+  }
+ ],
+ "updated": "2026-11-03 05:51"
+}

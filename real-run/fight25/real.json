@@ -1,0 +1,51 @@
+{
+ "fight": 25,
+ "unit": "fight25",
+ "spend": [],
+ "smoke": false,
+ "engine": true,
+ "online": {
+  "objective": "nuzlocke",
+  "base": 2.0,
+  "deathFactor": 0.75,
+  "batches": [
+   16,
+   16,
+   32,
+   64,
+   128
+  ],
+  "zDrop": 2.0,
+  "zSelect": 2.0,
+  "confirm": 128,
+  "zConfirm": 2.0,
+  "minGain": 0.0,
+  "maxRollouts": 1500,
+  "horizon": 0,
+  "replacements": true,
+  "redrawHidden": true
+ },
+ "notes": [
+  "Bag before this fight: 0 Heart Scales, TMs Defog, Flash, Rock Blast, Swagger, no Rare Candy (the campaign data less what fight24-spend used).",
+  "Not used in this plan: TMs (--spend allows them).",
+  "Held items assumed owned (no 'Items:' line): Black Glasses, Cheri Berry, Chesto Berry, Never-Melt Ice, Oran Berry, Pecha Berry, Silk Scarf, Soft Sand."
+ ],
+ "preparation": [
+  "Lumineon: teach Secret Power (tutor); forget Water Pulse.  [Bounce / Secret Power / Air Cutter / Gust]",
+  "Monferno: nothing to change.  [Low Sweep / Flame Wheel / Mach Punch / Ember]",
+  "Corvisquire: nothing to change.  [Pluck / Peck / Secret Power / Steel Wing]",
+  "Pancham: nothing to change.  [Circle Throw / Covet / Karate Chop / Secret Power]",
+  "Diggersby: nothing to change.  [Take Down / Quick Attack / Dig / Secret Power]",
+  "Croagunk: teach Secret Power (tutor); forget Mud Shot; hold Oran Berry.  [Sludge / Vacuum Wave / Seismic Toss / Secret Power]",
+  "Uses up: nothing."
+ ],
+ "spent": {
+  "heart_scales": 0,
+  "tms": [],
+  "rare_candy": null
+ },
+ "level_cap": 21,
+ "played_after": null,
+ "campaign": "value_estimator/progression_to_brawly.json",
+ "format": "gen8runbun@@@Run and Bun Base PP"
+}

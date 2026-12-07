@@ -1,0 +1,24 @@
+{
+ "lead": "Monferno",
+ "openings": {
+  "tentacool|dustox": "hiddenpower"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "dustox": [
+   "corvisquire"
+  ],
+  "eelektrik": [
+   "lumineon"
+  ],
+  "ponyta": [
+   "tentacool"
+  ],
+  "sunflora": [
+   "houndour"
+  ]
+ }
+}

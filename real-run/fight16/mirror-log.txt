@@ -1,0 +1,365 @@
+Tuber Ricky (Route 109): lead Tentacool; online engine off
+
+=== Turn 1: Tentacool 44/44  vs  Aipom 100%
+  Trainer AI predicted (200 draws): Fake Out 100%
+  Plan: switch to Horsea (plan rule: assign).
+    options: 1) Water Pulse   2) Confuse Ray   3) Acid   4) Poison Sting   5) switch to Togedemaru   6) switch to Croagunk   7) switch to Horsea   8) switch to Chewtle   9) switch to Paras
+  You played [Enter = switch to Horsea]: 7
+    options: 1) Double Hit   2) Fake Out   3) Aerial Ace   4) Sand Attack   5) switch to Nidorino   6) switch to Luxio   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Aipom's Fake Out: no critical hit (from your HP, read by the script)
+    Horsea's HP after Fake Out: 28/38 (read by the script)
+      Horsea came in (38/38 HP)
+      the foe's Aipom used Fake Out
+      Horsea: 28/38 HP
+  -> Horsea 28/38  vs  Aipom 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Horsea 28/38  vs  Aipom 100%
+  Trainer AI predicted (200 draws): Double Hit 59%, Sand Attack 41%
+  Plan: Bubble Beam (plan rule: fallback-damage).
+    options: 1) Bubble Beam   2) Bubble   3) Twister   4) Leer   5) switch to Togedemaru   6) switch to Croagunk   7) switch to Tentacool   8) switch to Chewtle   9) switch to Paras
+  You played [Enter = Bubble Beam]: 1
+    options: 1) Double Hit   2) Fake Out   3) Aerial Ace   4) Sand Attack   5) switch to Nidorino   6) switch to Luxio   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Horsea's Bubble Beam: hit (from its HP bar, read by the script)
+    Horsea's Bubble Beam: no critical hit (from its HP bar, read by the script)
+    Aipom's HP bar after Bubble Beam: 24/48 px (read by the script)
+    Did this happen (secondary effect, Bubble Beam, 10%): the foe's Aipom: spe -1? [y/N]: n
+      the foe's Aipom used Sand Attack
+      Horsea: accuracy -1
+      Horsea used Bubble Beam
+      the foe's Aipom: 22/43 HP
+  -> Horsea 28/38 (accuracy -1)  vs  Aipom 51%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Horsea 28/38 (accuracy -1)  vs  Aipom 51%
+  Trainer AI predicted (200 draws): Double Hit 58%, Sand Attack 42%
+  Plan: Bubble Beam (plan rule: fallback-damage).
+    options: 1) Bubble Beam   2) Bubble   3) Twister   4) Leer   5) switch to Togedemaru   6) switch to Croagunk   7) switch to Tentacool   8) switch to Chewtle   9) switch to Paras
+  You played [Enter = Bubble Beam]: 1
+    options: 1) Double Hit   2) Fake Out   3) Aerial Ace   4) Sand Attack   5) switch to Nidorino   6) switch to Luxio   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Aipom's Double Hit: no critical hit (from your HP, read by the script)
+    Horsea's HP after Double Hit: 19/38 (read by the script)
+    Aipom's Double Hit: no critical hit (from your HP, read by the script)
+    Horsea's HP after Double Hit: 10/38 (read by the script)
+    Horsea's Bubble Beam: hit (from its HP bar, read by the script)
+    Horsea's Bubble Beam: no critical hit (from its HP bar, read by the script)
+    Aipom's HP bar after Bubble Beam: 3/48 px (read by the script)
+    Did this happen (secondary effect, Bubble Beam, 10%): the foe's Aipom: spe -1? [y/N]: n
+      the foe's Aipom used Double Hit
+      Horsea: 19/38 HP
+      Horsea: 10/38 HP
+      hit 2 times
+      Horsea used Bubble Beam
+      the foe's Aipom: 3/43 HP
+  -> Horsea 10/38 (accuracy -1)  vs  Aipom 7%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Horsea 10/38 (accuracy -1)  vs  Aipom 7%
+  Trainer AI predicted (200 draws): Double Hit 100%
+  Plan: switch to Togedemaru (plan rule: escape).
+    options: 1) Bubble Beam   2) Bubble   3) Twister   4) Leer   5) switch to Togedemaru   6) switch to Croagunk   7) switch to Tentacool   8) switch to Chewtle   9) switch to Paras
+  You played [Enter = switch to Togedemaru]: 5
+    options: 1) Double Hit   2) Fake Out   3) Aerial Ace   4) Sand Attack   5) switch to Nidorino   6) switch to Luxio   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Aipom's Double Hit: no critical hit (from your HP, read by the script)
+    Togedemaru's HP after Double Hit: 49/53 (read by the script)
+      Togedemaru came in (53/53 HP)
+      the foe's Aipom used Double Hit
+      not very effective
+      Togedemaru: 49/53 HP
+      the foe's Aipom: fainted (Iron Barbs)
+      the foe's Aipom fainted
+      hit 1 time
+  -> Togedemaru 49/53  vs  Aipom fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Togedemaru 49/53  vs  Aipom fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Luxio 100%
+    options: 1) switch to Nidorino   2) switch to Luxio   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Nidorino came in (47/47 HP)
+  -> Togedemaru 49/53  vs  Nidorino 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Togedemaru 49/53  vs  Nidorino 100%
+  Trainer AI predicted (200 draws): Double Kick 77%, Sand Attack 23%
+  Plan: switch to Tentacool (plan rule: assign).
+    options: 1) Spark   2) Fake Out   3) Metal Claw   4) Nuzzle   5) switch to Horsea   6) switch to Croagunk   7) switch to Tentacool   8) switch to Chewtle   9) switch to Paras
+  You played [Enter = switch to Tentacool]: 7
+    options: 1) Venoshock   2) Poison Tail   3) Double Kick   4) Sand Attack   5) switch to Luxio   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Nidorino's Double Kick: no critical hit (from your HP, read by the script)
+    Tentacool's HP after Double Kick: 41/44 (read by the script)
+    Nidorino's Double Kick: no critical hit (from your HP, read by the script)
+    Tentacool's HP after Double Kick: 38/44 (read by the script)
+      Tentacool came in (44/44 HP)
+      the foe's Nidorino used Double Kick
+      not very effective
+      Tentacool: 41/44 HP
+      not very effective
+      Tentacool: 38/44 HP
+      hit 2 times
+  -> Tentacool 38/44  vs  Nidorino 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Tentacool 38/44  vs  Nidorino 100%
+  Trainer AI predicted (200 draws): Poison Tail 51%, Sand Attack 36%, Double Kick 13%
+  Plan: Water Pulse (plan rule: fallback-damage).
+    options: 1) Water Pulse   2) Confuse Ray   3) Acid   4) Poison Sting   5) switch to Horsea   6) switch to Croagunk   7) switch to Togedemaru   8) switch to Chewtle   9) switch to Paras
+  You played [Enter = Water Pulse]: 1
+    options: 1) Venoshock   2) Poison Tail   3) Double Kick   4) Sand Attack   5) switch to Luxio   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Tentacool's Water Pulse: no critical hit (from its HP bar, read by the script)
+    Nidorino's HP bar after Water Pulse: 34/48 px (read by the script)
+    Did this happen (secondary effect, Water Pulse, 20%): the foe's Nidorino became confused? [y/N]: n
+      Tentacool used Water Pulse
+      the foe's Nidorino: 34/47 HP
+      the foe's Nidorino used Sand Attack
+      Tentacool: accuracy -1
+      the foe's Nidorino: 36/47 HP (Black Sludge)
+  -> Tentacool 38/44 (accuracy -1)  vs  Nidorino 77%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Tentacool 38/44 (accuracy -1)  vs  Nidorino 77%
+  Trainer AI predicted (200 draws): Poison Tail 52%, Sand Attack 34%, Double Kick 15%
+  Plan: Water Pulse (plan rule: fallback-damage).
+    options: 1) Water Pulse   2) Confuse Ray   3) Acid   4) Poison Sting   5) switch to Horsea   6) switch to Croagunk   7) switch to Togedemaru   8) switch to Chewtle   9) switch to Paras
+  You played [Enter = Water Pulse]: 1
+    options: 1) Venoshock   2) Poison Tail   3) Double Kick   4) Sand Attack   5) switch to Luxio   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Tentacool's Water Pulse: hit (from its HP bar, read by the script)
+    Tentacool's Water Pulse: no critical hit (from its HP bar, read by the script)
+    Nidorino's HP bar after Water Pulse: 21/48 px (read by the script)
+    Did this happen (secondary effect, Water Pulse, 20%): the foe's Nidorino became confused? [y/N]: n
+      Tentacool used Water Pulse
+      the foe's Nidorino: 21/47 HP
+      the foe's Nidorino used Sand Attack
+      Tentacool: accuracy -1
+      the foe's Nidorino: 23/47 HP (Black Sludge)
+    the bar shows 21/48 px, the mirror has 23 px: correct it with 'foe hp 21px' if the game agrees
+  -> Tentacool 38/44 (accuracy -2)  vs  Nidorino 49%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 8: Tentacool 38/44 (accuracy -2)  vs  Nidorino 49%
+  Trainer AI predicted (200 draws): Poison Tail 55%, Sand Attack 32%, Double Kick 14%
+  Plan: Water Pulse (plan rule: fallback-damage).
+    options: 1) Water Pulse   2) Confuse Ray   3) Acid   4) Poison Sting   5) switch to Horsea   6) switch to Croagunk   7) switch to Togedemaru   8) switch to Chewtle   9) switch to Paras
+  You played [Enter = Water Pulse]: 1
+    options: 1) Venoshock   2) Poison Tail   3) Double Kick   4) Sand Attack   5) switch to Luxio   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    (no reading from the script: answer from the bar yourself)
+    Did Tentacool's Water Pulse hit? [Y/n]: n
+    Nidorino's Poison Tail: no critical hit (from your HP, read by the script)
+    Tentacool's HP after Poison Tail: 29/44 (read by the script)
+      Tentacool used Water Pulse
+      Tentacool missed
+      the foe's Nidorino used Poison Tail
+      not very effective
+      Tentacool: 29/44 HP
+      the foe's Nidorino: 25/47 HP (Black Sludge)
+    the bar shows 23/48 px, the mirror has 25 px: correct it with 'foe hp 23px' if the game agrees
+  -> Tentacool 29/44 (accuracy -2)  vs  Nidorino 53%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 9: Tentacool 29/44 (accuracy -2)  vs  Nidorino 53%
+  Trainer AI predicted (200 draws): Poison Tail 48%, Sand Attack 39%, Double Kick 14%
+  Plan: Water Pulse (plan rule: fallback-damage).
+    options: 1) Water Pulse   2) Confuse Ray   3) Acid   4) Poison Sting   5) switch to Horsea   6) switch to Croagunk   7) switch to Togedemaru   8) switch to Chewtle   9) switch to Paras
+  You played [Enter = Water Pulse]: 1
+    options: 1) Venoshock   2) Poison Tail   3) Double Kick   4) Sand Attack   5) switch to Luxio   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Did Tentacool's Water Pulse hit? [Y/n]: n
+    Nidorino's Double Kick: no critical hit (from your HP, read by the script)
+    Tentacool's HP after Double Kick: 25/44 (read by the script)
+    Nidorino's Double Kick: no critical hit (from your HP, read by the script)
+    Tentacool's HP after Double Kick: 22/44 (read by the script)
+      Tentacool used Water Pulse
+      Tentacool missed
+      the foe's Nidorino used Double Kick
+      not very effective
+      Tentacool: 25/44 HP
+      not very effective
+      Tentacool: 22/44 HP
+      Tentacool used up its Oran Berry
+      Tentacool: 32/44 HP (Oran Berry)
+      hit 2 times
+      the foe's Nidorino: 27/47 HP (Black Sludge)
+    the bar shows 25/48 px, the mirror has 27 px: correct it with 'foe hp 25px' if the game agrees
+  -> Tentacool 32/44 (accuracy -2)  vs  Nidorino 57%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 10: Tentacool 32/44 (accuracy -2)  vs  Nidorino 57%
+  Trainer AI predicted (200 draws): Poison Tail 54%, Sand Attack 31%, Double Kick 16%
+  Plan: Water Pulse (plan rule: fallback-damage).
+    options: 1) Water Pulse   2) Confuse Ray   3) Acid   4) Poison Sting   5) switch to Horsea   6) switch to Croagunk   7) switch to Togedemaru   8) switch to Chewtle   9) switch to Paras
+  You played [Enter = Water Pulse]: 1
+    options: 1) Venoshock   2) Poison Tail   3) Double Kick   4) Sand Attack   5) switch to Luxio   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Tentacool's Water Pulse: hit (from its HP bar, read by the script)
+    Tentacool's Water Pulse: no critical hit (from its HP bar, read by the script)
+    Nidorino's HP bar after Water Pulse: 14/48 px (read by the script)
+    Did this happen (secondary effect, Water Pulse, 20%): the foe's Nidorino became confused? [y/N]: n
+    Nidorino's Poison Tail: no critical hit (from your HP, read by the script)
+    Tentacool's HP after Poison Tail: 24/44 (read by the script)
+      Tentacool used Water Pulse
+      the foe's Nidorino: 14/47 HP
+      the foe's Nidorino used Poison Tail
+      not very effective
+      Tentacool: 24/44 HP
+      the foe's Nidorino: 16/47 HP (Black Sludge)
+    the bar shows 14/48 px, the mirror has 16 px: correct it with 'foe hp 14px' if the game agrees
+  -> Tentacool 24/44 (accuracy -2)  vs  Nidorino 34%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 11: Tentacool 24/44 (accuracy -2)  vs  Nidorino 34%
+  Trainer AI predicted (200 draws): Poison Tail 56%, Sand Attack 30%, Double Kick 14%
+  Plan: Water Pulse (plan rule: fallback-damage).
+    options: 1) Water Pulse   2) Confuse Ray   3) Acid   4) Poison Sting   5) switch to Horsea   6) switch to Croagunk   7) switch to Togedemaru   8) switch to Chewtle   9) switch to Paras
+  You played [Enter = Water Pulse]: 1
+    options: 1) Venoshock   2) Poison Tail   3) Double Kick   4) Sand Attack   5) switch to Luxio   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Did Tentacool's Water Pulse hit? [Y/n]: y
+    Critical hit (Tentacool's Water Pulse on Nidorino)? [y/N]: n
+    Nidorino's HP bar after Water Pulse: 16/48 px (read by the script)
+    the simulator cannot leave 16 px here; it takes 3 px (logged)
+    Did this happen (secondary effect, Water Pulse, 20%): the foe's Nidorino became confused? [y/N]: n
+    Nidorino's Poison Tail: no critical hit (from your HP, read by the script)
+    Tentacool's HP after Poison Tail: 15/44 (read by the script)
+      Tentacool used Water Pulse
+      the foe's Nidorino: 3/47 HP
+      the foe's Nidorino used Poison Tail
+      not very effective
+      Tentacool: 15/44 HP
+      the foe's Nidorino: 5/47 HP (Black Sludge)
+    the bar shows 3/48 px, the mirror has 5 px: correct it with 'foe hp 3px' if the game agrees
+  -> Tentacool 15/44 (accuracy -2)  vs  Nidorino 11%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 12: Tentacool 15/44 (accuracy -2)  vs  Nidorino 11%
+  Trainer AI predicted (200 draws): Poison Tail 56%, Sand Attack 32%, Double Kick 13%
+  Plan: Water Pulse (plan rule: fallback-damage).
+    options: 1) Water Pulse   2) Confuse Ray   3) Acid   4) Poison Sting   5) switch to Horsea   6) switch to Croagunk   7) switch to Togedemaru   8) switch to Chewtle   9) switch to Paras
+  You played [Enter = Water Pulse]: 1
+    options: 1) Venoshock   2) Poison Tail   3) Double Kick   4) Sand Attack   5) switch to Luxio   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Poison Tail)
+    Tentacool's Water Pulse: hit (from the opponent fainted before it moved)
+    Critical hit (Tentacool's Water Pulse on Nidorino)? [y/N]: n
+      Tentacool used Water Pulse
+      the foe's Nidorino: fainted
+      the foe's Nidorino fainted
+  -> Tentacool 15/44 (accuracy -2)  vs  Nidorino fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 12: Tentacool 15/44 (accuracy -2)  vs  Nidorino fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Luxio 100%
+    options: 1) switch to Luxio   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Luxio came in (45/45 HP)
+      the foe's Luxio's Intimidate
+      Tentacool: atk -1
+  -> Tentacool 15/44 (atk -1, accuracy -2)  vs  Luxio 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 13: Tentacool 15/44 (atk -1, accuracy -2)  vs  Luxio 100%
+  Trainer AI predicted (200 draws): Spark 97%, Bite 3%
+  Plan: switch to Paras (plan rule: escape).
+    options: 1) Water Pulse   2) Confuse Ray   3) Acid   4) Poison Sting   5) switch to Horsea   6) switch to Croagunk   7) switch to Togedemaru   8) switch to Chewtle   9) switch to Paras
+  You played [Enter = switch to Paras]: 9
+    options: 1) Spark   2) Double Kick   3) Bite   4) Howl   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Luxio's Spark: no critical hit (from your HP, read by the script)
+    Paras's HP after Spark: 32/39 (read by the script)
+    Did this happen (secondary effect, Spark, 30%): Paras was paralysed? [y/N]: n
+    Which of these happened (unclassified)?
+      1) the foe's Luxio fell asleep (Effect Spore); the foe's Luxio used up its Lum Berry; the foe's Luxio woke up   [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10; 11%]
+      2) nothing else   [11, 12, 13, 14, 15, 16, 17, 18, 19, 20; 10%]
+      3) the foe's Luxio was poisoned (Effect Spore); the foe's Luxio used up its Lum Berry; the foe's Luxio is no longer poisoned   [21, 22, 23, 24, 25, 26, 27, 28, 29; 9%]
+      4) nothing else   [30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99; 70%]
+    number: 2
+      Paras came in (39/39 HP)
+      the foe's Luxio used Spark
+      not very effective
+      Paras: 32/39 HP
+  -> Paras 32/39  vs  Luxio 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 14: Paras 32/39  vs  Luxio 100%
+  Trainer AI predicted (200 draws): Bite 60%, Howl 40%, Spark 1%
+  Plan: Bug Bite (plan rule: fallback-damage).
+    options: 1) Bug Bite   2) Stun Spore   3) Mega Drain   4) Poison Powder   5) switch to Horsea   6) switch to Croagunk   7) switch to Togedemaru   8) switch to Chewtle   9) switch to Tentacool
+  You played [Enter = Bug Bite]: 1
+    options: 1) Spark   2) Double Kick   3) Bite   4) Howl   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Luxio's Bite: a critical hit (from your HP, read by the script)
+    Paras's HP after Bite: 18/39 (read by the script)
+    Did this happen (secondary effect, Bite, 30%): Paras flinched? [y/N]: n
+    Which of these happened (unclassified)?
+      1) the foe's Luxio fell asleep (Effect Spore); the foe's Luxio woke up   [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10; 11%]
+      2) nothing else   [11, 12, 13, 14, 15, 16, 17, 18, 19, 20; 10%]
+      3) the foe's Luxio was poisoned (Effect Spore); the foe's Luxio is no longer poisoned   [21, 22, 23, 24, 25, 26, 27, 28, 29; 9%]
+      4) nothing else   [30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99; 70%]
+    number: 1
+    Paras's Bug Bite: no critical hit (from its HP bar, read by the script)
+    Luxio's HP bar after Bug Bite: 25/48 px (read by the script)
+      the foe's Luxio used Bite
+      a critical hit
+      Paras: 18/39 HP
+      the foe's Luxio fell asleep (Effect Spore)
+      the foe's Luxio used up its Lum Berry
+      the foe's Luxio woke up
+      Paras used up its Oran Berry
+      Paras: 28/39 HP (Oran Berry)
+      Paras used Bug Bite
+      the foe's Luxio: 24/45 HP
+  -> Paras 28/39  vs  Luxio 53%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 15: Paras 28/39  vs  Luxio 53%
+  Trainer AI predicted (200 draws): Bite 58%, Howl 41%, Spark 0%
+  Plan: Bug Bite (plan rule: fallback-damage).
+    options: 1) Bug Bite   2) Stun Spore   3) Mega Drain   4) Poison Powder   5) switch to Horsea   6) switch to Croagunk   7) switch to Togedemaru   8) switch to Chewtle   9) switch to Tentacool
+  You played [Enter = Bug Bite]: 1
+    options: 1) Spark   2) Double Kick   3) Bite   4) Howl   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Paras's Bug Bite: no critical hit (from its HP bar, read by the script)
+    Luxio's HP bar after Bug Bite: 3/48 px (read by the script)
+      the foe's Luxio used Howl
+      the foe's Luxio: atk +1
+      Paras used Bug Bite
+      the foe's Luxio: 3/45 HP
+  -> Paras 28/39  vs  Luxio 7% (atk +1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 16: Paras 28/39  vs  Luxio 7% (atk +1)
+  Trainer AI predicted (200 draws): Bite 100%
+  Plan: Bug Bite (plan rule: fallback-damage).
+    options: 1) Bug Bite   2) Stun Spore   3) Mega Drain   4) Poison Powder   5) switch to Horsea   6) switch to Croagunk   7) switch to Togedemaru   8) switch to Chewtle   9) switch to Tentacool
+  You played [Enter = Bug Bite]: 1
+    options: 1) Spark   2) Double Kick   3) Bite   4) Howl   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Luxio's Bite: a critical hit (from your HP, read by the script)
+    Paras's HP after Bite: 6/39 (read by the script)
+    Did this happen (secondary effect, Bite, 30%): Paras flinched? [y/N]: n
+    Which of these happened (unclassified)?
+      1) the foe's Luxio fell asleep (Effect Spore)   [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10; 11%]
+      2) nothing else   [11, 12, 13, 14, 15, 16, 17, 18, 19, 20; 10%]
+      3) the foe's Luxio was poisoned (Effect Spore)   [21, 22, 23, 24, 25, 26, 27, 28, 29; 9%]
+      4) nothing else   [30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99; 70%]
+    number: 2
+    Critical hit (Paras's Bug Bite on Luxio)? [y/N]: n
+      the foe's Luxio used Bite
+      a critical hit
+      Paras: 6/39 HP
+      Paras used Bug Bite
+      the foe's Luxio: fainted
+      the foe's Luxio fainted
+      the battle is won
+  -> Paras 6/39  vs  Luxio fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 100.0%, no death 97.1%, deaths per battle 0.04.

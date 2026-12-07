@@ -1,0 +1,8 @@
+Lead: Paras
+Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+  Staryu -> Monferno
+  Lombre -> Paras
+  Arrokuda -> Pancham
+Matchup orders:
+  Paras vs Lombre: open with Bug Bite
+Everything else: switch out of any predicted KO (margin 1.0); otherwise use the highest expected-damage move.

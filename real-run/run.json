@@ -1,0 +1,31 @@
+{
+ "about": "Settings of this real run; battle_solver/run_settings.py says what each key does. A missing key takes its default (Pokemon Run & Bun in mGBA, the campaign data through Brawly).",
+ "campaign": "value_estimator/progression_to_brawly.json",
+ "format": "gen8runbun@@@Run and Bun Base PP",
+ "level_caps": {},
+ "played_after": {},
+ "spend_threshold": 0.95,
+ "opponent_ivs": {
+  "7": {"Magikarp 2": {"hp": 0, "atk": 31, "def": 0, "spa": 31, "spd": 0, "spe": 31}},
+  "23": {"Mankey": {"hp": 0, "atk": 31, "def": 0, "spa": 0, "spd": 0, "spe": 31}},
+  "27": {"Poliwhirl": {"spa": 30}}
+ },
+ "resource_after": {
+  "R023": 10
+ },
+ "port": 8765,
+ "emulator": {
+  "player_party": "0x02023A98",
+  "opponent_party_offset": 600,
+  "party_slot_size": 100,
+  "level_offset": 84,
+  "hp_offset": 86,
+  "max_hp_offset": 88,
+  "hp_bar_pixels": 48,
+  "exporter_functions": {
+   "box": "printPartyStatus",
+   "encounters": "getEncounters",
+   "hidden_powers": "getHiddens"
+  }
+ }
+}

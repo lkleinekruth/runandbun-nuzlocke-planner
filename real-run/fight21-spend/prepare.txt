@@ -1,0 +1,7 @@
+Lumineon: level 21 -> 22 (Rare Candy); learn Bounce (level-up); relearn Gust (Heart Scale); forget Water Gun, Secret Power; hold Cheri Berry.  [Bounce / Air Cutter / Water Pulse / Gust]
+Corvisquire: nothing to change.  [Pluck / Peck / Secret Power / Steel Wing]
+Bunnelby: level 12 -> 22 (Rare Candy); evolve into Diggersby; learn Take Down (level-up); teach Secret Power (tutor); learn Dig (level-up); forget Tackle, Leer, Double Slap.  [Take Down / Secret Power / Quick Attack / Dig]
+Togedemaru: relearn Steel Roller (Heart Scale); forget Pin Missile; hold Oran Berry.  [Steel Roller / Fake Out / Spark / Secret Power]
+Horsea: level 17 -> 21; evolve into Seadra; teach Hidden Power (tutor); teach Secret Power (tutor); forget Leer, Twister; hold Oran Berry.  [Bubble Beam / Bubble / Hidden Power / Secret Power]
+Monferno: teach Hidden Power (tutor); forget Ember.  [Low Sweep / Hidden Power / Mach Punch / Flame Wheel]
+Uses up: 2 Heart Scales, the Rare Candy (Diggersby).

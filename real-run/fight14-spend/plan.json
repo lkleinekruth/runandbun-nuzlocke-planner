@@ -1,0 +1,13 @@
+{
+ "lead": "Tentacool",
+ "rules": {
+  "escape": true,
+  "escapeMargin": 1.25,
+  "fallback": "damage"
+ },
+ "answers": {
+  "buizel": [
+   "chewtle"
+  ]
+ }
+}

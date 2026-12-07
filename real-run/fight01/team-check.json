@@ -1,0 +1,17 @@
+{
+ "file": "real-run/box.txt",
+ "time": 1796383145.4,
+ "rows": [
+  {
+   "token": "real-1",
+   "species": "Chimchar",
+   "member": "Chimchar",
+   "found": true,
+   "matched_by": "nature and IVs",
+   "problems": []
+  }
+ ],
+ "notes": [],
+ "exported": "04 Dec 12:19",
+ "ok": true
+}

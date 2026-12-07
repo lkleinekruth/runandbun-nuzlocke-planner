@@ -1,0 +1,57 @@
+Pokemon Trainer May (Route 103): lead Chimchar; online engine off
+
+=== Turn 1: Chimchar 35/35  vs  Mudkip 100%
+  Trainer AI predicted (200 draws): Water Gun 82%, Growl 18%
+  Plan: Scratch (plan rule: fallback-ai).
+    options: 1) Mach Punch   2) Scratch   3) Ember   4) Leer
+  You played [Enter = Scratch]: 2
+    options: 1) Tackle   2) Growl   3) Water Gun   unseen) fainted before moving
+  Trainer played: 2
+    Chimchar's Scratch: no critical hit (from its HP bar, read by the script)
+    Mudkip's HP bar after Scratch: 27/48 px (read by the script)
+      Chimchar used Scratch
+      the foe's Mudkip: 12/21 HP
+      the foe's Mudkip used Growl
+      Chimchar: atk -1
+  -> Chimchar 35/35 (atk -1)  vs  Mudkip 57%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Chimchar 35/35 (atk -1)  vs  Mudkip 57%
+  Trainer AI predicted (200 draws): Water Gun 86%, Growl 14%
+  Plan: Ember (plan rule: fallback-ai).
+    options: 1) Mach Punch   2) Scratch   3) Ember   4) Leer
+  You played [Enter = Ember]: 3
+    options: 1) Tackle   2) Growl   3) Water Gun   unseen) fainted before moving
+  Trainer played: 3
+    Chimchar's Ember: no critical hit (from its HP bar, read by the script)
+    Mudkip's HP bar after Ember: 11/48 px (read by the script)
+    Did this happen (secondary effect, Ember, 10%): the foe's Mudkip now has brn; the foe's Mudkip: 4/21 brn HP (brn)? [y/N]: n
+    Mudkip's Water Gun: no critical hit (from your HP, read by the script)
+    Chimchar's HP after Water Gun: 27/35 (read by the script)
+      Chimchar used Ember
+      not very effective
+      the foe's Mudkip: 5/21 HP
+      the foe's Mudkip used Water Gun
+      super effective
+      Chimchar: 27/35 HP
+  -> Chimchar 27/35 (atk -1)  vs  Mudkip 24%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Chimchar 27/35 (atk -1)  vs  Mudkip 24%
+  Trainer AI predicted (200 draws): Water Gun 82%, Growl 18%
+  Plan: Mach Punch (plan rule: ko-first).
+    options: 1) Mach Punch   2) Scratch   3) Ember   4) Leer
+  You played [Enter = Mach Punch]: 1
+    options: 1) Tackle   2) Growl   3) Water Gun   unseen) fainted before moving
+  Trainer played: unseen
+    (not seen; the turn is replayed with Water Gun)
+    Critical hit (Chimchar's Mach Punch on Mudkip)? [y/N]: n
+      Chimchar used Mach Punch
+      the foe's Mudkip: fainted
+      the foe's Mudkip fainted
+      the battle is won
+  -> Chimchar 27/35 (atk -1)  vs  Mudkip fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 100.0%, no death 100.0%, deaths per battle 0.00.

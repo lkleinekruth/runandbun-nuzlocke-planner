@@ -1,0 +1,5 @@
+Lead: Finneon
+Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+  Krabby -> Paras
+  Clobbopus -> Rookidee
+Everything else: take a sure KO when moving first; switch out of any predicted KO (margin 1.0); otherwise use the highest expected-damage move.

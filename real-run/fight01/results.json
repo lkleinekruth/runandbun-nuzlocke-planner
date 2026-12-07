@@ -1,0 +1,383 @@
+{
+ "unit": "fight01",
+ "fights": [
+  1
+ ],
+ "label": "Pokemon Trainer May (Route 103)",
+ "optional": false,
+ "box_seed": 0,
+ "starter": "Chimchar",
+ "starting_item": null,
+ "heart_scales": 0,
+ "trainers": [
+  "Pokemon Trainer May"
+ ],
+ "box": [
+  "Chimchar"
+ ],
+ "party": [
+  "Chimchar"
+ ],
+ "party_keys": [
+  "real-1"
+ ],
+ "party_steps": [],
+ "screened_party": [
+  "Chimchar"
+ ],
+ "screened_party_keys": [
+  "real-1"
+ ],
+ "party_restarts": [],
+ "tier": "trivial",
+ "checks": [],
+ "restarts": [],
+ "reports": [
+  {
+   "label": "screened-ai",
+   "plan": {},
+   "team": [
+    {
+     "name": "Chimchar (real-1)",
+     "species": "Chimchar",
+     "ability": "Vital Spirit",
+     "nature": "Calm",
+     "level": 12,
+     "ivs": {
+      "hp": 25,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 21,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Mach Punch",
+      "Scratch",
+      "Ember",
+      "Leer"
+     ]
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 1000,
+    "win_rate": 1.0,
+    "win_rate_95ci": [
+     0.9961731014136095,
+     1.0
+    ],
+    "deathless_wins": 1000,
+    "mean_removed": 1.0,
+    "soft_win": 1.0,
+    "removed_fraction": 1.0,
+    "mean_player_fainted": 0.0,
+    "errors": 0,
+    "death_histogram": {
+     "0": 1000
+    },
+    "removed_histogram": {
+     "1": 1000
+    },
+    "win_death_histogram": {
+     "0": 1000
+    },
+    "win_within_deaths": {
+     "0": 1.0,
+     "1": 1.0,
+     "2": 1.0,
+     "3": 1.0,
+     "4": 1.0,
+     "5": 1.0
+    },
+    "nuzlocke_value": 1.0
+   },
+   "objective": 1.0,
+   "ko_share": {
+    "Mudkip": 1.0
+   },
+   "death_pairs": {}
+  },
+  {
+   "label": "final",
+   "plan": {},
+   "team": [
+    {
+     "name": "Chimchar (real-1)",
+     "species": "Chimchar",
+     "ability": "Vital Spirit",
+     "nature": "Calm",
+     "level": 12,
+     "ivs": {
+      "hp": 25,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 21,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Mach Punch",
+      "Scratch",
+      "Ember",
+      "Leer"
+     ]
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 1000,
+    "win_rate": 1.0,
+    "win_rate_95ci": [
+     0.9961731014136095,
+     1.0
+    ],
+    "deathless_wins": 1000,
+    "mean_removed": 1.0,
+    "soft_win": 1.0,
+    "removed_fraction": 1.0,
+    "mean_player_fainted": 0.0,
+    "errors": 0,
+    "death_histogram": {
+     "0": 1000
+    },
+    "removed_histogram": {
+     "1": 1000
+    },
+    "win_death_histogram": {
+     "0": 1000
+    },
+    "win_within_deaths": {
+     "0": 1.0,
+     "1": 1.0,
+     "2": 1.0,
+     "3": 1.0,
+     "4": 1.0,
+     "5": 1.0
+    },
+    "nuzlocke_value": 1.0
+   },
+   "objective": 1.0,
+   "ko_share": {
+    "Mudkip": 1.0
+   },
+   "death_pairs": {}
+  }
+ ],
+ "start_policy": "ai-fallback",
+ "screened_policies": {
+  "ai-fallback": {
+   "battles": 1000,
+   "wins": 1000,
+   "win_rate": 1.0,
+   "win_rate_95ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "deathless_wins": 1000,
+   "mean_removed": 1.0,
+   "soft_win": 1.0,
+   "removed_fraction": 1.0,
+   "mean_player_fainted": 0.0,
+   "errors": 0,
+   "death_histogram": {
+    "0": 1000
+   },
+   "removed_histogram": {
+    "1": 1000
+   },
+   "win_death_histogram": {
+    "0": 1000
+   },
+   "win_within_deaths": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0
+   },
+   "nuzlocke_value": 1.0
+  },
+  "damage-fallback": {
+   "battles": 1000,
+   "wins": 1000,
+   "win_rate": 1.0,
+   "win_rate_95ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "deathless_wins": 1000,
+   "mean_removed": 1.0,
+   "soft_win": 1.0,
+   "removed_fraction": 1.0,
+   "mean_player_fainted": 0.0,
+   "errors": 0,
+   "death_histogram": {
+    "0": 1000
+   },
+   "removed_histogram": {
+    "1": 1000
+   },
+   "win_death_histogram": {
+    "0": 1000
+   },
+   "win_within_deaths": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0
+   },
+   "nuzlocke_value": 1.0
+  }
+ },
+ "final_deathless": 1.0,
+ "final_stages": null,
+ "death_pairs": {},
+ "ko_share": {
+  "Mudkip": 1.0
+ },
+ "steps": [],
+ "final_setup": {
+  "format_id": "gen8runbun@@@Run and Bun Base PP",
+  "trainer": "Pokemon Trainer May",
+  "player_team": [
+   {
+    "name": "Chimchar (real-1)",
+    "species": "Chimchar",
+    "ability": "Vital Spirit",
+    "nature": "Calm",
+    "level": 12,
+    "ivs": {
+     "hp": 25,
+     "atk": 31,
+     "def": 31,
+     "spa": 31,
+     "spd": 21,
+     "spe": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Mach Punch",
+     "Scratch",
+     "Ember",
+     "Leer"
+    ]
+   }
+  ],
+  "opponent_team": [
+   {
+    "species": "Mudkip",
+    "level": 5,
+    "moves": [
+     "Tackle",
+     "Growl",
+     "Water Gun"
+    ],
+    "nature": "Bashful",
+    "ability": "Torrent"
+   }
+  ],
+  "max_turns": 100
+ },
+ "seconds": 5,
+ "timings": {
+  "party": 0.4,
+  "screened_heldout": 4.0,
+  "final_heldout": 0.0
+ },
+ "workers": 10,
+ "host": "pc",
+ "battles_played": 2000,
+ "evaluations_logged": 2,
+ "budget": {
+  "held_out": 1000,
+  "trivial_deathless": 0.995,
+  "stop_deathless": 0.995,
+  "check_battles": 300,
+  "hard_below": 0.8,
+  "party_restarts": 3,
+  "rank_battles": 300,
+  "restarts": 0,
+  "restart_rounds": 6,
+  "restart_battles_small": 25000,
+  "restart_battles": 35000,
+  "restart_start": "scratch",
+  "validation_battles": 2000,
+  "plan": {
+   "screen_battles": 96,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "rounds": 2,
+   "top_pairs": 6,
+   "removed_weight": 0.2,
+   "objective": "nuzlocke",
+   "soft_base": 2.0,
+   "death_factor": 0.75,
+   "death_pairs": 4,
+   "death_mass": 0.0,
+   "death_mass_pairs": 14,
+   "min_improvement": 0.003,
+   "accept_z": 1.0,
+   "seed": 1,
+   "vocabulary": "base",
+   "max_battles": 0,
+   "condition_hp_levels": [
+    0.25,
+    0.5
+   ],
+   "condition_statuses": [
+    "slp"
+   ],
+   "max_condition_rules": 2,
+   "condition_pairs": 8,
+   "answer_gates": [
+    50
+   ],
+   "search_lead": true
+  },
+  "party": {
+   "screen_battles": 32,
+   "confirm_battles": 96,
+   "finalists": 3,
+   "iterations": 6,
+   "neighbours": 12
+  },
+  "moveset": {
+   "rounds": 3,
+   "screen_battles": 64,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "plan_rounds": 1,
+   "search_items": true
+  }
+ }
+}

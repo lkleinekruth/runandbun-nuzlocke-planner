@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fight overlay</title>
+<style>
+  /* An OBS browser source. Three layouts (the rail and the strip are layout A, the one used):
+     /overlay                 a column of cards, about 460 x 720, transparent around them;
+     /overlay?layout=rail     the 480 x 1080 rail right of the game (game at 6x: 1440 x 960);
+     /overlay?layout=strip    the 1440 x 120 strip under the game. */
+  :root { --card: rgba(14, 16, 22, 0.86); --solid: #11141b; --line: rgba(255, 255, 255, 0.10); --text: #eef0f4; --muted: #a3abb9;
+          --accent: #6aa9ff; --good: #46c08a; --warn: #f0c445; --bad: #f05a5e; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: transparent; color: var(--text); }
+  body { font: 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-variant-numeric: tabular-nums;
+         width: 460px; padding: 10px; display: flex; flex-direction: column; gap: 8px; text-shadow: 0 1px 2px rgba(0,0,0,.5); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+  .k { font-size: 11px; letter-spacing: .09em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+  .head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .head b { font-size: 16px; }
+  .muted { color: var(--muted); }
+  .small { font-size: 12.5px; }
+  .side { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; align-items: baseline; }
+  .side + .side { margin-top: 8px; }
+  .side .nm { font-weight: 600; }
+  .side .hp { color: var(--muted); font-size: 13px; }
+  .bar { grid-column: 1 / -1; height: 9px; border-radius: 5px; background: rgba(255,255,255,.08); overflow: hidden; }
+  .bar i { display: block; height: 100%; transition: width .5s ease; }
+  .dots { grid-column: 1 / -1; display: flex; gap: 4px; margin-top: 3px; }
+  .dots i { width: 9px; height: 9px; border-radius: 50%; background: var(--good); }
+  .dots i.hurt { background: var(--warn); }
+  .dots i.low { background: var(--bad); }
+  .dots i.down { background: rgba(255,255,255,.18); }
+  .st { font-size: 11px; font-weight: 700; padding: 0 5px; border-radius: 3px; background: rgba(255,255,255,.14); margin-left: 6px; }
+  .play { font-size: 24px; font-weight: 700; line-height: 1.15; }
+  .tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding: 1px 7px; border-radius: 4px; margin-right: 6px; vertical-align: 2px; }
+  .tag.plan { background: rgba(106,169,255,.22); color: #b9d4ff; }
+  .tag.over { background: rgba(229,154,58,.25); color: #ffcf8f; }
+  .r { display: grid; grid-template-columns: 1fr auto; gap: 1px 8px; font-size: 13.5px; margin-top: 4px; }
+  .r .bar { height: 5px; }
+  ul { margin: 0; padding: 0; list-style: none; font-size: 13.5px; }
+  ul li { margin-top: 2px; }
+  .p { color: var(--muted); font-size: 12px; margin-left: 4px; }
+  .result { font-size: 22px; font-weight: 700; }
+  .result.won { border-color: rgba(70,192,138,.6); }
+  .result.lost { border-color: rgba(240,90,94,.6); }
+  [hidden] { display: none !important; }
+
+  /* The rail: 480 x 1080, solid cards, bigger type; the parties sit at the bottom. */
+  html[data-layout="rail"] body { width: 480px; height: 1080px; padding: 14px 14px 14px 16px; gap: 12px; font-size: 18px; text-shadow: none; }
+  html[data-layout="rail"] .card { background: var(--solid); border-radius: 12px; padding: 14px 16px; }
+  html[data-layout="rail"] .k { font-size: 13px; margin-bottom: 6px; }
+  html[data-layout="rail"] .play { font-size: 38px; }
+  html[data-layout="rail"] .tag { font-size: 13px; }
+  html[data-layout="rail"] .r { font-size: 18px; margin-top: 8px; }
+  html[data-layout="rail"] .r .bar { height: 7px; }
+  html[data-layout="rail"] ul { font-size: 17px; }
+  html[data-layout="rail"] ul li { margin-top: 5px; }
+  html[data-layout="rail"] .p { font-size: 15px; }
+  html[data-layout="rail"] .small { font-size: 15px; }
+  html[data-layout="rail"] .result { font-size: 40px; }
+  html[data-layout="rail"] #parties { margin-top: auto; }
+  .mon { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; align-items: baseline; margin-top: 8px; font-size: 16px; }
+  .mon .bar { height: 6px; }
+  .mon.down { color: var(--muted); }
+  .mon.active .nm { font-weight: 700; }
+  .team li { display: block; margin-top: 10px; }
+  .team .nm { font-weight: 700; font-size: 19px; }
+  .team .mv { color: var(--muted); font-size: 15px; }
+  .lead { background: rgba(106,169,255,.22); color: #b9d4ff; }
+  .ok { color: var(--good); }
+  .warn { color: var(--warn); }
+
+  /* The strip: 1440 x 120, one solid bar. */
+  html[data-layout="strip"] body { width: 1440px; height: 120px; padding: 10px 0 14px 14px; text-shadow: none; }
+  #strip { height: 96px; display: flex; align-items: center; gap: 0; padding: 0 28px; background: var(--solid);
+           border: 1px solid var(--line); border-radius: 12px; font-size: 22px; white-space: nowrap; overflow: hidden; }
+  #strip .who { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+  #strip .who b { font-size: 28px; }
+  #strip .who span { font-size: 17px; color: var(--muted); }
+  #strip .big { font-size: 30px; font-weight: 700; }
+  #strip .lab { color: var(--muted); font-size: 16px; display: block; letter-spacing: .06em; text-transform: uppercase; }
+  /* Three parts: what changes on the left, then the etched pair and the progress at fixed places on
+     the right (the progress at a fixed width, so the pair keeps its place whatever the text). */
+  #stripLeft { display: flex; align-items: center; gap: 34px; flex: 1; min-width: 0; overflow: hidden; }
+  #eggSlot { flex: none; display: flex; align-items: center; margin: 0 20px; }
+  #stripEnd { flex: none; width: 320px; text-align: right; }
+  #strip .sub { display: block; font-size: 15px; color: var(--muted); }
+  #strip .prog { width: 260px; height: 6px; border-radius: 3px; background: rgba(255,255,255,.10); margin: 6px 0 4px auto; overflow: hidden; }
+  #strip .prog i { display: block; height: 100%; background: var(--accent); }
+  #strip .egg { display: flex; align-items: center; }
+  #strip .egg canvas { display: block; }
+</style>
+</head>
+<body>
+<div id="strip" hidden><div id="stripLeft"></div><div id="eggSlot"></div><div id="stripEnd"></div></div>
+<div class="card" id="head" hidden></div>
+<div class="card" id="start" hidden></div>
+<div class="card" id="result" hidden></div>
+<div class="card" id="board" hidden></div>
+<div class="card" id="advice" hidden></div>
+<div class="card" id="ai" hidden></div>
+<div class="card" id="last" hidden></div>
+<div class="card" id="parties" hidden></div>
+<div class="card small" id="foot" hidden></div>
+<script src="/overlay/egg.js"></script>
+<script>
+'use strict';
+const LAYOUT = new URLSearchParams(location.search).get('layout') || 'column';
+document.documentElement.dataset.layout = LAYOUT;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const pct = x => x == null ? '–' : `${(100 * x).toFixed(x > 0.99 && x < 1 ? 1 : 0)}%`;
+const cache = {};
+function put(id, html) { $(id).hidden = !html; if (html && cache[id] !== html) { cache[id] = html; $(id).innerHTML = html; } }
+const color = f => f > 0.5 ? 'var(--good)' : f > 0.2 ? 'var(--warn)' : 'var(--bad)';
+
+function side(s, own) {
+  const a = s.party.find(m => m.active) || s.party[0];
+  const f = a.fainted ? 0 : a.hp / a.maxhp;
+  const hp = a.fainted ? 'fainted' : own ? `${a.hp}/${a.maxhp}` : `${Math.round(100 * f)}%`;
+  const dots = s.party.map(m => {
+    const g = m.fainted ? 0 : m.hp / m.maxhp;
+    return `<i class="${m.fainted ? 'down' : g <= 0.2 ? 'low' : g <= 0.5 ? 'hurt' : ''}"></i>`;
+  }).join('');
+  const effects = a.fainted ? '' : (a.volatiles || []).map(effect => `<span class="st">${esc(effect)}</span>`).join('');
+  return `<div class="side"><span class="nm">${esc(a.species)}${a.status && !a.fainted ? `<span class="st">${esc(a.status.toUpperCase())}</span>` : ''}${effects}</span><span class="hp">${hp}</span>
+    <div class="bar"><i style="width:${(100 * f).toFixed(1)}%;background:${color(f)}"></i></div><div class="dots">${dots}</div></div>`;
+}
+
+// The cards both the column and the rail show.
+function adviceHTML(live, phase) {
+  const a = live.advice, r = live.result;
+  if (a && !r) {
+    const chosen = (a.options || []).find(o => o.chosen);
+    return `<div class="k">${a.deviated ? '<span class="tag over">override</span>' : '<span class="tag plan">plan</span>'}play</div>
+      <div class="play">${esc(a.action)}</div>
+      ${a.deviated ? `<div class="small muted">the plan said ${esc(a.plan)}</div>` : ''}
+      ${chosen ? `<div class="small muted">from here: win ${pct(chosen.win)} · no death ${pct(chosen.deathless)}</div>` : ''}`;
+  }
+  return !r && phase === 'thinking' && live.board ? `<div class="k">play</div><div class="muted">thinking…</div>` : '';
+}
+function aiHTML(live) {
+  const ai = live.ai;
+  return ai && ai.actions.length && !live.result ? `<div class="k">opponent AI expects</div>${ai.actions.slice(0, 3).map(e =>
+    `<div class="r"><span>${esc(e.action)}</span><span class="muted">${pct(e.share)}</span><div class="bar"><i style="width:${(100 * e.share).toFixed(1)}%;background:var(--accent)"></i></div></div>`).join('')}` : '';
+}
+function lastHTML(live) {
+  const l = live.last;
+  if (!l) return '';
+  const seen = l.events.filter(e => e.seen && !e.damage).slice(0, 5);
+  const acts = [];
+  if (l.played) acts.push(`<li>You: ${esc(l.played)}${l.override ? ' <span class="tag over">not the advice</span>' : ''}</li>`);
+  if (l.trainer) acts.push(`<li>Foe: ${esc(l.trainer)}${l.trainer_share == null ? '' : `<span class="p">expected ${pct(l.trainer_share)}</span>`}</li>`);
+  return `<div class="k">turn ${l.turn}</div><ul>${acts.join('')}${seen.map(e => `<li>${esc(e.text)}${e.probability != null ? `<span class="p">${pct(e.probability)}</span>` : ''}</li>`).join('')}</ul>`;
+}
+function resultHTML(live) {
+  const r = live.result;
+  if (!r) return '';
+  $('result').className = `card result ${r.won ? 'won' : 'lost'}`;
+  const p = live.predicted;
+  return `${r.won ? 'Won' : 'Lost'}<div class="small muted" style="font-weight:400">deaths: ${r.deaths && r.deaths.length ? esc(r.deaths.join(', ')) : 'none'}${
+    LAYOUT === 'rail' && p ? `<br>planned: win ${pct(p.win)} · no death ${pct(p.deathless)}` : ''}</div>`;
+}
+
+function renderColumn(live, phase) {
+  if (!live || !live.fight) { for (const id of ['head', 'result', 'board', 'advice', 'ai', 'last', 'foot']) put(id, ''); return; }
+  const turn = live.board ? ` · turn ${live.board.turn}` : '';
+  put('head', `<div class="head"><b>${esc(live.opponent || live.fight)}</b><span class="muted small">${live.stages > 1 ? `battle ${live.stage}/${live.stages}` : ''}${turn}</span></div>`);
+  put('result', resultHTML(live));
+  put('board', live.board ? side(live.board.sides[0], true) + side(live.board.sides[1], false) : '');
+  put('advice', adviceHTML(live, phase));
+  put('ai', aiHTML(live));
+  put('last', lastHTML(live));
+  const p = live.predicted;
+  put('foot', p ? `<span class="muted">planned:</span> win ${pct(p.win)} · no death ${pct(p.deathless)}` : '');
+}
+
+// The rail: before turn 1 the planned team and its check; then play, the AI, the last turn, and both
+// parties at the bottom (the game shows only the active Pokemon; the opponent's bench stays dots, as
+// the player cannot see it).
+function teamHTML(p) {
+  const rows = {};
+  for (const r of (p.check ? p.check.rows : [])) if (r.token) rows[r.token] = r;
+  const verdict = !p.check ? '' : p.check.ok ? '<div class="ok small">✓ the team in the game matches the plan</div>'
+    : '<div class="warn small">the team in the game differs from the plan</div>';
+  return `<div class="k">before the fight · the planned team</div>${verdict}<ul class="team">${p.team.map((m, i) => {
+    const r = rows[m.token];
+    const mark = r ? (r.problems.length ? ' <span class="warn">✗</span>' : ' <span class="ok">✓</span>') : '';
+    return `<li><span class="nm">${esc(m.nickname || m.species)}</span>${i === 0 ? ' <span class="tag lead">lead</span>' : ''}${mark}
+      <span class="muted small"> Lv ${esc(m.level)}${m.item ? ' · ' + esc(m.item) : ''}</span><div class="mv">${m.moves.map(esc).join(' · ')}</div></li>`;
+  }).join('')}</ul>`;
+}
+function partiesHTML(board) {
+  if (!board) return '';
+  const own = board.sides[0].party.map(m => {
+    const f = m.fainted ? 0 : m.hp / m.maxhp;
+    return `<div class="mon ${m.fainted ? 'down' : ''} ${m.active ? 'active' : ''}"><span class="nm">${esc(m.species)}${m.status && !m.fainted ? `<span class="st">${esc(m.status.toUpperCase())}</span>` : ''}</span>
+      <span class="muted">${m.fainted ? 'fainted' : `${m.hp}/${m.maxhp}`}</span><div class="bar"><i style="width:${(100 * f).toFixed(1)}%;background:${color(f)}"></i></div></div>`;
+  }).join('');
+  const foe = board.sides[1];
+  const dots = foe.party.map(m => `<i class="${m.fainted ? 'down' : ''}"></i>`).join('');
+  const left = foe.party.filter(m => !m.fainted).length;
+  return `<div class="k">your team</div>${own}<div class="k" style="margin-top:14px">opponent · ${left} of ${foe.party.length} left</div><div class="dots" style="gap:7px">${dots.replace(/<i /g, '<i style="width:14px;height:14px" ')}</div>`;
+}
+function renderRail(s) {
+  const live = s.live || {}, phase = s.phase;
+  const start = s.prompt && s.prompt.kind === 'start' ? s.prompt : null;
+  if (!live.fight && !start) { for (const id of ['start', 'result', 'advice', 'ai', 'last', 'parties']) put(id, ''); return; }
+  put('start', start ? teamHTML(start) : '');
+  put('result', start ? '' : resultHTML(live));
+  put('advice', start ? '' : adviceHTML(live, phase));
+  put('ai', start ? '' : aiHTML(live));
+  put('last', start || live.result ? '' : lastHTML(live));
+  put('parties', start ? '' : partiesHTML(live.board));
+}
+
+// The strip: who, which battle and turn, the plan's prediction and what it rests on, the result, and the
+// run so far (with the run overview: which fight of how many, and the deaths next to what the played
+// fights' plans expected).
+let run = null;
+async function loadRun() {
+  try { const r = await fetch('/api/run', { cache: 'no-store' }); run = r.ok ? await r.json() : null; } catch (e) { run = null; }
+}
+async function pollRun() {
+  await loadRun();
+  setTimeout(pollRun, 3000);
+}
+const duration = s => s == null ? '' : s < 90 ? `${Math.round(s)} s` : s < 5400 ? `${Math.round(s / 60)} min` : `${(s / 3600).toFixed(1)} h`;
+// The run's progress at the strip's right end: which fight of how many, and the run so far.
+function progressHTML(index, cap, soFar) {
+  const share = Math.max(0, Math.min(1, index / run.units));
+  return `<span class="big">Fight ${index} of ${run.units}</span>${cap ? ` <span class="muted">· cap ${cap}</span>` : ''}
+      <div class="prog"><i style="width:${(100 * share).toFixed(1)}%"></i></div>
+      ${soFar && run.done ? `<span class="sub">run so far: ${run.deaths} death${run.deaths === 1 ? '' : 's'} · the plans expected ${run.expected.toFixed(2)}</span>` : ''}`;
+}
+// The strip's two text parts; the pair between them stays where it is.
+function showStrip(left, end) {
+  $('strip').hidden = !(left || end);
+  put('stripLeft', left);
+  put('stripEnd', end);
+}
+// Between fights (with the run overview): only the fight the run is heading for and the
+// progress with its cap, the etched pair left of it, so the banner stays while catching and levelling.
+function renderBetween() {
+  const n = run && run.next;
+  if (!n) { showStrip('', ''); return; }
+  const place = (/\(([^)]*)\)/.exec(n.label) || [])[1] || '';
+  const who = n.label.replace(/\s*\([^)]*\)\s*$/, '').replace(/\bPokemon\b/g, 'Pokémon');
+  showStrip(`<div class="who"><span class="lab">next</span><b>${esc(who)}</b><span>${esc(place)}</span></div>`,
+            progressHTML(n.index, n.cap, false));
+}
+function renderStrip(live) {
+  if (!live || !live.fight) { renderBetween(); return; }
+  const p = live.predicted, pe = live.predicted_engine, pl = live.planning;
+  const place = (/\(([^)]*)\)/.exec(live.fight) || [])[1] || live.fight;
+  const parts = [`<div class="who"><b>${esc(String(live.opponent || live.fight).replace(/\bPokemon\b/g, 'Pokémon'))}</b><span>${esc(place)}</span></div>`];
+  if (live.stages > 1) parts.push(`<div><span class="lab">battle</span><span class="big">${live.stage} of ${live.stages}</span></div>`);
+  // Once the result shows, the turn gives way to it (the strip's left part fits the result only so).
+  if (live.board && !live.result) parts.push(`<div><span class="lab">turn</span><span class="big">${live.board.turn}</span></div>`);
+  if (p) parts.push(`<div><span class="lab">planned</span>win <b>${pct(p.win)}</b> · no death <b>${pct(p.deathless)}</b>${pe ? `<span class="muted"> · with the search ${pct(pe.deathless)}</span>` : ''}${
+    pl && pl.battles ? `<span class="sub">${pl.battles.toLocaleString('en')} simulated battles${pl.seconds ? ` · planned in ${duration(pl.seconds)}` : ''}</span>` : ''}</div>`);
+  if (live.result) parts.push(`<div><span class="lab">result</span><span class="big" style="color:${live.result.won ? 'var(--good)' : 'var(--bad)'}">${live.result.won ? 'Won' : 'Lost'}</span> <span class="muted">· deaths ${live.result.deaths.length}</span></div>`);
+  showStrip(parts.join(''), run && run.open ? progressHTML(run.open.index, run.open.cap, true) : '');
+}
+
+// The easter egg, in the strip only: the etched pair from real_run_egg.js (shared with the between-fights
+// card), in its own slot left of the run progress; the text around it changes, the pair stays put.
+function loadEgg() { RunEgg.load(pair => $('eggSlot').appendChild(pair)); }
+
+// With the run overview the fight shows only while its page is in front in the browser; with the overview in
+// front the run is between fights: the rail is empty, the strip shows the next fight and the progress.
+let view = null;
+async function poll() {
+  try {
+    const r = await fetch(LAYOUT === 'rail' ? '/api/state?since=1000000000' : '/api/live', { cache: 'no-store' });
+    const s = await r.json();
+    if (s.view !== view) { view = s.view; if (LAYOUT === 'strip') await loadRun(); }
+    const between = s.view === 'overview';
+    // The rail takes the full state, without the transcript: it also shows the start screen's team.
+    if (LAYOUT === 'rail') renderRail(between ? {} : s);
+    else if (LAYOUT === 'strip') renderStrip(between ? null : s.live);
+    else renderColumn(between ? null : s.live, s.phase);
+  } catch (e) { /* the app is not running: keep the last picture */ }
+  setTimeout(poll, 600);
+}
+poll();
+if (LAYOUT === 'strip') { pollRun(); loadEgg(); }
+
+// An OBS browser source keeps a page until it is refreshed by hand: when the overlay's own file changes
+// (a new version of the app), the page reloads itself. It checks every 10 seconds.
+let ownText = null;
+async function checkForUpdate() {
+  try {
+    const r = await fetch(location.pathname, { cache: 'no-store' });
+    if (r.ok) {
+      const text = await r.text();
+      if (ownText === null) ownText = text;
+      else if (text !== ownText) { location.reload(); return; }
+    }
+  } catch (e) { /* the app is not running */ }
+  setTimeout(checkForUpdate, 10000);
+}
+checkForUpdate();
+</script>
+</body>
+</html>

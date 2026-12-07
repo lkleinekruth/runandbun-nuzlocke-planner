@@ -1,0 +1,37 @@
+{
+ "lead": "Lumineon",
+ "openings": {
+  "croagunk|hitmontop": "seismictoss",
+  "diggersby|combusken": "dig"
+ },
+ "escapes": {
+  "corvisquire|kubfu": "auto",
+  "croagunk|lopunny": "auto",
+  "diggersby|lopunny": "auto",
+  "lumineon|lopunny": "auto"
+ },
+ "answers": {
+  "combusken": [
+   "diggersby"
+  ],
+  "hitmontop": [
+   "croagunk",
+   "pancham"
+  ],
+  "kubfu": [
+   "corvisquire",
+   "diggersby"
+  ],
+  "lopunny": [
+   "diggersby",
+   "monferno"
+  ],
+  "poliwhirl": [
+   "lumineon"
+  ],
+  "scraggy": [
+   "pancham",
+   "monferno"
+  ]
+ }
+}

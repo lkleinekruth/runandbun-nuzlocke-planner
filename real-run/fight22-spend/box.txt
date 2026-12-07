@@ -1,0 +1,148 @@
+Corvisquire @ Cheri Berry
+Ability: Unnerve
+Level: 21
+Lonely Nature
+IVs: 26 HP / 24 Atk / 6 Def / 18 SpA / 1 SpD / 12 Spe
+- Peck
+- Steel Wing
+- Secret Power
+- Pluck
+
+Monferno @ Oran Berry
+Ability: Vital Spirit
+Level: 21
+Calm Nature
+IVs: 25 HP / 31 Atk / 31 Def / 31 SpA / 21 SpD / 31 Spe
+- Low Sweep
+- Flame Wheel
+- Ember
+- Mach Punch
+
+Diggersby @ Oran Berry
+Ability: Cheek Pouch
+Level: 21
+Quirky Nature
+IVs: 15 HP / 20 Atk / 13 Def / 14 SpA / 1 SpD / 26 Spe
+- Take Down
+- Dig
+- Quick Attack
+- Secret Power
+
+Lumineon @ Oran Berry
+Ability: Water Veil
+Level: 21
+Docile Nature
+IVs: 29 HP / 12 Atk / 25 Def / 14 SpA / 17 SpD / 20 Spe
+- Air Cutter
+- Hidden Power Fire
+- Secret Power
+- Water Pulse
+
+Seadra @ Oran Berry
+Ability: Sniper
+Level: 21
+Impish Nature
+IVs: 10 HP / 9 Atk / 7 Def / 29 SpA / 20 SpD / 19 Spe
+- Bubble
+- Bubble Beam
+- Secret Power
+- Hidden Power Steel
+
+Pancham @ Oran Berry
+Ability: Iron Fist
+Level: 21
+Quirky Nature
+IVs: 0 HP / 31 Atk / 23 Def / 1 SpA / 2 SpD / 30 Spe
+- Karate Chop
+- Secret Power
+- Covet
+- Circle Throw
+
+Croagunk @ Chesto Berry
+Ability: Poison Touch
+Level: 21
+Hardy Nature
+IVs: 16 HP / 29 Atk / 21 Def / 0 SpA / 31 SpD / 31 Spe
+- Seismic Toss
+- Mud Shot
+- Sludge
+- Vacuum Wave
+
+Houndour @ Oran Berry
+Ability: Early Bird
+Level: 17
+Hardy Nature
+IVs: 8 HP / 20 Atk / 11 Def / 8 SpA / 24 SpD / 14 Spe
+- Fire Fang
+- Ember
+- Hidden Power Fighting
+- Bite
+
+Tentacool @ Oran Berry
+Ability: Liquid Ooze
+Level: 21
+Timid Nature
+IVs: 24 HP / 19 Atk / 28 Def / 23 SpA / 19 SpD / 26 Spe
+- Hidden Power Electric
+- Confuse Ray
+- Water Pulse
+- Acid
+
+Chewtle @ Oran Berry
+Ability: Strong Jaw
+Level: 17
+Bashful Nature
+IVs: 16 HP / 8 Atk / 1 Def / 3 SpA / 31 SpD / 3 Spe
+- Tackle
+- Water Pulse
+- Bite
+- Ice Fang
+
+Togedemaru
+Ability: Iron Barbs
+Level: 21
+Careful Nature
+IVs: 27 HP / 7 Atk / 16 Def / 20 SpA / 13 SpD / 16 Spe
+- Fake Out
+- Secret Power
+- Pin Missile
+- Spark
+
+Steenee
+Ability: Oblivious
+Level: 17
+Quiet Nature
+IVs: 12 HP / 15 Atk / 24 Def / 2 SpA / 18 SpD / 17 Spe
+- Secret Power
+- Hidden Power Poison
+- Rapid Spin
+- Razor Leaf
+
+Paras
+Ability: Effect Spore
+Level: 17
+Docile Nature
+IVs: 1 HP / 28 Atk / 26 Def / 18 SpA / 1 SpD / 15 Spe
+- Mega Drain
+- Stun Spore
+- Poison Powder
+- Bug Bite
+
+Remoraid
+Ability: Hustle
+Level: 10
+Hasty Nature
+IVs: 20 HP / 1 Atk / 27 Def / 2 SpA / 3 SpD / 11 Spe
+- Water Gun
+- Lock-On
+- Psybeam
+
+Tynamo
+Ability: Levitate
+Level: 12
+Relaxed Nature
+IVs: 14 HP / 29 Atk / 1 Def / 28 SpA / 12 SpD / 5 Spe
+- Thunder Wave
+- Spark
+- Shock Wave
+

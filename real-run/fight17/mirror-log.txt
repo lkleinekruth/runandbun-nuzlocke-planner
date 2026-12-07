@@ -1,0 +1,485 @@
+Tuber Hailey (Route 109): lead Tentacool; online engine on
+
+=== Turn 1: Tentacool 44/44  vs  Mienfoo 100%
+  Trainer AI predicted (200 draws): Rock Tomb 58%, Helping Hand 39%, Force Palm 3%
+  (online engine searching, up to about a minute ...)
+  Plan: Acid (plan rule: opening). Engine: keep the plan. [704 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Water Pulse                      16  100.0%     100.0%    0.06  +0.000 +/- 0.000 x     -
+    Confuse Ray                     256  100.0%      98.4%    0.23  -0.023 +/- 0.010 x     -
+    Acid                            256  100.0%      99.6%    0.12  (plan's choice)        -
+    Poison Sting                     16  100.0%     100.0%    0.06  +0.000 +/- 0.000 x     -
+    switch to Monferno               16  100.0%      93.8%    0.56  -0.114 +/- 0.043 x     -
+    switch to Pancham                16  100.0%     100.0%    0.38  -0.074 +/- 0.035 x     -
+    switch to Finneon                32  100.0%     100.0%    0.38  -0.078 +/- 0.026 x     -
+    switch to Croagunk               32  100.0%     100.0%    0.25  -0.043 +/- 0.019 x     -
+    switch to Chewtle                64  100.0%      98.4%    0.36  -0.062 +/- 0.023 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Water Pulse   2) Confuse Ray   3) Acid   4) Poison Sting   5) switch to Monferno   6) switch to Pancham   7) switch to Finneon   8) switch to Croagunk   9) switch to Chewtle
+  You played [Enter = Acid]: 3
+    options: 1) Force Palm   2) Reversal   3) Rock Tomb   4) Helping Hand   5) switch to Nidorina   6) switch to Flaaffy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Tentacool's Acid: no critical hit (from its HP bar, read by the script)
+    Mienfoo's HP bar after Acid: 36/48 px (read by the script)
+    Did this happen (secondary effect, Acid, 10%): the foe's Mienfoo: spd -1? [y/N]: n
+    Mienfoo's Rock Tomb: hit (from your HP, read by the script)
+    Mienfoo's Rock Tomb: no critical hit (from your HP, read by the script)
+    Tentacool's HP after Rock Tomb: 31/44 (read by the script)
+      Tentacool used Acid
+      the foe's Mienfoo: 30/40 HP
+      the foe's Mienfoo used Rock Tomb
+      Tentacool: 31/44 HP
+      Tentacool: spe -1
+  -> Tentacool 31/44 (spe -1)  vs  Mienfoo 75%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Tentacool 31/44 (spe -1)  vs  Mienfoo 75%
+  Trainer AI predicted (200 draws): Rock Tomb 57%, Helping Hand 40%, Force Palm 2%
+  (online engine searching, up to about a minute ...)
+  Plan: Water Pulse (plan rule: fallback-damage). Engine: keep the plan. [1296 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Water Pulse                     256  100.0%      99.6%    0.11  (plan's choice)        -
+    Confuse Ray                     256  100.0%      98.0%    0.22  -0.023 +/- 0.010 x     -
+    Acid                            256  100.0%      98.8%    0.30  -0.042 +/- 0.010 x     -
+    Poison Sting                    128  100.0%      98.4%    0.23  -0.032 +/- 0.014 x     -
+    switch to Monferno               16  100.0%     100.0%    0.69  -0.145 +/- 0.041 x     -
+    switch to Pancham                64  100.0%      98.4%    0.52  -0.090 +/- 0.023 x     -
+    switch to Finneon                64  100.0%     100.0%    0.28  -0.037 +/- 0.018 x     -
+    switch to Croagunk              128  100.0%     100.0%    0.17  -0.023 +/- 0.010 x     -
+    switch to Chewtle               128  100.0%      97.7%    0.34  -0.057 +/- 0.016 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Water Pulse   2) Confuse Ray   3) Acid   4) Poison Sting   5) switch to Monferno   6) switch to Pancham   7) switch to Finneon   8) switch to Croagunk   9) switch to Chewtle
+  You played [Enter = Water Pulse]: 1
+    options: 1) Force Palm   2) Reversal   3) Rock Tomb   4) Helping Hand   5) switch to Nidorina   6) switch to Flaaffy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Mienfoo's Rock Tomb: hit (from your HP, read by the script)
+    Mienfoo's Rock Tomb: no critical hit (from your HP, read by the script)
+    Tentacool's HP after Rock Tomb: 17/44 (read by the script)
+    (no reading from the script: answer from the bar yourself)
+    Critical hit (Tentacool's Water Pulse on Mienfoo)? [y/N]: n
+    Mienfoo's HP bar after Water Pulse: 16/48 px (read by the script)
+    Did this happen (secondary effect, Water Pulse, 20%): the foe's Mienfoo became confused? [y/N]: n
+      the foe's Mienfoo used Rock Tomb
+      Tentacool: 17/44 HP
+      Tentacool: spe -1
+      Tentacool used up its Oran Berry
+      Tentacool: 27/44 HP (Oran Berry)
+      Tentacool used Water Pulse
+      the foe's Mienfoo: 14/40 HP
+  -> Tentacool 27/44 (spe -2)  vs  Mienfoo 35%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Tentacool 27/44 (spe -2)  vs  Mienfoo 35%
+  Trainer AI predicted (200 draws): Reversal 56%, Helping Hand 40%, Rock Tomb 4%
+  (online engine searching, up to about a minute ...)
+  Plan: Water Pulse (plan rule: fallback-damage). Engine: keep the plan. [976 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Water Pulse                     128  100.0%      96.9%    0.24  (plan's choice)        -
+    Confuse Ray                     128  100.0%      97.7%    0.26  -0.004 +/- 0.017       -
+    Acid                            128  100.0%     100.0%    0.31  -0.022 +/- 0.018       -
+    Poison Sting                    128  100.0%      96.9%    0.34  -0.021 +/- 0.019       -
+    switch to Monferno              128  100.0%      96.1%    0.42  -0.045 +/- 0.019 x     -
+    switch to Pancham                64  100.0%     100.0%    0.53  -0.060 +/- 0.027 x     -
+    switch to Finneon               128  100.0%     100.0%    0.16  +0.011 +/- 0.015       -
+    switch to Croagunk              128  100.0%      98.4%    0.36  -0.029 +/- 0.019       -
+    switch to Chewtle                16  100.0%     100.0%    0.69  -0.098 +/- 0.037 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Water Pulse   2) Confuse Ray   3) Acid   4) Poison Sting   5) switch to Monferno   6) switch to Pancham   7) switch to Finneon   8) switch to Croagunk   9) switch to Chewtle
+  You played [Enter = Water Pulse]: 1
+    options: 1) Force Palm   2) Reversal   3) Rock Tomb   4) Helping Hand   5) switch to Nidorina   6) switch to Flaaffy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Mienfoo's Reversal: no critical hit (from your HP, read by the script)
+    Tentacool's HP after Reversal: 13/44 (read by the script)
+    Critical hit (Tentacool's Water Pulse on Mienfoo)? [y/N]: n
+      the foe's Mienfoo used Reversal
+      not very effective
+      Tentacool: 13/44 HP
+      Tentacool used Water Pulse
+      the foe's Mienfoo: fainted
+      the foe's Mienfoo fainted
+  -> Tentacool 13/44 (spe -2)  vs  Mienfoo fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Tentacool 13/44 (spe -2)  vs  Mienfoo fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Nidorina 100%
+    options: 1) switch to Nidorina   2) switch to Flaaffy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Nidorina came in (50/50 HP)
+  -> Tentacool 13/44 (spe -2)  vs  Nidorina 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Tentacool 13/44 (spe -2)  vs  Nidorina 100%
+  Trainer AI predicted (200 draws): Shock Wave 100%
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Finneon (plan rule: assign). Engine: keep the plan. [1120 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Water Pulse                      32  100.0%     100.0%    0.53  -0.074 +/- 0.034 x     Tentacool 19%
+    Confuse Ray                     128  100.0%      96.9%    0.43  -0.054 +/- 0.016 x     Tentacool 16%
+    Acid                             16  100.0%      93.8%    0.62  -0.074 +/- 0.035 x     Tentacool 12%
+    Poison Sting                    128  100.0%      98.4%    0.41  -0.052 +/- 0.015 x     Tentacool 16%
+    switch to Monferno               16  100.0%     100.0%    0.75  -0.121 +/- 0.059 x     -
+    switch to Pancham                32  100.0%     100.0%    0.62  -0.100 +/- 0.030 x     -
+    switch to Finneon               256  100.0%      98.8%    0.21  (plan's choice)        -
+    switch to Croagunk              256  100.0%      98.0%    0.26  -0.007 +/- 0.011       -
+    switch to Chewtle               256  100.0%      98.0%    0.34  -0.030 +/- 0.011 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Water Pulse   2) Confuse Ray   3) Acid   4) Poison Sting   5) switch to Monferno   6) switch to Pancham   7) switch to Finneon   8) switch to Croagunk   9) switch to Chewtle
+  You played [Enter = switch to Finneon]: 7
+    options: 1) Venoshock   2) Water Pulse   3) Shock Wave   4) Toxic   5) switch to Flaaffy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Nidorina's Shock Wave: no critical hit (from your HP, read by the script)
+    Finneon's HP after Shock Wave: 30/48 (read by the script)
+      Finneon came in (48/48 HP)
+      the foe's Nidorina used Shock Wave
+      super effective
+      Finneon: 30/48 HP
+  -> Finneon 30/48  vs  Nidorina 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Finneon 30/48  vs  Nidorina 100%
+  Trainer AI predicted (200 draws): Shock Wave 80%, Toxic 20%
+  (online engine searching, up to about a minute ...)
+  Plan: Water Pulse (plan rule: fallback-damage). Engine: keep the plan. [864 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Water Pulse                     128  100.0%      98.4%    0.19  (plan's choice)        Finneon 1%
+    Gust                            128  100.0%      99.2%    0.11  +0.016 +/- 0.012       -
+    Water Gun                       128  100.0%      99.2%    0.15  +0.007 +/- 0.012       -
+    Pound                           128  100.0%      98.4%    0.29  -0.023 +/- 0.015       Finneon 1%
+    switch to Monferno               16  100.0%      87.5%    1.25  -0.235 +/- 0.054 x     -
+    switch to Pancham                64  100.0%     100.0%    0.42  -0.059 +/- 0.022 x     -
+    switch to Tentacool              16  100.0%     100.0%    1.12  -0.230 +/- 0.031 x     Tentacool 12%
+    switch to Croagunk              128  100.0%      99.2%    0.20  -0.005 +/- 0.015       -
+    switch to Chewtle               128  100.0%     100.0%    0.18  -0.002 +/- 0.014       -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Water Pulse   2) Gust   3) Water Gun   4) Pound   5) switch to Monferno   6) switch to Pancham   7) switch to Tentacool   8) switch to Croagunk   9) switch to Chewtle
+  You played [Enter = Water Pulse]: 1
+    options: 1) Venoshock   2) Water Pulse   3) Shock Wave   4) Toxic   5) switch to Flaaffy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Finneon's Water Pulse: no critical hit (from its HP bar, read by the script)
+    Nidorina's HP bar after Water Pulse: 36/48 px (read by the script)
+    Did this happen (secondary effect, Water Pulse, 20%): the foe's Nidorina became confused? [y/N]: y
+    Nidorina's Shock Wave: no critical hit (from your HP, read by the script)
+    Finneon's HP after Shock Wave: 14/48 (read by the script)
+      Finneon used Water Pulse
+      the foe's Nidorina: 38/50 HP
+      the foe's Nidorina became confused
+      the foe's Nidorina used up its Lum Berry
+      the foe's Nidorina snapped out of its confusion
+      the foe's Nidorina used Shock Wave
+      super effective
+      Finneon: 14/48 HP
+      Finneon used up its Oran Berry
+      Finneon: 24/48 HP (Oran Berry)
+  -> Finneon 24/48  vs  Nidorina 76%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Finneon 24/48  vs  Nidorina 76%
+  Trainer AI predicted (200 draws): Shock Wave 80%, Toxic 20%, Venoshock 0%
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Croagunk (plan rule: escape). Engine: keep the plan. [1472 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Water Pulse                     256  100.0%      98.8%    0.20  -0.008 +/- 0.010       Finneon 6%
+    Gust                            256  100.0%      98.0%    0.28  -0.026 +/- 0.010 x     Finneon 8%
+    Water Gun                       256  100.0%      98.4%    0.26  -0.022 +/- 0.010 x     Finneon 8%
+    Pound                           128  100.0%      97.7%    0.33  -0.040 +/- 0.015 x     Finneon 16%
+    switch to Monferno               16  100.0%      87.5%    1.12  -0.197 +/- 0.057 x     -
+    switch to Pancham                32  100.0%     100.0%    0.47  -0.074 +/- 0.029 x     -
+    switch to Tentacool              16  100.0%      93.8%    0.81  -0.146 +/- 0.053 x     -
+    switch to Croagunk              256  100.0%      98.8%    0.17  (plan's choice)        -
+    switch to Chewtle               256  100.0%      98.4%    0.24  -0.016 +/- 0.010       -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Water Pulse   2) Gust   3) Water Gun   4) Pound   5) switch to Monferno   6) switch to Pancham   7) switch to Tentacool   8) switch to Croagunk   9) switch to Chewtle
+  You played [Enter = switch to Croagunk]: 8
+    options: 1) Venoshock   2) Water Pulse   3) Shock Wave   4) Toxic   5) switch to Flaaffy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+      Croagunk came in (46/46 HP)
+      the foe's Nidorina used Toxic
+      Croagunk is not affected
+  -> Croagunk 46/46  vs  Nidorina 76%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Croagunk 46/46  vs  Nidorina 76%
+  Trainer AI predicted (200 draws): Shock Wave 51%, Water Pulse 49%
+  (online engine searching, up to about a minute ...)
+  Plan: Mud Shot (plan rule: fallback-damage). Engine: keep the plan. [1232 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Mud Shot                        256  100.0%     100.0%    0.08  (plan's choice)        -
+    Sludge                          256  100.0%      99.2%    0.12  -0.007 +/- 0.007       -
+    Vacuum Wave                     128  100.0%      99.2%    0.17  -0.021 +/- 0.009 x     -
+    Poison Sting                    256  100.0%      99.6%    0.15  -0.016 +/- 0.007 x     -
+    switch to Monferno               16  100.0%      93.8%    1.00  -0.208 +/- 0.057 x     -
+    switch to Pancham                32  100.0%      96.9%    0.38  -0.071 +/- 0.031 x     -
+    switch to Tentacool              16  100.0%     100.0%    1.06  -0.242 +/- 0.028 x     Tentacool 6%
+    switch to Finneon                16  100.0%     100.0%    0.75  -0.172 +/- 0.030 x     -
+    switch to Chewtle               256  100.0%      97.7%    0.14  -0.010 +/- 0.008       -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Mud Shot   2) Sludge   3) Vacuum Wave   4) Poison Sting   5) switch to Monferno   6) switch to Pancham   7) switch to Tentacool   8) switch to Finneon   9) switch to Chewtle
+  You played [Enter = Mud Shot]: 1
+    options: 1) Venoshock   2) Water Pulse   3) Shock Wave   4) Toxic   5) switch to Flaaffy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Nidorina's Shock Wave: no critical hit (from your HP, read by the script)
+    Croagunk's HP after Shock Wave: 35/46 (read by the script)
+    Croagunk's Mud Shot: hit (from its HP bar, read by the script)
+    Croagunk's Mud Shot: no critical hit (from its HP bar, read by the script)
+    Nidorina's HP bar after Mud Shot: 19/48 px (read by the script)
+      the foe's Nidorina used Shock Wave
+      Croagunk: 35/46 HP
+      Croagunk used Mud Shot
+      super effective
+      the foe's Nidorina: 20/50 HP
+      the foe's Nidorina: spe -1
+  -> Croagunk 35/46  vs  Nidorina 40% (spe -1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 8: Croagunk 35/46  vs  Nidorina 40% (spe -1)
+  Trainer AI predicted (200 draws): Shock Wave 50%, Water Pulse 50%
+  (online engine searching, up to about a minute ...)
+  Plan: Mud Shot (plan rule: fallback-damage). Engine: keep the plan. [1344 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Mud Shot                        256  100.0%      99.6%    0.11  (plan's choice)        -
+    Sludge                          256  100.0%     100.0%    0.10  +0.002 +/- 0.008       -
+    Vacuum Wave                     256  100.0%      99.2%    0.14  -0.007 +/- 0.005       -
+    Poison Sting                    256  100.0%     100.0%    0.11  -0.001 +/- 0.008       -
+    switch to Monferno               16  100.0%     100.0%    0.62  -0.133 +/- 0.036 x     -
+    switch to Pancham                16  100.0%     100.0%    0.31  -0.062 +/- 0.028 x     -
+    switch to Tentacool              16  100.0%     100.0%    0.88  -0.199 +/- 0.032 x     Tentacool 6%
+    switch to Finneon                16  100.0%     100.0%    0.81  -0.176 +/- 0.044 x     Finneon 6%
+    switch to Chewtle               256  100.0%     100.0%    0.12  -0.004 +/- 0.008       -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Mud Shot   2) Sludge   3) Vacuum Wave   4) Poison Sting   5) switch to Monferno   6) switch to Pancham   7) switch to Tentacool   8) switch to Finneon   9) switch to Chewtle
+  You played [Enter = Mud Shot]: 1
+    options: 1) Venoshock   2) Water Pulse   3) Shock Wave   4) Toxic   5) switch to Flaaffy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Croagunk's Mud Shot: hit (from its HP bar, read by the script)
+    Croagunk's Mud Shot: no critical hit (from its HP bar, read by the script)
+    Nidorina's HP bar after Mud Shot: 1/48 px (read by the script)
+    Nidorina's Water Pulse: no critical hit (from your HP, read by the script)
+    Croagunk's HP after Water Pulse: 24/46 (read by the script)
+    Did this happen (secondary effect, Water Pulse, 20%): Croagunk became confused? [y/N]: n
+      Croagunk used Mud Shot
+      super effective
+      the foe's Nidorina: 2/50 HP
+      the foe's Nidorina: spe -1
+      the foe's Nidorina used Water Pulse
+      Croagunk: 24/46 HP
+  -> Croagunk 24/46  vs  Nidorina 4% (spe -2)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 9: Croagunk 24/46  vs  Nidorina 4% (spe -2)
+  Trainer AI predicted (200 draws): Water Pulse 51%, Shock Wave 49%
+  (online engine searching, up to about a minute ...)
+  Plan: Vacuum Wave (plan rule: ko-first). Engine: keep the plan. [1056 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Mud Shot                        128  100.0%     100.0%    0.09  +0.004 +/- 0.009       -
+    Sludge                          128  100.0%     100.0%    0.10  +0.003 +/- 0.010       -
+    Vacuum Wave                     128  100.0%      98.4%    0.12  (plan's choice)        -
+    Poison Sting                    128  100.0%     100.0%    0.10  +0.003 +/- 0.010       -
+    switch to Monferno               32  100.0%     100.0%    0.50  -0.094 +/- 0.032 x     -
+    switch to Pancham               128  100.0%     100.0%    0.06  +0.012 +/- 0.010       -
+    switch to Tentacool             128  100.0%      97.7%    0.24  -0.029 +/- 0.014 x     Tentacool 8%
+    switch to Finneon               128  100.0%      99.2%    0.18  -0.015 +/- 0.013       Finneon 3%
+    switch to Chewtle               128  100.0%     100.0%    0.14  -0.007 +/- 0.012       -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Mud Shot   2) Sludge   3) Vacuum Wave   4) Poison Sting   5) switch to Monferno   6) switch to Pancham   7) switch to Tentacool   8) switch to Finneon   9) switch to Chewtle
+  You played [Enter = Vacuum Wave]: 3
+    options: 1) Venoshock   2) Water Pulse   3) Shock Wave   4) Toxic   5) switch to Flaaffy   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Water Pulse)
+    Critical hit (Croagunk's Vacuum Wave on Nidorina)? [y/N]: n
+      Croagunk used Vacuum Wave
+      not very effective
+      the foe's Nidorina: fainted
+      the foe's Nidorina fainted
+  -> Croagunk 24/46  vs  Nidorina fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 9: Croagunk 24/46  vs  Nidorina fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Flaaffy 100%
+    options: 1) switch to Flaaffy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Flaaffy came in (47/47 HP)
+  -> Croagunk 24/46  vs  Flaaffy 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 10: Croagunk 24/46  vs  Flaaffy 100%
+  Trainer AI predicted (200 draws): Thunder Wave 86%, Shock Wave 14%
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Pancham (plan rule: assign). Engine: keep the plan. [816 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Mud Shot                        128  100.0%     100.0%    0.11  +0.014 +/- 0.013       -
+    Sludge                          128  100.0%     100.0%    0.11  +0.014 +/- 0.011       -
+    Vacuum Wave                     128  100.0%      98.4%    0.18  +0.000 +/- 0.014       -
+    Poison Sting                    128  100.0%      99.2%    0.17  -0.000 +/- 0.012       -
+    switch to Monferno               16  100.0%     100.0%    0.56  -0.109 +/- 0.039 x     -
+    switch to Pancham               128  100.0%      98.4%    0.19  (plan's choice)        -
+    switch to Tentacool              16  100.0%     100.0%    1.00  -0.219 +/- 0.021 x     -
+    switch to Finneon                16  100.0%     100.0%    1.00  -0.219 +/- 0.021 x     -
+    switch to Chewtle               128  100.0%     100.0%    0.24  -0.019 +/- 0.013       Chewtle 1%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Mud Shot   2) Sludge   3) Vacuum Wave   4) Poison Sting   5) switch to Monferno   6) switch to Pancham   7) switch to Tentacool   8) switch to Finneon   9) switch to Chewtle
+  You played [Enter = switch to Pancham]: 6
+    options: 1) Shock Wave   2) Fire Punch   3) Confuse Ray   4) Thunder Wave   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+      Pancham came in (49/49 HP)
+      the foe's Flaaffy used Confuse Ray
+      Pancham became confused
+  -> Pancham 49/49 (confused)  vs  Flaaffy 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 11: Pancham 49/49 (confused)  vs  Flaaffy 100%
+  Trainer AI predicted (200 draws): Thunder Wave 85%, Shock Wave 15%
+  (online engine searching, up to about a minute ...)
+  Plan: Karate Chop (plan rule: fallback-damage). Engine: keep the plan. [624 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Covet                            16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Feint Attack                     16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Karate Chop                     256  100.0%      99.2%    0.09  (plan's choice)        -
+    Leer                            256  100.0%      99.2%    0.11  -0.005 +/- 0.003       -
+    switch to Monferno               16  100.0%     100.0%    0.44  -0.109 +/- 0.032 x     -
+    switch to Croagunk               16  100.0%     100.0%    0.25  -0.062 +/- 0.028 x     -
+    switch to Tentacool              16  100.0%     100.0%    1.00  -0.250 +/- 0.000 x     Tentacool 6%
+    switch to Finneon                16  100.0%     100.0%    1.00  -0.250 +/- 0.000 x     Finneon 6%
+    switch to Chewtle                16  100.0%     100.0%    0.31  -0.078 +/- 0.030 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Covet   2) Feint Attack   3) Karate Chop   4) Leer   5) switch to Monferno   6) switch to Croagunk   7) switch to Tentacool   8) switch to Finneon   9) switch to Chewtle
+  You played [Enter = Karate Chop]: 3
+    options: 1) Shock Wave   2) Fire Punch   3) Confuse Ray   4) Thunder Wave   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Did Pancham hurt itself in its confusion (33%)? [y/N]: n
+    Pancham's Karate Chop: no critical hit (from its HP bar, read by the script)
+    Flaaffy's HP bar after Karate Chop: 29/48 px (read by the script)
+    Did this happen (unclassified, 30%): Pancham was paralysed (Static); but it failed? [y/N]: y
+      Pancham is confused
+      Pancham used Karate Chop
+      the foe's Flaaffy: 29/47 HP
+      Pancham was paralysed (Static)
+      the foe's Flaaffy used Thunder Wave
+      but it failed
+  -> Pancham 49/49 (par, confused)  vs  Flaaffy 62%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 12: Pancham 49/49 (par, confused)  vs  Flaaffy 62%
+  Trainer AI predicted (200 draws): Shock Wave 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Karate Chop (plan rule: fallback-damage). Engine: keep the plan. [624 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Covet                            16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Feint Attack                     16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Karate Chop                     256  100.0%     100.0%    0.03  (plan's choice)        -
+    Leer                            256  100.0%     100.0%    0.05  -0.004 +/- 0.003       -
+    switch to Monferno               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Croagunk               16  100.0%     100.0%    0.94  -0.234 +/- 0.016 x     -
+    switch to Tentacool              16  100.0%     100.0%    1.06  -0.262 +/- 0.012 x     Tentacool 100%
+    switch to Finneon                16  100.0%     100.0%    1.06  -0.262 +/- 0.012 x     Finneon 100%
+    switch to Chewtle                16  100.0%     100.0%    0.94  -0.234 +/- 0.016 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Covet   2) Feint Attack   3) Karate Chop   4) Leer   5) switch to Monferno   6) switch to Croagunk   7) switch to Tentacool   8) switch to Finneon   9) switch to Chewtle
+  You played [Enter = Karate Chop]: 3
+    options: 1) Shock Wave   2) Fire Punch   3) Confuse Ray   4) Thunder Wave   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Flaaffy's Shock Wave: no critical hit (from your HP, read by the script)
+    Pancham's HP after Shock Wave: 28/49 (read by the script)
+    Did Pancham hurt itself in its confusion (33%)? [y/N]: y
+    Pancham's HP after its confusion: 18/49 (read by the script)
+      the foe's Flaaffy used Shock Wave
+      Pancham: 28/49 HP
+      Pancham is confused
+      Pancham hurt itself in its confusion (18/49 HP)
+      Pancham used up its Oran Berry
+      Pancham: 28/49 HP (Oran Berry)
+  -> Pancham 28/49 (par, confused)  vs  Flaaffy 62%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 13: Pancham 28/49 (par, confused)  vs  Flaaffy 62%
+  Trainer AI predicted (200 draws): Shock Wave 100%
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Monferno (plan rule: escape). Engine: keep the plan. [144 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Covet                            16  100.0%     100.0%    0.56  -0.113 +/- 0.045 x     Pancham 25%
+    Feint Attack                     16  100.0%     100.0%    0.56  -0.113 +/- 0.045 x     Pancham 25%
+    Karate Chop                      16  100.0%     100.0%    0.56  -0.113 +/- 0.045 x     Pancham 25%
+    Leer                             16  100.0%     100.0%    0.56  -0.113 +/- 0.045 x     Pancham 25%
+    switch to Monferno               16  100.0%     100.0%    0.06  (plan's choice)        -
+    switch to Croagunk               16  100.0%     100.0%    1.06  -0.246 +/- 0.020 x     Croagunk 6%
+    switch to Tentacool              16  100.0%      93.8%    1.25  -0.278 +/- 0.031 x     Tentacool 100%
+    switch to Finneon                16  100.0%      93.8%    1.25  -0.278 +/- 0.031 x     Finneon 100%
+    switch to Chewtle                16  100.0%     100.0%    0.81  -0.188 +/- 0.036 x     Chewtle 6%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Covet   2) Feint Attack   3) Karate Chop   4) Leer   5) switch to Monferno   6) switch to Croagunk   7) switch to Tentacool   8) switch to Finneon   9) switch to Chewtle
+  You played [Enter = switch to Monferno]: 5
+    options: 1) Shock Wave   2) Fire Punch   3) Confuse Ray   4) Thunder Wave   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Flaaffy's Shock Wave: no critical hit (from your HP, read by the script)
+    Monferno's HP after Shock Wave: 37/53 (read by the script)
+      Monferno came in (53/53 HP)
+      the foe's Flaaffy used Shock Wave
+      Monferno: 37/53 HP
+  -> Monferno 37/53  vs  Flaaffy 62%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 14: Monferno 37/53  vs  Flaaffy 62%
+  Trainer AI predicted (200 draws): Thunder Wave 86%, Shock Wave 14%
+  (online engine searching, up to about a minute ...)
+  Plan: Low Sweep (plan rule: fallback-damage). Engine: keep the plan. [1056 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Flame Wheel                     256  100.0%      99.6%    0.04  -0.001 +/- 0.004       -
+    Mach Punch                       64  100.0%     100.0%    0.11  -0.023 +/- 0.011 x     -
+    Low Sweep                       256  100.0%      99.6%    0.04  (plan's choice)        -
+    Ember                           256  100.0%     100.0%    0.03  +0.002 +/- 0.004       -
+    switch to Pancham                64  100.0%     100.0%    0.17  -0.039 +/- 0.013 x     -
+    switch to Croagunk               64  100.0%     100.0%    0.22  -0.051 +/- 0.014 x     -
+    switch to Tentacool              16  100.0%     100.0%    1.00  -0.234 +/- 0.016 x     Tentacool 31%
+    switch to Finneon                16  100.0%     100.0%    1.00  -0.234 +/- 0.016 x     Finneon 31%
+    switch to Chewtle                64  100.0%     100.0%    0.19  -0.042 +/- 0.014 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Flame Wheel   2) Mach Punch   3) Low Sweep   4) Ember   5) switch to Pancham   6) switch to Croagunk   7) switch to Tentacool   8) switch to Finneon   9) switch to Chewtle
+  You played [Enter = Low Sweep]: 3
+    options: 1) Shock Wave   2) Fire Punch   3) Confuse Ray   4) Thunder Wave   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Monferno's Low Sweep: no critical hit (from its HP bar, read by the script)
+    Flaaffy's HP bar after Low Sweep: 10/48 px (read by the script)
+    Did this happen (unclassified, 30%): Monferno was paralysed (Static)? [y/N]: y
+    Flaaffy's Shock Wave: no critical hit (from your HP, read by the script)
+    Monferno's HP after Shock Wave: 19/53 (read by the script)
+      Monferno used Low Sweep
+      the foe's Flaaffy: 10/47 HP
+      the foe's Flaaffy: spe -1
+      Monferno was paralysed (Static)
+      the foe's Flaaffy used Shock Wave
+      Monferno: 19/53 HP
+      Monferno used up its Oran Berry
+      Monferno: 29/53 HP (Oran Berry)
+  -> Monferno 29/53 (par)  vs  Flaaffy 21% (spe -1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 15: Monferno 29/53 (par)  vs  Flaaffy 21% (spe -1)
+  Trainer AI predicted (200 draws): Shock Wave 58%, Confuse Ray 42%
+  (online engine searching, up to about a minute ...)
+  Plan: Mach Punch (plan rule: ko-first). Engine: keep the plan. [1360 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Flame Wheel                     256  100.0%     100.0%    0.09  -0.006 +/- 0.006       -
+    Mach Punch                      256  100.0%     100.0%    0.07  (plan's choice)        -
+    Low Sweep                       256  100.0%     100.0%    0.09  -0.006 +/- 0.006       -
+    Ember                           256  100.0%     100.0%    0.09  -0.006 +/- 0.006       -
+    switch to Pancham                16  100.0%     100.0%    0.75  -0.168 +/- 0.042 x     Pancham 6%
+    switch to Croagunk               32  100.0%      96.9%    0.34  -0.063 +/- 0.030 x     Croagunk 3%
+    switch to Tentacool              16  100.0%     100.0%    0.56  -0.125 +/- 0.040 x     Tentacool 56%
+    switch to Finneon                16  100.0%     100.0%    0.56  -0.125 +/- 0.040 x     Finneon 56%
+    switch to Chewtle               256  100.0%     100.0%    0.08  -0.002 +/- 0.005       Chewtle 4%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Flame Wheel   2) Mach Punch   3) Low Sweep   4) Ember   5) switch to Pancham   6) switch to Croagunk   7) switch to Tentacool   8) switch to Finneon   9) switch to Chewtle
+  You played [Enter = Mach Punch]: 2
+    options: 1) Shock Wave   2) Fire Punch   3) Confuse Ray   4) Thunder Wave   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Shock Wave)
+    Did this happen (unclassified, 25%): Monferno is fully paralysed; the foe's Flaaffy used Shock Wave; Monferno: 10/53 HP? [y/N]: n
+    Critical hit (Monferno's Mach Punch on Flaaffy)? [y/N]: n
+      Monferno used Mach Punch
+      the foe's Flaaffy: fainted
+      the foe's Flaaffy fainted
+      the battle is won
+  -> Monferno 29/53 (par)  vs  Flaaffy fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 100.0%, no death 86.9%, deaths per battle 0.17.

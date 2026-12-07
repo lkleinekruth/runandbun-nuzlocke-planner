@@ -1,0 +1,645 @@
+Team Aqua Grunt 1 + Team Aqua Grunt 2 (Slateport Museum), gauntlet: lead Togedemaru; online engine on
+
+=== Turn 1: Togedemaru 53/53  vs  Murkrow 100%
+  Trainer AI predicted (200 draws): Payback 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Spark (plan rule: fallback-damage). Engine: keep the plan. [656 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Spark                           256  100.0%      99.6%    0.18  (plan's choice)        -
+    Fake Out                        256  100.0%     100.0%    0.23  -0.013 +/- 0.007       -
+    Metal Claw                       16   56.2%      25.0%    4.06  -0.659 +/- 0.061 x     -
+    Secret Power                     16   68.8%      56.2%    2.69  -0.433 +/- 0.094 x     -
+    switch to Pancham                32  100.0%     100.0%    0.44  -0.074 +/- 0.033 x     -
+    switch to Croagunk               16  100.0%     100.0%    1.19  -0.254 +/- 0.024 x     -
+    switch to Houndour               32  100.0%     100.0%    0.44  -0.076 +/- 0.028 x     -
+    switch to Tentacool              16  100.0%     100.0%    1.06  -0.207 +/- 0.059 x     -
+    switch to Steenee                16  100.0%     100.0%    0.69  -0.141 +/- 0.039 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Spark   2) Fake Out   3) Metal Claw   4) Secret Power   5) switch to Pancham   6) switch to Croagunk   7) switch to Houndour   8) switch to Tentacool   9) switch to Steenee
+  You played [Enter = Spark]: 1
+    options: 1) Wing Attack   2) Payback   3) Night Shade   4) switch to Skrelp   5) switch to Tirtouga   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Payback)
+    Critical hit (Togedemaru's Spark on Murkrow)? [y/N]: n
+      Togedemaru used Spark
+      super effective
+      the foe's Murkrow: fainted
+      the foe's Murkrow fainted
+  -> Togedemaru 53/53  vs  Murkrow fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 1: Togedemaru 53/53  vs  Murkrow fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Skrelp 100%
+    options: 1) switch to Skrelp   2) switch to Tirtouga   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+      the foe's Tirtouga came in (48/48 HP)
+  -> Togedemaru 53/53  vs  Tirtouga 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Togedemaru 53/53  vs  Tirtouga 100%
+  Trainer AI predicted (200 draws): Mud Shot 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Spark (plan rule: fallback-damage). Engine: override: switch to Steenee, gain +0.149 (confirmed +0.125 +/- 0.019 on 128 fresh rollouts). [1664 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Spark                           256   99.6%      97.3%    0.81  (plan's choice)        -
+    Fake Out                         32  100.0%      81.2%    1.50  -0.118 +/- 0.047 x     -
+    Metal Claw                       64   96.9%      85.9%    1.20  -0.082 +/- 0.030 x     -
+    Secret Power                     16  100.0%      81.2%    1.50  -0.141 +/- 0.064 x     -
+    switch to Pancham               256  100.0%      99.2%    0.32  +0.116 +/- 0.014       -
+    switch to Croagunk              256   99.6%      99.2%    0.35  +0.108 +/- 0.013       -
+    switch to Houndour               16  100.0%      93.8%    1.31  -0.133 +/- 0.040 x     -
+    switch to Tentacool             256  100.0%      98.4%    0.40  +0.095 +/- 0.014       -
+    switch to Steenee               256  100.0%      98.8%    0.18  +0.149 +/- 0.013       -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Spark   2) Fake Out   3) Metal Claw   4) Secret Power   5) switch to Pancham   6) switch to Croagunk   7) switch to Houndour   8) switch to Tentacool   9) switch to Steenee
+  You played [Enter = switch to Steenee]: 9
+    options: 1) Ancient Power   2) Brine   3) Aqua Jet   4) Mud Shot   5) switch to Skrelp   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Tirtouga's Mud Shot: hit (from your HP, read by the script)
+    Tirtouga's Mud Shot: no critical hit (from your HP, read by the script)
+    Steenee's HP after Mud Shot: 42/46 (read by the script)
+      Steenee came in (46/46 HP)
+      the foe's Tirtouga used Mud Shot
+      not very effective
+      Steenee: 42/46 HP
+      Steenee: spe -1
+  -> Steenee 42/46 (spe -1)  vs  Tirtouga 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Steenee 42/46 (spe -1)  vs  Tirtouga 100%
+  Trainer AI predicted (200 draws): Ancient Power 61%, Mud Shot 39%
+  (online engine searching, up to about a minute ...)
+  Plan: Razor Leaf (plan rule: fallback-damage). Engine: keep the plan. [576 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Razor Leaf                      128  100.0%      99.2%    0.12  (plan's choice)        -
+    Secret Power                     64  100.0%      95.3%    0.47  -0.068 +/- 0.024 x     -
+    Hidden Power                     32   96.9%      96.9%    0.50  -0.056 +/- 0.025 x     -
+    Rapid Spin                       64  100.0%      96.9%    0.42  -0.058 +/- 0.023 x     -
+    switch to Pancham                64   98.4%      98.4%    0.44  -0.058 +/- 0.025 x     -
+    switch to Croagunk              128  100.0%      98.4%    0.33  -0.048 +/- 0.015 x     -
+    switch to Houndour               16  100.0%     100.0%    1.12  -0.196 +/- 0.039 x     Houndour 6%
+    switch to Tentacool              64  100.0%     100.0%    0.31  -0.038 +/- 0.018 x     -
+    switch to Togedemaru             16  100.0%      93.8%    1.19  -0.184 +/- 0.064 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Razor Leaf   2) Secret Power   3) Hidden Power   4) Rapid Spin   5) switch to Pancham   6) switch to Croagunk   7) switch to Houndour   8) switch to Tentacool   9) switch to Togedemaru
+  You played [Enter = Razor Leaf]: 1
+    options: 1) Ancient Power   2) Brine   3) Aqua Jet   4) Mud Shot   5) switch to Skrelp   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Steenee's Razor Leaf: no critical hit (from its HP bar, read by the script)
+    Tirtouga's HP bar after Razor Leaf: 38/48 px (read by the script)
+    Tirtouga's Ancient Power: no critical hit (from your HP, read by the script)
+    Steenee's HP after Ancient Power: 26/46 (read by the script)
+    Did this happen (secondary effect, Ancient Power, 10%): the foe's Tirtouga: atk +1? [y/N]: n
+      Steenee used Razor Leaf
+      super effective
+      the foe's Tirtouga used up its Rindo Berry
+      the foe's Tirtouga used up its Rindo Berry
+      the foe's Tirtouga: 38/48 HP
+      the foe's Tirtouga used Ancient Power
+      Steenee: 26/46 HP
+  -> Steenee 26/46 (spe -1)  vs  Tirtouga 79%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Steenee 26/46 (spe -1)  vs  Tirtouga 79%
+  Trainer AI predicted (200 draws): Ancient Power 68%, Mud Shot 32%
+  (online engine searching, up to about a minute ...)
+  Plan: Razor Leaf (plan rule: fallback-damage). Engine: keep the plan. [176 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Razor Leaf                       32  100.0%     100.0%    0.12  (plan's choice)        -
+    Secret Power                     16  100.0%     100.0%    0.44  -0.090 +/- 0.036 x     Steenee 6%
+    Hidden Power                     32   96.9%      96.9%    0.50  -0.075 +/- 0.033 x     -
+    Rapid Spin                       16  100.0%     100.0%    0.31  -0.062 +/- 0.028 x     -
+    switch to Pancham                16  100.0%     100.0%    0.38  -0.074 +/- 0.029 x     -
+    switch to Croagunk               16  100.0%     100.0%    0.31  -0.062 +/- 0.028 x     -
+    switch to Houndour               16  100.0%      93.8%    1.31  -0.290 +/- 0.026 x     -
+    switch to Tentacool              16  100.0%      93.8%    0.81  -0.173 +/- 0.050 x     -
+    switch to Togedemaru             16  100.0%      75.0%    1.56  -0.292 +/- 0.072 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Razor Leaf   2) Secret Power   3) Hidden Power   4) Rapid Spin   5) switch to Pancham   6) switch to Croagunk   7) switch to Houndour   8) switch to Tentacool   9) switch to Togedemaru
+  You played [Enter = Razor Leaf]: 1
+    options: 1) Ancient Power   2) Brine   3) Aqua Jet   4) Mud Shot   5) switch to Skrelp   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Steenee's Razor Leaf: no critical hit (from its HP bar, read by the script)
+    Tirtouga's HP bar after Razor Leaf: 17/48 px (read by the script)
+    Tirtouga's Ancient Power: no critical hit (from your HP, read by the script)
+    Steenee's HP after Ancient Power: 10/46 (read by the script)
+    Did this happen (secondary effect, Ancient Power, 10%): the foe's Tirtouga: atk +1? [y/N]: n
+      Steenee used Razor Leaf
+      super effective
+      the foe's Tirtouga: 17/48 HP
+      the foe's Tirtouga used Ancient Power
+      Steenee: 10/46 HP
+      Steenee used up its Oran Berry
+      Steenee: 20/46 HP (Oran Berry)
+  -> Steenee 20/46 (spe -1)  vs  Tirtouga 35%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Steenee 20/46 (spe -1)  vs  Tirtouga 35%
+  Trainer AI predicted (200 draws): Aqua Jet 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Razor Leaf (plan rule: fallback-damage). Engine: keep the plan. [880 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Razor Leaf                      128   99.2%      99.2%    0.16  (plan's choice)        -
+    Secret Power                    128  100.0%     100.0%    0.20  -0.013 +/- 0.011       -
+    Hidden Power                    128  100.0%     100.0%    0.16  -0.005 +/- 0.012       -
+    Rapid Spin                      128  100.0%     100.0%    0.20  -0.013 +/- 0.011       -
+    switch to Pancham               128  100.0%     100.0%    0.19  -0.010 +/- 0.011       -
+    switch to Croagunk               64  100.0%     100.0%    0.27  -0.035 +/- 0.015 x     -
+    switch to Houndour               16  100.0%     100.0%    1.12  -0.258 +/- 0.013 x     Houndour 6%
+    switch to Tentacool             128  100.0%     100.0%    0.20  -0.015 +/- 0.011       -
+    switch to Togedemaru             32  100.0%     100.0%    0.53  -0.082 +/- 0.032 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Razor Leaf   2) Secret Power   3) Hidden Power   4) Rapid Spin   5) switch to Pancham   6) switch to Croagunk   7) switch to Houndour   8) switch to Tentacool   9) switch to Togedemaru
+  You played [Enter = Razor Leaf]: 1
+    options: 1) Ancient Power   2) Brine   3) Aqua Jet   4) Mud Shot   5) switch to Skrelp   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Tirtouga's Aqua Jet: no critical hit (from your HP, read by the script)
+    Steenee's HP after Aqua Jet: 14/46 (read by the script)
+    Critical hit (Steenee's Razor Leaf on Tirtouga)? [y/N]: n
+      the foe's Tirtouga used Aqua Jet
+      not very effective
+      Steenee: 14/46 HP
+      Steenee used Razor Leaf
+      super effective
+      the foe's Tirtouga: fainted
+      the foe's Tirtouga fainted
+  -> Steenee 14/46 (spe -1)  vs  Tirtouga fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Steenee 14/46 (spe -1)  vs  Tirtouga fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Skrelp 100%
+    options: 1) switch to Skrelp   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Skrelp came in (46/46 HP)
+  -> Steenee 14/46 (spe -1)  vs  Skrelp 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Steenee 14/46 (spe -1)  vs  Skrelp 100%
+  Trainer AI predicted (200 draws): Acid 100%
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Tentacool (plan rule: assign). Engine: keep the plan. [976 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Razor Leaf                       16  100.0%     100.0%    1.00  -0.250 +/- 0.000 x     Steenee 100%
+    Secret Power                     16  100.0%     100.0%    1.00  -0.250 +/- 0.000 x     Steenee 100%
+    Hidden Power                     16  100.0%     100.0%    1.00  -0.250 +/- 0.000 x     Steenee 100%
+    Rapid Spin                       16  100.0%     100.0%    1.00  -0.250 +/- 0.000 x     Steenee 100%
+    switch to Pancham               128  100.0%     100.0%    0.16  -0.016 +/- 0.007 x     -
+    switch to Croagunk              256  100.0%     100.0%    0.09  -0.001 +/- 0.005       -
+    switch to Houndour               16  100.0%     100.0%    0.50  -0.125 +/- 0.032 x     -
+    switch to Tentacool             256  100.0%     100.0%    0.08  (plan's choice)        -
+    switch to Togedemaru            256  100.0%      99.2%    0.14  -0.012 +/- 0.007       -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Razor Leaf   2) Secret Power   3) Hidden Power   4) Rapid Spin   5) switch to Pancham   6) switch to Croagunk   7) switch to Houndour   8) switch to Tentacool   9) switch to Togedemaru
+  You played [Enter = switch to Tentacool]: 8
+    options: 1) Water Pulse   2) Acid   3) Protect   4) Toxic   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Skrelp's Acid: no critical hit (from your HP, read by the script)
+    Tentacool's HP after Acid: 41/44 (read by the script)
+    Did this happen (secondary effect, Acid, 10%): Tentacool: spd -1? [y/N]: n
+      Tentacool came in (44/44 HP)
+      the foe's Skrelp used Acid
+      not very effective
+      Tentacool: 41/44 HP
+  -> Tentacool 41/44  vs  Skrelp 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Tentacool 41/44  vs  Skrelp 100%
+  Trainer AI predicted (200 draws): Water Pulse 64%, Protect 36%
+  (online engine searching, up to about a minute ...)
+  Plan: Hidden Power (plan rule: fallback-damage). Engine: keep the plan. [1024 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Water Pulse                     256  100.0%     100.0%    0.09  +0.000 +/- 0.004       -
+    Hidden Power                    256  100.0%     100.0%    0.09  (plan's choice)        -
+    Confuse Ray                      16  100.0%     100.0%    0.12  +0.000 +/- 0.000 x     -
+    Acid                            256  100.0%     100.0%    0.10  -0.002 +/- 0.004       -
+    switch to Pancham                64  100.0%      98.4%    0.22  -0.034 +/- 0.014 x     -
+    switch to Croagunk              128  100.0%     100.0%    0.19  -0.025 +/- 0.009 x     -
+    switch to Houndour               16  100.0%     100.0%    0.69  -0.141 +/- 0.039 x     Houndour 12%
+    switch to Steenee                16  100.0%     100.0%    1.00  -0.219 +/- 0.021 x     -
+    switch to Togedemaru             16  100.0%     100.0%    0.50  -0.094 +/- 0.039 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Water Pulse   2) Hidden Power   3) Confuse Ray   4) Acid   5) switch to Pancham   6) switch to Croagunk   7) switch to Houndour   8) switch to Steenee   9) switch to Togedemaru
+  You played [Enter = Hidden Power]: 2
+    options: 1) Water Pulse   2) Acid   3) Protect   4) Toxic   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Tentacool's Hidden Power: no critical hit (from its HP bar, read by the script)
+    Skrelp's HP bar after Hidden Power: 31/48 px (read by the script)
+    Skrelp's Water Pulse: no critical hit (from your HP, read by the script)
+    Tentacool's HP after Water Pulse: 36/44 (read by the script)
+    Did this happen (secondary effect, Water Pulse, 20%): Tentacool became confused? [y/N]: n
+      Tentacool used Hidden Power
+      super effective
+      the foe's Skrelp: 30/46 HP
+      the foe's Skrelp used Water Pulse
+      not very effective
+      Tentacool: 36/44 HP
+      the foe's Skrelp: 32/46 HP (Black Sludge)
+  -> Tentacool 36/44  vs  Skrelp 70%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 8: Tentacool 36/44  vs  Skrelp 70%
+  Trainer AI predicted (200 draws): Water Pulse 58%, Protect 42%, Acid 0%
+  (online engine searching, up to about a minute ...)
+  Plan: Hidden Power (plan rule: fallback-damage). Engine: keep the plan. [1360 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Water Pulse                     256  100.0%     100.0%    0.11  +0.001 +/- 0.003       -
+    Hidden Power                    256  100.0%     100.0%    0.11  (plan's choice)        -
+    Confuse Ray                     256  100.0%     100.0%    0.12  -0.003 +/- 0.004       -
+    Acid                            256  100.0%     100.0%    0.12  -0.001 +/- 0.003       -
+    switch to Pancham                32  100.0%     100.0%    0.25  -0.051 +/- 0.022 x     -
+    switch to Croagunk              256  100.0%     100.0%    0.11  +0.000 +/- 0.006       -
+    switch to Houndour               16  100.0%     100.0%    0.75  -0.168 +/- 0.029 x     Houndour 6%
+    switch to Steenee                16  100.0%     100.0%    1.06  -0.246 +/- 0.004 x     -
+    switch to Togedemaru             16  100.0%      93.8%    0.44  -0.074 +/- 0.035 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Water Pulse   2) Hidden Power   3) Confuse Ray   4) Acid   5) switch to Pancham   6) switch to Croagunk   7) switch to Houndour   8) switch to Steenee   9) switch to Togedemaru
+  You played [Enter = Hidden Power]: 2
+    options: 1) Water Pulse   2) Acid   3) Protect   4) Toxic   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Tentacool's Hidden Power: no critical hit (from its HP bar, read by the script)
+    Skrelp's HP bar after Hidden Power: 14/48 px (read by the script)
+    Skrelp's Water Pulse: no critical hit (from your HP, read by the script)
+    Tentacool's HP after Water Pulse: 32/44 (read by the script)
+    Did this happen (secondary effect, Water Pulse, 20%): Tentacool became confused? [y/N]: n
+      Tentacool used Hidden Power
+      super effective
+      the foe's Skrelp: 14/46 HP
+      the foe's Skrelp used Water Pulse
+      not very effective
+      Tentacool: 32/44 HP
+      the foe's Skrelp: 16/46 HP (Black Sludge)
+    the bar shows 14/48 px, the mirror has 16 px: correct it with 'foe hp 14px' if the game agrees
+  -> Tentacool 32/44  vs  Skrelp 35%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 9: Tentacool 32/44  vs  Skrelp 35%
+  Trainer AI predicted (200 draws): Water Pulse 60%, Protect 39%, Acid 0%
+  (online engine searching, up to about a minute ...)
+  Plan: Hidden Power (plan rule: fallback-damage). Engine: keep the plan. [752 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Water Pulse                      16  100.0%     100.0%    0.06  +0.000 +/- 0.000 x     -
+    Hidden Power                    256  100.0%     100.0%    0.07  (plan's choice)        -
+    Confuse Ray                      16  100.0%     100.0%    0.06  +0.000 +/- 0.000 x     -
+    Acid                             16  100.0%     100.0%    0.06  +0.000 +/- 0.000 x     -
+    switch to Pancham                32  100.0%     100.0%    0.19  -0.037 +/- 0.018 x     -
+    switch to Croagunk              256  100.0%     100.0%    0.10  -0.007 +/- 0.005       -
+    switch to Houndour               16  100.0%     100.0%    0.56  -0.125 +/- 0.032 x     Houndour 12%
+    switch to Steenee                16  100.0%     100.0%    1.06  -0.246 +/- 0.004 x     -
+    switch to Togedemaru            128  100.0%      99.2%    0.21  -0.029 +/- 0.010 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Water Pulse   2) Hidden Power   3) Confuse Ray   4) Acid   5) switch to Pancham   6) switch to Croagunk   7) switch to Houndour   8) switch to Steenee   9) switch to Togedemaru
+  You played [Enter = Hidden Power]: 2
+    options: 1) Water Pulse   2) Acid   3) Protect   4) Toxic   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+      the foe's Skrelp used Protect
+      the foe's Skrelp protected itself
+      Tentacool used Hidden Power
+      the foe's Skrelp protected itself
+      the foe's Skrelp: 18/46 HP (Black Sludge)
+    the bar shows 16/48 px, the mirror has 18 px: correct it with 'foe hp 16px' if the game agrees
+  -> Tentacool 32/44  vs  Skrelp 39%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 10: Tentacool 32/44  vs  Skrelp 39%
+  Trainer AI predicted (200 draws): Water Pulse 85%, Protect 15%
+  (online engine searching, up to about a minute ...)
+  Plan: Hidden Power (plan rule: fallback-damage). Engine: keep the plan. [720 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Water Pulse                      16  100.0%     100.0%    0.06  +0.000 +/- 0.000 x     -
+    Hidden Power                    256  100.0%     100.0%    0.07  (plan's choice)        -
+    Confuse Ray                      16  100.0%     100.0%    0.06  +0.000 +/- 0.000 x     -
+    Acid                            256  100.0%     100.0%    0.09  -0.004 +/- 0.003       -
+    switch to Pancham                64  100.0%      98.4%    0.20  -0.032 +/- 0.014 x     -
+    switch to Croagunk               16  100.0%     100.0%    0.06  +0.000 +/- 0.000 x     -
+    switch to Houndour               16  100.0%     100.0%    0.62  -0.133 +/- 0.036 x     -
+    switch to Steenee                16  100.0%     100.0%    1.12  -0.258 +/- 0.013 x     -
+    switch to Togedemaru             64  100.0%      98.4%    0.22  -0.035 +/- 0.016 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Water Pulse   2) Hidden Power   3) Confuse Ray   4) Acid   5) switch to Pancham   6) switch to Croagunk   7) switch to Houndour   8) switch to Steenee   9) switch to Togedemaru
+  You played [Enter = Hidden Power]: 2
+    options: 1) Water Pulse   2) Acid   3) Protect   4) Toxic   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Did this happen (unclassified, 33%): the foe's Skrelp protected itself; the foe's Skrelp protected itself; the foe's Skrelp: 20/46 HP (Black Sludge)? [y/N]: y
+      the foe's Skrelp used Protect
+      the foe's Skrelp protected itself
+      Tentacool used Hidden Power
+      the foe's Skrelp protected itself
+      the foe's Skrelp: 20/46 HP (Black Sludge)
+  -> Tentacool 32/44  vs  Skrelp 43%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 11: Tentacool 32/44  vs  Skrelp 43%
+  Trainer AI predicted (200 draws): Water Pulse 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Hidden Power (plan rule: fallback-damage). Engine: keep the plan. [256 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Water Pulse                      16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Hidden Power                     64  100.0%     100.0%    0.02  (plan's choice)        -
+    Confuse Ray                      16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Acid                             16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Pancham                32  100.0%     100.0%    0.19  -0.039 +/- 0.016 x     -
+    switch to Croagunk               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Houndour               16  100.0%     100.0%    0.81  -0.203 +/- 0.025 x     -
+    switch to Steenee                16  100.0%     100.0%    1.00  -0.250 +/- 0.000 x     -
+    switch to Togedemaru             64  100.0%     100.0%    0.16  -0.035 +/- 0.012 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Water Pulse   2) Hidden Power   3) Confuse Ray   4) Acid   5) switch to Pancham   6) switch to Croagunk   7) switch to Houndour   8) switch to Steenee   9) switch to Togedemaru
+  You played [Enter = Hidden Power]: 2
+    options: 1) Water Pulse   2) Acid   3) Protect   4) Toxic   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Tentacool's Hidden Power: no critical hit (from its HP bar, read by the script)
+    Skrelp's HP bar after Hidden Power: 2/48 px (read by the script)
+    Skrelp's Water Pulse: no critical hit (from your HP, read by the script)
+    Tentacool's HP after Water Pulse: 28/44 (read by the script)
+    Did this happen (secondary effect, Water Pulse, 20%): Tentacool became confused? [y/N]: n
+      Tentacool used Hidden Power
+      super effective
+      the foe's Skrelp: 2/46 HP
+      the foe's Skrelp used Water Pulse
+      not very effective
+      Tentacool: 28/44 HP
+      the foe's Skrelp: 4/46 HP (Black Sludge)
+  -> Tentacool 28/44  vs  Skrelp 9%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 12: Tentacool 28/44  vs  Skrelp 9%
+  Trainer AI predicted (200 draws): Water Pulse 59%, Protect 41%
+  (online engine searching, up to about a minute ...)
+  Plan: Hidden Power (plan rule: fallback-damage). Engine: keep the plan. [512 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Water Pulse                      16  100.0%     100.0%    0.12  +0.000 +/- 0.000 x     -
+    Hidden Power                    128  100.0%     100.0%    0.06  (plan's choice)        -
+    Confuse Ray                      16  100.0%     100.0%    0.12  +0.000 +/- 0.000 x     -
+    Acid                             16  100.0%     100.0%    0.12  +0.000 +/- 0.000 x     -
+    switch to Pancham                16  100.0%     100.0%    0.12  +0.000 +/- 0.000 x     -
+    switch to Croagunk              128  100.0%     100.0%    0.12  -0.016 +/- 0.007 x     -
+    switch to Houndour               32  100.0%     100.0%    0.25  -0.029 +/- 0.014 x     Houndour 3%
+    switch to Steenee                32  100.0%     100.0%    0.28  -0.037 +/- 0.016 x     Steenee 6%
+    switch to Togedemaru            128  100.0%     100.0%    0.15  -0.021 +/- 0.008 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Water Pulse   2) Hidden Power   3) Confuse Ray   4) Acid   5) switch to Pancham   6) switch to Croagunk   7) switch to Houndour   8) switch to Steenee   9) switch to Togedemaru
+  You played [Enter = Hidden Power]: 2
+    options: 1) Water Pulse   2) Acid   3) Protect   4) Toxic   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Water Pulse)
+    Critical hit (Tentacool's Hidden Power on Skrelp)? [y/N]: n
+      Tentacool used Hidden Power
+      super effective
+      the foe's Skrelp: fainted
+      the foe's Skrelp fainted
+      the battle is won
+  -> Tentacool 28/44  vs  Skrelp fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+--- next battle of the gauntlet: Team Aqua Grunt ---
+--- resumed at turn 1 ---
+Team Aqua Grunt 1 + Team Aqua Grunt 2 (Slateport Museum), gauntlet: lead Togedemaru; online engine on
+
+=== Turn 1: Togedemaru 53/53  vs  Mareanie 100%
+  Trainer AI predicted (200 draws): Soak 50%, Baneful Bunker 50%
+  (online engine searching, up to about a minute ...)
+  Plan: Spark (plan rule: fallback-damage). Engine: keep the plan. [304 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Spark                            64  100.0%     100.0%    0.03  (plan's choice)        -
+    Fake Out                         16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Metal Claw                       64  100.0%     100.0%    0.12  -0.022 +/- 0.009 x     -
+    Secret Power                     64  100.0%     100.0%    0.11  -0.020 +/- 0.008 x     -
+    switch to Pancham                32  100.0%     100.0%    0.22  -0.053 +/- 0.020 x     -
+    switch to Croagunk               16  100.0%     100.0%    0.81  -0.191 +/- 0.042 x     -
+    switch to Houndour               16  100.0%     100.0%    0.38  -0.094 +/- 0.031 x     -
+    switch to Tentacool              16  100.0%     100.0%    0.62  -0.148 +/- 0.041 x     -
+    switch to Steenee                16  100.0%     100.0%    0.88  -0.219 +/- 0.021 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Spark   2) Fake Out   3) Metal Claw   4) Secret Power   5) switch to Pancham   6) switch to Croagunk   7) switch to Houndour   8) switch to Tentacool   9) switch to Steenee
+  You played [Enter = Spark]: 1
+    options: 1) Venoshock   2) Baneful Bunker   3) Soak   4) Toxic   5) switch to Frillish   6) switch to Whirlipede   unseen) fainted before moving   flinched) did not move
+  Trainer played: still
+    (did not move; the turn is replayed with Soak)
+    (no reading from the script: answer from the bar yourself)
+    Critical hit (Togedemaru's Spark on Mareanie)? [y/N]: n
+    Mareanie's HP bar after Spark? (possible: 2 px, 4 px, 8 px, 10 px) [Enter = 8 px]: 4px
+    Did this happen (secondary effect, Spark, 30%): the foe's Mareanie was paralysed? [y/N]: y
+    the foe's Mareanie is fully paralysed (from: it did not move)
+      Togedemaru used Spark
+      super effective
+      the foe's Mareanie: 4/46 HP
+      the foe's Mareanie was paralysed
+      the foe's Mareanie is fully paralysed
+      the foe's Mareanie: 6/46 HP (Black Sludge)
+    the bar shows 4/48 px, the mirror has 6 px: correct it with 'foe hp 4px' if the game agrees
+  -> Togedemaru 53/53  vs  Mareanie 13% (par)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Togedemaru 53/53  vs  Mareanie 13% (par)
+  Trainer AI predicted (200 draws): Soak 52%, Baneful Bunker 48%
+  (online engine searching, up to about a minute ...)
+  Plan: Spark (plan rule: fallback-damage). Engine: keep the plan. [192 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Spark                            32  100.0%     100.0%    0.03  (plan's choice)        -
+    Fake Out                         16  100.0%     100.0%    0.06  +0.000 +/- 0.000 x     -
+    Metal Claw                       16  100.0%     100.0%    0.06  +0.000 +/- 0.000 x     -
+    Secret Power                     16  100.0%     100.0%    0.06  +0.000 +/- 0.000 x     -
+    switch to Pancham                32  100.0%     100.0%    0.25  -0.053 +/- 0.023 x     -
+    switch to Croagunk               32  100.0%     100.0%    0.38  -0.084 +/- 0.026 x     -
+    switch to Houndour               16  100.0%     100.0%    0.69  -0.148 +/- 0.041 x     -
+    switch to Tentacool              16  100.0%     100.0%    0.81  -0.172 +/- 0.048 x     -
+    switch to Steenee                16  100.0%     100.0%    0.44  -0.094 +/- 0.031 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Spark   2) Fake Out   3) Metal Claw   4) Secret Power   5) switch to Pancham   6) switch to Croagunk   7) switch to Houndour   8) switch to Tentacool   9) switch to Steenee
+  You played [Enter = Spark]: 1
+    options: 1) Venoshock   2) Baneful Bunker   3) Soak   4) Toxic   5) switch to Frillish   6) switch to Whirlipede   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Soak)
+    Critical hit (Togedemaru's Spark on Mareanie)? [y/N]: n
+      Togedemaru used Spark
+      super effective
+      the foe's Mareanie: fainted
+      the foe's Mareanie fainted
+  -> Togedemaru 53/53  vs  Mareanie fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Togedemaru 53/53  vs  Mareanie fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Whirlipede 100%
+    options: 1) switch to Frillish   2) switch to Whirlipede   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+      the foe's Whirlipede came in (43/43 HP)
+  -> Togedemaru 53/53  vs  Whirlipede 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Togedemaru 53/53  vs  Whirlipede 100%
+  Trainer AI predicted (200 draws): Rollout 76%, Pin Missile 24%
+  (online engine searching, up to about a minute ...)
+  Plan: Spark (plan rule: fallback-damage). Engine: override: Secret Power, gain +0.007 (confirmed +0.008 +/- 0.004 on 128 fresh rollouts). [1424 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Spark                           256  100.0%     100.0%    0.04  (plan's choice)        -
+    Fake Out                        256  100.0%     100.0%    0.06  -0.005 +/- 0.005       -
+    Metal Claw                      256  100.0%     100.0%    0.08  -0.011 +/- 0.004 x     -
+    Secret Power                    256  100.0%     100.0%    0.01  +0.007 +/- 0.003       -
+    switch to Pancham                64  100.0%     100.0%    0.28  -0.059 +/- 0.016 x     -
+    switch to Croagunk               32  100.0%     100.0%    0.38  -0.078 +/- 0.026 x     -
+    switch to Houndour               16  100.0%     100.0%    1.19  -0.246 +/- 0.042 x     -
+    switch to Tentacool              16  100.0%     100.0%    1.31  -0.266 +/- 0.055 x     -
+    switch to Steenee                16  100.0%      93.8%    1.56  -0.313 +/- 0.038 x     Steenee 38%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Spark   2) Fake Out   3) Metal Claw   4) Secret Power   5) switch to Pancham   6) switch to Croagunk   7) switch to Houndour   8) switch to Tentacool   9) switch to Steenee
+  You played [Enter = Secret Power]: 4
+    options: 1) Venoshock   2) Poison Tail   3) Pin Missile   4) Rollout   5) switch to Frillish   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Togedemaru's Secret Power: no critical hit (from its HP bar, read by the script)
+    Whirlipede's HP bar after Secret Power: 35/48 px (read by the script)
+    Did this happen (secondary effect, Secret Power, 30%): the foe's Whirlipede was paralysed? [y/N]: y
+    Did this happen (unclassified, 25%): the foe's Whirlipede is fully paralysed? [y/N]: n
+    Whirlipede's Rollout: hit (from your HP, read by the script)
+    Critical hit (Whirlipede's Rollout on Togedemaru)? [y/N]: n
+    Togedemaru's HP after Rollout: 50/53 (read by the script)
+      Togedemaru used Secret Power
+      the foe's Whirlipede: 32/43 HP
+      the foe's Whirlipede was paralysed
+      the foe's Whirlipede used Rollout
+      not very effective
+      Togedemaru: 50/53 HP
+      the foe's Whirlipede: 27/43 HP (Iron Barbs)
+      the foe's Whirlipede's Speed Boost
+      the foe's Whirlipede: spe +1
+  -> Togedemaru 50/53  vs  Whirlipede 63% (par, spe +1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Togedemaru 50/53  vs  Whirlipede 63% (par, spe +1)
+  Trainer AI predicted (200 draws): Rollout 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Spark (plan rule: fallback-damage). Engine: keep the plan. [624 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Spark                           256  100.0%     100.0%    0.00  (plan's choice)        -
+    Fake Out                        256  100.0%     100.0%    0.02  -0.004 +/- 0.003       -
+    Metal Claw                       16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Secret Power                     16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Pancham                16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Croagunk               16  100.0%     100.0%    0.25  -0.062 +/- 0.028 x     -
+    switch to Houndour               16  100.0%     100.0%    0.56  -0.141 +/- 0.032 x     -
+    switch to Tentacool              16  100.0%     100.0%    0.38  -0.094 +/- 0.031 x     -
+    switch to Steenee                16  100.0%     100.0%    0.81  -0.199 +/- 0.032 x     Steenee 6%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Spark   2) Fake Out   3) Metal Claw   4) Secret Power   5) switch to Pancham   6) switch to Croagunk   7) switch to Houndour   8) switch to Tentacool   9) switch to Steenee
+  You played [Enter = Spark]: 1
+    options: 1) Rollout   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Togedemaru's Spark: no critical hit (from its HP bar, read by the script)
+    Whirlipede's HP bar after Spark: 15/48 px (read by the script)
+    Did this happen (unclassified, 25%): the foe's Whirlipede is fully paralysed? [y/N]: n
+    Whirlipede's Rollout: hit (from your HP, read by the script)
+    Whirlipede's Rollout: no critical hit (from your HP, read by the script)
+    Togedemaru's HP after Rollout: 38/53 (read by the script)
+      Togedemaru used Spark
+      the foe's Whirlipede: 14/43 HP
+      Togedemaru: 42/53 HP (Rocky Helmet)
+      the foe's Whirlipede used Rollout
+      not very effective
+      Togedemaru: 38/53 HP
+      the foe's Whirlipede: 9/43 HP (Iron Barbs)
+      the foe's Whirlipede's Speed Boost
+      the foe's Whirlipede: spe +1
+    the bar shows 15/48 px, the mirror has 10 px: correct it with 'foe hp 15px' if the game agrees
+  -> Togedemaru 38/53  vs  Whirlipede 21% (par, spe +2)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Togedemaru 38/53  vs  Whirlipede 21% (par, spe +2)
+  Trainer AI predicted (200 draws): Rollout 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Spark (plan rule: fallback-damage). Engine: keep the plan. [1328 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Spark                           256  100.0%     100.0%    0.01  (plan's choice)        -
+    Fake Out                        256  100.0%     100.0%    0.02  -0.002 +/- 0.002       -
+    Metal Claw                       16  100.0%     100.0%    0.06  +0.000 +/- 0.000 x     -
+    Secret Power                    256  100.0%     100.0%    0.00  +0.001 +/- 0.002       -
+    switch to Pancham               256  100.0%     100.0%    0.02  -0.002 +/- 0.002       -
+    switch to Croagunk              128  100.0%     100.0%    0.08  -0.017 +/- 0.007 x     -
+    switch to Houndour               16  100.0%     100.0%    0.69  -0.156 +/- 0.031 x     Houndour 69%
+    switch to Tentacool             128  100.0%     100.0%    0.05  -0.012 +/- 0.005 x     Tentacool 4%
+    switch to Steenee                16  100.0%     100.0%    0.88  -0.203 +/- 0.025 x     Steenee 69%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Spark   2) Fake Out   3) Metal Claw   4) Secret Power   5) switch to Pancham   6) switch to Croagunk   7) switch to Houndour   8) switch to Tentacool   9) switch to Steenee
+  You played [Enter = Spark]: 1
+    options: 1) Rollout   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Rollout)
+    Critical hit (Togedemaru's Spark on Whirlipede)? [y/N]: n
+      Togedemaru used Spark
+      the foe's Whirlipede: fainted
+      Togedemaru: 30/53 HP (Rocky Helmet)
+      the foe's Whirlipede fainted
+  -> Togedemaru 30/53  vs  Whirlipede fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Togedemaru 30/53  vs  Whirlipede fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Frillish 100%
+    options: 1) switch to Frillish   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Frillish came in (46/46 HP)
+  -> Togedemaru 30/53  vs  Frillish 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Togedemaru 30/53  vs  Frillish 100%
+  Trainer AI predicted (200 draws): Hex 84%, Water Pulse 16%
+  (online engine searching, up to about a minute ...)
+  Plan: Spark (plan rule: fallback-damage). Engine: keep the plan. [672 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Spark                           256  100.0%     100.0%    0.00  (plan's choice)        -
+    Fake Out                         16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Metal Claw                      256  100.0%     100.0%    0.03  -0.006 +/- 0.002 x     -
+    Secret Power                     16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Pancham                64  100.0%     100.0%    0.06  -0.016 +/- 0.008 x     -
+    switch to Croagunk               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Houndour               16  100.0%     100.0%    0.25  -0.062 +/- 0.028 x     -
+    switch to Tentacool              16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Steenee                16  100.0%     100.0%    1.00  -0.250 +/- 0.000 x     Steenee 94%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Spark   2) Fake Out   3) Metal Claw   4) Secret Power   5) switch to Pancham   6) switch to Croagunk   7) switch to Houndour   8) switch to Tentacool   9) switch to Steenee
+  You played [Enter = Spark]: 1
+    options: 1) Hex   2) Water Pulse   3) Shock Wave   4) Recover   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Togedemaru's Spark: no critical hit (from its HP bar, read by the script)
+    Frillish's HP bar after Spark: 4/48 px (read by the script)
+    Did this happen (secondary effect, Spark, 30%): the foe's Frillish was paralysed? [y/N]: n
+    Did this happen (unclassified, 30%): Togedemaru had a move disabled? [y/N]: n
+    Frillish's Hex: no critical hit (from your HP, read by the script)
+    Togedemaru's HP after Hex: 18/53 (read by the script)
+      Togedemaru used Spark
+      super effective
+      the foe's Frillish: 4/46 HP
+      the foe's Frillish used Hex
+      Togedemaru: 18/53 HP
+  -> Togedemaru 18/53  vs  Frillish 9%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Togedemaru 18/53  vs  Frillish 9%
+  Trainer AI predicted (200 draws): Hex 89%, Water Pulse 11%
+  (online engine searching, up to about a minute ...)
+  Plan: Spark (plan rule: fallback-damage). Engine: keep the plan. [480 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Spark                           128  100.0%     100.0%    0.00  (plan's choice)        -
+    Fake Out                        128  100.0%     100.0%    0.05  -0.012 +/- 0.005 x     Togedemaru 5%
+    Metal Claw                       16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Secret Power                    128  100.0%     100.0%    0.05  -0.012 +/- 0.005 x     Togedemaru 5%
+    switch to Pancham                16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Croagunk               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Houndour               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Tentacool              16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Steenee                16  100.0%     100.0%    0.88  -0.219 +/- 0.021 x     Steenee 88%
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Spark   2) Fake Out   3) Metal Claw   4) Secret Power   5) switch to Pancham   6) switch to Croagunk   7) switch to Houndour   8) switch to Tentacool   9) switch to Steenee
+  You played [Enter = Spark]: 1
+    options: 1) Hex   2) Water Pulse   3) Shock Wave   4) Recover   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Hex)
+    Critical hit (Togedemaru's Spark on Frillish)? [y/N]: n
+    Did this happen (unclassified, 30%): Togedemaru had a move disabled? [y/N]: n
+      Togedemaru used Spark
+      super effective
+      the foe's Frillish: fainted
+      the foe's Frillish fainted
+      the battle is won
+  -> Togedemaru 18/53  vs  Frillish fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 99.7%, no death 86.5%, deaths per battle 0.16.

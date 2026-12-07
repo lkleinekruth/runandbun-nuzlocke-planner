@@ -1,0 +1,15 @@
+{
+ "lead": "Monferno",
+ "moves": {
+  "monferno|hakamoo": "secretpower"
+ },
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "pignite": [
+   "lumineon"
+  ]
+ }
+}

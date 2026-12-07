@@ -1,0 +1,19 @@
+{
+ "fights": [
+  {
+   "unit": "fight05",
+   "label": "Lass Tiana (Route 102)",
+   "boxes": 3,
+   "deathless": {
+    "screened-default-ai": 0.24233333333333332,
+    "screened-default-damage": 0.5153333333333333,
+    "naive-calc-ai": 0.47300000000000003,
+    "naive-calc-damage": 0.6246666666666667,
+    "naive-default-ai": 0.492,
+    "naive-default-damage": 0.626
+   },
+   "references": 0
+  }
+ ],
+ "updated": "2026-11-05 15:05"
+}

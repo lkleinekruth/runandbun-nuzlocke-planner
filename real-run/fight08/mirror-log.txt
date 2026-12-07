@@ -1,0 +1,631 @@
+Lady Cindy (Route 104 (South)): lead Croagunk; online engine on
+
+=== Turn 1: Croagunk 35/35  vs  Minccino 100%
+  Trainer AI predicted (200 draws): Thunder Wave 53%, Swift 31%, Attract 16%
+  (online engine searching, up to about a minute ...)
+  Plan: Vacuum Wave (plan rule: fallback-damage). Engine: keep the plan. [1136 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Vacuum Wave                     256   99.6%      99.6%    0.07  (plan's choice)        -
+    Poison Sting                     64  100.0%      95.3%    0.34  -0.053 +/- 0.023 x     -
+    Fake Out                        256   98.4%      98.0%    0.19  -0.021 +/- 0.010 x     -
+    Mud-Slap                        256   99.6%      98.0%    0.21  -0.029 +/- 0.010 x     -
+    switch to Houndour              128   97.7%      96.1%    0.36  -0.045 +/- 0.017 x     -
+    switch to Chimchar               64  100.0%      96.9%    0.41  -0.076 +/- 0.022 x     -
+    switch to Bunnelby               64   98.4%      98.4%    0.27  -0.042 +/- 0.020 x     -
+    switch to Paras                  16  100.0%     100.0%    0.62  -0.125 +/- 0.054 x     -
+    switch to Rookidee               32  100.0%     100.0%    0.31  -0.061 +/- 0.027 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Vacuum Wave   2) Poison Sting   3) Fake Out   4) Mud-Slap   5) switch to Houndour   6) switch to Chimchar   7) switch to Bunnelby   8) switch to Paras   9) switch to Rookidee
+  You played [Enter = Vacuum Wave]: 1
+    options: 1) Swift   2) Attract   3) Thunder Wave   4) switch to Jigglypuff   5) switch to Phanpy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Croagunk's Vacuum Wave: no critical hit (from its HP bar, read by the script)
+    Minccino's HP bar after Vacuum Wave: 22/48 px (read by the script)
+    (no reading from the script: answer it yourself)
+    Did Minccino's Thunder Wave hit? [Y/n]: n
+      Croagunk used Vacuum Wave
+      super effective
+      the foe's Minccino: 16/34 HP
+      the foe's Minccino used up its Oran Berry
+      the foe's Minccino: 26/34 HP (Oran Berry)
+      the foe's Minccino used Thunder Wave
+      the foe's Minccino missed
+  -> Croagunk 35/35  vs  Minccino 76%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 2: Croagunk 35/35  vs  Minccino 76%
+  Trainer AI predicted (200 draws): Thunder Wave 44%, Swift 38%, Attract 18%
+  (online engine searching, up to about a minute ...)
+  Plan: Vacuum Wave (plan rule: fallback-damage). Engine: keep the plan. [1360 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Vacuum Wave                     256  100.0%     100.0%    0.05  (plan's choice)        -
+    Poison Sting                    256  100.0%     100.0%    0.08  -0.008 +/- 0.006       -
+    Fake Out                        256  100.0%     100.0%    0.10  -0.011 +/- 0.006       -
+    Mud-Slap                        256  100.0%     100.0%    0.09  -0.009 +/- 0.005       -
+    switch to Houndour              128   99.2%      96.9%    0.28  -0.047 +/- 0.015 x     -
+    switch to Chimchar              128  100.0%      99.2%    0.14  -0.023 +/- 0.009 x     -
+    switch to Bunnelby               32  100.0%     100.0%    0.19  -0.031 +/- 0.015 x     -
+    switch to Paras                  16  100.0%      87.5%    1.19  -0.236 +/- 0.050 x     -
+    switch to Rookidee               32  100.0%     100.0%    0.25  -0.047 +/- 0.021 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Vacuum Wave   2) Poison Sting   3) Fake Out   4) Mud-Slap   5) switch to Houndour   6) switch to Chimchar   7) switch to Bunnelby   8) switch to Paras   9) switch to Rookidee
+  You played [Enter = Vacuum Wave]: 1
+    options: 1) Swift   2) Attract   3) Thunder Wave   4) switch to Jigglypuff   5) switch to Phanpy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Croagunk's Vacuum Wave: no critical hit (from its HP bar, read by the script)
+    Minccino's HP bar after Vacuum Wave: 11/48 px (read by the script)
+      Croagunk used Vacuum Wave
+      super effective
+      the foe's Minccino: 8/34 HP
+      the foe's Minccino used Attract
+      Croagunk fell in love
+  -> Croagunk 35/35 (in love)  vs  Minccino 24%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Croagunk 35/35 (in love)  vs  Minccino 24%
+  Trainer AI predicted (200 draws): Thunder Wave 87%, Swift 13%
+  (online engine searching, up to about a minute ...)
+  Plan: Vacuum Wave (plan rule: fallback-damage). Engine: keep the plan. [928 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Vacuum Wave                     256  100.0%     100.0%    0.06  (plan's choice)        -
+    Poison Sting                    256  100.0%     100.0%    0.09  -0.008 +/- 0.005       -
+    Fake Out                         16  100.0%     100.0%    0.06  +0.000 +/- 0.000 x     -
+    Mud-Slap                         64  100.0%     100.0%    0.17  -0.029 +/- 0.013 x     -
+    switch to Houndour               64   98.4%      98.4%    0.27  -0.045 +/- 0.019 x     -
+    switch to Chimchar               64  100.0%      98.4%    0.31  -0.058 +/- 0.021 x     -
+    switch to Bunnelby               64  100.0%     100.0%    0.22  -0.042 +/- 0.016 x     -
+    switch to Paras                  16  100.0%      93.8%    1.19  -0.247 +/- 0.054 x     -
+    switch to Rookidee              128  100.0%     100.0%    0.16  -0.022 +/- 0.011 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Vacuum Wave   2) Poison Sting   3) Fake Out   4) Mud-Slap   5) switch to Houndour   6) switch to Chimchar   7) switch to Bunnelby   8) switch to Paras   9) switch to Rookidee
+  You played [Enter = Vacuum Wave]: 1
+    options: 1) Swift   2) Attract   3) Thunder Wave   4) switch to Jigglypuff   5) switch to Phanpy   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Thunder Wave)
+    Did this happen (unclassified, 50%): Croagunk is immobilised by love; the foe's Minccino used Thunder Wave; Croagunk was paralysed? [y/N]: n
+    Critical hit (Croagunk's Vacuum Wave on Minccino)? [y/N]: n
+      Croagunk is in love
+      Croagunk used Vacuum Wave
+      super effective
+      the foe's Minccino: fainted
+      the foe's Minccino fainted
+      Croagunk got over its infatuation
+  -> Croagunk 35/35  vs  Minccino fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 3: Croagunk 35/35  vs  Minccino fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Jigglypuff 100%
+    options: 1) switch to Jigglypuff   2) switch to Phanpy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Jigglypuff came in (46/46 HP)
+  -> Croagunk 35/35  vs  Jigglypuff 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 4: Croagunk 35/35  vs  Jigglypuff 100%
+  Trainer AI predicted (200 draws): Thunder Wave 78%, Round 19%, Draining Kiss 2%
+  (online engine searching, up to about a minute ...)
+  Plan: Mud-Slap (plan rule: move). Engine: keep the plan. [976 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Vacuum Wave                     256  100.0%     100.0%    0.05  -0.004 +/- 0.004       -
+    Poison Sting                    256  100.0%     100.0%    0.04  -0.001 +/- 0.003       -
+    Fake Out                         32  100.0%     100.0%    0.12  -0.031 +/- 0.015 x     -
+    Mud-Slap                        256  100.0%     100.0%    0.03  (plan's choice)        -
+    switch to Houndour               64  100.0%     100.0%    0.14  -0.027 +/- 0.013 x     -
+    switch to Chimchar               32  100.0%     100.0%    0.16  -0.039 +/- 0.016 x     -
+    switch to Bunnelby               32  100.0%      96.9%    0.22  -0.049 +/- 0.023 x     -
+    switch to Paras                  16  100.0%     100.0%    0.62  -0.141 +/- 0.049 x     -
+    switch to Rookidee               32  100.0%      96.9%    0.28  -0.061 +/- 0.027 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Vacuum Wave   2) Poison Sting   3) Fake Out   4) Mud-Slap   5) switch to Houndour   6) switch to Chimchar   7) switch to Bunnelby   8) switch to Paras   9) switch to Rookidee
+  You played [Enter = Mud-Slap]: 4
+    options: 1) Round   2) Draining Kiss   3) Attract   4) Thunder Wave   5) switch to Phanpy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Croagunk's Mud-Slap: no critical hit (from its HP bar, read by the script)
+    Jigglypuff's HP bar after Mud-Slap: 43/48 px (read by the script)
+    Jigglypuff's Round: hit (from your HP, read by the script)
+    Jigglypuff's Round: no critical hit (from your HP, read by the script)
+    Croagunk's HP after Round: 25/35 (read by the script)
+      Croagunk used Mud-Slap
+      the foe's Jigglypuff: 42/46 HP
+      the foe's Jigglypuff: accuracy -1
+      the foe's Jigglypuff used Round
+      Croagunk: 25/35 HP
+  -> Croagunk 25/35  vs  Jigglypuff 91% (accuracy -1)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 5: Croagunk 25/35  vs  Jigglypuff 91% (accuracy -1)
+  Trainer AI predicted (200 draws): Thunder Wave 86%, Round 11%, Draining Kiss 3%
+  (online engine searching, up to about a minute ...)
+  Plan: Mud-Slap (plan rule: move). Engine: keep the plan. [896 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Vacuum Wave                     128  100.0%     100.0%    0.08  -0.003 +/- 0.007       -
+    Poison Sting                    128  100.0%     100.0%    0.08  -0.004 +/- 0.005       -
+    Fake Out                        128  100.0%     100.0%    0.06  +0.000 +/- 0.008       -
+    Mud-Slap                        128  100.0%     100.0%    0.06  (plan's choice)        -
+    switch to Houndour              128  100.0%     100.0%    0.05  +0.004 +/- 0.007       -
+    switch to Chimchar               32  100.0%     100.0%    0.19  -0.029 +/- 0.014 x     -
+    switch to Bunnelby              128  100.0%      99.2%    0.14  -0.017 +/- 0.009       -
+    switch to Paras                  32  100.0%     100.0%    0.41  -0.078 +/- 0.028 x     -
+    switch to Rookidee               64  100.0%     100.0%    0.14  -0.027 +/- 0.011 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Vacuum Wave   2) Poison Sting   3) Fake Out   4) Mud-Slap   5) switch to Houndour   6) switch to Chimchar   7) switch to Bunnelby   8) switch to Paras   9) switch to Rookidee
+  You played [Enter = Mud-Slap]: 4
+    options: 1) Round   2) Draining Kiss   3) Attract   4) Thunder Wave   5) switch to Phanpy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Croagunk's Mud-Slap: a critical hit (from its HP bar, read by the script)
+    Jigglypuff's HP bar after Mud-Slap: 37/48 px (read by the script)
+    Did Jigglypuff's Thunder Wave hit? [Y/n]: n
+      Croagunk used Mud-Slap
+      a critical hit
+      the foe's Jigglypuff: 36/46 HP
+      the foe's Jigglypuff: accuracy -1
+      the foe's Jigglypuff used Thunder Wave
+      the foe's Jigglypuff missed
+  -> Croagunk 25/35  vs  Jigglypuff 78% (accuracy -2)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 6: Croagunk 25/35  vs  Jigglypuff 78% (accuracy -2)
+  Trainer AI predicted (200 draws): Thunder Wave 84%, Round 14%, Draining Kiss 2%
+  (online engine searching, up to about a minute ...)
+  Plan: Mud-Slap (plan rule: move). Engine: keep the plan. [1328 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Vacuum Wave                     256  100.0%     100.0%    0.05  -0.004 +/- 0.004       -
+    Poison Sting                     16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Fake Out                        128  100.0%     100.0%    0.11  -0.020 +/- 0.008 x     -
+    Mud-Slap                        256  100.0%     100.0%    0.03  (plan's choice)        -
+    switch to Houndour               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Chimchar               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Bunnelby              256  100.0%     100.0%    0.07  -0.010 +/- 0.005 x     -
+    switch to Paras                 128  100.0%     100.0%    0.25  -0.050 +/- 0.013 x     -
+    switch to Rookidee              256  100.0%     100.0%    0.08  -0.012 +/- 0.005 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Vacuum Wave   2) Poison Sting   3) Fake Out   4) Mud-Slap   5) switch to Houndour   6) switch to Chimchar   7) switch to Bunnelby   8) switch to Paras   9) switch to Rookidee
+  You played [Enter = Mud-Slap]: 4
+    options: 1) Round   2) Draining Kiss   3) Attract   4) Thunder Wave   5) switch to Phanpy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Croagunk's Mud-Slap: no critical hit (from its HP bar, read by the script)
+    Jigglypuff's HP bar after Mud-Slap: 33/48 px (read by the script)
+    Did Jigglypuff's Thunder Wave hit? [y/N]: y
+      Croagunk used Mud-Slap
+      the foe's Jigglypuff: 32/46 HP
+      the foe's Jigglypuff: accuracy -1
+      the foe's Jigglypuff used Thunder Wave
+      Croagunk was paralysed
+      Croagunk used up its Cheri Berry
+      Croagunk is no longer paralysed
+  -> Croagunk 25/35  vs  Jigglypuff 70% (accuracy -3)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 7: Croagunk 25/35  vs  Jigglypuff 70% (accuracy -3)
+  Trainer AI predicted (200 draws): Thunder Wave 82%, Round 16%, Draining Kiss 1%
+  (online engine searching, up to about a minute ...)
+  Plan: Mud-Slap (plan rule: move). Engine: keep the plan. [976 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Vacuum Wave                     128  100.0%     100.0%    0.09  -0.008 +/- 0.008       -
+    Poison Sting                    128  100.0%     100.0%    0.03  +0.006 +/- 0.006       -
+    Fake Out                        128  100.0%     100.0%    0.05  +0.002 +/- 0.007       -
+    Mud-Slap                        128  100.0%     100.0%    0.05  (plan's choice)        -
+    switch to Houndour              128  100.0%     100.0%    0.02  +0.008 +/- 0.006       -
+    switch to Chimchar              128  100.0%     100.0%    0.02  +0.010 +/- 0.006       -
+    switch to Bunnelby               16  100.0%     100.0%    0.06  +0.000 +/- 0.000 x     -
+    switch to Paras                 128  100.0%     100.0%    0.13  -0.017 +/- 0.010       -
+    switch to Rookidee               64  100.0%     100.0%    0.14  -0.027 +/- 0.011 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Vacuum Wave   2) Poison Sting   3) Fake Out   4) Mud-Slap   5) switch to Houndour   6) switch to Chimchar   7) switch to Bunnelby   8) switch to Paras   9) switch to Rookidee
+  You played [Enter = Mud-Slap]: 4
+    options: 1) Round   2) Draining Kiss   3) Attract   4) Thunder Wave   5) switch to Phanpy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Croagunk's Mud-Slap: no critical hit (from its HP bar, read by the script)
+    Jigglypuff's HP bar after Mud-Slap: 29/48 px (read by the script)
+    Did Jigglypuff's Thunder Wave hit? [y/N]: y
+      Croagunk used Mud-Slap
+      the foe's Jigglypuff: 28/46 HP
+      the foe's Jigglypuff: accuracy -1
+      the foe's Jigglypuff used Thunder Wave
+      Croagunk was paralysed
+  -> Croagunk 25/35 (par)  vs  Jigglypuff 61% (accuracy -4)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 8: Croagunk 25/35 (par)  vs  Jigglypuff 61% (accuracy -4)
+  Trainer AI predicted (200 draws): Round 56%, Attract 32%, Draining Kiss 12%
+  (online engine searching, up to about a minute ...)
+  Plan: Mud-Slap (plan rule: move). Engine: keep the plan. [1344 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Vacuum Wave                      16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Poison Sting                     16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Fake Out                         16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Mud-Slap                        256  100.0%     100.0%    0.08  (plan's choice)        -
+    switch to Houndour               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Chimchar              256  100.0%     100.0%    0.04  +0.010 +/- 0.006       -
+    switch to Bunnelby              256  100.0%     100.0%    0.08  -0.000 +/- 0.006       -
+    switch to Paras                 256  100.0%     100.0%    0.08  +0.001 +/- 0.006       -
+    switch to Rookidee              256  100.0%     100.0%    0.08  -0.000 +/- 0.006       -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Vacuum Wave   2) Poison Sting   3) Fake Out   4) Mud-Slap   5) switch to Houndour   6) switch to Chimchar   7) switch to Bunnelby   8) switch to Paras   9) switch to Rookidee
+  You played [Enter = Mud-Slap]: 4
+    options: 1) Round   2) Draining Kiss   3) Attract   4) Thunder Wave   5) switch to Phanpy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Did Jigglypuff's Round hit? [y/N]: n
+    Did this happen (unclassified, 25%): Croagunk is fully paralysed? [y/N]: n
+    Croagunk's Mud-Slap: no critical hit (from its HP bar, read by the script)
+    Jigglypuff's HP bar after Mud-Slap: 25/48 px (read by the script)
+      the foe's Jigglypuff used Round
+      the foe's Jigglypuff missed
+      Croagunk used Mud-Slap
+      the foe's Jigglypuff: 24/46 HP
+      the foe's Jigglypuff: accuracy -1
+  -> Croagunk 25/35 (par)  vs  Jigglypuff 52% (accuracy -5)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 9: Croagunk 25/35 (par)  vs  Jigglypuff 52% (accuracy -5)
+  Trainer AI predicted (200 draws): Round 49%, Attract 39%, Draining Kiss 12%
+  (online engine searching, up to about a minute ...)
+  Plan: Mud-Slap (plan rule: move). Engine: keep the plan. [144 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Vacuum Wave                      16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Poison Sting                     16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Fake Out                         16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Mud-Slap                         16  100.0%     100.0%    0.00  (plan's choice)        -
+    switch to Houndour               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Chimchar               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Bunnelby               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Paras                  16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Rookidee               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Vacuum Wave   2) Poison Sting   3) Fake Out   4) Mud-Slap   5) switch to Houndour   6) switch to Chimchar   7) switch to Bunnelby   8) switch to Paras   9) switch to Rookidee
+  You played [Enter = Mud-Slap]: 4
+    options: 1) Round   2) Draining Kiss   3) Attract   4) Thunder Wave   5) switch to Phanpy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Did Jigglypuff's Attract hit? [y/N]: y
+    Did this happen (unclassified, 50%): Croagunk is immobilised by love? [y/N]: y
+      the foe's Jigglypuff used Attract
+      Croagunk fell in love
+      Croagunk is in love
+      Croagunk is immobilised by love
+  -> Croagunk 25/35 (par, in love)  vs  Jigglypuff 52% (accuracy -5)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 10: Croagunk 25/35 (par, in love)  vs  Jigglypuff 52% (accuracy -5)
+  Trainer AI predicted (200 draws): Round 88%, Draining Kiss 12%
+  (online engine searching, up to about a minute ...)
+  Plan: Mud-Slap (plan rule: move). Engine: keep the plan. [1040 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Vacuum Wave                     128  100.0%     100.0%    0.04  +0.003 +/- 0.006       -
+    Poison Sting                     16  100.0%     100.0%    0.06  +0.000 +/- 0.000 x     -
+    Fake Out                        128  100.0%     100.0%    0.05  +0.000 +/- 0.008       -
+    Mud-Slap                        128  100.0%     100.0%    0.05  (plan's choice)        -
+    switch to Houndour              128  100.0%     100.0%    0.02  +0.007 +/- 0.006       -
+    switch to Chimchar              128  100.0%     100.0%    0.03  +0.005 +/- 0.006       -
+    switch to Bunnelby              128  100.0%     100.0%    0.06  -0.002 +/- 0.007       -
+    switch to Paras                 128  100.0%     100.0%    0.04  +0.004 +/- 0.007       -
+    switch to Rookidee              128  100.0%     100.0%    0.07  -0.004 +/- 0.006       -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Vacuum Wave   2) Poison Sting   3) Fake Out   4) Mud-Slap   5) switch to Houndour   6) switch to Chimchar   7) switch to Bunnelby   8) switch to Paras   9) switch to Rookidee
+  You played [Enter = Mud-Slap]: 4
+    options: 1) Round   2) Draining Kiss   3) Attract   4) Thunder Wave   5) switch to Phanpy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Jigglypuff's Round: hit (from your HP, read by the script)
+    Jigglypuff's Round: no critical hit (from your HP, read by the script)
+    Croagunk's HP after Round: 15/35 (read by the script)
+    Did this happen (unclassified, 50%): Croagunk is immobilised by love? [y/N]: n
+    Did this happen (unclassified, 25%): Croagunk is fully paralysed? [y/N]: y
+      the foe's Jigglypuff used Round
+      Croagunk: 15/35 HP
+      Croagunk is in love
+      Croagunk is fully paralysed
+  -> Croagunk 15/35 (par, in love)  vs  Jigglypuff 52% (accuracy -5)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 11: Croagunk 15/35 (par, in love)  vs  Jigglypuff 52% (accuracy -5)
+  Trainer AI predicted (200 draws): Round 88%, Draining Kiss 12%
+  (online engine searching, up to about a minute ...)
+  Plan: Mud-Slap (plan rule: move). Engine: keep the plan. [944 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Vacuum Wave                     128  100.0%     100.0%    0.12  -0.015 +/- 0.009       Croagunk 3%
+    Poison Sting                     16  100.0%     100.0%    0.06  +0.000 +/- 0.000 x     Croagunk 6%
+    Fake Out                        128  100.0%     100.0%    0.12  -0.015 +/- 0.008       Croagunk 3%
+    Mud-Slap                        128  100.0%     100.0%    0.06  (plan's choice)        Croagunk 3%
+    switch to Houndour              128  100.0%     100.0%    0.05  +0.005 +/- 0.006       -
+    switch to Chimchar              128  100.0%     100.0%    0.05  +0.004 +/- 0.007       -
+    switch to Bunnelby              128  100.0%     100.0%    0.11  -0.012 +/- 0.009       -
+    switch to Paras                 128  100.0%     100.0%    0.09  -0.006 +/- 0.009       -
+    switch to Rookidee               32  100.0%     100.0%    0.22  -0.047 +/- 0.021 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Vacuum Wave   2) Poison Sting   3) Fake Out   4) Mud-Slap   5) switch to Houndour   6) switch to Chimchar   7) switch to Bunnelby   8) switch to Paras   9) switch to Rookidee
+  You played [Enter = Mud-Slap]: 4
+    options: 1) Round   2) Draining Kiss   3) Attract   4) Thunder Wave   5) switch to Phanpy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Jigglypuff's Round: hit (from your HP, read by the script)
+    Jigglypuff's Round: no critical hit (from your HP, read by the script)
+    Croagunk's HP after Round: 5/35 (read by the script)
+    Did this happen (unclassified, 50%): Croagunk is immobilised by love? [y/N]: y
+      the foe's Jigglypuff used Round
+      Croagunk: 5/35 HP
+      Croagunk is in love
+      Croagunk is immobilised by love
+  -> Croagunk 5/35 (par, in love)  vs  Jigglypuff 52% (accuracy -5)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 12: Croagunk 5/35 (par, in love)  vs  Jigglypuff 52% (accuracy -5)
+  Trainer AI predicted (200 draws): Round 53%, Draining Kiss 47%
+  (online engine searching, up to about a minute ...)
+  Plan: switch to Chimchar (plan rule: escape). Engine: keep the plan. [864 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Vacuum Wave                      16  100.0%     100.0%    0.50  -0.125 +/- 0.032 x     Croagunk 50%
+    Poison Sting                     16  100.0%     100.0%    0.56  -0.137 +/- 0.037 x     Croagunk 50%
+    Fake Out                         16  100.0%     100.0%    0.50  -0.125 +/- 0.032 x     Croagunk 50%
+    Mud-Slap                         16  100.0%     100.0%    0.56  -0.137 +/- 0.037 x     Croagunk 50%
+    switch to Houndour               32  100.0%      96.9%    0.28  -0.055 +/- 0.027 x     -
+    switch to Chimchar              256  100.0%     100.0%    0.02  (plan's choice)        -
+    switch to Bunnelby              128  100.0%      99.2%    0.11  -0.022 +/- 0.008 x     -
+    switch to Paras                 256  100.0%     100.0%    0.02  -0.001 +/- 0.003       -
+    switch to Rookidee              128  100.0%     100.0%    0.11  -0.023 +/- 0.008 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Vacuum Wave   2) Poison Sting   3) Fake Out   4) Mud-Slap   5) switch to Houndour   6) switch to Chimchar   7) switch to Bunnelby   8) switch to Paras   9) switch to Rookidee
+  You played [Enter = switch to Chimchar]: 6
+    options: 1) Round   2) Draining Kiss   3) Attract   4) Thunder Wave   5) switch to Phanpy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Did Jigglypuff's Draining Kiss hit? [y/N]: n
+      Chimchar came in (35/35 HP)
+      the foe's Jigglypuff used Draining Kiss
+      the foe's Jigglypuff missed
+  -> Chimchar 35/35  vs  Jigglypuff 52% (accuracy -5)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 13: Chimchar 35/35  vs  Jigglypuff 52% (accuracy -5)
+  Trainer AI predicted (200 draws): Thunder Wave 86%, Round 14%
+  (online engine searching, up to about a minute ...)
+  Plan: Ember (plan rule: fallback-damage). Engine: keep the plan. [864 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Ember                           256  100.0%     100.0%    0.02  (plan's choice)        -
+    Mach Punch                       16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Scratch                          16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Leer                            256  100.0%     100.0%    0.02  +0.001 +/- 0.003       -
+    switch to Houndour               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Croagunk               16  100.0%     100.0%    0.56  -0.141 +/- 0.032 x     Croagunk 6%
+    switch to Bunnelby              256  100.0%     100.0%    0.05  -0.008 +/- 0.004       -
+    switch to Paras                  16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Rookidee               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Ember   2) Mach Punch   3) Scratch   4) Leer   5) switch to Houndour   6) switch to Croagunk   7) switch to Bunnelby   8) switch to Paras   9) switch to Rookidee
+  You played [Enter = Ember]: 1
+    options: 1) Round   2) Draining Kiss   3) Attract   4) Thunder Wave   5) switch to Phanpy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 4
+    Chimchar's Ember: no critical hit (from its HP bar, read by the script)
+    Jigglypuff's HP bar after Ember: 11/48 px (read by the script)
+    Did this happen (secondary effect, Ember, 10%): the foe's Jigglypuff was burned? [y/N]: n
+    Did Jigglypuff's Thunder Wave hit? [y/N]: n
+      Chimchar used Ember
+      the foe's Jigglypuff: 11/46 HP
+      the foe's Jigglypuff used up its Oran Berry
+      the foe's Jigglypuff: 21/46 HP (Oran Berry)
+      the foe's Jigglypuff used Thunder Wave
+      the foe's Jigglypuff missed
+  -> Chimchar 35/35  vs  Jigglypuff 46% (accuracy -5)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 14: Chimchar 35/35  vs  Jigglypuff 46% (accuracy -5)
+  Trainer AI predicted (200 draws): Thunder Wave 82%, Round 18%
+  (online engine searching, up to about a minute ...)
+  Plan: Ember (plan rule: fallback-damage). Engine: keep the plan. [832 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Ember                           256  100.0%     100.0%    0.00  (plan's choice)        -
+    Mach Punch                       16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Scratch                          16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Leer                             16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Houndour               64  100.0%     100.0%    0.06  -0.016 +/- 0.008 x     -
+    switch to Croagunk               16  100.0%     100.0%    0.38  -0.094 +/- 0.031 x     Croagunk 6%
+    switch to Bunnelby              128  100.0%     100.0%    0.04  -0.010 +/- 0.004 x     -
+    switch to Paras                 256  100.0%     100.0%    0.01  -0.003 +/- 0.002       -
+    switch to Rookidee               64  100.0%     100.0%    0.09  -0.023 +/- 0.009 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Ember   2) Mach Punch   3) Scratch   4) Leer   5) switch to Houndour   6) switch to Croagunk   7) switch to Bunnelby   8) switch to Paras   9) switch to Rookidee
+  You played [Enter = Ember]: 1
+    options: 1) Round   2) Draining Kiss   3) Attract   4) Thunder Wave   5) switch to Phanpy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 3
+    Chimchar's Ember: no critical hit (from its HP bar, read by the script)
+    Jigglypuff's HP bar after Ember: 8/48 px (read by the script)
+    Did this happen (secondary effect, Ember, 10%): the foe's Jigglypuff was burned? [y/N]: n
+    Did Jigglypuff's Attract hit? [y/N]: n
+      Chimchar used Ember
+      the foe's Jigglypuff: 8/46 HP
+      the foe's Jigglypuff used Attract
+      the foe's Jigglypuff missed
+  -> Chimchar 35/35  vs  Jigglypuff 17% (accuracy -5)
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 15: Chimchar 35/35  vs  Jigglypuff 17% (accuracy -5)
+  Trainer AI predicted (200 draws): Thunder Wave 86%, Round 14%
+  (online engine searching, up to about a minute ...)
+  Plan: Ember (plan rule: fallback-damage). Engine: keep the plan. [912 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Ember                           256  100.0%     100.0%    0.02  (plan's choice)        -
+    Mach Punch                       16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Scratch                          16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Leer                             16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Houndour              256  100.0%      99.6%    0.05  -0.007 +/- 0.004       -
+    switch to Croagunk               16  100.0%     100.0%    0.44  -0.109 +/- 0.032 x     Croagunk 6%
+    switch to Bunnelby              256  100.0%     100.0%    0.01  +0.002 +/- 0.003       -
+    switch to Paras                  16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Rookidee               64  100.0%     100.0%    0.06  -0.016 +/- 0.008 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Ember   2) Mach Punch   3) Scratch   4) Leer   5) switch to Houndour   6) switch to Croagunk   7) switch to Bunnelby   8) switch to Paras   9) switch to Rookidee
+  You played [Enter = Ember]: 1
+    options: 1) Round   2) Draining Kiss   3) Attract   4) Thunder Wave   5) switch to Phanpy   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Thunder Wave)
+    Critical hit (Chimchar's Ember on Jigglypuff)? [y/N]: n
+      Chimchar used Ember
+      the foe's Jigglypuff: fainted
+      the foe's Jigglypuff fainted
+  -> Chimchar 35/35  vs  Jigglypuff fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 15: Chimchar 35/35  vs  Jigglypuff fainted   (the trainer sends in the next Pokemon)
+  Trainer AI predicted (200 draws): switch to Phanpy 100%
+    options: 1) switch to Phanpy   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+      the foe's Phanpy came in (41/41 HP)
+  -> Chimchar 35/35  vs  Phanpy 100%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 16: Chimchar 35/35  vs  Phanpy 100%
+  Trainer AI predicted (200 draws): Stomp 60%, Attract 40%
+  (online engine searching, up to about a minute ...)
+  Plan: Ember (plan rule: fallback-damage). Engine: keep the plan. [976 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Ember                           256  100.0%     100.0%    0.00  (plan's choice)        -
+    Mach Punch                       16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Scratch                          16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Leer                            256  100.0%     100.0%    0.03  -0.006 +/- 0.003 x     -
+    switch to Houndour               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Croagunk               16  100.0%     100.0%    1.00  -0.250 +/- 0.000 x     Croagunk 62%
+    switch to Bunnelby               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Paras                 256  100.0%     100.0%    0.01  -0.001 +/- 0.002       -
+    switch to Rookidee              128  100.0%     100.0%    0.10  -0.023 +/- 0.007 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Ember   2) Mach Punch   3) Scratch   4) Leer   5) switch to Houndour   6) switch to Croagunk   7) switch to Bunnelby   8) switch to Paras   9) switch to Rookidee
+  You played [Enter = Ember]: 1
+    options: 1) Stomp   2) Attract   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Chimchar's Ember: no critical hit (from its HP bar, read by the script)
+    Phanpy's HP bar after Ember: 36/48 px (read by the script)
+    Did this happen (secondary effect, Ember, 10%): the foe's Phanpy was burned? [y/N]: n
+    Phanpy's Stomp: no critical hit (from your HP, read by the script)
+    Chimchar's HP after Stomp: 26/35 (read by the script)
+      Chimchar used Ember
+      the foe's Phanpy: 31/41 HP
+      the foe's Phanpy used Stomp
+      Chimchar: 26/35 HP
+  -> Chimchar 26/35  vs  Phanpy 76%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 17: Chimchar 26/35  vs  Phanpy 76%
+  Trainer AI predicted (200 draws): Stomp 56%, Attract 44%
+  (online engine searching, up to about a minute ...)
+  Plan: Ember (plan rule: fallback-damage). Engine: keep the plan. [176 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Ember                            32  100.0%     100.0%    0.00  (plan's choice)        -
+    Mach Punch                       16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Scratch                          16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Leer                             16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Houndour               32  100.0%     100.0%    0.12  -0.031 +/- 0.015 x     -
+    switch to Croagunk               16  100.0%     100.0%    1.00  -0.250 +/- 0.000 x     Croagunk 75%
+    switch to Bunnelby               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Paras                  16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Rookidee               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Ember   2) Mach Punch   3) Scratch   4) Leer   5) switch to Houndour   6) switch to Croagunk   7) switch to Bunnelby   8) switch to Paras   9) switch to Rookidee
+  You played [Enter = Ember]: 1
+    options: 1) Stomp   2) Attract   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Chimchar's Ember: no critical hit (from its HP bar, read by the script)
+    Phanpy's HP bar after Ember: 25/48 px (read by the script)
+    Did this happen (secondary effect, Ember, 10%): the foe's Phanpy was burned? [y/N]: n
+    Phanpy's Stomp: no critical hit (from your HP, read by the script)
+    Chimchar's HP after Stomp: 16/35 (read by the script)
+      Chimchar used Ember
+      the foe's Phanpy: 22/41 HP
+      the foe's Phanpy used Stomp
+      Chimchar: 16/35 HP
+      Chimchar used up its Oran Berry
+      Chimchar: 26/35 HP (Oran Berry)
+  -> Chimchar 26/35  vs  Phanpy 54%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 18: Chimchar 26/35  vs  Phanpy 54%
+  Trainer AI predicted (200 draws): Stomp 61%, Attract 39%
+  (online engine searching, up to about a minute ...)
+  Plan: Ember (plan rule: fallback-damage). Engine: keep the plan. [240 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Ember                            64  100.0%     100.0%    0.00  (plan's choice)        -
+    Mach Punch                       16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Scratch                          16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Leer                             16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Houndour               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Croagunk               16  100.0%     100.0%    1.00  -0.250 +/- 0.000 x     Croagunk 44%
+    switch to Bunnelby               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Paras                  16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Rookidee               64  100.0%     100.0%    0.08  -0.020 +/- 0.008 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Ember   2) Mach Punch   3) Scratch   4) Leer   5) switch to Houndour   6) switch to Croagunk   7) switch to Bunnelby   8) switch to Paras   9) switch to Rookidee
+  You played [Enter = Ember]: 1
+    options: 1) Stomp   2) Attract   unseen) fainted before moving   flinched) did not move
+  Trainer played: 1
+    Chimchar's Ember: no critical hit (from its HP bar, read by the script)
+    Phanpy's HP bar after Ember: 14/48 px (read by the script)
+    Did this happen (secondary effect, Ember, 10%): the foe's Phanpy was burned? [y/N]: n
+    Phanpy's Stomp: no critical hit (from your HP, read by the script)
+    Chimchar's HP after Stomp: 16/35 (read by the script)
+      Chimchar used Ember
+      the foe's Phanpy: 12/41 HP
+      the foe's Phanpy used up its Oran Berry
+      the foe's Phanpy: 22/41 HP (Oran Berry)
+      the foe's Phanpy used Stomp
+      Chimchar: 16/35 HP
+  -> Chimchar 16/35  vs  Phanpy 54%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 19: Chimchar 16/35  vs  Phanpy 54%
+  Trainer AI predicted (200 draws): Stomp 60%, Attract 40%
+  (online engine searching, up to about a minute ...)
+  Plan: Ember (plan rule: fallback-damage). Engine: keep the plan. [256 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Ember                            64  100.0%     100.0%    0.00  (plan's choice)        -
+    Mach Punch                       16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Scratch                          16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Leer                             16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Houndour               32  100.0%     100.0%    0.16  -0.039 +/- 0.016 x     -
+    switch to Croagunk               16  100.0%     100.0%    1.00  -0.250 +/- 0.000 x     Croagunk 69%
+    switch to Bunnelby               16  100.0%     100.0%    0.31  -0.078 +/- 0.030 x     -
+    switch to Paras                  64  100.0%     100.0%    0.06  -0.016 +/- 0.008 x     -
+    switch to Rookidee               16  100.0%     100.0%    0.62  -0.156 +/- 0.031 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Ember   2) Mach Punch   3) Scratch   4) Leer   5) switch to Houndour   6) switch to Croagunk   7) switch to Bunnelby   8) switch to Paras   9) switch to Rookidee
+  You played [Enter = Ember]: 1
+    options: 1) Stomp   2) Attract   unseen) fainted before moving   flinched) did not move
+  Trainer played: 2
+    Chimchar's Ember: a critical hit (from its HP bar, read by the script)
+    Phanpy's HP bar after Ember: 4/48 px (read by the script)
+    Did this happen (secondary effect, Ember, 10%): the foe's Phanpy was burned? [y/N]: n
+      Chimchar used Ember
+      a critical hit
+      the foe's Phanpy: 4/41 HP
+      the foe's Phanpy used Attract
+      Chimchar fell in love
+  -> Chimchar 16/35 (in love)  vs  Phanpy 10%
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+=== Turn 20: Chimchar 16/35 (in love)  vs  Phanpy 10%
+  Trainer AI predicted (200 draws): Stomp 100%
+  (online engine searching, up to about a minute ...)
+  Plan: Ember (plan rule: fallback-damage). Engine: keep the plan. [144 rollouts]
+    option                     rollouts     win <=2 deaths  deaths  gain vs plan           faints this turn
+    Ember                            16  100.0%     100.0%    0.00  (plan's choice)        -
+    Mach Punch                       16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Scratch                          16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    Leer                             16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Houndour               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Croagunk               16  100.0%     100.0%    1.00  -0.250 +/- 0.000 x     Croagunk 100%
+    switch to Bunnelby               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Paras                  16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    switch to Rookidee               16  100.0%     100.0%    0.00  +0.000 +/- 0.000 x     -
+    (x = dropped while racing: could not plausibly beat the plan's choice)
+    options: 1) Ember   2) Mach Punch   3) Scratch   4) Leer   5) switch to Houndour   6) switch to Croagunk   7) switch to Bunnelby   8) switch to Paras   9) switch to Rookidee
+  You played [Enter = Ember]: 1
+    options: 1) Stomp   2) Attract   unseen) fainted before moving   flinched) did not move
+  Trainer played: unseen
+    (not seen; the turn is replayed with Stomp)
+    Did this happen (unclassified, 50%): Chimchar is immobilised by love; the foe's Phanpy used Stomp; Chimchar: 6/35 HP? [y/N]: n
+    Critical hit (Chimchar's Ember on Phanpy)? [y/N]: n
+      Chimchar is in love
+      Chimchar used Ember
+      the foe's Phanpy: fainted
+      the foe's Phanpy fainted
+      Chimchar got over its infatuation
+      the battle is won
+  -> Chimchar 16/35  vs  Phanpy fainted
+  Same as the game? [Enter = yes | undo | ? = how to correct it]: 
+
+Result: won, deaths: none.
+Predicted by the plan alone: win 99.6%, no death 89.9%, deaths per battle 0.14.

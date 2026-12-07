@@ -1,0 +1,188 @@
+[
+ {
+  "name": "Finneon (real-11)",
+  "species": "Finneon",
+  "ability": "Water Veil",
+  "nature": "Docile",
+  "level": 17,
+  "ivs": {
+   "hp": 29,
+   "atk": 12,
+   "def": 25,
+   "spa": 14,
+   "spd": 17,
+   "spe": 20
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Water Pulse",
+   "Water Gun",
+   "Gust",
+   "Pound"
+  ],
+  "item": "Cheri Berry"
+ },
+ {
+  "name": "Horsea (real-9)",
+  "species": "Horsea",
+  "ability": "Sniper",
+  "nature": "Impish",
+  "level": 17,
+  "ivs": {
+   "hp": 10,
+   "atk": 9,
+   "def": 7,
+   "spa": 29,
+   "spd": 20,
+   "spe": 19
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Bubble Beam",
+   "Bubble",
+   "Twister",
+   "Leer"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Pancham (real-4)",
+  "species": "Pancham",
+  "ability": "Iron Fist",
+  "nature": "Quirky",
+  "level": 17,
+  "ivs": {
+   "hp": 0,
+   "atk": 31,
+   "def": 23,
+   "spa": 1,
+   "spd": 2,
+   "spe": 30
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Leer",
+   "Feint Attack",
+   "Karate Chop",
+   "Covet"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Chewtle (real-10)",
+  "species": "Chewtle",
+  "ability": "Strong Jaw",
+  "nature": "Bashful",
+  "level": 17,
+  "ivs": {
+   "hp": 16,
+   "atk": 8,
+   "def": 1,
+   "spa": 3,
+   "spd": 31,
+   "spe": 3
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Water Pulse",
+   "Ice Fang",
+   "Bite",
+   "Tackle"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Houndour (real-8)",
+  "species": "Houndour",
+  "ability": "Early Bird",
+  "nature": "Hardy",
+  "level": 17,
+  "ivs": {
+   "hp": 8,
+   "atk": 20,
+   "def": 11,
+   "spa": 8,
+   "spd": 24,
+   "spe": 14
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Ember",
+   "Bite",
+   "Fire Fang",
+   "Smog"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Croagunk (real-5)",
+  "species": "Croagunk",
+  "ability": "Poison Touch",
+  "nature": "Hardy",
+  "level": 17,
+  "ivs": {
+   "hp": 16,
+   "atk": 29,
+   "def": 21,
+   "spa": 0,
+   "spd": 31,
+   "spe": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Mud Shot",
+   "Vacuum Wave",
+   "Sludge",
+   "Mud-Slap"
+  ],
+  "item": "Oran Berry"
+ }
+]

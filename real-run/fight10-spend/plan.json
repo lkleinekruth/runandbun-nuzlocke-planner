@@ -1,0 +1,22 @@
+{
+ "lead": "Paras",
+ "moves": {
+  "paras|lombre": "bugbite",
+  "steenee|staryu": "doubleslap"
+ },
+ "rules": {
+  "escape": true,
+  "escapeMargin": 1.25
+ },
+ "answers": {
+  "arrokuda": [
+   "croagunk"
+  ],
+  "lombre": [
+   "paras"
+  ],
+  "staryu": [
+   "monferno"
+  ]
+ }
+}

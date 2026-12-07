@@ -1,0 +1,7 @@
+Monferno: level 17 -> 21; hold Oran Berry.  [Flame Wheel / Low Sweep / Mach Punch / Ember]
+Togedemaru: level 17 -> 21; learn Pin Missile (level-up); forget Metal Claw; hold Oran Berry.  [Spark / Pin Missile / Fake Out / Secret Power]
+Rookidee: level 17 -> 21; evolve into Corvisquire; teach Secret Power (tutor); learn Steel Wing (level-up); forget Leer, Fury Attack.  [Pluck / Secret Power / Peck / Steel Wing]
+Finneon: level 17 -> 21; evolve into Lumineon; learn Air Cutter (level-up); teach Secret Power (tutor); forget Pound, Gust; hold Oran Berry.  [Water Pulse / Air Cutter / Secret Power / Water Gun]
+Tentacool: level 17 -> 21.  [Water Pulse / Acid / Confuse Ray / Hidden Power]
+Croagunk: level 17 -> 21; learn Seismic Toss (level-up); forget Secret Power; hold Chesto Berry.  [Sludge / Seismic Toss / Vacuum Wave / Mud Shot]
+Uses up: nothing.

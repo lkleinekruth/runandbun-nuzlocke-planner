@@ -1,0 +1,6 @@
+Lead: Togedemaru
+Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+  Skrelp -> Tentacool
+Matchup orders:
+  Tentacool vs Frillish: use Hidden Power
+Everything else: switch out of any predicted KO (margin 1.0); otherwise use the highest expected-damage move.

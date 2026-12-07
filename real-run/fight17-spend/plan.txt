@@ -1,0 +1,9 @@
+Lead: Croagunk
+Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+  Nidorina -> Tentacool
+  Flaaffy -> Pancham, then Finneon
+Matchup orders:
+  Croagunk vs Mienfoo: open with Mud Shot
+  Croagunk vs Nidorina: open with Fake Out
+  Pancham vs Flaaffy: use Feint Attack
+Everything else: take a sure KO when moving first; switch out of any predicted KO (margin 1.25); otherwise use the highest expected-damage move.

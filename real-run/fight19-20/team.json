@@ -1,0 +1,188 @@
+[
+ {
+  "name": "Togedemaru (real-10)",
+  "species": "Togedemaru",
+  "ability": "Iron Barbs",
+  "nature": "Careful",
+  "level": 17,
+  "ivs": {
+   "hp": 27,
+   "atk": 7,
+   "def": 16,
+   "spa": 20,
+   "spd": 13,
+   "spe": 16
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Spark",
+   "Fake Out",
+   "Metal Claw",
+   "Secret Power"
+  ],
+  "item": "Pecha Berry"
+ },
+ {
+  "name": "Pancham (real-5)",
+  "species": "Pancham",
+  "ability": "Iron Fist",
+  "nature": "Quirky",
+  "level": 17,
+  "ivs": {
+   "hp": 0,
+   "atk": 31,
+   "def": 23,
+   "spa": 1,
+   "spd": 2,
+   "spe": 30
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Feint Attack",
+   "Covet",
+   "Karate Chop",
+   "Secret Power"
+  ],
+  "item": "Pecha Berry"
+ },
+ {
+  "name": "Croagunk (real-3)",
+  "species": "Croagunk",
+  "ability": "Poison Touch",
+  "nature": "Hardy",
+  "level": 17,
+  "ivs": {
+   "hp": 16,
+   "atk": 29,
+   "def": 21,
+   "spa": 0,
+   "spd": 31,
+   "spe": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Mud Shot",
+   "Vacuum Wave",
+   "Secret Power",
+   "Sludge"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Houndour (real-8)",
+  "species": "Houndour",
+  "ability": "Early Bird",
+  "nature": "Hardy",
+  "level": 17,
+  "ivs": {
+   "hp": 8,
+   "atk": 20,
+   "def": 11,
+   "spa": 8,
+   "spd": 24,
+   "spe": 14
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Bite",
+   "Fire Fang",
+   "Ember",
+   "Hidden Power"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Tentacool (real-1)",
+  "species": "Tentacool",
+  "ability": "Liquid Ooze",
+  "nature": "Timid",
+  "level": 17,
+  "ivs": {
+   "hp": 24,
+   "atk": 19,
+   "def": 28,
+   "spa": 23,
+   "spd": 19,
+   "spe": 26
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Water Pulse",
+   "Hidden Power",
+   "Confuse Ray",
+   "Acid"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Steenee (real-9)",
+  "species": "Steenee",
+  "ability": "Oblivious",
+  "nature": "Quiet",
+  "level": 17,
+  "ivs": {
+   "hp": 12,
+   "atk": 15,
+   "def": 24,
+   "spa": 2,
+   "spd": 18,
+   "spe": 17
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Razor Leaf",
+   "Secret Power",
+   "Hidden Power",
+   "Rapid Spin"
+  ],
+  "item": "Oran Berry"
+ }
+]

@@ -1,0 +1,187 @@
+[
+ {
+  "name": "Rookidee (real-6)",
+  "species": "Rookidee",
+  "ability": "Unnerve",
+  "nature": "Lonely",
+  "level": 12,
+  "ivs": {
+   "hp": 26,
+   "atk": 24,
+   "def": 6,
+   "spa": 18,
+   "spd": 1,
+   "spe": 12
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Peck",
+   "Fury Attack",
+   "Leer",
+   "Sand Attack"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Chimchar (real-1)",
+  "species": "Chimchar",
+  "ability": "Vital Spirit",
+  "nature": "Calm",
+  "level": 12,
+  "ivs": {
+   "hp": 25,
+   "atk": 31,
+   "def": 31,
+   "spa": 31,
+   "spd": 21,
+   "spe": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Ember",
+   "Mach Punch",
+   "Scratch",
+   "Leer"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Finneon (real-2)",
+  "species": "Finneon",
+  "ability": "Water Veil",
+  "nature": "Docile",
+  "level": 12,
+  "ivs": {
+   "hp": 29,
+   "atk": 12,
+   "def": 25,
+   "spa": 14,
+   "spd": 17,
+   "spe": 20
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Gust",
+   "Water Gun",
+   "Pound"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Croagunk (real-7)",
+  "species": "Croagunk",
+  "ability": "Poison Touch",
+  "nature": "Hardy",
+  "level": 12,
+  "ivs": {
+   "hp": 16,
+   "atk": 29,
+   "def": 21,
+   "spa": 0,
+   "spd": 31,
+   "spe": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Vacuum Wave",
+   "Fake Out",
+   "Poison Sting",
+   "Mud-Slap"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Bunnelby (real-3)",
+  "species": "Bunnelby",
+  "ability": "Cheek Pouch",
+  "nature": "Quirky",
+  "level": 12,
+  "ivs": {
+   "hp": 15,
+   "atk": 20,
+   "def": 13,
+   "spa": 14,
+   "spd": 1,
+   "spe": 26
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Double Slap",
+   "Quick Attack",
+   "Tackle",
+   "Leer"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Paras (real-8)",
+  "species": "Paras",
+  "ability": "Effect Spore",
+  "nature": "Docile",
+  "level": 12,
+  "ivs": {
+   "hp": 1,
+   "atk": 28,
+   "def": 26,
+   "spa": 18,
+   "spd": 1,
+   "spe": 15
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Absorb",
+   "Bug Bite",
+   "Stun Spore",
+   "Poison Powder"
+  ],
+  "item": "Oran Berry"
+ }
+]

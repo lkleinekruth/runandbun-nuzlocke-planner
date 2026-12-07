@@ -1,0 +1,138 @@
+[fight05 real box] Lass Tiana (Route 102); box: Houndour, Finneon, Bunnelby, Steenee, Chimchar, Rookidee
+  note: Bag before this fight: 0 Heart Scales, TMs none, no Rare Candy (the campaign data).
+  note: Held items assumed owned (no 'Items:' line): Oran Berry, Pecha Berry.
+  party: Houndour, Chimchar, Steenee, Bunnelby, Rookidee, Finneon
+  screened-ai     win 100.0% [99.6%, 100.0%]  wins with deaths <=0:43.9% <=1:98.7% <=2:100.0% <=3:100.0%  removed 100.0%  deaths 0.57  errors 0
+  screened-damage win 100.0% [99.6%, 100.0%]  wins with deaths <=0:53.8% <=1:99.2% <=2:100.0% <=3:100.0%  removed 100.0%  deaths 0.47  errors 0
+round 1: moves
+round 1: items
+  item[Houndour]: 1 options, current 0.887 -> kept
+  item[Chimchar]: 1 options, current 0.873 -> kept
+  item[Steenee]: 1 options, current 0.882 -> kept
+  item[Bunnelby]: 1 options, current 0.884 -> kept
+  item[Rookidee]: 1 options, current 0.881 -> kept
+  item[Finneon]: 1 options, current 0.891 -> kept
+round 1: plan
+round 1
+  lead: 5 options, current 0.888 -> accepted lead=Chimchar (0.920)
+  rules: 6 options, current 0.916 -> accepted escape=True (0.951)
+  answer[Swirlix]: 6 options, current 0.948 -> kept
+  answer[Spinda]: 6 options, current 0.936 -> accepted answer[Spinda]=Houndour (0.960)
+  pair[houndour|spinda]: 13 options, current 0.958 -> kept
+  pair[chimchar|swirlix]: 9 options, current 0.954 -> kept
+  pair[chimchar|spinda]: 13 options, current 0.956 -> kept
+  pair[finneon|spinda]: 10 options, current 0.952 -> kept
+  pair[bunnelby|swirlix]: 9 options, current 0.959 -> kept
+  pair[rookidee|swirlix]: 9 options, current 0.963 -> kept
+  pair[rookidee|spinda]: 13 options, current 0.960 -> kept
+  check after round 1: deathless 82.0%
+round 2: moves
+round 2: items
+  item[Houndour]: 1 options, current 0.957 -> kept
+  item[Chimchar]: 1 options, current 0.965 -> kept
+  item[Steenee]: 1 options, current 0.966 -> kept
+  item[Bunnelby]: 1 options, current 0.950 -> kept
+  item[Rookidee]: 1 options, current 0.968 -> kept
+  item[Finneon]: 1 options, current 0.955 -> kept
+round 2: plan
+round 1
+  lead: 5 options, current 0.959 -> kept
+  rules: 6 options, current 0.952 -> kept
+  answer[Swirlix]: 6 options, current 0.958 -> kept
+  answer[Spinda]: 11 options, current 0.965 -> kept
+  pair[houndour|spinda]: 13 options, current 0.960 -> kept
+  pair[chimchar|spinda]: 13 options, current 0.968 -> kept
+  pair[chimchar|swirlix]: 9 options, current 0.956 -> kept
+  pair[finneon|spinda]: 10 options, current 0.952 -> kept
+  pair[houndour|swirlix]: 9 options, current 0.945 -> kept
+  pair[steenee|swirlix]: 9 options, current 0.957 -> kept
+  pair[steenee|spinda]: 13 options, current 0.960 -> kept
+  check after round 2: deathless 86.3%
+round 3: moves
+round 3: items
+  item[Houndour]: 1 options, current 0.953 -> kept
+  item[Chimchar]: 1 options, current 0.960 -> kept
+  item[Steenee]: 1 options, current 0.955 -> kept
+  item[Bunnelby]: 1 options, current 0.960 -> kept
+  item[Rookidee]: 1 options, current 0.961 -> kept
+  item[Finneon]: 1 options, current 0.961 -> kept
+round 3: plan
+round 1
+  lead: 5 options, current 0.955 -> kept
+  rules: 6 options, current 0.954 -> accepted escapeMargin=1.25 (0.957)
+  answer[Swirlix]: 6 options, current 0.959 -> kept
+  answer[Spinda]: 11 options, current 0.965 -> kept
+  pair[houndour|spinda]: 13 options, current 0.959 -> kept
+  pair[chimchar|swirlix]: 9 options, current 0.959 -> kept
+  pair[chimchar|spinda]: 13 options, current 0.966 -> kept
+  pair[finneon|spinda]: 10 options, current 0.951 -> kept
+  pair[steenee|spinda]: 13 options, current 0.951 -> kept
+  pair[bunnelby|spinda]: 13 options, current 0.960 -> kept
+  pair[houndour|swirlix]: 9 options, current 0.968 -> kept
+  check searched: deathless 86.0%
+  final           win 100.0% [99.6%, 100.0%]  wins with deaths <=0:84.0% <=1:99.9% <=2:100.0% <=3:100.0%  removed 100.0%  deaths 0.16  errors 0
+    Houndour @ Oran Berry (Early Bird): Ember / Bite / Smog / Leer
+    Chimchar @ Oran Berry (Vital Spirit): Ember / Mach Punch / Scratch / Leer
+    Steenee @ Oran Berry (Oblivious): Razor Leaf / Rapid Spin / Play Nice / Splash
+    Bunnelby @ Oran Berry (Cheek Pouch): Double Slap / Quick Attack / Tackle / Leer
+    Rookidee @ Oran Berry (Unnerve): Fury Attack / Peck / Leer / Sand Attack
+    Finneon @ Oran Berry (Water Veil): Water Gun / Gust / Pound
+    * = changed by the search
+    Lead: Chimchar
+    Answers (switched in when that opponent enters, and sent in after a faint while it is out):
+      Spinda -> Houndour
+    Everything else: take a sure KO when moving first; switch out of any predicted KO (margin 1.25); otherwise use the highest expected-damage move.
+  done in 11.3 min: tier searched, final win 100.0%, deathless 84.0%
+[fight05 box 0] engine: 30 seeds, 30 to play (plan alone deathless 84.0%)
+    engine seed 1500000000: won True, deaths 0, overrides 0 (1/30)
+    engine seed 1500000009: won True, deaths 0, overrides 0 (2/30)
+    engine seed 1500000004: won True, deaths 0, overrides 0 (3/30)
+    engine seed 1500000008: won True, deaths 0, overrides 0 (4/30)
+    engine seed 1500000002: won True, deaths 0, overrides 0 (5/30)
+    engine seed 1500000007: won True, deaths 0, overrides 0 (6/30)
+    engine seed 1500000003: won True, deaths 0, overrides 0 (7/30)
+    engine seed 1500000006: won True, deaths 0, overrides 1 (8/30)
+    engine seed 1500000005: won True, deaths 0, overrides 0 (9/30)
+    engine seed 1500000001: won True, deaths 0, overrides 1 (10/30)
+    engine seed 1500000016: won True, deaths 0, overrides 0 (11/30)
+    engine seed 1500000011: won True, deaths 0, overrides 0 (12/30)
+    engine seed 1500000010: won True, deaths 0, overrides 0 (13/30)
+    engine seed 1500000013: won True, deaths 0, overrides 0 (14/30)
+    engine seed 1500000014: won True, deaths 0, overrides 1 (15/30)
+    engine seed 1500000020: won True, deaths 0, overrides 0 (16/30)
+    engine seed 1500000015: won True, deaths 0, overrides 2 (17/30)
+    engine seed 1500000019: won True, deaths 0, overrides 0 (18/30)
+    engine seed 1500000018: won True, deaths 1, overrides 0 (19/30)
+    engine seed 1500000017: won True, deaths 0, overrides 1 (20/30)
+    engine seed 1500000012: won True, deaths 0, overrides 1 (21/30)
+    engine seed 1500000022: won True, deaths 0, overrides 1 (22/30)
+    engine seed 1500000021: won True, deaths 0, overrides 0 (23/30)
+    engine seed 1500000027: won True, deaths 0, overrides 0 (24/30)
+    engine seed 1500000023: won True, deaths 0, overrides 0 (25/30)
+    engine seed 1500000024: won True, deaths 0, overrides 0 (26/30)
+    engine seed 1500000029: won True, deaths 0, overrides 0 (27/30)
+    engine seed 1500000028: won True, deaths 0, overrides 0 (28/30)
+    engine seed 1500000025: won True, deaths 0, overrides 1 (29/30)
+    engine seed 1500000026: won True, deaths 0, overrides 0 (30/30)
+  engine: deathless 90.0% -> 96.7%, value +0.017
+Lass Tiana (Route 102): tier searched, level cap 12
+  plan alone, 1000 battles: win 100.0%, without a death 84.0%, deaths per battle 0.16
+  with the online engine, 30 battles: win 100.0%, without a death 96.7%, deaths per battle 0.03 (plan alone on the same battles: 90.0% without a death)
+
+Before the fight:
+  Houndour: nothing to change.  [Ember / Bite / Smog / Leer]
+  Chimchar: nothing to change.  [Ember / Mach Punch / Scratch / Leer]
+  Steenee: nothing to change.  [Razor Leaf / Rapid Spin / Play Nice / Splash]
+  Bunnelby: nothing to change.  [Double Slap / Quick Attack / Tackle / Leer]
+  Rookidee: nothing to change.  [Fury Attack / Peck / Leer / Sand Attack]
+  Finneon: hold Oran Berry.  [Water Gun / Gust / Pound]
+  Uses up: nothing.
+  Lead: Chimchar.
+  Then export the box again into the run's box.txt: the fight app checks the team against it.
+
+Notes:
+  Bag before this fight: 0 Heart Scales, TMs none, no Rare Candy (the campaign data).
+  Held items assumed owned (no 'Items:' line): Oran Berry, Pecha Berry.
+
+Play it with:  python -m team_composition.real_run_app --fight-folder "real-run/fight05"
+(in the terminal: python -m battle_solver.run_battle_mirror --fight-folder "real-run/fight05")

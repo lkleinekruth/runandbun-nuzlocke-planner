@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fight</title>
+<style>
+  :root {
+    --bg: #0e1015; --panel: #161920; --panel2: #1c2029; --line: #272c37; --text: #e7e9ee; --muted: #959eae;
+    --accent: #6aa9ff; --good: #46c08a; --warn: #f0c445; --bad: #f05a5e; --over: #e59a3a;
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); }
+  body { font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-variant-numeric: tabular-nums; }
+  b { font-weight: 600; }
+  a { color: var(--accent); }
+  .muted { color: var(--muted); }
+  .small { font-size: 12px; }
+  header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; padding: 12px 18px; border-bottom: 1px solid var(--line); background: var(--panel); position: sticky; top: 0; z-index: 2; }
+  header .title { font-size: 16px; font-weight: 600; }
+  header .title .muted { font-weight: 400; margin-left: 8px; }
+  header .meta { display: flex; flex-wrap: wrap; gap: 4px 14px; color: var(--muted); font-size: 13px; }
+  header .meta b { color: var(--text); }
+  #offline { display: none; color: var(--bad); font-weight: 600; }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) 400px; grid-template-areas: "left right"; gap: 14px; padding: 14px 18px 40px; max-width: 1400px; }
+  #left { grid-area: left; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+  #right { grid-area: right; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+  @media (max-width: 980px) {
+    main { grid-template-columns: minmax(0, 1fr); grid-template-areas: "right" "left"; }
+  }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
+  .k { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+  .row2 { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 14px; }
+  @media (max-width: 720px) { .row2 { grid-template-columns: minmax(0, 1fr); } }
+
+  /* board */
+  #board { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
+  @media (max-width: 640px) { #board { grid-template-columns: minmax(0, 1fr); } }
+  .active .who { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+  .active .who b { font-size: 18px; }
+  .label { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .bar { height: 8px; border-radius: 4px; background: var(--panel2); overflow: hidden; border: 1px solid var(--line); }
+  .bar i { display: block; height: 100%; border-radius: 3px; transition: width .4s ease; }
+  .active .bar { height: 12px; }
+  .hp { margin-top: 4px; font-size: 13px; color: var(--muted); }
+  .hp b { color: var(--text); font-size: 15px; }
+  .moves { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 10px; }
+  .move { background: var(--panel2); border: 1px solid var(--line); border-radius: 6px; padding: 4px 8px; display: flex; justify-content: space-between; gap: 6px; font-size: 13px; }
+  .move em { font-style: normal; color: var(--muted); }
+  .move.low em { color: var(--bad); }
+  .bench { display: flex; flex-direction: column; gap: 5px; margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); }
+  .mon { display: grid; grid-template-columns: 110px minmax(0, 1fr) 64px; align-items: center; gap: 8px; font-size: 13px; }
+  .mon span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .mon em { font-style: normal; color: var(--muted); text-align: right; }
+  .mon.down { opacity: .45; }
+  .mon.down span { text-decoration: line-through; }
+  .chip { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 4px; background: var(--panel2); border: 1px solid var(--line); color: var(--text); }
+  .st-par { background: #5c4d12; border-color: #8a7420; }
+  .st-brn { background: #5e2f14; border-color: #8f4a22; }
+  .st-psn, .st-tox { background: #46235a; border-color: #6c3a88; }
+  .st-slp { background: #353a44; border-color: #4b5160; }
+  .st-frz { background: #164a5a; border-color: #23708a; }
+
+  /* advice and prediction */
+  .big { font-size: 26px; font-weight: 650; line-height: 1.15; }
+  .sub { margin-top: 6px; color: var(--muted); }
+  .sub b { color: var(--text); }
+  .tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; padding: 1px 7px; border-radius: 4px; margin-right: 6px; }
+  .tag.plan { background: #1d3557; color: #a9cbff; }
+  .tag.over { background: #4f3211; color: #ffc47a; }
+  .tag.lead { background: #1d3557; color: #a9cbff; }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 12.5px; }
+  th { text-align: right; font-weight: 500; color: var(--muted); padding: 3px 6px; border-bottom: 1px solid var(--line); }
+  th:first-child, td:first-child { text-align: left; }
+  td { text-align: right; padding: 3px 6px; border-bottom: 1px solid #1f232c; }
+  tr.chosen td { color: var(--text); font-weight: 600; background: #1a2333; }
+  tr.dropped td { color: var(--muted); }
+  .dist { display: flex; flex-direction: column; gap: 6px; }
+  .dist .r { display: grid; grid-template-columns: minmax(0, 1fr) 46px; gap: 8px; align-items: center; font-size: 13px; }
+  .dist .r .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .dist .r .bar { grid-column: 1 / -1; height: 6px; }
+  .dist .r .share { text-align: right; color: var(--muted); }
+  .events { margin: 6px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 3px; }
+  .events li::before { content: "•"; color: var(--muted); margin-right: 8px; }
+  .p { color: var(--muted); font-size: 12px; margin-left: 4px; }
+  details summary { cursor: pointer; color: var(--muted); font-size: 12px; margin-top: 8px; }
+  ul.log { margin: 6px 0 0; padding-left: 18px; color: var(--muted); font-size: 12.5px; }
+
+  /* the question */
+  #prompt { border-color: #33405a; background: #151c28; }
+  #prompt.idle { border-color: var(--line); background: var(--panel); }
+  #prompt .q { font-size: 16px; font-weight: 600; margin-bottom: 4px; }
+  #prompt .state { font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+  .opts { display: flex; flex-direction: column; gap: 6px; margin: 10px 0; }
+  .opts.grid { display: grid; grid-template-columns: 1fr 1fr; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  .opt { text-align: left; background: var(--panel2); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; display: flex; align-items: baseline; gap: 8px; }
+  .opt:hover { border-color: #46516a; background: #232836; }
+  .opt .n { color: var(--muted); font-size: 12px; min-width: 14px; }
+  .opt .t { flex: 1; }
+  .opt small { color: var(--muted); font-size: 12px; }
+  .opt.def { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+  kbd { font: 11px ui-monospace, Consolas, monospace; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; }
+  form { display: flex; gap: 6px; }
+  input { flex: 1; min-width: 0; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+  input:focus { outline: none; border-color: var(--accent); }
+  .send { background: var(--accent); color: #0b1220; border: 0; border-radius: 8px; padding: 0 14px; font-weight: 600; }
+  .helpers { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+  .helpers button { background: transparent; border: 1px dashed var(--line); border-radius: 6px; padding: 2px 8px; font-size: 12px; color: var(--muted); }
+  .helpers button:hover { color: var(--text); border-color: #46516a; }
+  #prompt.sent { opacity: .55; pointer-events: none; }
+  .changes { margin: 8px 0; padding-left: 18px; }
+  .spin { display: inline-block; width: 12px; height: 12px; border: 2px solid var(--line); border-top-color: var(--accent); border-radius: 50%; animation: spin .8s linear infinite; vertical-align: -1px; margin-right: 6px; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  #transcript { margin: 8px 0 0; max-height: 46vh; overflow: auto; font: 12px/1.45 ui-monospace, Consolas, monospace; color: #b9c0cc; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .check, .check span { overflow-wrap: anywhere; }
+
+  /* start and result */
+  #start .team { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; margin: 8px 0 14px; }
+  #start .mem { background: var(--panel2); border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
+  #start .mem .nm { font-weight: 600; font-size: 15px; }
+  #start .mem .det { color: var(--muted); font-size: 12.5px; margin: 2px 0 6px; }
+  #start .mem ol { margin: 0; padding-left: 18px; }
+  #start .mem.bad { border-color: #8a6420; }
+  #start .mem.good { border-color: #2c6b4f; }
+  #start .mem .probs { margin: 8px 0 0; padding-left: 16px; color: #ffcf8f; font-size: 12.5px; }
+  #start .mem .fine { margin-top: 8px; color: var(--good); font-size: 12.5px; }
+  .check { border-radius: 8px; padding: 9px 12px; margin: 8px 0 4px; border: 1px solid; }
+  .check.ok { border-color: #2c6b4f; background: #12241c; }
+  .check.bad { border-color: #8a6420; background: #2a1f0e; }
+  .check b { display: block; margin-bottom: 2px; }
+  .check ul { margin: 4px 0 0; padding-left: 18px; }
+  #start ul.prep { margin: 6px 0 0; padding-left: 18px; }
+  #start ul.prep li { margin-bottom: 3px; }
+  #result { font-size: 20px; font-weight: 650; }
+  #result.won { border-color: #2c6b4f; background: #12241c; }
+  #result.lost { border-color: #7a2c2e; background: #2a1416; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header>
+  <div class="title"><a id="home" href="/" hidden style="color:var(--accent);text-decoration:none;margin-right:10px">&larr; Run</a><span id="fight">Fight</span><span id="opponent" class="muted"></span></div>
+  <div class="meta">
+    <span id="turn"></span><span id="engine"></span><span id="bars"></span><span id="predicted"></span><span id="offline">app stopped</span>
+    <button id="stopfight" hidden onclick="stopFight()" style="font:inherit;font-size:12px;color:var(--muted);background:none;border:1px solid var(--line);border-radius:6px;padding:1px 8px;cursor:pointer">Stop the fight</button>
+  </div>
+</header>
+<main>
+  <section id="left">
+    <div id="result" class="card" hidden></div>
+    <div id="start" class="card" hidden></div>
+    <div id="board" hidden>
+      <div class="card" id="own"></div>
+      <div class="card" id="foe"></div>
+    </div>
+    <div class="row2" id="advice-row" hidden>
+      <div class="card" id="advice"></div>
+      <div class="card" id="ai"></div>
+    </div>
+    <div class="card" id="last" hidden></div>
+  </section>
+  <aside id="right">
+    <div class="card idle" id="prompt"><div class="k">Starting</div><div class="muted"><span class="spin"></span>connecting…</div></div>
+    <details class="card" open><summary>Transcript</summary><pre id="transcript"></pre></details>
+  </aside>
+</main>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const pct = x => x == null ? '–' : `${(100 * x).toFixed(x > 0.99 && x < 1 ? 1 : 0)}%`;
+const signed = (x, digits = 3) => x == null ? '–' : `${x >= 0 ? '+' : ''}${x.toFixed(digits)}`;
+const cache = {};
+function put(id, html) { if (cache[id] !== html) { cache[id] = html; $(id).innerHTML = html; } }
+function show(id, on) { $(id).hidden = !on; }
+
+function hpBar(hp, max) {
+  const f = max ? Math.max(0, hp) / max : 0;
+  const color = f > 0.5 ? 'var(--good)' : f > 0.2 ? 'var(--warn)' : 'var(--bad)';
+  return `<div class="bar"><i style="width:${(100 * f).toFixed(1)}%;background:${color}"></i></div>`;
+}
+const hpText = (m, own) => m.fainted ? 'fainted' : own ? `${m.hp}/${m.maxhp}` : `${Math.round(100 * m.hp / m.maxhp)}%`;
+
+function sideHTML(side, own) {
+  const active = side.party.find(m => m.active);
+  let html = '';
+  if (active) {
+    const chips = [];
+    if (active.status && !active.fainted) chips.push(`<span class="chip st-${esc(active.status)}">${esc(active.status.toUpperCase())}</span>`);
+    if (!active.fainted) for (const effect of active.volatiles || []) chips.push(`<span class="chip">${esc(effect)}</span>`);
+    for (const [stat, stage] of Object.entries(active.boosts || {})) chips.push(`<span class="chip">${esc(stat)} ${stage > 0 ? '+' : ''}${stage}</span>`);
+    const moves = own && active.moves ? `<div class="moves">${active.moves.map(m =>
+      `<span class="move ${m.pp <= 2 ? 'low' : ''}">${esc(m.name)} <em>${m.pp}/${m.maxpp}</em></span>`).join('')}</div>` : '';
+    html += `<div class="active"><div class="who"><span class="label">${own ? 'You' : 'Foe'}</span><b>${esc(active.species)}</b>${chips.join('')}</div>
+      ${hpBar(active.fainted ? 0 : active.hp, active.maxhp)}<div class="hp"><b>${hpText(active, own)}</b>${own ? '' : ' <span class="small">(simulator: ' + active.hp + '/' + active.maxhp + ')</span>'}</div>${moves}</div>`;
+  }
+  const bench = side.party.filter(m => !m.active);
+  if (bench.length) {
+    html += `<div class="bench">${bench.map(m => `<div class="mon ${m.fainted ? 'down' : ''}"><span>${esc(m.species)}${m.status && !m.fainted ? ' <span class="chip st-' + esc(m.status) + '">' + esc(m.status.toUpperCase()) + '</span>' : ''}</span>${hpBar(m.fainted ? 0 : m.hp, m.maxhp)}<em>${hpText(m, own)}</em></div>`).join('')}</div>`;
+  }
+  return html;
+}
+
+function adviceHTML(a, phase) {
+  if (!a) {
+    return `<div class="k">Play</div><div class="muted">${phase === 'thinking' ? '<span class="spin"></span>working out the advice…' : 'no decision for you this step'}</div>`;
+  }
+  const sub = a.deviated
+    ? `<span class="tag over">override search</span>instead of the plan's <b>${esc(a.plan)}</b>${a.gain != null ? ` · confirmed gain ${signed(a.gain)}` : ''}`
+    : `<span class="tag plan">plan</span>${a.rule ? `rule: ${esc(a.rule)}` : ''}${a.options ? ' · the override search kept it' : ''}`;
+  let table = '';
+  if (a.options && a.options.length) {
+    const rows = a.options.map(o => `<tr class="${o.chosen ? 'chosen' : ''} ${o.dropped ? 'dropped' : ''}"><td>${esc(o.action)}${o.plan ? ' <span class="tag plan">plan</span>' : ''}</td>
+      <td>${pct(o.win)}</td><td>${pct(o.deathless)}</td><td>${o.deaths == null ? '–' : o.deaths.toFixed(2)}</td>
+      <td>${o.plan ? '' : o.gain == null ? '–' : signed(o.gain) + (o.dropped ? ' ×' : '')}</td></tr>`).join('');
+    table = `<table><tr><th>option</th><th>win</th><th>no death</th><th>deaths</th><th>vs plan</th></tr>${rows}</table>
+      <div class="muted small" style="margin-top:4px">${a.rollouts} rollouts from this state · × = dropped early</div>`;
+  }
+  return `<div class="k">Play</div><div class="big">${esc(a.action)}</div><div class="sub">${sub}</div>${table}`;
+}
+
+function aiHTML(ai) {
+  if (!ai || !ai.actions.length) return `<div class="k">Opponent AI</div><div class="muted">no choice for the opponent this step</div>`;
+  const basis = ai.samples ? `${ai.samples} draws` : "the game's rule";
+  return `<div class="k">Opponent AI predicted <span style="text-transform:none;letter-spacing:0">(${basis})</span></div><div class="dist">${ai.actions.map(e =>
+    `<div class="r"><span class="name">${esc(e.action)}</span><span class="share">${pct(e.share)}</span><div class="bar"><i style="width:${(100 * e.share).toFixed(1)}%;background:var(--accent)"></i></div></div>`).join('')}</div>`;
+}
+
+function lastHTML(l) {
+  const acts = [];
+  if (l.played) acts.push(`You: <b>${esc(l.played)}</b>${l.override ? ` <span class="tag over">not the advice: ${esc(l.advised)}</span>` : ''}`);
+  if (l.trainer) acts.push(`Foe: <b>${esc(l.trainer)}</b>${l.trainer_share == null ? '' : `<span class="p">predicted ${pct(l.trainer_share)}</span>`}`);
+  const seen = l.events.filter(e => e.seen);
+  const hidden = l.events.length - seen.length;
+  return `<div class="k">Turn ${l.turn}</div><div>${acts.join(' &nbsp;·&nbsp; ')}</div>
+    <ul class="events">${seen.map(e => `<li>${esc(e.text)}${!e.damage && e.probability != null ? `<span class="p">${pct(e.probability)}</span>` : ''}</li>`).join('')}</ul>
+    ${hidden ? `<div class="muted small" style="margin-top:4px">${hidden} check(s) the game does not show, taken as most likely</div>` : ''}
+    ${l.corrections ? `<div class="muted small">${l.corrections} correction(s) to the simulator</div>` : ''}
+    <details><summary>Battle log</summary><ul class="log">${l.lines.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>`;
+}
+
+function checkHTML(c) {
+  if (!c) return '';
+  const where = `${esc(c.file)}${c.exported ? ', saved ' + esc(c.exported) : ''}`;
+  if (c.ok) return `<div class="check ok"><b>The box export matches the plan.</b><span class="muted small">Checked against ${where}.</span></div>`;
+  const off = c.rows.filter(r => r.problems.length).length;
+  return `<div class="check bad"><b>${off ? `${off} of ${c.rows.length} planned member(s) differ from the box export.` : 'The box could not be checked.'}</b>
+    <span class="muted small">The simulator plays the planned team, so fix these in the game, export the box into ${where.split(',')[0]} and check again.</span>
+    ${c.notes.length ? `<ul>${c.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>` : ''}</div>`;
+}
+
+function startHTML(p) {
+  const rows = {};
+  for (const r of (p.check ? p.check.rows : [])) if (r.token) rows[r.token] = r;
+  const team = p.team.map((m, i) => {
+    const r = rows[m.token];
+    const verdict = !r ? '' : r.problems.length
+      ? `<ul class="probs">${r.problems.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`
+      : `<div class="fine">✓ matches the export</div>`;
+    return `<div class="mem ${r ? (r.problems.length ? 'bad' : 'good') : ''}"><div class="nm">${esc(m.nickname || m.species)} ${i === 0 ? '<span class="tag lead">lead</span>' : ''}</div>
+    <div class="det">${m.nickname ? esc(m.species) + ' · ' : ''}Lv ${esc(m.level)} · ${esc(m.nature)} · ${esc(m.ability)}<br>${m.item ? 'holds ' + esc(m.item) : 'no item'}</div>
+    <ol>${m.moves.map(x => `<li>${esc(x)}</li>`).join('')}</ol>${verdict}</div>`;
+  }).join('');
+  const prep = p.preparation.length ? `<div class="k">Before the fight (prepare.txt)</div><ul class="prep">${p.preparation.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
+  const notes = p.notes.length ? `<div class="k" style="margin-top:12px">Notes from the planner</div><ul class="prep">${p.notes.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
+  const intro = p.check ? 'The simulator plays exactly this team. Put the lead first in the party.'
+    : 'The simulator plays exactly this team. Check species, levels, moves and items against the game before turn 1.';
+  return `<div class="k">${esc(p.fight)}: the planned team${p.resume ? ' (continuing a saved fight)' : ''}</div>
+    <div class="muted small">${intro}</div>${checkHTML(p.check)}
+    <div class="team">${team}</div>${prep}${notes}`;
+}
+
+// ---- the question ----------------------------------------------------------
+let current = null, shownKey = null;
+const HELPERS = {
+  confirm: ['hp ', 'foe hp ', 'status ', 'foe status ', 'sleep ', 'foe sleep ', 'note ', '?'],
+  action: ['note ', 'undo'],
+  // Undo from every question of a turn.
+  yesno: ['undo'], hp: ['undo'], pick: ['undo'],
+};
+function question(p) {
+  if (p.question) return p.question;
+  return p.prompt.replace(/\s*\[[^\]]*\]\s*:?\s*$/, '').replace(/\s*\(possible:[^)]*\)/, '').replace(/:\s*$/, '');
+}
+function renderPrompt(p, phase, error) {
+  const key = p ? `p${p.id}` : `none-${phase}-${error ? 1 : 0}`;
+  if (key === shownKey) return;
+  shownKey = key; current = p;
+  const box = $('prompt');
+  box.classList.remove('sent');
+  if (!p) {
+    box.classList.add('idle');
+    box.innerHTML = phase === 'ended'
+      ? `<div class="k">${error ? 'Stopped by an error' : 'Done'}</div><div class="muted">${error ? `See the transcript. The fight is saved to the last confirmed turn: ${hubMode ? 'continue it from the run overview' : 'start the app again to continue'}.` : (hubMode ? '' : 'Close the app with Ctrl+C in its terminal.')}</div>${hubMode ? '<div style="margin-top:8px"><a href="/">Back to the run overview</a></div>' : ''}`
+      : `<div class="k">Working</div><div class="muted"><span class="spin"></span>${phase === 'starting' ? 'starting…' : 'simulator and planner at work (the override search can take up to a minute)'}</div>`;
+    return;
+  }
+  box.classList.remove('idle');
+  const opts = p.options || [];
+  const grid = p.kind === 'hp' || p.kind === 'yesno';
+  const buttons = opts.map((o, i) => `<button class="opt ${o.default ? 'def' : ''}" data-send="${esc(o.send)}">
+      ${p.kind === 'action' || p.kind === 'pick' ? `<span class="n">${i + 1}</span>` : ''}<span class="t">${esc(o.label)}${o.detail ? ` <small>${esc(o.detail)}</small>` : ''}</span>${o.default ? '<kbd>Enter</kbd>' : ''}</button>`).join('');
+  const changes = p.changes ? `<ul class="changes">${p.changes.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
+  const helpers = (HELPERS[p.kind] || []).map(h => `<button type="button" data-fill="${esc(h)}">${esc(h.trim())}</button>`).join('');
+  const marked = opts.some(o => o.default);
+  const placeholder = p.free || (opts.length ? `or type, as in the terminal${marked ? ' (empty + Enter = the marked option)' : ''}` : 'type your answer');
+  box.innerHTML = `<div class="k">${p.kind === 'start' ? 'Ready?' : 'Your answer'}</div><div class="q">${esc(p.kind === 'start' ? 'Check the team in the game, then start' : question(p))}</div>
+    ${p.state ? `<div class="state">Simulator now: ${esc(p.state)}</div>` : ''}${changes}
+    ${opts.length ? `<div class="opts ${grid ? 'grid' : ''}">${buttons}</div>` : ''}
+    ${p.kind === 'start' ? '' : `<form id="f"><input id="answer" autocomplete="off" placeholder="${esc(placeholder)}"><button class="send">Send</button></form>`}
+    ${helpers ? `<div class="helpers">${helpers}</div>` : ''}`;
+  box.querySelectorAll('[data-send]').forEach(b => b.addEventListener('click', () => send(b.dataset.send)));
+  box.querySelectorAll('[data-fill]').forEach(b => b.addEventListener('click', () => {
+    const input = $('answer');
+    if (b.dataset.fill === 'undo' || b.dataset.fill === '?') { send(b.dataset.fill); return; }
+    input.value = b.dataset.fill; input.focus();
+  }));
+  const form = $('f');
+  if (form) {
+    form.addEventListener('submit', e => { e.preventDefault(); send($('answer').value.trim()); });
+    $('answer').focus();
+  } else {
+    const first = box.querySelector('.opt'); if (first) first.focus();
+  }
+}
+async function send(text) {
+  if (!current) return;
+  const id = current.id;
+  $('prompt').classList.add('sent');
+  try {
+    const r = await fetch('/api/answer', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id, text }) });
+    if (r.status === 409) shownKey = null;  // the question had changed: show the open one again
+  } catch (e) { shownKey = null; }
+}
+
+// ---- the whole page ---------------------------------------------------------
+let since = 0;
+function render(s) {
+  const live = s.live || {}, p = s.prompt;
+  document.title = live.fight ? `${live.fight} · turn ${live.board ? live.board.turn : '-'}` : 'Fight';
+  put('fight', esc(live.fight || 'Fight'));
+  put('opponent', live.opponent ? `vs ${esc(live.opponent)}${live.stages > 1 ? ` (battle ${live.stage} of ${live.stages})` : ''}` : '');
+  put('turn', live.board ? `Turn <b>${live.board.turn}</b>` : '');
+  put('engine', live.engine === undefined ? '' : `Override search <b>${live.engine ? 'on' : 'off'}</b>`);
+  put('bars', live.bars ? `Bar reader <b>${live.bars}</b>` : '');
+  const pr = live.predicted, pe = live.predicted_engine;
+  put('predicted', pr ? `Planned: win <b>${pct(pr.win)}</b>, no death <b>${pct(pr.deathless)}</b>${pe ? ` (with the search: ${pct(pe.win)}, ${pct(pe.deathless)})` : ''}` : '');
+
+  const starting = p && p.kind === 'start';
+  show('start', starting);
+  if (starting) put('start', startHTML(p));
+  show('board', !!live.board && !starting);
+  if (live.board) { put('own', sideHTML(live.board.sides[0], true)); put('foe', sideHTML(live.board.sides[1], false)); }
+  const fighting = !!live.board && !starting && !live.result;
+  show('advice-row', fighting);
+  if (fighting) { put('advice', adviceHTML(live.advice, s.phase)); put('ai', aiHTML(live.ai)); }
+  show('last', !!live.last && !starting);
+  if (live.last) put('last', lastHTML(live.last));
+  show('result', !!live.result);
+  if (live.result) {
+    const r = live.result;
+    $('result').className = `card ${r.won ? 'won' : 'lost'}`;
+    put('result', `${r.won ? 'Won' : 'Lost'} · deaths: ${r.deaths && r.deaths.length ? esc(r.deaths.join(', ')) : 'none'}<div class="muted small" style="font-weight:400">${r.turns ?? '–'} turns, ${r.decisions ?? '–'} decisions</div>`);
+  }
+  renderPrompt(p, s.phase, s.error);
+}
+function appendLines(lines) {
+  if (!lines.length) return;
+  const pre = $('transcript');
+  const atBottom = pre.scrollHeight - pre.scrollTop - pre.clientHeight < 40;
+  pre.textContent += lines.join('\n') + '\n';
+  if (atBottom) pre.scrollTop = pre.scrollHeight;
+}
+// With the run overview (--run) the server holds one fight after another: a new one starts a new
+// transcript, and with none open the overview is shown.
+let hubMode = false, session = null;
+async function stopFight() {
+  if (!confirm('Stop the fight? It continues from its last confirmed turn when you play it again.')) return;
+  await fetch('/api/hub', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ action: 'stop' }) });
+}
+async function poll() {
+  try {
+    // In front, the fight page tells the overlays to show the fight.
+    const r = await fetch(`/api/state?since=${since}${document.hidden ? '' : '&page=fight'}`, { cache: 'no-store' });
+    const s = await r.json();
+    $('offline').style.display = 'none';
+    if (s.hub) {
+      hubMode = true;
+      if (s.phase === 'none') { location.href = '/'; return; }
+      if (s.session !== session) {
+        const first = session === null;
+        session = s.session;
+        if (!first) { since = 0; $('transcript').textContent = ''; shownKey = null; setTimeout(poll, 50); return; }
+      }
+      $('home').hidden = false;
+      $('stopfight').hidden = s.phase === 'ended';
+    }
+    since = s.next;
+    appendLines(s.lines);
+    render(s);
+  } catch (e) {
+    $('offline').style.display = 'inline';
+  }
+  setTimeout(poll, 300);
+}
+poll();
+</script>
+</body>
+</html>

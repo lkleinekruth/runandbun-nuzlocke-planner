@@ -1,0 +1,2 @@
+Chimchar: level 5 -> 12; learn Mach Punch (level-up).  [Mach Punch / Scratch / Ember / Leer]
+Uses up: nothing.

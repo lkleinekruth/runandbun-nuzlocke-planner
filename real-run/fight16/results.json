@@ -1,0 +1,1530 @@
+{
+ "unit": "fight16",
+ "fights": [
+  16
+ ],
+ "label": "Tuber Ricky (Route 109)",
+ "optional": false,
+ "box_seed": 0,
+ "starter": "Chimchar",
+ "starting_item": "Oran Berry",
+ "heart_scales": 0,
+ "trainers": [
+  "Tuber Ricky"
+ ],
+ "box": [
+  "Monferno",
+  "Rookidee",
+  "Croagunk",
+  "Houndour",
+  "Togedemaru",
+  "Tentacool",
+  "Bunnelby",
+  "Horsea",
+  "Steenee",
+  "Finneon",
+  "Pancham",
+  "Paras",
+  "Chewtle"
+ ],
+ "party": [
+  "Togedemaru",
+  "Croagunk",
+  "Tentacool",
+  "Horsea",
+  "Chewtle",
+  "Paras"
+ ],
+ "party_keys": [
+  "real-5",
+  "real-3",
+  "real-6",
+  "real-8",
+  "real-13",
+  "real-12"
+ ],
+ "party_steps": [
+  {
+   "accepted": "Monferno->Horsea",
+   "current_objective": 0.6629638671875,
+   "best_objective": 0.711822509765625,
+   "candidates": 42
+  },
+  {
+   "accepted": "Pancham->Chewtle",
+   "current_objective": 0.701019287109375,
+   "best_objective": 0.7078857421875,
+   "candidates": 42
+  },
+  {
+   "accepted": "Finneon->Paras",
+   "current_objective": 0.7096982002258301,
+   "best_objective": 0.7155990600585938,
+   "candidates": 42
+  },
+  {
+   "accepted": null,
+   "current_objective": 0.7373046875,
+   "best_objective": 0.7373046875,
+   "candidates": 42
+  }
+ ],
+ "screened_party": [
+  "Togedemaru",
+  "Croagunk",
+  "Tentacool",
+  "Horsea",
+  "Chewtle",
+  "Paras"
+ ],
+ "screened_party_keys": [
+  "real-5",
+  "real-3",
+  "real-6",
+  "real-8",
+  "real-13",
+  "real-12"
+ ],
+ "party_restarts": [],
+ "tier": "searched",
+ "checks": [
+  {
+   "label": "after round 1",
+   "battles": 300,
+   "deathless": 0.97,
+   "win": 1.0
+  },
+  {
+   "label": "after round 2",
+   "battles": 300,
+   "deathless": 0.9266666666666666,
+   "win": 1.0
+  },
+  {
+   "label": "searched",
+   "battles": 300,
+   "deathless": 0.9733333333333334,
+   "win": 1.0
+  }
+ ],
+ "restarts": [],
+ "reports": [
+  {
+   "label": "screened-damage",
+   "plan": {
+    "rules": {
+     "fallback": "damage"
+    }
+   },
+   "team": [
+    {
+     "name": "Togedemaru (real-5)",
+     "species": "Togedemaru",
+     "ability": "Iron Barbs",
+     "nature": "Careful",
+     "level": 17,
+     "ivs": {
+      "hp": 27,
+      "atk": 7,
+      "def": 16,
+      "spa": 20,
+      "spd": 13,
+      "spe": 16
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Spark",
+      "Fake Out",
+      "Metal Claw",
+      "Nuzzle"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Croagunk (real-3)",
+     "species": "Croagunk",
+     "ability": "Poison Touch",
+     "nature": "Hardy",
+     "level": 17,
+     "ivs": {
+      "hp": 16,
+      "atk": 29,
+      "def": 21,
+      "spa": 0,
+      "spd": 31,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Mud Shot",
+      "Vacuum Wave",
+      "Sludge",
+      "Poison Sting"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Tentacool (real-6)",
+     "species": "Tentacool",
+     "ability": "Liquid Ooze",
+     "nature": "Timid",
+     "level": 17,
+     "ivs": {
+      "hp": 24,
+      "atk": 19,
+      "def": 28,
+      "spa": 23,
+      "spd": 19,
+      "spe": 26
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Water Pulse",
+      "Confuse Ray",
+      "Acid",
+      "Poison Sting"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Horsea (real-8)",
+     "species": "Horsea",
+     "ability": "Sniper",
+     "nature": "Impish",
+     "level": 17,
+     "ivs": {
+      "hp": 10,
+      "atk": 9,
+      "def": 7,
+      "spa": 29,
+      "spd": 20,
+      "spe": 19
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Bubble Beam",
+      "Bubble",
+      "Twister",
+      "Leer"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Chewtle (real-13)",
+     "species": "Chewtle",
+     "ability": "Strong Jaw",
+     "nature": "Bashful",
+     "level": 17,
+     "ivs": {
+      "hp": 16,
+      "atk": 8,
+      "def": 1,
+      "spa": 3,
+      "spd": 31,
+      "spe": 3
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Ice Fang",
+      "Bite",
+      "Water Pulse",
+      "Tackle"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Paras (real-12)",
+     "species": "Paras",
+     "ability": "Effect Spore",
+     "nature": "Docile",
+     "level": 17,
+     "ivs": {
+      "hp": 1,
+      "atk": 28,
+      "def": 26,
+      "spa": 18,
+      "spd": 1,
+      "spe": 15
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Bug Bite",
+      "Stun Spore",
+      "Mega Drain",
+      "Poison Powder"
+     ],
+     "item": "Oran Berry"
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 1000,
+    "win_rate": 1.0,
+    "win_rate_95ci": [
+     0.9961731014136095,
+     1.0
+    ],
+    "deathless_wins": 13,
+    "mean_removed": 3.0,
+    "soft_win": 1.0,
+    "removed_fraction": 1.0,
+    "mean_player_fainted": 1.007,
+    "errors": 0,
+    "death_histogram": {
+     "0": 13,
+     "1": 968,
+     "2": 18,
+     "3": 1
+    },
+    "removed_histogram": {
+     "3": 1000
+    },
+    "win_death_histogram": {
+     "0": 13,
+     "1": 968,
+     "2": 18,
+     "3": 1
+    },
+    "win_within_deaths": {
+     "0": 0.013,
+     "1": 0.981,
+     "2": 0.999,
+     "3": 1.0,
+     "4": 1.0,
+     "5": 1.0
+    },
+    "nuzlocke_value": 0.749546875
+   },
+   "objective": 0.749546875,
+   "ko_share": {
+    "Aipom": 1.0,
+    "Nidorino": 1.0,
+    "Luxio": 1.0
+   },
+   "death_pairs": {
+    "togedemaru|nidorino": 573,
+    "togedemaru|luxio": 414,
+    "croagunk|nidorino": 8,
+    "tentacool|luxio": 6,
+    "tentacool|nidorino": 4,
+    "croagunk|luxio": 1,
+    "paras|nidorino": 1
+   }
+  },
+  {
+   "label": "final",
+   "plan": {
+    "lead": "Tentacool",
+    "rules": {
+     "escape": true,
+     "fallback": "damage",
+     "koFirst": false
+    },
+    "answers": {
+     "aipom": [
+      "horsea"
+     ],
+     "nidorino": [
+      "tentacool"
+     ]
+    }
+   },
+   "team": [
+    {
+     "name": "Togedemaru (real-5)",
+     "species": "Togedemaru",
+     "ability": "Iron Barbs",
+     "nature": "Careful",
+     "level": 17,
+     "ivs": {
+      "hp": 27,
+      "atk": 7,
+      "def": 16,
+      "spa": 20,
+      "spd": 13,
+      "spe": 16
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Spark",
+      "Fake Out",
+      "Metal Claw",
+      "Nuzzle"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Croagunk (real-3)",
+     "species": "Croagunk",
+     "ability": "Poison Touch",
+     "nature": "Hardy",
+     "level": 17,
+     "ivs": {
+      "hp": 16,
+      "atk": 29,
+      "def": 21,
+      "spa": 0,
+      "spd": 31,
+      "spe": 31
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Mud Shot",
+      "Vacuum Wave",
+      "Sludge",
+      "Poison Sting"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Tentacool (real-6)",
+     "species": "Tentacool",
+     "ability": "Liquid Ooze",
+     "nature": "Timid",
+     "level": 17,
+     "ivs": {
+      "hp": 24,
+      "atk": 19,
+      "def": 28,
+      "spa": 23,
+      "spd": 19,
+      "spe": 26
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Water Pulse",
+      "Confuse Ray",
+      "Acid",
+      "Poison Sting"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Horsea (real-8)",
+     "species": "Horsea",
+     "ability": "Sniper",
+     "nature": "Impish",
+     "level": 17,
+     "ivs": {
+      "hp": 10,
+      "atk": 9,
+      "def": 7,
+      "spa": 29,
+      "spd": 20,
+      "spe": 19
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "M",
+     "moves": [
+      "Bubble Beam",
+      "Bubble",
+      "Twister",
+      "Leer"
+     ],
+     "item": "Cheri Berry"
+    },
+    {
+     "name": "Chewtle (real-13)",
+     "species": "Chewtle",
+     "ability": "Strong Jaw",
+     "nature": "Bashful",
+     "level": 17,
+     "ivs": {
+      "hp": 16,
+      "atk": 8,
+      "def": 1,
+      "spa": 3,
+      "spd": 31,
+      "spe": 3
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Ice Fang",
+      "Bite",
+      "Water Pulse",
+      "Tackle"
+     ],
+     "item": "Oran Berry"
+    },
+    {
+     "name": "Paras (real-12)",
+     "species": "Paras",
+     "ability": "Effect Spore",
+     "nature": "Docile",
+     "level": 17,
+     "ivs": {
+      "hp": 1,
+      "atk": 28,
+      "def": 26,
+      "spa": 18,
+      "spd": 1,
+      "spe": 15
+     },
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "gender": "F",
+     "moves": [
+      "Bug Bite",
+      "Stun Spore",
+      "Mega Drain",
+      "Poison Powder"
+     ],
+     "item": "Oran Berry"
+    }
+   ],
+   "score": {
+    "battles": 1000,
+    "wins": 1000,
+    "win_rate": 1.0,
+    "win_rate_95ci": [
+     0.9961731014136095,
+     1.0
+    ],
+    "deathless_wins": 971,
+    "mean_removed": 3.0,
+    "soft_win": 1.0,
+    "removed_fraction": 1.0,
+    "mean_player_fainted": 0.038,
+    "errors": 0,
+    "death_histogram": {
+     "0": 971,
+     "1": 22,
+     "2": 5,
+     "3": 2
+    },
+    "removed_histogram": {
+     "3": 1000
+    },
+    "win_death_histogram": {
+     "0": 971,
+     "1": 22,
+     "2": 5,
+     "3": 2
+    },
+    "win_within_deaths": {
+     "0": 0.971,
+     "1": 0.993,
+     "2": 0.998,
+     "3": 1.0,
+     "4": 1.0,
+     "5": 1.0
+    },
+    "nuzlocke_value": 0.99115625
+   },
+   "objective": 0.99115625,
+   "ko_share": {
+    "Aipom": 1.0,
+    "Nidorino": 1.0,
+    "Luxio": 1.0
+   },
+   "death_pairs": {
+    "croagunk|luxio": 14,
+    "paras|luxio": 6,
+    "horsea|aipom": 5,
+    "tentacool|luxio": 5,
+    "tentacool|nidorino": 3,
+    "chewtle|nidorino": 2,
+    "togedemaru|luxio": 2,
+    "croagunk|nidorino": 1
+   }
+  }
+ ],
+ "start_policy": "damage-fallback",
+ "screened_policies": {
+  "ai-fallback": {
+   "battles": 1000,
+   "wins": 1000,
+   "win_rate": 1.0,
+   "win_rate_95ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "deathless_wins": 7,
+   "mean_removed": 3.0,
+   "soft_win": 1.0,
+   "removed_fraction": 1.0,
+   "mean_player_fainted": 1.122,
+   "errors": 0,
+   "death_histogram": {
+    "0": 7,
+    "1": 890,
+    "2": 81,
+    "3": 20,
+    "5": 2
+   },
+   "removed_histogram": {
+    "3": 1000
+   },
+   "win_death_histogram": {
+    "0": 7,
+    "1": 890,
+    "2": 81,
+    "3": 20,
+    "5": 2
+   },
+   "win_within_deaths": {
+    "0": 0.007,
+    "1": 0.897,
+    "2": 0.978,
+    "3": 0.998,
+    "4": 0.998,
+    "5": 1.0
+   },
+   "nuzlocke_value": 0.728974609375
+  },
+  "damage-fallback": {
+   "battles": 1000,
+   "wins": 1000,
+   "win_rate": 1.0,
+   "win_rate_95ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "deathless_wins": 13,
+   "mean_removed": 3.0,
+   "soft_win": 1.0,
+   "removed_fraction": 1.0,
+   "mean_player_fainted": 1.007,
+   "errors": 0,
+   "death_histogram": {
+    "0": 13,
+    "1": 968,
+    "2": 18,
+    "3": 1
+   },
+   "removed_histogram": {
+    "3": 1000
+   },
+   "win_death_histogram": {
+    "0": 13,
+    "1": 968,
+    "2": 18,
+    "3": 1
+   },
+   "win_within_deaths": {
+    "0": 0.013,
+    "1": 0.981,
+    "2": 0.999,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0
+   },
+   "nuzlocke_value": 0.749546875
+  }
+ },
+ "final_deathless": 0.971,
+ "final_stages": null,
+ "death_pairs": {
+  "croagunk|luxio": 14,
+  "paras|luxio": 6,
+  "horsea|aipom": 5,
+  "tentacool|luxio": 5,
+  "tentacool|nidorino": 3,
+  "chewtle|nidorino": 2,
+  "togedemaru|luxio": 2,
+  "croagunk|nidorino": 1
+ },
+ "ko_share": {
+  "Aipom": 1.0,
+  "Nidorino": 1.0,
+  "Luxio": 1.0
+ },
+ "steps": [
+  {
+   "kind": "item",
+   "member": "Togedemaru",
+   "accepted": null,
+   "current_objective": 0.7505326704545454,
+   "best_objective": 0.7505326704545454,
+   "candidates": 6
+  },
+  {
+   "kind": "item",
+   "member": "Croagunk",
+   "accepted": null,
+   "current_objective": 0.7491122159090909,
+   "best_objective": 0.7491122159090909,
+   "candidates": 6
+  },
+  {
+   "kind": "item",
+   "member": "Tentacool",
+   "accepted": null,
+   "current_objective": 0.748046875,
+   "best_objective": 0.748046875,
+   "candidates": 6
+  },
+  {
+   "kind": "item",
+   "member": "Horsea",
+   "accepted": null,
+   "current_objective": 0.7491122159090909,
+   "best_objective": 0.7491122159090909,
+   "candidates": 6
+  },
+  {
+   "kind": "item",
+   "member": "Chewtle",
+   "accepted": null,
+   "current_objective": 0.7489346590909091,
+   "best_objective": 0.7489346590909091,
+   "candidates": 6
+  },
+  {
+   "kind": "item",
+   "member": "Paras",
+   "accepted": null,
+   "current_objective": 0.7502663352272727,
+   "best_objective": 0.7502663352272727,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": null,
+   "current_objective": 0.74853515625,
+   "best_objective": 0.74853515625,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": "escape=True",
+   "current_objective": 0.75048828125,
+   "best_objective": 0.9814453125,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Aipom]",
+   "accepted": "answer[Aipom]=Chewtle",
+   "current_objective": 0.9812113444010416,
+   "best_objective": 0.9874267578125,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Nidorino]",
+   "accepted": "answer[Nidorino]=Tentacool",
+   "current_objective": 0.9851659138997396,
+   "best_objective": 0.9916763305664062,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Luxio]",
+   "accepted": null,
+   "current_objective": 0.994140625,
+   "best_objective": 0.994140625,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "pair[croagunk|luxio]",
+   "accepted": null,
+   "current_objective": 0.9906819661458334,
+   "best_objective": 0.9906819661458334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[tentacool|luxio]",
+   "accepted": null,
+   "current_objective": 0.9846169153849283,
+   "best_objective": 0.9846169153849283,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chewtle|nidorino]",
+   "accepted": null,
+   "current_objective": 0.9949544270833334,
+   "best_objective": 0.9949544270833334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|nidorino]",
+   "accepted": null,
+   "current_objective": 0.9890543619791666,
+   "best_objective": 0.9890543619791666,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[tentacool|nidorino]",
+   "accepted": null,
+   "current_objective": 0.9916661580403646,
+   "best_objective": 0.9916661580403646,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|luxio]",
+   "accepted": null,
+   "current_objective": 0.9910481770833334,
+   "best_objective": 0.9910481770833334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chewtle|aipom]",
+   "accepted": null,
+   "current_objective": 0.9918619791666666,
+   "best_objective": 0.9918619791666666,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|aipom]",
+   "accepted": null,
+   "current_objective": 0.989013671875,
+   "best_objective": 0.989013671875,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[paras|luxio]",
+   "accepted": null,
+   "current_objective": 0.9912109375,
+   "best_objective": 0.9912109375,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[paras|nidorino]",
+   "accepted": null,
+   "current_objective": 0.9903666178385416,
+   "best_objective": 0.9903666178385416,
+   "candidates": 9
+  },
+  {
+   "kind": "item",
+   "member": "Togedemaru",
+   "accepted": null,
+   "current_objective": 0.9919294877485796,
+   "best_objective": 0.9919294877485796,
+   "candidates": 6
+  },
+  {
+   "kind": "item",
+   "member": "Croagunk",
+   "accepted": null,
+   "current_objective": 0.9870383522727273,
+   "best_objective": 0.9870383522727273,
+   "candidates": 6
+  },
+  {
+   "kind": "item",
+   "member": "Tentacool",
+   "accepted": null,
+   "current_objective": 0.9920099431818182,
+   "best_objective": 0.9920099431818182,
+   "candidates": 6
+  },
+  {
+   "kind": "item",
+   "member": "Horsea",
+   "accepted": null,
+   "current_objective": 0.9872159090909091,
+   "best_objective": 0.9872159090909091,
+   "candidates": 6
+  },
+  {
+   "kind": "item",
+   "member": "Chewtle",
+   "accepted": null,
+   "current_objective": 0.9875266335227273,
+   "best_objective": 0.9875266335227273,
+   "candidates": 6
+  },
+  {
+   "kind": "item",
+   "member": "Paras",
+   "accepted": null,
+   "current_objective": 0.9930392178622159,
+   "best_objective": 0.9930392178622159,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": null,
+   "current_objective": 0.98974609375,
+   "best_objective": 0.98974609375,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": null,
+   "current_objective": 0.9859288533528646,
+   "best_objective": 0.9859288533528646,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Aipom]",
+   "accepted": "answer[Aipom]=Horsea",
+   "current_objective": 0.982391357421875,
+   "best_objective": 0.9873148600260416,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Nidorino]",
+   "accepted": null,
+   "current_objective": 0.9817301432291666,
+   "best_objective": 0.9817301432291666,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Luxio]",
+   "accepted": null,
+   "current_objective": 0.9779866536458334,
+   "best_objective": 0.9779866536458334,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "pair[croagunk|luxio]",
+   "accepted": null,
+   "current_objective": 0.9814453125,
+   "best_objective": 0.9814453125,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[horsea|aipom]",
+   "accepted": null,
+   "current_objective": 0.9764563242594401,
+   "best_objective": 0.9764563242594401,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|luxio]",
+   "accepted": null,
+   "current_objective": 0.9772135416666666,
+   "best_objective": 0.9772135416666666,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[tentacool|nidorino]",
+   "accepted": null,
+   "current_objective": 0.9822184244791666,
+   "best_objective": 0.9822184244791666,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|aipom]",
+   "accepted": null,
+   "current_objective": 0.9751078287760416,
+   "best_objective": 0.9751078287760416,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[paras|luxio]",
+   "accepted": null,
+   "current_objective": 0.9835713704427084,
+   "best_objective": 0.9835713704427084,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[paras|nidorino]",
+   "accepted": null,
+   "current_objective": 0.979339599609375,
+   "best_objective": 0.979339599609375,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[croagunk|nidorino]",
+   "accepted": null,
+   "current_objective": 0.9804280598958334,
+   "best_objective": 0.9804280598958334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|nidorino]",
+   "accepted": null,
+   "current_objective": 0.9866129557291666,
+   "best_objective": 0.9866129557291666,
+   "candidates": 9
+  },
+  {
+   "kind": "item",
+   "member": "Togedemaru",
+   "accepted": null,
+   "current_objective": 0.982421875,
+   "best_objective": 0.982421875,
+   "candidates": 6
+  },
+  {
+   "kind": "item",
+   "member": "Croagunk",
+   "accepted": null,
+   "current_objective": 0.9823885830965909,
+   "best_objective": 0.9823885830965909,
+   "candidates": 6
+  },
+  {
+   "kind": "item",
+   "member": "Tentacool",
+   "accepted": null,
+   "current_objective": 0.9793590198863636,
+   "best_objective": 0.9793590198863636,
+   "candidates": 6
+  },
+  {
+   "kind": "item",
+   "member": "Horsea",
+   "accepted": "Oran Berry->Cheri Berry",
+   "current_objective": 0.9853959517045454,
+   "best_objective": 0.9921875,
+   "candidates": 6
+  },
+  {
+   "kind": "item",
+   "member": "Chewtle",
+   "accepted": null,
+   "current_objective": 0.9873934659090909,
+   "best_objective": 0.9873934659090909,
+   "candidates": 6
+  },
+  {
+   "kind": "item",
+   "member": "Paras",
+   "accepted": null,
+   "current_objective": 0.9799360795454546,
+   "best_objective": 0.9799360795454546,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "lead",
+   "accepted": "lead=Tentacool",
+   "current_objective": 0.9827067057291666,
+   "best_objective": 0.9890950520833334,
+   "candidates": 5
+  },
+  {
+   "kind": "plan",
+   "member": "rules",
+   "accepted": "koFirst=False",
+   "current_objective": 0.982879638671875,
+   "best_objective": 0.986785888671875,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Aipom]",
+   "accepted": null,
+   "current_objective": 0.9898274739583334,
+   "best_objective": 0.9898274739583334,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Nidorino]",
+   "accepted": null,
+   "current_objective": 0.9921875,
+   "best_objective": 0.9921875,
+   "candidates": 11
+  },
+  {
+   "kind": "plan",
+   "member": "answer[Luxio]",
+   "accepted": null,
+   "current_objective": 0.9930013020833334,
+   "best_objective": 0.9930013020833334,
+   "candidates": 6
+  },
+  {
+   "kind": "plan",
+   "member": "pair[croagunk|luxio]",
+   "accepted": null,
+   "current_objective": 0.9908447265625,
+   "best_objective": 0.9908447265625,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[tentacool|luxio]",
+   "accepted": null,
+   "current_objective": 0.989501953125,
+   "best_objective": 0.989501953125,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[chewtle|nidorino]",
+   "accepted": null,
+   "current_objective": 0.9943033854166666,
+   "best_objective": 0.9943033854166666,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[horsea|aipom]",
+   "accepted": null,
+   "current_objective": 0.9867757161458334,
+   "best_objective": 0.9867757161458334,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[tentacool|nidorino]",
+   "accepted": null,
+   "current_objective": 0.9889729817708334,
+   "best_objective": 0.9889729817708334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|luxio]",
+   "accepted": null,
+   "current_objective": 0.9930013020833334,
+   "best_objective": 0.9930013020833334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[paras|luxio]",
+   "accepted": null,
+   "current_objective": 0.9939371744791666,
+   "best_objective": 0.9939371744791666,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[tentacool|aipom]",
+   "accepted": null,
+   "current_objective": 0.9930013020833334,
+   "best_objective": 0.9930013020833334,
+   "candidates": 13
+  },
+  {
+   "kind": "plan",
+   "member": "pair[paras|nidorino]",
+   "accepted": null,
+   "current_objective": 0.9911702473958334,
+   "best_objective": 0.9911702473958334,
+   "candidates": 9
+  },
+  {
+   "kind": "plan",
+   "member": "pair[togedemaru|aipom]",
+   "accepted": null,
+   "current_objective": 0.9895833333333334,
+   "best_objective": 0.9895833333333334,
+   "candidates": 13
+  }
+ ],
+ "final_setup": {
+  "format_id": "gen8runbun@@@Run and Bun Base PP",
+  "trainer": "Tuber Ricky",
+  "player_team": [
+   {
+    "name": "Togedemaru (real-5)",
+    "species": "Togedemaru",
+    "ability": "Iron Barbs",
+    "nature": "Careful",
+    "level": 17,
+    "ivs": {
+     "hp": 27,
+     "atk": 7,
+     "def": 16,
+     "spa": 20,
+     "spd": 13,
+     "spe": 16
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Spark",
+     "Fake Out",
+     "Metal Claw",
+     "Nuzzle"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Croagunk (real-3)",
+    "species": "Croagunk",
+    "ability": "Poison Touch",
+    "nature": "Hardy",
+    "level": 17,
+    "ivs": {
+     "hp": 16,
+     "atk": 29,
+     "def": 21,
+     "spa": 0,
+     "spd": 31,
+     "spe": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Mud Shot",
+     "Vacuum Wave",
+     "Sludge",
+     "Poison Sting"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Tentacool (real-6)",
+    "species": "Tentacool",
+    "ability": "Liquid Ooze",
+    "nature": "Timid",
+    "level": 17,
+    "ivs": {
+     "hp": 24,
+     "atk": 19,
+     "def": 28,
+     "spa": 23,
+     "spd": 19,
+     "spe": 26
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Water Pulse",
+     "Confuse Ray",
+     "Acid",
+     "Poison Sting"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Horsea (real-8)",
+    "species": "Horsea",
+    "ability": "Sniper",
+    "nature": "Impish",
+    "level": 17,
+    "ivs": {
+     "hp": 10,
+     "atk": 9,
+     "def": 7,
+     "spa": 29,
+     "spd": 20,
+     "spe": 19
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "M",
+    "moves": [
+     "Bubble Beam",
+     "Bubble",
+     "Twister",
+     "Leer"
+    ],
+    "item": "Cheri Berry"
+   },
+   {
+    "name": "Chewtle (real-13)",
+    "species": "Chewtle",
+    "ability": "Strong Jaw",
+    "nature": "Bashful",
+    "level": 17,
+    "ivs": {
+     "hp": 16,
+     "atk": 8,
+     "def": 1,
+     "spa": 3,
+     "spd": 31,
+     "spe": 3
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Ice Fang",
+     "Bite",
+     "Water Pulse",
+     "Tackle"
+    ],
+    "item": "Oran Berry"
+   },
+   {
+    "name": "Paras (real-12)",
+    "species": "Paras",
+    "ability": "Effect Spore",
+    "nature": "Docile",
+    "level": 17,
+    "ivs": {
+     "hp": 1,
+     "atk": 28,
+     "def": 26,
+     "spa": 18,
+     "spd": 1,
+     "spe": 15
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spa": 0,
+     "spd": 0,
+     "spe": 0
+    },
+    "gender": "F",
+    "moves": [
+     "Bug Bite",
+     "Stun Spore",
+     "Mega Drain",
+     "Poison Powder"
+    ],
+    "item": "Oran Berry"
+   }
+  ],
+  "opponent_team": [
+   {
+    "species": "Aipom",
+    "level": 14,
+    "moves": [
+     "Double Hit",
+     "Fake Out",
+     "Aerial Ace",
+     "Sand Attack"
+    ],
+    "nature": "Jolly",
+    "ability": "Run Away",
+    "item": "Silk Scarf"
+   },
+   {
+    "species": "Nidorino",
+    "level": 15,
+    "moves": [
+     "Venoshock",
+     "Poison Tail",
+     "Double Kick",
+     "Sand Attack"
+    ],
+    "nature": "Jolly",
+    "ability": "Poison Point",
+    "item": "Black Sludge"
+   },
+   {
+    "species": "Luxio",
+    "level": 14,
+    "moves": [
+     "Spark",
+     "Double Kick",
+     "Bite",
+     "Howl"
+    ],
+    "nature": "Jolly",
+    "ability": "Intimidate",
+    "item": "Lum Berry"
+   }
+  ],
+  "max_turns": 100
+ },
+ "seconds": 513,
+ "timings": {
+  "party": 43.6,
+  "screened_heldout": 8.0,
+  "search": 454.1,
+  "final_heldout": 4.8
+ },
+ "workers": 32,
+ "host": "hpc3-47",
+ "battles_played": 132956,
+ "evaluations_logged": 1011,
+ "budget": {
+  "held_out": 1000,
+  "trivial_deathless": 0.995,
+  "stop_deathless": 0.995,
+  "check_battles": 300,
+  "hard_below": 0.8,
+  "party_restarts": 3,
+  "rank_battles": 300,
+  "restarts": 0,
+  "restart_rounds": 6,
+  "restart_battles_small": 25000,
+  "restart_battles": 35000,
+  "restart_start": "scratch",
+  "validation_battles": 2000,
+  "plan": {
+   "screen_battles": 96,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "rounds": 2,
+   "top_pairs": 6,
+   "removed_weight": 0.2,
+   "objective": "nuzlocke",
+   "soft_base": 2.0,
+   "death_factor": 0.75,
+   "death_pairs": 4,
+   "death_mass": 0.0,
+   "death_mass_pairs": 14,
+   "min_improvement": 0.003,
+   "accept_z": 1.0,
+   "seed": 1,
+   "vocabulary": "base",
+   "max_battles": 0,
+   "condition_hp_levels": [
+    0.25,
+    0.5
+   ],
+   "condition_statuses": [
+    "slp"
+   ],
+   "max_condition_rules": 2,
+   "condition_pairs": 8,
+   "answer_gates": [
+    50
+   ],
+   "search_lead": true
+  },
+  "party": {
+   "screen_battles": 32,
+   "confirm_battles": 96,
+   "finalists": 3,
+   "iterations": 6,
+   "neighbours": 12
+  },
+  "moveset": {
+   "rounds": 3,
+   "screen_battles": 64,
+   "confirm_battles": 288,
+   "finalists": 3,
+   "plan_rounds": 1,
+   "search_items": true
+  }
+ }
+}

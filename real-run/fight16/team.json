@@ -1,0 +1,188 @@
+[
+ {
+  "name": "Togedemaru (real-5)",
+  "species": "Togedemaru",
+  "ability": "Iron Barbs",
+  "nature": "Careful",
+  "level": 17,
+  "ivs": {
+   "hp": 27,
+   "atk": 7,
+   "def": 16,
+   "spa": 20,
+   "spd": 13,
+   "spe": 16
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Spark",
+   "Fake Out",
+   "Metal Claw",
+   "Nuzzle"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Croagunk (real-3)",
+  "species": "Croagunk",
+  "ability": "Poison Touch",
+  "nature": "Hardy",
+  "level": 17,
+  "ivs": {
+   "hp": 16,
+   "atk": 29,
+   "def": 21,
+   "spa": 0,
+   "spd": 31,
+   "spe": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Mud Shot",
+   "Vacuum Wave",
+   "Sludge",
+   "Poison Sting"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Tentacool (real-6)",
+  "species": "Tentacool",
+  "ability": "Liquid Ooze",
+  "nature": "Timid",
+  "level": 17,
+  "ivs": {
+   "hp": 24,
+   "atk": 19,
+   "def": 28,
+   "spa": 23,
+   "spd": 19,
+   "spe": 26
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Water Pulse",
+   "Confuse Ray",
+   "Acid",
+   "Poison Sting"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Horsea (real-8)",
+  "species": "Horsea",
+  "ability": "Sniper",
+  "nature": "Impish",
+  "level": 17,
+  "ivs": {
+   "hp": 10,
+   "atk": 9,
+   "def": 7,
+   "spa": 29,
+   "spd": 20,
+   "spe": 19
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "M",
+  "moves": [
+   "Bubble Beam",
+   "Bubble",
+   "Twister",
+   "Leer"
+  ],
+  "item": "Cheri Berry"
+ },
+ {
+  "name": "Chewtle (real-13)",
+  "species": "Chewtle",
+  "ability": "Strong Jaw",
+  "nature": "Bashful",
+  "level": 17,
+  "ivs": {
+   "hp": 16,
+   "atk": 8,
+   "def": 1,
+   "spa": 3,
+   "spd": 31,
+   "spe": 3
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Ice Fang",
+   "Bite",
+   "Water Pulse",
+   "Tackle"
+  ],
+  "item": "Oran Berry"
+ },
+ {
+  "name": "Paras (real-12)",
+  "species": "Paras",
+  "ability": "Effect Spore",
+  "nature": "Docile",
+  "level": 17,
+  "ivs": {
+   "hp": 1,
+   "atk": 28,
+   "def": 26,
+   "spa": 18,
+   "spd": 1,
+   "spe": 15
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spa": 0,
+   "spd": 0,
+   "spe": 0
+  },
+  "gender": "F",
+  "moves": [
+   "Bug Bite",
+   "Stun Spore",
+   "Mega Drain",
+   "Poison Powder"
+  ],
+  "item": "Oran Berry"
+ }
+]

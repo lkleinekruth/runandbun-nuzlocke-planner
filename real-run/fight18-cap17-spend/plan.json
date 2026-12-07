@@ -1,0 +1,33 @@
+{
+ "lead": "Togedemaru",
+ "openings": {
+  "togedemaru|eelektrik": "fakeout"
+ },
+ "moves": {
+  "houndour|eelektrik": "smog",
+  "monferno|sunflora": "flamewheel",
+  "tentacool|ponyta": "waterpulse",
+  "togedemaru|eelektrik": "twineedle"
+ },
+ "escapes": {
+  "houndour|eelektrik": "auto",
+  "monferno|eelektrik": "auto"
+ },
+ "rules": {
+  "koFirst": false
+ },
+ "answers": {
+  "dustox": [
+   "monferno",
+   "togedemaru"
+  ],
+  "eelektrik": [
+   "houndour",
+   "togedemaru"
+  ],
+  "ponyta": [
+   "tentacool",
+   "chewtle"
+  ]
+ }
+}

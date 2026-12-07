@@ -1,0 +1,54 @@
+{
+ "fight": 10,
+ "unit": "fight10",
+ "spend": [
+  "heart-scales",
+  "tms",
+  "rare-candy"
+ ],
+ "smoke": false,
+ "engine": true,
+ "online": {
+  "objective": "nuzlocke",
+  "base": 2.0,
+  "deathFactor": 0.75,
+  "batches": [
+   16,
+   16,
+   32,
+   64,
+   128
+  ],
+  "zDrop": 2.0,
+  "zSelect": 2.0,
+  "confirm": 128,
+  "zConfirm": 2.0,
+  "minGain": 0.0,
+  "maxRollouts": 1500,
+  "horizon": 0,
+  "replacements": true,
+  "redrawHidden": true
+ },
+ "notes": [
+  "Bag before this fight: 1 Heart Scale, TMs none, no Rare Candy (the campaign data).",
+  "Held items assumed owned (no 'Items:' line): Cheri Berry, Chesto Berry, Oran Berry, Pecha Berry, Silk Scarf."
+ ],
+ "preparation": [
+  "Paras: level 12 -> 17; learn Mega Drain (level-up); forget Stun Spore.  [Bug Bite / Mega Drain / Absorb / Poison Powder]",
+  "Chimchar: level 12 -> 17; evolve into Monferno; learn Low Sweep (level-up); learn Flame Wheel (level-up); forget Leer, Mach Punch; hold Oran Berry.  [Low Sweep / Scratch / Flame Wheel / Ember]",
+  "Steenee: level 12 -> 17; relearn Double Slap (Heart Scale); forget Razor Leaf; hold Oran Berry.  [Splash / Double Slap / Rapid Spin / Play Nice]",
+  "Croagunk: level 12 -> 17; learn Sludge (level-up); forget Mud-Slap; hold Oran Berry.  [Sludge / Vacuum Wave / Fake Out / Poison Sting]",
+  "Rookidee: level 12 -> 17; learn Pluck (level-up); forget Sand Attack; hold Oran Berry.  [Pluck / Peck / Fury Attack / Leer]",
+  "Pancham: level 8 -> 17; learn Karate Chop (level-up); learn Covet (level-up); learn Feint Attack (level-up); forget Tackle, Leer; hold Oran Berry.  [Arm Thrust / Karate Chop / Covet / Feint Attack]",
+  "Uses up: 1 Heart Scale."
+ ],
+ "spent": {
+  "heart_scales": 1,
+  "tms": [],
+  "rare_candy": null
+ },
+ "level_cap": 17,
+ "played_after": null,
+ "campaign": "value_estimator/progression_to_brawly.json",
+ "format": "gen8runbun@@@Run and Bun Base PP"
+}

@@ -1,0 +1,15 @@
+{
+ "lead": "Finneon",
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "clobbopus": [
+   "rookidee"
+  ],
+  "krabby": [
+   "paras"
+  ]
+ }
+}

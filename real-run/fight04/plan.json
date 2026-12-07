@@ -1,0 +1,12 @@
+{
+ "lead": "Houndour",
+ "rules": {
+  "escape": true,
+  "fallback": "damage"
+ },
+ "answers": {
+  "skiddo": [
+   "finneon"
+  ]
+ }
+}

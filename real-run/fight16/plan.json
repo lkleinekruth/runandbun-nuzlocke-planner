@@ -1,0 +1,16 @@
+{
+ "lead": "Tentacool",
+ "rules": {
+  "escape": true,
+  "fallback": "damage",
+  "koFirst": false
+ },
+ "answers": {
+  "aipom": [
+   "horsea"
+  ],
+  "nidorino": [
+   "tentacool"
+  ]
+ }
+}
